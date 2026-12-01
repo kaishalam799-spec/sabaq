@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sabaq</title>
 <meta name="description" content="A short daily lesson on industrial automation, electronics and robotics.">
-<meta name="theme-color" content="#18212a">
+<meta name="theme-color" content="#052b1e">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -57,7 +57,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--signal);outline-off
   padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
 .bar-in{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{font-family:var(--f-display);font-weight:700;font-size:24px;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
-.brand i{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(242,183,5,.25)}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
 .streak{font-family:var(--f-mono);font-size:13px;display:flex;gap:6px;align-items:center;font-variant-numeric:tabular-nums}
 .streak b{color:var(--accent);font-weight:600}
 
@@ -156,7 +156,7 @@ dl.gloss dd{margin:0;color:var(--muted)}
 </head>
 <body>
 <div class="bar"><div class="bar-in">
-  <div class="brand"><i aria-hidden="true"></i>Sabaq</div>
+  <div class="brand"><img src="icon-192.png" alt="" aria-hidden="true">Sabaq</div>
   <div class="streak" id="streak" aria-live="polite">STREAK <b id="streakN">0</b> DAYS</div>
 </div></div>
 

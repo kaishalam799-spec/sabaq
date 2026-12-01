@@ -1,0 +1,46 @@
+name: Daily lesson
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 00:30 UTC = 06:00 India time, every day
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-lesson
+  cancel-in-progress: false
+
+jobs:
+  lesson:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Write today's lessons
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SABAQ_LEVELS: ${{ vars.SABAQ_LEVELS || 'beginner,advanced' }}
+          SABAQ_LANGS: ${{ vars.SABAQ_LANGS || 'English,Hindi' }}
+          SABAQ_MODEL: ${{ vars.SABAQ_MODEL || 'claude-opus-5-5' }}
+        run: python scripts/generate.py
+
+      - name: Publish
+        run: |
+          git config user.name "sabaq-bot"
+          git config user.email "sabaq-bot@users.noreply.github.com"
+          git add lessons glossary
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Lesson for $(TZ=Asia/Kolkata date +%F)"
+            git push
+          fi

@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sabaq</title>
+<meta name="description" content="A short daily lesson on industrial automation, electronics and robotics.">
+<meta name="theme-color" content="#18212a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sabaq">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+html{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);-webkit-text-size-adjust:100%}
+body{margin:0}
+[hidden]{display:none!important}
+.hits{display:flex;flex-direction:column}
+.hit{display:flex;flex-direction:column;gap:2px;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 0;color:var(--ink)}
+.hit:first-child{border-top:0}
+.hit span{color:var(--muted);font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* Layout: one narrow reading column like a field datasheet; a sticky HMI-style status bar on top; lesson sections stacked as labelled panels. */
+:root{
+  --bg:#eef1f3; --panel:#ffffff; --ink:#18212a; --muted:#5b6873; --line:#d3dade;
+  --accent:#f2b705; --accent-ink:#2a2100; --signal:#1f6f8b; --ok:#2e7d4f; --bad:#b3362c;
+  --tint:#e3e9ed;
+  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11171c; --panel:#192127; --ink:#e4eaee; --muted:#93a1ab; --line:#2a353d;
+    --accent:#f2b705; --accent-ink:#2a2100; --signal:#5fb3d1; --ok:#5cc28a; --bad:#ef7a6f; --tint:#212b32;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11171c; --panel:#192127; --ink:#e4eaee; --muted:#93a1ab; --line:#2a353d;
+  --accent:#f2b705; --accent-ink:#2a2100; --signal:#5fb3d1; --ok:#5cc28a; --bad:#ef7a6f; --tint:#212b32;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+.wrap{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+
+/* status bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink);color:var(--bg);
+  margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px))) 0 calc(-1 * max(16px,env(safe-area-inset-right,0px)));
+  padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
+.bar-in{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:var(--f-display);font-weight:700;font-size:24px;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(242,183,5,.25)}
+.streak{font-family:var(--f-mono);font-size:13px;display:flex;gap:6px;align-items:center;font-variant-numeric:tabular-nums}
+.streak b{color:var(--accent);font-weight:600}
+
+/* header */
+.head{display:flex;flex-direction:column;gap:10px;padding-top:22px}
+.meta{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;display:flex;flex-wrap:wrap;gap:6px 14px}
+.tag{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:1px 8px;border-radius:3px;font-weight:600}
+h1{font-family:var(--f-display);font-weight:700;font-size:clamp(34px,8vw,46px);line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.005em}
+.summary{font-size:18.5px;color:var(--ink);margin:0;max-width:62ch}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#lang{font-family:var(--f-display);font-size:16px;font-weight:600;letter-spacing:.03em;background:var(--panel);color:var(--ink);border:1.5px solid var(--ink);border-radius:4px;padding:6px 10px}
+#lang:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+ul.pts{margin:0;padding-left:1.15em;display:flex;flex-direction:column;gap:8px}
+ul.pts li::marker{color:var(--accent)}
+.levels{display:inline-flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden;align-self:flex-start}
+.levels button{background:transparent;color:var(--ink);border:0;padding:6px 14px;font-family:var(--f-display);font-size:16px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.levels button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+/* panels */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px}
+.label{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--signal);font-weight:600;display:flex;align-items:center;gap:8px}
+.label::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font-family:var(--f-display);font-weight:600;font-size:24px;line-height:1.15;margin:0;text-wrap:balance}
+.panel p{margin:0}
+.stack{display:flex;flex-direction:column;gap:10px}
+ol.steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+.calc{font-family:var(--f-mono);font-size:14px;background:var(--tint);border-radius:4px;padding:12px 14px;overflow-x:auto;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.calc .res{color:var(--ok);font-weight:600}
+.mist{display:grid;grid-template-columns:1fr;gap:10px}
+.mist div{border-left:3px solid var(--bad);padding-left:12px}
+.mist div p+p{color:var(--muted);margin-top:2px}
+.mist strong{color:var(--bad);font-weight:600}
+.tip{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+.tip .label{color:var(--accent-ink)} .tip .label::after{background:rgba(42,33,0,.25)}
+dl.gloss{margin:0;display:grid;grid-template-columns:minmax(90px,auto) 1fr;gap:8px 14px}
+dl.gloss dt{font-family:var(--f-mono);font-size:13.5px;font-weight:600;padding-top:2px}
+dl.gloss dd{margin:0;color:var(--muted)}
+@media (max-width:440px){dl.gloss{grid-template-columns:1fr;gap:2px} dl.gloss dd{margin-bottom:8px}}
+
+/* quiz */
+.q{display:flex;flex-direction:column;gap:8px;padding-top:6px}
+.q+.q{border-top:1px dashed var(--line);padding-top:14px}
+.q p.qt{font-weight:600}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{text-align:left;background:var(--tint);color:var(--ink);border:1.5px solid transparent;border-radius:4px;padding:9px 12px;line-height:1.4}
+.opt:hover{border-color:var(--line)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--panel))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--panel))}
+.why{font-size:15px;color:var(--muted)}
+
+/* actions */
+.done{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{background:var(--ink);color:var(--bg);border:0;border-radius:4px;padding:11px 18px;font-family:var(--f-display);font-weight:600;font-size:18px;letter-spacing:.05em;text-transform:uppercase}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn[disabled]{opacity:.55;cursor:default}
+.note{font-size:14.5px;color:var(--muted)}
+
+/* status / loading */
+.status{display:flex;gap:12px;align-items:flex-start}
+.led{flex:none;width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--accent);animation:blink 1.1s steps(2) infinite}
+.led.off{animation:none;background:var(--muted)}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.led{animation:none}}
+
+/* tappable terms + sheet */
+.term{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;
+  text-decoration:underline dotted var(--signal);text-decoration-thickness:2px;text-underline-offset:3px}
+.term:hover{color:var(--signal)}
+.scrim{position:fixed;inset:0;background:rgba(10,14,18,.45);z-index:20}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;background:var(--panel);color:var(--ink);
+  border-top:4px solid var(--accent);border-radius:12px 12px 0 0;max-height:75vh;overflow-y:auto;
+  padding:18px max(18px,env(safe-area-inset-right,0px)) calc(22px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));
+  box-shadow:0 -8px 30px rgba(0,0,0,.25)}
+.sheet-in{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.sheet-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.sheet h3{font-family:var(--f-display);font-size:28px;font-weight:700;margin:0;line-height:1.1}
+.x{background:var(--tint);color:var(--ink);border:0;border-radius:50%;width:36px;height:36px;font-size:20px;line-height:1;flex:none}
+.more{white-space:pre-wrap}
+.lookup{display:flex;gap:8px}
+.lookup input{flex:1;min-width:0;font:inherit;background:var(--tint);color:var(--ink);border:1.5px solid var(--line);border-radius:4px;padding:9px 12px}
+.lookup input:focus-visible{outline:3px solid var(--signal);outline-offset:1px}
+.fab{position:fixed;z-index:6;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  background:var(--accent);color:var(--accent-ink);border:0;border-radius:28px;padding:12px 18px;font-family:var(--f-display);font-weight:700;font-size:17px;letter-spacing:.05em;text-transform:uppercase;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.hint{font-size:14px;color:var(--muted);margin:0}
+
+/* history */
+.hist{display:flex;flex-direction:column}
+.hist button{display:grid;grid-template-columns:118px 1fr auto;gap:10px;align-items:baseline;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;color:var(--ink)}
+.hist button:first-child{border-top:0}
+.hist .d{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hist .ck{font-family:var(--f-mono);font-size:12px;color:var(--ok)}
+.next{font-size:15px;color:var(--muted)}
+.next b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="bar"><div class="bar-in">
+  <div class="brand"><i aria-hidden="true"></i>Sabaq</div>
+  <div class="streak" id="streak" aria-live="polite">STREAK <b id="streakN">0</b> DAYS</div>
+</div></div>
+
+<main class="wrap" id="app">
+  <header class="head">
+    <div class="meta"><span id="dateTxt"></span><span id="dayTxt"></span><span class="tag" id="trackTxt"></span></div>
+    <h1 id="titleTxt">Opening today's lesson</h1>
+    <p class="summary" id="summaryTxt"></p>
+    <div class="controls">
+      <div class="levels" role="group" aria-label="Level">
+        <button id="lvlB" type="button" aria-pressed="true">Beginner</button>
+        <button id="lvlA" type="button" aria-pressed="false">Advanced</button>
+      </div>
+      <label class="langwrap" for="lang"><span class="sr">Language</span>
+        <select id="lang"></select>
+      </label>
+    </div>
+  </header>
+  <div id="body" class="wrap" style="gap:18px"></div>
+  <section class="panel" id="histPanel">
+    <div class="label">Logbook</div>
+    <p class="next" id="nextTxt"></p>
+    <div class="hist" id="hist"></div>
+  </section>
+  <p class="note" id="installNote"></p>
+</main>
+
+<button type="button" class="fab" id="fab">? Look up</button>
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle" hidden>
+  <div class="sheet-in">
+    <div class="sheet-top"><h3 id="shTitle"></h3><button type="button" class="x" id="shClose" aria-label="Close">×</button></div>
+    <p id="shMeaning"></p>
+    <form class="lookup" id="lookForm">
+      <label for="lookIn" class="sr">Look up a term</label>
+      <input id="lookIn" type="search" placeholder="Type a term, e.g. Modbus, HMI, PWM" autocomplete="off">
+    </form>
+    <div class="hits" id="hits"></div>
+    <p class="hint" id="shHint">Every term from past lessons is here. The list grows each day.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+const LANG_NAMES = {English:"English",Hinglish:"Hinglish",Hindi:"हिन्दी Hindi",Telugu:"తెలుగు Telugu",Tamil:"தமிழ் Tamil",Kannada:"ಕನ್ನಡ Kannada",Marathi:"मराठी Marathi",Urdu:"اردو Urdu",Bengali:"বাংলা Bengali"};
+const LABELS_EN = {why:"Why it matters",points:"Key points",floor:"On the shop floor",numbers:"Quick numbers",mistakes:"Avoid these",tip:"Pro tip",quiz:"Check yourself",terms:"Terms",today:"Try today"};
+
+const $ = id => document.getElementById(id);
+function h(tag, attrs, ...kids){
+  const el = document.createElement(tag);
+  if (attrs) for (const k in attrs){
+    if (k === "class") el.className = attrs[k];
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), attrs[k]);
+    else el.setAttribute(k, attrs[k]);
+  }
+  for (const c of kids.flat()) if (c != null && c !== false) el.append(c instanceof Node ? c : String(c));
+  return el;
+}
+const arr = x => Array.isArray(x) ? x : [];
+const ls = { get(k){ try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;} }, set(k,v){ try{localStorage.setItem(k,JSON.stringify(v));}catch(e){} } };
+const pad = n => String(n).padStart(2,"0");
+const keyOf = d => d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+async function getJSON(url){ const r = await fetch(url, {cache:"no-cache"}); if (!r.ok) throw new Error(r.status); return r.json(); }
+
+let INDEX = null, level = ls.get("sabaq.level") || "beginner", lang = ls.get("sabaq.lang") || "English";
+let viewing = null; // date string
+const done = ls.get("sabaq.done") || {}; // "date|level|lang" -> true
+
+/* ---------- tappable terms ---------- */
+let TERMS = new Map(), TERM_RE = null;
+function setTerms(gloss){
+  TERMS = new Map();
+  for (const g of arr(gloss)) if (g && g.term && String(g.term).trim().length > 1) TERMS.set(String(g.term).trim().toLowerCase(), g);
+  const keys = [...TERMS.keys()].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+  try{ TERM_RE = keys.length ? new RegExp("(?<![\\p{L}\\p{M}\\p{N}])(" + keys.join("|") + ")(?![\\p{L}\\p{M}\\p{N}])","giu") : null; }
+  catch(e){ TERM_RE = keys.length ? new RegExp("(" + keys.join("|") + ")","gi") : null; }
+}
+function rich(text){
+  text = text == null ? "" : String(text);
+  if (!TERM_RE) return [text];
+  const out = []; let last = 0, m;
+  TERM_RE.lastIndex = 0;
+  while ((m = TERM_RE.exec(text))){
+    if (m.index > last) out.push(text.slice(last, m.index));
+    const g = TERMS.get(m[1].toLowerCase());
+    out.push(g ? h("button",{type:"button",class:"term",onclick:()=>openTerm(g.term, g.meaning)}, m[1]) : m[1]);
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
+
+/* ---------- look-up sheet ---------- */
+let GLOSS = {}, glossLang = null;
+async function loadGloss(){
+  if (glossLang === lang) return;
+  try{ GLOSS = await getJSON("glossary/"+encodeURIComponent(lang)+".json"); glossLang = lang; }catch(e){ GLOSS = {}; }
+}
+function showSheet(){ $("scrim").hidden = false; $("sheet").hidden = false; }
+function hideSheet(){ $("scrim").hidden = true; $("sheet").hidden = true; }
+function openTerm(term, meaning){
+  $("shTitle").textContent = term; $("shMeaning").textContent = meaning || ""; $("shMeaning").hidden = !meaning;
+  $("lookIn").value = ""; $("hits").replaceChildren(); showSheet(); $("shClose").focus();
+}
+function search(q){
+  q = q.trim().toLowerCase();
+  const list = $("hits"); list.replaceChildren();
+  if (!q) return;
+  const all = Object.values(GLOSS);
+  const hits = all.filter(g => g.term.toLowerCase().includes(q)).concat(all.filter(g => !g.term.toLowerCase().includes(q) && g.meaning.toLowerCase().includes(q))).slice(0, 12);
+  if (!hits.length){ list.append(h("p",{class:"hint"},"Not in Sabaq yet. Terms are added as new lessons come out.")); return; }
+  for (const g of hits) list.append(h("button",{type:"button",class:"hit",onclick:()=>openTerm(g.term,g.meaning)}, h("b",null,g.term), h("span",null,g.meaning)));
+}
+$("shClose").addEventListener("click", hideSheet);
+$("scrim").addEventListener("click", hideSheet);
+document.addEventListener("keydown", e=>{ if (e.key==="Escape" && !$("sheet").hidden) hideSheet(); });
+$("fab").addEventListener("click", async ()=>{
+  $("shTitle").textContent = "Look up a term"; $("shMeaning").hidden = true; $("hits").replaceChildren(); $("lookIn").value = "";
+  showSheet(); $("lookIn").focus(); await loadGloss();
+});
+$("lookIn").addEventListener("input", e=>search(e.target.value));
+$("lookForm").addEventListener("submit", e=>{ e.preventDefault(); search($("lookIn").value); });
+
+/* ---------- render ---------- */
+function statusPanel(msg, live, extra){
+  return h("section",{class:"panel"},
+    h("div",{class:"status"}, h("span",{class:"led"+(live?"":" off"),"aria-hidden":"true"}), h("div",{class:"stack"}, h("p",null,msg), extra||null)));
+}
+function setHeader(day, L){
+  const d = new Date(day.date+"T12:00:00");
+  $("dateTxt").textContent = d.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+  $("dayTxt").textContent = "Lesson "+day.n+" / "+day.of;
+  $("trackTxt").textContent = day.track;
+  $("titleTxt").textContent = (L && L.title) || day.topic;
+  $("summaryTxt").replaceChildren(...(L ? rich(L.summary) : []));
+  $("lvlB").setAttribute("aria-pressed", String(level==="beginner"));
+  $("lvlA").setAttribute("aria-pressed", String(level==="advanced"));
+}
+function renderLesson(L, day){
+  setTerms(L.glossary);
+  setHeader(day, L);
+  const T = Object.assign({}, LABELS_EN, L.labels || {});
+  const b = $("body"); b.replaceChildren();
+  if (TERMS.size) b.append(h("p",{class:"note"},"Tap any underlined word for a quick explanation. Use “? Look up” for anything else."));
+  b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.why), h("p",null,rich(L.why_it_matters))));
+  b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.points), h("ul",{class:"pts"}, arr(L.key_points).map(p=>h("li",null,rich(p))))));
+  if (L.field_example) b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.floor),
+    h("h2",null,rich(L.field_example.scenario)), h("ol",{class:"steps"}, arr(L.field_example.steps).map(s=>h("li",null,rich(s))))));
+  if (L.numbers) b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.numbers), h("h2",null,L.numbers.title||""),
+    h("div",{class:"calc"}, arr(L.numbers.working).map(l=>h("div",null,l)), h("div",{class:"res"},"→ "+(L.numbers.result||"")))));
+  if (arr(L.mistakes).length) b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.mistakes),
+    h("div",{class:"mist"}, L.mistakes.map(m=>h("div",null,h("p",null,h("strong",null,"✕ "),rich(m.mistake)),h("p",null,"→ ",rich(m.fix)))))));
+  if (L.pro_tip) b.append(h("section",{class:"panel tip"}, h("div",{class:"label"},T.tip), h("p",null,rich(L.pro_tip))));
+  if (arr(L.quiz).length) b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.quiz), L.quiz.map((q,qi)=>{
+    const why = h("p",{class:"why"}); why.hidden = true;
+    const opts = arr(q.options).map((o,oi)=>h("button",{type:"button",class:"opt",onclick:(e)=>{
+      const btns = e.currentTarget.parentNode.children;
+      for (const x of btns) x.classList.remove("right","wrong");
+      btns[q.answer]?.classList.add("right");
+      if (oi!==q.answer) e.currentTarget.classList.add("wrong");
+      why.textContent = (oi===q.answer?"✓ ":"✕ ")+(q.why||""); why.hidden = false;
+    }}, String.fromCharCode(65+oi)+".  "+o));
+    return h("div",{class:"q"}, h("p",{class:"qt"},(qi+1)+". ",rich(q.q)), h("div",{class:"opts"},opts), why);
+  })));
+  if (arr(L.glossary).length) b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.terms),
+    h("dl",{class:"gloss"}, L.glossary.map(g=>[h("dt",null,h("button",{type:"button",class:"term",onclick:()=>openTerm(g.term,g.meaning)},g.term)),h("dd",null,g.meaning)]))));
+  if (L.try_today) b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.today), h("p",null,rich(L.try_today))));
+
+  const k = day.date+"|"+L.level+"|"+L.lang;
+  const btn = h("button",{type:"button",class:"btn",id:"doneBtn"}, done[k] ? "Completed ✓" : "Mark as learned");
+  btn.disabled = !!done[k];
+  btn.addEventListener("click", ()=>{ done[k] = true; ls.set("sabaq.done", done); btn.disabled = true; btn.textContent = "Completed ✓"; refreshLog(); });
+  const acts = [btn];
+  const latest = INDEX.days[0];
+  if (latest && day.date !== latest.date) acts.push(h("button",{type:"button",class:"btn ghost",onclick:()=>openDay(latest.date)},"Back to today"));
+  b.append(h("div",{class:"done"}, acts));
+}
+
+function pickVariant(day){
+  const v = day.variants;
+  return v.find(x=>x.level===level && x.lang===lang) || v.find(x=>x.level===level && x.lang==="English") || v.find(x=>x.lang===lang) || v[0];
+}
+async function openDay(date){
+  const day = INDEX.days.find(d=>d.date===date) || INDEX.days[0];
+  viewing = day.date;
+  setHeader(day, null);
+  $("body").replaceChildren(statusPanel("Loading…", true));
+  const v = pickVariant(day);
+  try{
+    const L = await getJSON(v.file);
+    if (viewing !== day.date) return;
+    renderLesson(L, day);
+    if (v.level !== level || v.lang !== lang) $("body").prepend(h("p",{class:"note"},"This day has no "+level+" lesson in "+lang+", so you're seeing "+v.level+" in "+v.lang+"."));
+  }catch(e){
+    $("body").replaceChildren(statusPanel("This lesson couldn't load. Check your internet connection, then pull down to refresh.", false));
+  }
+  window.scrollTo({top:0});
+}
+
+function refreshLog(){
+  // streak = consecutive days (ending today or yesterday) with anything marked learned
+  const doneDays = new Set(Object.keys(done).filter(k=>done[k]).map(k=>k.split("|")[0]));
+  let s = 0; const c = new Date();
+  if (!doneDays.has(keyOf(c))) c.setDate(c.getDate()-1);
+  while (doneDays.has(keyOf(c))){ s++; c.setDate(c.getDate()-1); }
+  $("streakN").textContent = s;
+  const nx = INDEX.next;
+  $("nextTxt").replaceChildren(...(nx ? ["Tomorrow: ", h("b",null,nx.topic), " · "+nx.track] : []));
+  const list = $("hist"); list.replaceChildren();
+  for (const d of INDEX.days.slice(0, 30)){
+    const v = pickVariant(d);
+    const isDone = d.variants.some(x=>done[d.date+"|"+x.level+"|"+x.lang]);
+    list.append(h("button",{type:"button",onclick:()=>openDay(d.date)},
+      h("span",{class:"d"}, d.date.slice(5).replace("-","/")),
+      h("span",null, v.title || d.topic),
+      h("span",{class:"ck"}, isDone ? "✓" : "")));
+  }
+}
+
+function fillLangs(){
+  const sel = $("lang"); sel.replaceChildren();
+  const langs = INDEX.langs && INDEX.langs.length ? INDEX.langs : ["English"];
+  if (!langs.includes(lang)) lang = langs[0];
+  for (const l of langs) sel.append(h("option",{value:l}, LANG_NAMES[l] || l));
+  sel.value = lang;
+  const levels = INDEX.levels || ["beginner"];
+  $("lvlB").hidden = !levels.includes("beginner"); $("lvlA").hidden = !levels.includes("advanced");
+  if (!levels.includes(level)) level = levels[0];
+}
+$("lvlB").addEventListener("click",()=>{ level="beginner"; ls.set("sabaq.level",level); openDay(viewing); refreshLog(); });
+$("lvlA").addEventListener("click",()=>{ level="advanced"; ls.set("sabaq.level",level); openDay(viewing); refreshLog(); });
+$("lang").addEventListener("change",e=>{ lang=e.target.value; ls.set("sabaq.lang",lang); openDay(viewing); refreshLog(); });
+
+/* install hint */
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+if (!standalone) $("installNote").textContent = /iPhone|iPad/.test(navigator.userAgent)
+  ? "Install Sabaq: tap Share, then “Add to Home Screen”."
+  : "Install Sabaq: open your browser menu (⋮), then “Install app” or “Add to Home screen”.";
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
+
+(async function boot(){
+  $("body").replaceChildren(statusPanel("Opening today's lesson…", true));
+  try{ INDEX = await getJSON("lessons/index.json"); }catch(e){ INDEX = null; }
+  if (!INDEX || !arr(INDEX.days).length){
+    $("titleTxt").textContent = "No lessons yet";
+    $("body").replaceChildren(statusPanel("The first lesson hasn't been published yet. It comes out every morning at 6:00 AM India time.", false));
+    $("histPanel").hidden = true; return;
+  }
+  fillLangs(); refreshLog(); openDay(INDEX.days[0].date);
+})();
+})();
+</script>
+</body>
+</html>

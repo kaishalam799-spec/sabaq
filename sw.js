@@ -1,8 +1,8 @@
 // Sabaq service worker: the app shell works offline; lessons load fresh
 // when online and fall back to the last copy when not.
-const SHELL = "sabaq-shell-v1";
+const SHELL = "sabaq-shell-v2";
 const DATA = "sabaq-data";
-const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
+const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));

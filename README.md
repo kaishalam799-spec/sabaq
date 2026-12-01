@@ -31,7 +31,7 @@ Each level × language is one Claude request per day, so 2 levels × 2 languages
 
 ## Files
 
-- `index.html`, `sw.js`, `manifest.webmanifest`, `icon*`: the phone app (works offline after the first load).
+- `index.html`, `sw.js`, `manifest.webmanifest`, `icon-*.png`, `apple-touch-icon.png`: the phone app (works offline after the first load).
 - `scripts/generate.py`: writes the day's lessons with Claude.
 - `.github/workflows/daily.yml`: runs the script every day at 00:30 UTC.
 - `lessons/`: one folder per day, plus `index.json` that the app reads.

@@ -1,0 +1,121 @@
+{
+ "title": "Modbus RTU on RS-485: wire it right",
+ "summary": "Modbus RTU sends short numbered messages over one twisted pair, so correct wiring, end resistors and unique addresses decide whether it works.",
+ "why_it_matters": "Most 'communication fault' calls on drives, meters and temperature controllers are wiring, termination or address mistakes, not broken devices.",
+ "key_points": [
+  "RS-485 uses two wires, A and B, carrying opposite signals; the receiver reads the difference, so noise on both wires cancels out.",
+  "Connect devices one after another in a daisy chain; never wire a star with long branches to each device.",
+  "Fit one 120 Ω terminator across A and B at each of the two ends of the cable, nowhere else.",
+  "One master asks and each slave answers; every slave needs a unique address from 1 to 247 and the same baud rate and parity."
+ ],
+ "field_example": {
+  "scenario": "A new energy meter added at the end of a Modbus RTU line answers nothing, while the three older meters still work.",
+  "steps": [
+   "Check the new meter's address is not already used by another meter.",
+   "Match its baud rate, parity and stop bits to the master's settings.",
+   "Move the 120 Ω terminator from the old last meter to the new one."
+  ]
+ },
+ "numbers": {
+  "title": "Check termination with a multimeter",
+  "working": [
+   "Switch all power off, then measure resistance between A and B",
+   "Two 120 Ω resistors in parallel: (120 × 120) ÷ (120 + 120) = 60 Ω"
+  ],
+  "result": "About 60 Ω is correct; about 120 Ω means one terminator is missing, and about 40 Ω means there is one too many."
+ },
+ "mistakes": [
+  {
+   "mistake": "Swapping the A and B wires on one device",
+   "fix": "If one device never answers, swap its A and B; vendors label them differently."
+  },
+  {
+   "mistake": "Putting a 120 Ω terminator on every device",
+   "fix": "Keep terminators only at the two physical ends of the cable."
+  }
+ ],
+ "pro_tip": "Stick a label on each device with its address, baud rate and parity; the next person fixing the line at 2 AM will thank you.",
+ "quiz": [
+  {
+   "q": "Where do the 120 Ω termination resistors go?",
+   "options": [
+    "On every device",
+    "At the two ends of the cable",
+    "Only at the master",
+    "Between A and earth"
+   ],
+   "answer": 1,
+   "why": "Signal reflections happen at the cable ends, so only the two end devices need a terminator."
+  },
+  {
+   "q": "Two slaves on the same line both use address 5. What happens?",
+   "options": [
+    "Both work normally",
+    "The master skips address 5",
+    "Both reply at once and the replies get corrupted",
+    "The baud rate drops"
+   ],
+   "answer": 2,
+   "why": "Both slaves answer the same request at the same moment, so their signals collide and the master sees errors."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Modbus RTU",
+   "meaning": "A simple, very common protocol where a master asks numbered questions and devices reply in compact binary messages. It is used on drives, energy meters, temperature controllers and PLCs."
+  },
+  {
+   "term": "RS-485",
+   "meaning": "An electrical standard for sending data over two wires using opposite signals. It works over long cables in noisy factories, which is why Modbus RTU usually runs on it."
+  },
+  {
+   "term": "twisted pair",
+   "meaning": "Two wires twisted around each other so outside noise affects both equally and cancels out. RS-485 networks use a twisted pair, often with a shield."
+  },
+  {
+   "term": "daisy chain",
+   "meaning": "Wiring where the cable goes from the first device to the second, then to the third, in one line. RS-485 needs this layout to keep signals clean."
+  },
+  {
+   "term": "terminator",
+   "meaning": "A 120 Ω resistor across A and B at each end of the cable. It absorbs the signal at the end so it does not bounce back and corrupt data."
+  },
+  {
+   "term": "master",
+   "meaning": "The device that starts every conversation on a Modbus network, usually a PLC, HMI or SCADA computer. Only one master is allowed on a Modbus RTU line."
+  },
+  {
+   "term": "slave",
+   "meaning": "A device that only answers when the master asks it, such as a drive or meter. Newer documents call it a server."
+  },
+  {
+   "term": "baud rate",
+   "meaning": "The speed of the line in bits per second, such as 9600 or 19200. Every device on the line must use the same value."
+  },
+  {
+   "term": "parity",
+   "meaning": "An extra check bit in each character (even, odd or none). If one device is set to even and another to none, they cannot understand each other."
+  },
+  {
+   "term": "energy meter",
+   "meaning": "A meter that measures voltage, current and kWh in a panel. Many have a Modbus RTU port so a PLC or SCADA can read the values."
+  }
+ ],
+ "try_today": "Find a Modbus device near you (drive, meter or controller), open its communication settings and write down its address, baud rate and parity.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "date": "2026-12-02",
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Networks",
+ "topic": "Modbus RTU over RS-485: wiring, termination and addressing"
+}

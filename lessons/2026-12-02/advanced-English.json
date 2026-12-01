@@ -1,0 +1,130 @@
+{
+ "title": "Modbus RTU over RS-485: design and debug",
+ "summary": "A reliable Modbus RTU segment needs a daisy-chained shielded twisted pair with a common conductor, termination and fail-safe bias applied once, and a poll list that fits the timing.",
+ "why_it_matters": "A marginal bus passes commissioning, then throws CRC errors and timeouts once the drives run at full load.",
+ "key_points": [
+  "Use shielded twisted pair of about 120 Ω impedance plus a common conductor; the Modbus serial line spec requires the common reference.",
+  "Terminate only the two trunk ends; apply fail-safe bias once per segment, 450–650 Ω pull-up on D1 and pull-down on D0.",
+  "TIA-485 allows 32 unit loads per segment, 256 with 1/8 unit load transceivers, and about 1200 m at low baud rates.",
+  "Frames are separated by 3.5 character times of silence, fixed at 1.75 ms above 19200 baud; mid-frame gaps over 1.5 characters corrupt frames."
+ ],
+ "field_example": {
+  "scenario": "A PLC polling 12 VFD slaves over Modbus RTU gets random timeouts only when the motors run at full speed.",
+  "steps": [
+   "Scope A–B differentially; look for reflections, weak bias and common-mode noise.",
+   "Check shield bonding, spacing from motor cables, and the common conductor at every node.",
+   "Raise the timeout, add retries, and poll the critical drives first."
+  ]
+ },
+ "numbers": {
+  "title": "Poll cycle for 10 drives at 19200 8E1",
+  "working": [
+   "Character time = 11 bits ÷ 19200 = 0.573 ms; FC03 for 10 registers = 8 + 25 = 33 bytes → 18.9 ms",
+   "Add 2 × 3.5 character times (4.0 ms) + about 10 ms slave turnaround → about 33 ms per drive",
+   "10 drives × 33 ms ≈ 330 ms per poll cycle"
+  ],
+  "result": "Each drive is refreshed about 3 times per second, too slow for tight interlocks, so poll fewer registers or split the network."
+ },
+ "mistakes": [
+  {
+   "mistake": "Confusing 40001-style numbers with zero-based register addresses",
+   "fix": "Holding register 40001 is address 0 on the wire; check the vendor's convention."
+  },
+  {
+   "mistake": "Assuming 32-bit float word order is the same everywhere",
+   "fix": "Write a known value, read it back, and swap words if it is wrong."
+  }
+ ],
+ "pro_tip": "Keep a USB-RS485 adapter and a Modbus master tool on your laptop; polling one device directly separates wiring faults from PLC code in minutes.",
+ "quiz": [
+  {
+   "q": "Above 19200 baud, what inter-frame silence does the Modbus serial line spec recommend?",
+   "options": [
+    "3.5 ms",
+    "1.75 ms",
+    "750 µs",
+    "No gap is needed"
+   ],
+   "answer": 1,
+   "why": "Above 19200 baud the spec fixes the inter-frame delay at 1.75 ms and the inter-character limit at 750 µs, because character times get too short to time reliably."
+  },
+  {
+   "q": "A segment uses transceivers rated 1/4 unit load. How many can it hold?",
+   "options": [
+    "32",
+    "64",
+    "128",
+    "256"
+   ],
+   "answer": 2,
+   "why": "TIA-485 allows 32 unit loads, so 1/4 unit load devices give 32 × 4 = 128 nodes; Modbus addressing still caps a line at 247 slaves."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Modbus RTU",
+   "meaning": "The binary serial form of Modbus: address, function code, data and a 16-bit CRC, framed by silent gaps. It is the default fieldbus on most drives, meters and process controllers."
+  },
+  {
+   "term": "shielded twisted pair",
+   "meaning": "A twisted pair cable with a foil or braid screen around it. On RS-485 the shield is usually bonded to PE at one point to drain noise from nearby motor cables."
+  },
+  {
+   "term": "fail-safe bias",
+   "meaning": "A pull-up and pull-down resistor pair that holds the idle bus in a defined state. Without it, receivers can read noise as data when no device is transmitting."
+  },
+  {
+   "term": "TIA-485",
+   "meaning": "The current name of the RS-485 electrical standard (formerly EIA-485). It defines differential signalling, driver levels and the unit load concept."
+  },
+  {
+   "term": "unit load",
+   "meaning": "The standard input load of one RS-485 receiver. A segment can drive 32 unit loads, so lower-load transceivers allow more devices on one segment."
+  },
+  {
+   "term": "character times",
+   "meaning": "The time to send one byte including start, parity and stop bits, 11 bits in Modbus RTU. Frame timing rules such as 3.5 characters of silence are counted in these units."
+  },
+  {
+   "term": "CRC",
+   "meaning": "Cyclic Redundancy Check, the 16-bit checksum at the end of every Modbus RTU frame. A CRC error means bits were corrupted on the wire, usually by noise, reflections or wrong timing."
+  },
+  {
+   "term": "VFD",
+   "meaning": "Variable Frequency Drive, which controls motor speed by changing output frequency. Its fast-switching output stage is a major noise source for nearby RS-485 cables."
+  },
+  {
+   "term": "FC03",
+   "meaning": "Modbus function code 3, Read Holding Registers. It reads up to 125 consecutive 16-bit registers in one request."
+  },
+  {
+   "term": "holding register",
+   "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers."
+  },
+  {
+   "term": "turnaround",
+   "meaning": "The delay between a slave receiving a request and starting its reply. Slow devices can take tens of milliseconds, which often dominates the poll cycle."
+  },
+  {
+   "term": "8E1",
+   "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults."
+  }
+ ],
+ "try_today": "Calculate the poll cycle time of one Modbus RTU network on your site and compare it with how fast the PLC logic actually needs that data.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "date": "2026-12-02",
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Networks",
+ "topic": "Modbus RTU over RS-485: wiring, termination and addressing"
+}

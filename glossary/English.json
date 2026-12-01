@@ -1,0 +1,107 @@
+{
+ "8e1": {
+  "term": "8E1",
+  "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults.",
+  "date": "2026-12-02"
+ },
+ "baud rate": {
+  "term": "baud rate",
+  "meaning": "The speed of the line in bits per second, such as 9600 or 19200. Every device on the line must use the same value.",
+  "date": "2026-12-02"
+ },
+ "character times": {
+  "term": "character times",
+  "meaning": "The time to send one byte including start, parity and stop bits, 11 bits in Modbus RTU. Frame timing rules such as 3.5 characters of silence are counted in these units.",
+  "date": "2026-12-02"
+ },
+ "crc": {
+  "term": "CRC",
+  "meaning": "Cyclic Redundancy Check, the 16-bit checksum at the end of every Modbus RTU frame. A CRC error means bits were corrupted on the wire, usually by noise, reflections or wrong timing.",
+  "date": "2026-12-02"
+ },
+ "daisy chain": {
+  "term": "daisy chain",
+  "meaning": "Wiring where the cable goes from the first device to the second, then to the third, in one line. RS-485 needs this layout to keep signals clean.",
+  "date": "2026-12-02"
+ },
+ "energy meter": {
+  "term": "energy meter",
+  "meaning": "A meter that measures voltage, current and kWh in a panel. Many have a Modbus RTU port so a PLC or SCADA can read the values.",
+  "date": "2026-12-02"
+ },
+ "fail-safe bias": {
+  "term": "fail-safe bias",
+  "meaning": "A pull-up and pull-down resistor pair that holds the idle bus in a defined state. Without it, receivers can read noise as data when no device is transmitting.",
+  "date": "2026-12-02"
+ },
+ "fc03": {
+  "term": "FC03",
+  "meaning": "Modbus function code 3, Read Holding Registers. It reads up to 125 consecutive 16-bit registers in one request.",
+  "date": "2026-12-02"
+ },
+ "holding register": {
+  "term": "holding register",
+  "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers.",
+  "date": "2026-12-02"
+ },
+ "master": {
+  "term": "master",
+  "meaning": "The device that starts every conversation on a Modbus network, usually a PLC, HMI or SCADA computer. Only one master is allowed on a Modbus RTU line.",
+  "date": "2026-12-02"
+ },
+ "modbus rtu": {
+  "term": "Modbus RTU",
+  "meaning": "A simple, very common protocol where a master asks numbered questions and devices reply in compact binary messages. It is used on drives, energy meters, temperature controllers and PLCs.",
+  "date": "2026-12-02"
+ },
+ "parity": {
+  "term": "parity",
+  "meaning": "An extra check bit in each character (even, odd or none). If one device is set to even and another to none, they cannot understand each other.",
+  "date": "2026-12-02"
+ },
+ "rs-485": {
+  "term": "RS-485",
+  "meaning": "An electrical standard for sending data over two wires using opposite signals. It works over long cables in noisy factories, which is why Modbus RTU usually runs on it.",
+  "date": "2026-12-02"
+ },
+ "shielded twisted pair": {
+  "term": "shielded twisted pair",
+  "meaning": "A twisted pair cable with a foil or braid screen around it. On RS-485 the shield is usually bonded to PE at one point to drain noise from nearby motor cables.",
+  "date": "2026-12-02"
+ },
+ "slave": {
+  "term": "slave",
+  "meaning": "A device that only answers when the master asks it, such as a drive or meter. Newer documents call it a server.",
+  "date": "2026-12-02"
+ },
+ "terminator": {
+  "term": "terminator",
+  "meaning": "A 120 Ω resistor across A and B at each end of the cable. It absorbs the signal at the end so it does not bounce back and corrupt data.",
+  "date": "2026-12-02"
+ },
+ "tia-485": {
+  "term": "TIA-485",
+  "meaning": "The current name of the RS-485 electrical standard (formerly EIA-485). It defines differential signalling, driver levels and the unit load concept.",
+  "date": "2026-12-02"
+ },
+ "turnaround": {
+  "term": "turnaround",
+  "meaning": "The delay between a slave receiving a request and starting its reply. Slow devices can take tens of milliseconds, which often dominates the poll cycle.",
+  "date": "2026-12-02"
+ },
+ "twisted pair": {
+  "term": "twisted pair",
+  "meaning": "Two wires twisted around each other so outside noise affects both equally and cancels out. RS-485 networks use a twisted pair, often with a shield.",
+  "date": "2026-12-02"
+ },
+ "unit load": {
+  "term": "unit load",
+  "meaning": "The standard input load of one RS-485 receiver. A segment can drive 32 unit loads, so lower-load transceivers allow more devices on one segment.",
+  "date": "2026-12-02"
+ },
+ "vfd": {
+  "term": "VFD",
+  "meaning": "Variable Frequency Drive, which controls motor speed by changing output frequency. Its fast-switching output stage is a major noise source for nearby RS-485 cables.",
+  "date": "2026-12-02"
+ }
+}

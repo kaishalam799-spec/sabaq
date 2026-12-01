@@ -1,0 +1,53 @@
+{
+ "updated": "2026-12-01T23:54+05:30",
+ "levels": [
+  "beginner",
+  "advanced"
+ ],
+ "langs": [
+  "English",
+  "Hindi"
+ ],
+ "next": {
+  "date": "2026-12-03",
+  "n": 7,
+  "of": 48,
+  "track": "Robotics",
+  "topic": "Robot coordinate frames: world, base, tool (TCP) and user frames"
+ },
+ "days": [
+  {
+   "date": "2026-12-02",
+   "n": 6,
+   "of": 48,
+   "track": "Industrial Networks",
+   "topic": "Modbus RTU over RS-485: wiring, termination and addressing",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Modbus RTU over RS-485: design and debug",
+     "file": "lessons/2026-12-02/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "RS-485 पर Modbus RTU: डिज़ाइन और डीबग",
+     "file": "lessons/2026-12-02/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Modbus RTU on RS-485: wire it right",
+     "file": "lessons/2026-12-02/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "RS-485 पर Modbus RTU: सही वायरिंग",
+     "file": "lessons/2026-12-02/beginner-Hindi.json"
+    }
+   ]
+  }
+ ]
+}

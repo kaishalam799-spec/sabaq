@@ -1,0 +1,114 @@
+{
+ "title": "असली R, L और C: parasitics, ESR और लाइफ़",
+ "summary": "असली पार्ट में टॉलरेंस, तापमान गुणांक, ESR, ESL और ageing होते हैं; आदर्श वैल्यू नहीं, यही फ़िल्टर का प्रदर्शन और फ़ील्ड में भरोसा तय करते हैं।",
+ "why_it_matters": "ड्राइव और SMPS के फ़ेलियर ज़्यादातर capacitor के पुराने होने और गर्मी से होते हैं, इसलिए डिज़ाइन मार्जिन ही प्रोडक्ट की असली उम्र तय करता है।",
+ "key_points": [
+  "Electrolytic की लाइफ़ हर 10 °C ठंडा होने पर लगभग दोगुनी होती है (Arrhenius rule); 105 °C पर 2000 h वाला पार्ट 65 °C पर ~32 000 h चलता है।",
+  "ESR ripple करंट से गर्मी बनाता है और फ़िल्टरिंग सीमित करता है; स्विचिंग सप्लाई के लिए low-ESR या polymer capacitor ठीक हैं।",
+  "सिरेमिक X7R capacitor DC bias पर capacitance खोते हैं, रेटेड वोल्टेज पर अक्सर 50% या ज़्यादा; bias कर्व देखें।",
+  "रेटेड करंट से ऊपर inductor saturate होते हैं: inductance गिरता है और करंट उछलता है, SMPS फ़ेलियर का आम कारण।"
+ ],
+ "field_example": {
+  "scenario": "गरम पैनल में लगे ड्राइव चार साल बाद DC bus ripple फ़ॉल्ट दिखाने लगे।",
+  "steps": [
+   "लोड पर पैनल का अंदरूनी तापमान और DC bus ripple नापें।",
+   "Capacitor के तापमान और ripple करंट को datasheet के life कर्व से मिलाएँ।",
+   "कूलिंग सुधारें और फ़ेलियर फैलने से पहले capacitor या ड्राइव बदलने की योजना बनाएँ।"
+  ]
+ },
+ "numbers": {
+  "title": "एनालॉग इनपुट के लिए RC low-pass filter",
+  "working": [
+   "fc = 1 ÷ (2π × R × C)",
+   "R = 10 kΩ, C = 1 µF → fc = 1 ÷ (6.283 × 10 000 × 0.000001) ≈ 15.9 Hz",
+   "Time constant τ = R × C = 10 ms; लगभग 5τ = 50 ms में 99% पर स्थिर"
+  ],
+  "result": "यह फ़िल्टर धीमे 0–10 V सिग्नल से 50 Hz और VFD नॉइज़ हटाता है, पर लगभग 50 ms देरी जोड़ता है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "पूरे DC वोल्टेज पर सिरेमिक की रेटेड capacitance मान लेना",
+   "fix": "DC-bias कर्व से derate करें; ज़्यादा वोल्टेज या बड़ा साइज़ चुनें।"
+  },
+  {
+   "mistake": "Inductor को सिर्फ़ औसत करंट से चुनना",
+   "fix": "देखें कि peak करंट saturation रेटिंग से नीचे रहे।"
+  }
+ ],
+ "pro_tip": "पावर बोर्ड की जाँच में थर्मल कैमरे से सबसे गरम electrolytic ढूँढें; लगभग हमेशा वही सबसे पहले ख़राब होता है।",
+ "quiz": [
+  {
+   "q": "105 °C पर 5000 h रेटेड capacitor 75 °C पर चलता है। अनुमानित लाइफ़?",
+   "options": [
+    "5000 h",
+    "10 000 h",
+    "40 000 h",
+    "2500 h"
+   ],
+   "answer": 2,
+   "why": "30 °C ठंडा = 3 बार दोगुना = 8 × 5000 = 40 000 h।"
+  },
+  {
+   "q": "R = 1 kΩ और C = 1 µF वाले RC फ़िल्टर का fc क्या है?",
+   "options": [
+    "15.9 Hz",
+    "159 Hz",
+    "1.59 kHz",
+    "1 kHz"
+   ],
+   "answer": 1,
+   "why": "fc = 1 ÷ (2π × 1000 × 0.000001) ≈ 159 Hz।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ESR",
+   "meaning": "Capacitor का Equivalent Series Resistance। Ripple करंट में गर्मी बनाता है और फ़िल्टरिंग की क्षमता सीमित करता है।"
+  },
+  {
+   "term": "ESL",
+   "meaning": "किसी पार्ट के पैरों और बनावट का Equivalent Series Inductance। हाई फ़्रीक्वेंसी पर प्रदर्शन सीमित करता है।"
+  },
+  {
+   "term": "Arrhenius rule",
+   "meaning": "नियम कि रासायनिक ageing की दर हर 10 °C बढ़ने पर लगभग दोगुनी होती है। Electrolytic capacitor की लाइफ़ का अनुमान इसी से लगता है।"
+  },
+  {
+   "term": "X7R",
+   "meaning": "मध्यम स्थिरता वाली सिरेमिक capacitor dielectric class, −55 से +125 °C। DC bias में इसकी capacitance घटती है।"
+  },
+  {
+   "term": "DC bias",
+   "meaning": "सिरेमिक capacitor पर लगा स्थिर DC वोल्टेज। ज़्यादा bias उसकी असरदार capacitance घटाता है।"
+  },
+  {
+   "term": "saturate",
+   "meaning": "जब inductor का कोर और flux नहीं ले पाता, तो inductance तेज़ी से गिरता है और करंट तेज़ी से बढ़ता है।"
+  },
+  {
+   "term": "Time constant",
+   "meaning": "R × C (या L ÷ R), स्टेप के बाद सर्किट को अंतिम वैल्यू के लगभग 63% तक पहुँचने का समय।"
+  },
+  {
+   "term": "low-pass filter",
+   "meaning": "ऐसा सर्किट जो धीमे सिग्नल जाने देता है और cut-off फ़्रीक्वेंसी से ऊपर का तेज़ नॉइज़ घटाता है।"
+  }
+ ],
+ "try_today": "आप जो पावर सप्लाई इस्तेमाल करते हैं, उसके electrolytic capacitor की datasheet ढूँढें और उसकी रेटेड लाइफ़ और तापमान पढ़ें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 9,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Resistors, capacitors and inductors in real circuits"
+}

@@ -1,0 +1,113 @@
+{
+ "title": "Diodes: one-way valves for current",
+ "summary": "A diode lets current flow in one direction only; this simple idea makes rectifiers, voltage references, reverse-polarity protection and coil flyback protection.",
+ "why_it_matters": "A missing flyback diode on a 24 V coil can destroy PLC transistor outputs within days.",
+ "key_points": [
+  "A silicon diode conducts from anode to cathode (the striped end) and drops about 0.7 V while conducting.",
+  "Four diodes in a bridge rectifier turn AC into pulsing DC; a capacitor then smooths it, as in every SMPS and VFD input.",
+  "A Zener diode conducts in reverse at a fixed voltage, like 5.1 V or 24 V, to clamp or regulate voltage.",
+  "A flyback diode across a DC coil absorbs the high voltage spike when the coil switches OFF."
+ ],
+ "field_example": {
+  "scenario": "PLC transistor outputs driving 24 V DC solenoid valves fail one by one.",
+  "steps": [
+   "Check whether each valve coil has a flyback diode or suppression module.",
+   "Fit a diode across each coil: cathode (stripe) to +24 V, anode to 0 V side.",
+   "Replace damaged outputs and record the fix on the drawings."
+  ]
+ },
+ "numbers": {
+  "title": "Peak DC from a bridge rectifier",
+  "working": [
+   "AC input 230 V RMS → peak = 230 × 1.414 ≈ 325 V",
+   "Minus two diode drops 2 × 0.7 V ≈ 324 V DC across the smoothing capacitor"
+  ],
+  "result": "A single-phase rectifier on 230 V gives about 325 V DC inside power supplies, which is lethal."
+ },
+ "mistakes": [
+  {
+   "mistake": "Fitting a flyback diode the wrong way round",
+   "fix": "Stripe goes to +; reversed, it shorts the supply when the output turns on."
+  },
+  {
+   "mistake": "Using a flyback diode on an AC coil",
+   "fix": "AC coils need RC snubbers or varistors, not diodes."
+  }
+ ],
+ "pro_tip": "Buy 24 V valve connectors with built-in LED and suppression diode; they show coil status and protect outputs in one part.",
+ "quiz": [
+  {
+   "q": "Which end of a diode is the cathode?",
+   "options": [
+    "The end without marking",
+    "The striped end",
+    "Either end",
+    "The longer leg always"
+   ],
+   "answer": 1,
+   "why": "The stripe on the diode body marks the cathode."
+  },
+  {
+   "q": "Why is a flyback diode placed across a DC relay coil?",
+   "options": [
+    "To make it faster",
+    "To absorb the voltage spike at switch-off",
+    "To reduce coil current",
+    "To change polarity"
+   ],
+   "answer": 1,
+   "why": "When current in a coil stops suddenly, it produces a high voltage spike; the diode gives that current a safe path."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "diode",
+   "meaning": "A semiconductor that lets current flow one way only. It is used for rectifying, protection and steering signals."
+  },
+  {
+   "term": "anode",
+   "meaning": "The positive side of a diode, where conventional current enters when it conducts."
+  },
+  {
+   "term": "cathode",
+   "meaning": "The side of a diode marked with a stripe, where current leaves when it conducts."
+  },
+  {
+   "term": "bridge rectifier",
+   "meaning": "Four diodes arranged to turn AC into DC using both halves of the AC wave. It is at the input of almost every power supply and drive."
+  },
+  {
+   "term": "Zener diode",
+   "meaning": "A diode designed to conduct in reverse at a set voltage. It is used for voltage clamping and simple regulation."
+  },
+  {
+   "term": "flyback diode",
+   "meaning": "A diode across an inductive load that gives the coil current a path when switched off, preventing high voltage spikes."
+  },
+  {
+   "term": "RC snubbers",
+   "meaning": "A resistor and capacitor in series used across AC coils or contacts to absorb switching spikes."
+  },
+  {
+   "term": "varistors",
+   "meaning": "Components whose resistance drops sharply above a set voltage, clamping surges. Used across AC coils and on supply inputs."
+  }
+ ],
+ "try_today": "Find a relay or valve coil on a machine and check whether it has a diode, RC or varistor suppressor fitted.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 10,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Diodes, rectifiers, Zener diodes and flyback diodes"
+}

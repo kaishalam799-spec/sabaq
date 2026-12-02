@@ -1,0 +1,114 @@
+{
+ "title": "Diode selection: recovery, clamps and coil release",
+ "summary": "Diode choice affects switching losses, EMI, surge protection and even mechanical timing, because a plain flyback diode slows relay and valve release.",
+ "why_it_matters": "Wrong suppression either kills outputs with spikes or makes valves and brakes release so slowly that safety timing fails.",
+ "key_points": [
+  "Plain diode flyback clamps to ~0.7 V, so coil current decays slowly; valve or brake release can lengthen 3–10 times.",
+  "Diode + Zener (or TVS) clamps at a higher voltage, giving fast release while protecting the switch below its rating.",
+  "In switching converters, use fast-recovery or Schottky diodes; slow reverse recovery causes heating and EMI spikes.",
+  "Input TVS diodes on 24 V lines (e.g. 33 V standoff) absorb surge energy per IEC 61000-4-5 tests."
+ ],
+ "field_example": {
+  "scenario": "A press safety valve's measured stopping time grew after a technician added flyback diodes to all coils.",
+  "steps": [
+   "Measure valve release time with and without the plain diode.",
+   "Replace with diode + Zener suppression rated below the output's maximum voltage.",
+   "Re-verify the safety distance calculation using the new stopping time."
+  ]
+ },
+ "numbers": {
+  "title": "Zener clamp voltage choice for a 24 V output",
+  "working": [
+   "Output transistor max rating = 60 V; supply = 24 V (up to 28.8 V)",
+   "Switch sees supply + clamp: choose clamp ≤ 60 − 28.8 ≈ 31 V → use a 27–30 V Zener/TVS",
+   "Release speed improves roughly in proportion to clamp voltage: ~28 V vs 0.7 V"
+  ],
+  "result": "A diode + 27 V Zener keeps the output safe and releases the coil many times faster than a plain diode."
+ },
+ "mistakes": [
+  {
+   "mistake": "Adding plain diodes to safety valve or brake coils",
+   "fix": "Use diode + Zener and re-measure stopping times."
+  },
+  {
+   "mistake": "Using standard rectifier diodes in high-frequency circuits",
+   "fix": "Use Schottky or ultrafast-recovery types rated for the frequency."
+  }
+ ],
+ "pro_tip": "Check whether the PLC output module already has internal clamp diodes; adding external diodes can change the module's specified switch-off behaviour.",
+ "quiz": [
+  {
+   "q": "Which suppression gives the fastest coil release while protecting the switch?",
+   "options": [
+    "Plain diode",
+    "Diode + Zener",
+    "No suppression",
+    "Large capacitor"
+   ],
+   "answer": 1,
+   "why": "A higher clamp voltage dissipates coil energy quickly, while the Zener still limits the spike."
+  },
+  {
+   "q": "What causes heating and EMI in standard diodes at high frequency?",
+   "options": [
+    "Forward drop",
+    "Reverse recovery",
+    "Low capacitance",
+    "Colour band"
+   ],
+   "answer": 1,
+   "why": "During reverse recovery the diode conducts briefly backwards, causing current spikes and losses."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "flyback",
+   "meaning": "The reverse voltage an inductor produces when its current is interrupted. Suppression parts control this energy."
+  },
+  {
+   "term": "TVS",
+   "meaning": "Transient Voltage Suppressor diode, which clamps fast voltage spikes such as surges and ESD."
+  },
+  {
+   "term": "Schottky",
+   "meaning": "A diode with low forward drop and almost no reverse recovery. Used in fast switching power supplies."
+  },
+  {
+   "term": "reverse recovery",
+   "meaning": "The brief time a normal diode conducts backwards when switched off. It causes losses and noise in fast circuits."
+  },
+  {
+   "term": "IEC 61000-4-5",
+   "meaning": "The EMC test standard for surge immunity, defining surge pulses that equipment must withstand."
+  },
+  {
+   "term": "Zener",
+   "meaning": "A diode that conducts in reverse at a set breakdown voltage, used here to raise the clamp level for faster release."
+  },
+  {
+   "term": "stopping time",
+   "meaning": "Time from a stop command until hazardous motion stops. It is used to calculate the safety distance of guards."
+  },
+  {
+   "term": "fast-recovery",
+   "meaning": "Diodes made to switch off quickly with small reverse recovery charge, for converters and drives."
+  }
+ ],
+ "try_today": "Find the datasheet of a 24 V valve connector or relay module and see which suppression type it uses.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 10,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Diodes, rectifiers, Zener diodes and flyback diodes"
+}

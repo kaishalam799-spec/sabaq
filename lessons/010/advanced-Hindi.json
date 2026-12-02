@@ -1,0 +1,114 @@
+{
+ "title": "Diode का चुनाव: recovery, clamp और कॉइल रिलीज़",
+ "summary": "Diode का चुनाव स्विचिंग लॉस, EMI, सर्ज सुरक्षा और यहाँ तक कि मैकेनिकल टाइमिंग पर असर डालता है, क्योंकि साधारण flyback diode रिले और वाल्व की रिलीज़ धीमी करता है।",
+ "why_it_matters": "गलत suppression या तो स्पाइक से आउटपुट ख़राब करता है, या वाल्व और ब्रेक इतनी धीरे छोड़ते हैं कि सेफ़्टी टाइमिंग फ़ेल हो जाती है।",
+ "key_points": [
+  "साधारण diode flyback ~0.7 V पर clamp करता है, इसलिए कॉइल करंट धीरे घटता है; वाल्व या ब्रेक की रिलीज़ 3–10 गुना लंबी हो सकती है।",
+  "Diode + Zener (या TVS) ऊँचे वोल्टेज पर clamp करता है, जिससे रिलीज़ तेज़ होती है और स्विच अपनी रेटिंग के अंदर बचा रहता है।",
+  "स्विचिंग कन्वर्टर में fast-recovery या Schottky diode लें; धीमी reverse recovery से गर्मी और EMI स्पाइक बनते हैं।",
+  "24 V लाइनों पर इनपुट TVS diode (जैसे 33 V standoff) IEC 61000-4-5 टेस्ट के सर्ज की ऊर्जा सोखते हैं।"
+ ],
+ "field_example": {
+  "scenario": "टेक्नीशियन ने सभी कॉइल पर flyback diode लगाए, जिसके बाद प्रेस के सेफ़्टी वाल्व का नापा गया stopping time बढ़ गया।",
+  "steps": [
+   "साधारण diode के साथ और बिना वाल्व रिलीज़ टाइम नापें।",
+   "आउटपुट के अधिकतम वोल्टेज से कम रेटेड diode + Zener suppression लगाएँ।",
+   "नए stopping time से सेफ़्टी दूरी की गणना दोबारा जाँचें।"
+  ]
+ },
+ "numbers": {
+  "title": "24 V आउटपुट के लिए Zener clamp वोल्टेज",
+  "working": [
+   "आउटपुट ट्रांज़िस्टर की अधिकतम रेटिंग = 60 V; सप्लाई = 24 V (28.8 V तक)",
+   "स्विच पर सप्लाई + clamp आता है: clamp ≤ 60 − 28.8 ≈ 31 V → 27–30 V Zener/TVS लें",
+   "रिलीज़ स्पीड लगभग clamp वोल्टेज के अनुपात में सुधरती है: ~28 V बनाम 0.7 V"
+  ],
+  "result": "Diode + 27 V Zener आउटपुट को सुरक्षित रखता है और कॉइल को साधारण diode से कई गुना तेज़ छोड़ता है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "सेफ़्टी वाल्व या ब्रेक कॉइल पर साधारण diode लगाना",
+   "fix": "Diode + Zener लगाएँ और stopping time दोबारा नापें।"
+  },
+  {
+   "mistake": "हाई-फ़्रीक्वेंसी सर्किट में साधारण rectifier diode लगाना",
+   "fix": "उस फ़्रीक्वेंसी के लिए रेटेड Schottky या ultrafast-recovery diode लें।"
+  }
+ ],
+ "pro_tip": "देखें कि PLC आउटपुट मॉड्यूल में पहले से अंदरूनी clamp diode हैं या नहीं; बाहरी diode जोड़ने से मॉड्यूल का तय स्विच-ऑफ़ व्यवहार बदल सकता है।",
+ "quiz": [
+  {
+   "q": "कौन सा suppression स्विच को बचाते हुए सबसे तेज़ कॉइल रिलीज़ देता है?",
+   "options": [
+    "साधारण diode",
+    "Diode + Zener",
+    "कोई suppression नहीं",
+    "बड़ा कैपेसिटर"
+   ],
+   "answer": 1,
+   "why": "ऊँचा clamp वोल्टेज कॉइल की ऊर्जा जल्दी ख़त्म करता है, और Zener फिर भी स्पाइक सीमित रखता है।"
+  },
+  {
+   "q": "हाई फ़्रीक्वेंसी पर साधारण diode में गर्मी और EMI किससे होती है?",
+   "options": [
+    "Forward drop",
+    "Reverse recovery",
+    "कम capacitance",
+    "रंग की धारी"
+   ],
+   "answer": 1,
+   "why": "Reverse recovery के दौरान diode थोड़ी देर उल्टा चलता है, जिससे करंट स्पाइक और लॉस होते हैं।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "flyback",
+   "meaning": "करंट रुकने पर inductor का बनाया उल्टा वोल्टेज। Suppression पार्ट इस ऊर्जा को कंट्रोल करते हैं।"
+  },
+  {
+   "term": "TVS",
+   "meaning": "Transient Voltage Suppressor diode, जो सर्ज और ESD जैसे तेज़ वोल्टेज स्पाइक clamp करता है।"
+  },
+  {
+   "term": "Schottky",
+   "meaning": "कम forward drop और लगभग शून्य reverse recovery वाला diode। तेज़ स्विचिंग पावर सप्लाई में लगता है।"
+  },
+  {
+   "term": "reverse recovery",
+   "meaning": "बंद होने पर साधारण diode के थोड़ी देर उल्टा चलने का समय। तेज़ सर्किट में लॉस और नॉइज़ बनाता है।"
+  },
+  {
+   "term": "IEC 61000-4-5",
+   "meaning": "सर्ज इम्युनिटी का EMC टेस्ट स्टैंडर्ड, जो उपकरण के सहने लायक सर्ज पल्स तय करता है।"
+  },
+  {
+   "term": "Zener",
+   "meaning": "तय breakdown वोल्टेज पर उल्टा चलने वाला diode, यहाँ तेज़ रिलीज़ के लिए clamp लेवल बढ़ाने में।"
+  },
+  {
+   "term": "stopping time",
+   "meaning": "स्टॉप कमांड से ख़तरनाक गति रुकने तक का समय। गार्ड की सेफ़्टी दूरी इसी से निकलती है।"
+  },
+  {
+   "term": "fast-recovery",
+   "meaning": "छोटे reverse recovery चार्ज के साथ जल्दी बंद होने वाले diode, कन्वर्टर और ड्राइव के लिए।"
+  }
+ ],
+ "try_today": "किसी 24 V वाल्व कनेक्टर या रिले मॉड्यूल की datasheet ढूँढें और देखें कि उसमें कौन सा suppression है।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 10,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Diodes, rectifiers, Zener diodes and flyback diodes"
+}

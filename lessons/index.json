@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:37+05:30",
+ "updated": "2026-12-02T09:41+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -625,6 +625,70 @@
      "lang": "Hindi",
      "title": "LOTO: छूने से पहले ताला लगाएँ",
      "file": "lessons/008/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Resistors, capacitors and inductors in real circuits",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Real-world R, L and C: parasitics, ESR and life",
+     "file": "lessons/009/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "असली R, L और C: parasitics, ESR और लाइफ़",
+     "file": "lessons/009/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Resistors, capacitors and inductors",
+     "file": "lessons/009/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "रेज़िस्टर, कैपेसिटर और इंडक्टर",
+     "file": "lessons/009/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Diodes, rectifiers, Zener diodes and flyback diodes",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Diode selection: recovery, clamps and coil release",
+     "file": "lessons/010/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Diode का चुनाव: recovery, clamp और कॉइल रिलीज़",
+     "file": "lessons/010/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Diodes: one-way valves for current",
+     "file": "lessons/010/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Diode: करंट का एकतरफ़ा वाल्व",
+     "file": "lessons/010/beginner-Hindi.json"
     }
    ]
   },

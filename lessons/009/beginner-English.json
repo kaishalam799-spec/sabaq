@@ -1,0 +1,113 @@
+{
+ "title": "Resistors, capacitors and inductors",
+ "summary": "Resistors limit current, capacitors store charge and smooth voltage, and inductors store energy in a magnetic field and resist changes in current.",
+ "why_it_matters": "Every sensor, power supply, drive and PLC card is built from these three parts, and most electronic failures involve one of them.",
+ "key_points": [
+  "A resistor limits current and turns extra energy into heat; its value is in ohms (Ω) and its size sets the power (watts) it can handle.",
+  "A capacitor stores charge, in farads (µF); it blocks DC, passes AC, and smooths ripple in power supplies.",
+  "An inductor stores energy in a magnetic field, in henries (mH); it resists sudden current changes, like coils and chokes.",
+  "Electrolytic capacitors have + and − legs and dry out with heat; they are the most common failing part in old power supplies."
+ ],
+ "field_example": {
+  "scenario": "An old 24 V power supply makes the PLC restart randomly, and its output looks noisy on a meter.",
+  "steps": [
+   "Switch off, open the supply, and look for bulging or leaking electrolytic capacitors.",
+   "Measure output with AC volts range to see ripple on the 24 V DC.",
+   "Replace the supply, or the capacitors with the same µF, voltage and temperature rating."
+  ]
+ },
+ "numbers": {
+  "title": "Resistor for an LED indicator on 24 V",
+  "working": [
+   "LED needs 2 V at 10 mA → resistor voltage = 24 − 2 = 22 V",
+   "R = 22 ÷ 0.01 = 2200 Ω (2.2 kΩ); power = 22 × 0.01 = 0.22 W"
+  ],
+  "result": "Use a 2.2 kΩ resistor rated at least 0.5 W, so it stays cool."
+ },
+ "mistakes": [
+  {
+   "mistake": "Fitting an electrolytic capacitor the wrong way round",
+   "fix": "Match the stripe (−) to the PCB marking; reversed ones can burst."
+  },
+  {
+   "mistake": "Choosing a resistor by ohms only",
+   "fix": "Check its watt rating too, or it will overheat and burn."
+  }
+ ],
+ "pro_tip": "Before touching a power board, discharge big capacitors through a resistor; they can hold a shock long after unplugging.",
+ "quiz": [
+  {
+   "q": "Which part smooths ripple in a DC power supply?",
+   "options": [
+    "Resistor",
+    "Capacitor",
+    "Fuse",
+    "Switch"
+   ],
+   "answer": 1,
+   "why": "A capacitor charges at the peaks and supplies current in the dips, smoothing the voltage."
+  },
+  {
+   "q": "What is the unit of inductance?",
+   "options": [
+    "Farad",
+    "Ohm",
+    "Henry",
+    "Watt"
+   ],
+   "answer": 2,
+   "why": "Inductance is measured in henries (H), usually mH or µH."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "resistor",
+   "meaning": "A component that limits current and drops voltage, turning energy into heat. Used in LEDs, sensors and signal circuits."
+  },
+  {
+   "term": "capacitor",
+   "meaning": "A component that stores electric charge between two plates. Used to smooth supplies, filter noise and store energy."
+  },
+  {
+   "term": "inductor",
+   "meaning": "A coil of wire that stores energy in a magnetic field and opposes changes in current. Used in filters and power converters."
+  },
+  {
+   "term": "Electrolytic capacitors",
+   "meaning": "High-value polarized capacitors used in power supplies and drives. They age with heat and are a common failure point."
+  },
+  {
+   "term": "ripple",
+   "meaning": "Leftover AC variation on a DC supply. Too much ripple disturbs PLCs and analog signals."
+  },
+  {
+   "term": "chokes",
+   "meaning": "Inductors used to block high-frequency noise or limit current changes, such as in VFD input or output lines."
+  },
+  {
+   "term": "farads",
+   "meaning": "The unit of capacitance. Real capacitors are usually in µF (microfarads) or nF."
+  },
+  {
+   "term": "LED",
+   "meaning": "Light Emitting Diode, used in indicators. It needs a series resistor to limit its current."
+  }
+ ],
+ "try_today": "Look at any electronic board and identify one resistor, one capacitor and one inductor by their shape and markings.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 9,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Resistors, capacitors and inductors in real circuits"
+}

@@ -1,0 +1,114 @@
+{
+ "title": "Real-world R, L and C: parasitics, ESR and life",
+ "summary": "Real components have tolerance, temperature coefficients, ESR, ESL and ageing; these, not ideal values, decide filter performance and field reliability.",
+ "why_it_matters": "Drive and SMPS failures are dominated by capacitor ageing and thermal stress, so design margins set the product's real life.",
+ "key_points": [
+  "Electrolytic life roughly doubles for every 10 °C cooler (Arrhenius rule); a 2000 h at 105 °C part lasts ~32 000 h at 65 °C.",
+  "ESR causes ripple-current heating and limits filtering; low-ESR or polymer capacitors suit switching supplies.",
+  "Ceramic X7R capacitors lose capacitance with DC bias, often 50% or more at rated voltage; check the bias curve.",
+  "Inductors saturate above rated current: inductance collapses and current spikes, a classic cause of SMPS failure."
+ ],
+ "field_example": {
+  "scenario": "A drive fleet in a hot panel shows DC bus ripple faults after four years.",
+  "steps": [
+   "Measure panel internal temperature and DC bus ripple under load.",
+   "Compare capacitor temperature and ripple current against datasheet life curves.",
+   "Improve cooling and plan capacitor or drive replacement before failures spread."
+  ]
+ },
+ "numbers": {
+  "title": "RC low-pass filter for an analog input",
+  "working": [
+   "fc = 1 ÷ (2π × R × C)",
+   "R = 10 kΩ, C = 1 µF → fc = 1 ÷ (6.283 × 10 000 × 0.000001) ≈ 15.9 Hz",
+   "Time constant τ = R × C = 10 ms; settles to 99% in about 5τ = 50 ms"
+  ],
+  "result": "This filter removes 50 Hz and VFD noise from a slow 0–10 V signal but adds about 50 ms delay."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using rated capacitance of ceramics at full DC voltage",
+   "fix": "Derate using the DC-bias curve; choose higher voltage or bigger size."
+  },
+  {
+   "mistake": "Sizing inductors by average current only",
+   "fix": "Check peak current stays below saturation rating."
+  }
+ ],
+ "pro_tip": "When reviewing a power board, find the hottest electrolytic with a thermal camera; it is almost always the one that fails first.",
+ "quiz": [
+  {
+   "q": "A capacitor rated 5000 h at 105 °C runs at 75 °C. Expected life (approx.)?",
+   "options": [
+    "5000 h",
+    "10 000 h",
+    "40 000 h",
+    "2500 h"
+   ],
+   "answer": 2,
+   "why": "30 °C cooler = 3 doublings = 8 × 5000 = 40 000 h."
+  },
+  {
+   "q": "What is fc of an RC filter with R = 1 kΩ and C = 1 µF?",
+   "options": [
+    "15.9 Hz",
+    "159 Hz",
+    "1.59 kHz",
+    "1 kHz"
+   ],
+   "answer": 1,
+   "why": "fc = 1 ÷ (2π × 1000 × 0.000001) ≈ 159 Hz."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ESR",
+   "meaning": "Equivalent Series Resistance of a capacitor. It causes heating under ripple current and limits how well the capacitor filters."
+  },
+  {
+   "term": "ESL",
+   "meaning": "Equivalent Series Inductance of a component's leads and structure. It limits performance at high frequencies."
+  },
+  {
+   "term": "Arrhenius rule",
+   "meaning": "A rule that chemical ageing rate roughly doubles per 10 °C rise. It is used to estimate electrolytic capacitor life."
+  },
+  {
+   "term": "X7R",
+   "meaning": "A ceramic capacitor dielectric class with moderate stability, −55 to +125 °C. Its capacitance drops under DC bias."
+  },
+  {
+   "term": "DC bias",
+   "meaning": "Steady DC voltage across a ceramic capacitor. Higher bias reduces its effective capacitance."
+  },
+  {
+   "term": "saturate",
+   "meaning": "When an inductor's core cannot hold more flux, inductance drops sharply and current rises fast."
+  },
+  {
+   "term": "time constant",
+   "meaning": "R × C (or L ÷ R), the time for a circuit to reach about 63% of its final value after a step."
+  },
+  {
+   "term": "low-pass filter",
+   "meaning": "A circuit that passes slow signals and reduces fast noise above its cut-off frequency."
+  }
+ ],
+ "try_today": "Find the electrolytic capacitor datasheet in one power supply you use and read its rated life and temperature.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 9,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Resistors, capacitors and inductors in real circuits"
+}

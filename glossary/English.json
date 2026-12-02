@@ -44,6 +44,11 @@
   "meaning": "The real power that does useful work, measured in kW. Motors convert it into mechanical output and heaters into heat.",
   "lesson": 5
  },
+ "anode": {
+  "term": "anode",
+  "meaning": "The positive side of a diode, where conventional current enters when it conducts.",
+  "lesson": 10
+ },
  "apfc panel": {
   "term": "APFC panel",
   "meaning": "Automatic Power Factor Correction panel that switches capacitor steps on and off to keep power factor near 1.",
@@ -58,6 +63,11 @@
   "term": "Arc-flash",
   "meaning": "An explosive release of heat and light from an electric arc during a fault. It causes severe burns even without contact.",
   "lesson": 8
+ },
+ "arrhenius rule": {
+  "term": "Arrhenius rule",
+  "meaning": "A rule that chemical ageing rate roughly doubles per 10 °C rise. It is used to estimate electrolytic capacitor life.",
+  "lesson": 9
  },
  "backfeeds": {
   "term": "backfeeds",
@@ -89,6 +99,11 @@
   "meaning": "The highest fault current a protective device can safely interrupt. Exceeding it can make the device fail violently.",
   "lesson": 7
  },
+ "bridge rectifier": {
+  "term": "bridge rectifier",
+  "meaning": "Four diodes arranged to turn AC into DC using both halves of the AC wave. It is at the input of almost every power supply and drive.",
+  "lesson": 10
+ },
  "brownout": {
   "term": "brownout",
   "meaning": "A short dip in supply voltage that can reset PLCs, HMIs or sensors without fully switching them off.",
@@ -98,6 +113,11 @@
   "term": "C-curve",
   "meaning": "An MCB characteristic that trips magnetically at 5–10 times rated current, used for motors and inductive loads.",
   "lesson": 6
+ },
+ "capacitor": {
+  "term": "capacitor",
+  "meaning": "A component that stores electric charge between two plates. Used to smooth supplies, filter noise and store energy.",
+  "lesson": 9
  },
  "capacitor bank": {
   "term": "capacitor bank",
@@ -109,10 +129,20 @@
   "meaning": "Meter safety category for distribution-level measurements such as panels and fixed equipment.",
   "lesson": 8
  },
+ "cathode": {
+  "term": "cathode",
+  "meaning": "The side of a diode marked with a stripe, where current leaves when it conducts.",
+  "lesson": 10
+ },
  "character times": {
   "term": "character times",
   "meaning": "The time to send one byte including start, parity and stop bits, 11 bits in Modbus RTU. Frame timing rules such as 3.5 characters of silence are counted in these units.",
   "lesson": 1
+ },
+ "chokes": {
+  "term": "chokes",
+  "meaning": "Inductors used to block high-frequency noise or limit current changes, such as in VFD input or output lines.",
+  "lesson": 9
  },
  "clamp meter": {
   "term": "clamp meter",
@@ -164,6 +194,11 @@
   "meaning": "Direct current, which flows in one direction with fixed polarity. Batteries and 24 V control supplies give DC.",
   "lesson": 3
  },
+ "dc bias": {
+  "term": "DC bias",
+  "meaning": "Steady DC voltage across a ceramic capacitor. Higher bias reduces its effective capacitance.",
+  "lesson": 9
+ },
  "dc bus": {
   "term": "DC bus",
   "meaning": "The internal high-voltage DC section of a VFD, held up by large capacitors.",
@@ -188,6 +223,11 @@
   "term": "detuned reactors",
   "meaning": "Inductors in series with capacitors that shift resonance below the dominant harmonics, protecting the capacitors.",
   "lesson": 5
+ },
+ "diode": {
+  "term": "diode",
+  "meaning": "A semiconductor that lets current flow one way only. It is used for rectifying, protection and steering signals.",
+  "lesson": 10
  },
  "displacement pf": {
   "term": "Displacement PF",
@@ -219,6 +259,11 @@
   "meaning": "The number of switching operations a contactor can make under load before its contacts wear out. It falls sharply at higher currents.",
   "lesson": 25
  },
+ "electrolytic capacitors": {
+  "term": "Electrolytic capacitors",
+  "meaning": "High-value polarized capacitors used in power supplies and drives. They age with heat and are a common failure point.",
+  "lesson": 9
+ },
  "energy meter": {
   "term": "energy meter",
   "meaning": "A meter that measures voltage, current and kWh in a panel. Many have a Modbus RTU port so a PLC or SCADA can read the values.",
@@ -228,6 +273,16 @@
   "term": "equipotential bonding",
   "meaning": "Connecting metal structures together so they share the same potential, preventing shock and reducing noise currents.",
   "lesson": 6
+ },
+ "esl": {
+  "term": "ESL",
+  "meaning": "Equivalent Series Inductance of a component's leads and structure. It limits performance at high frequencies.",
+  "lesson": 9
+ },
+ "esr": {
+  "term": "ESR",
+  "meaning": "Equivalent Series Resistance of a capacitor. It causes heating under ripple current and limits how well the capacitor filters.",
+  "lesson": 9
  },
  "et 200sp": {
   "term": "ET 200SP",
@@ -239,6 +294,16 @@
   "meaning": "A pull-up and pull-down resistor pair that holds the idle bus in a defined state. Without it, receivers can read noise as data when no device is transmitting.",
   "lesson": 1
  },
+ "farads": {
+  "term": "farads",
+  "meaning": "The unit of capacitance. Real capacitors are usually in µF (microfarads) or nF.",
+  "lesson": 9
+ },
+ "fast-recovery": {
+  "term": "fast-recovery",
+  "meaning": "Diodes made to switch off quickly with small reverse recovery charge, for converters and drives.",
+  "lesson": 10
+ },
  "fault-loop impedance": {
   "term": "fault-loop impedance",
   "meaning": "The total impedance of the path a fault current takes, written Zs. It decides how much current flows and whether protection trips fast enough.",
@@ -248,6 +313,16 @@
   "term": "FC03",
   "meaning": "Modbus function code 3, Read Holding Registers. It reads up to 125 consecutive 16-bit registers in one request.",
   "lesson": 1
+ },
+ "flyback": {
+  "term": "flyback",
+  "meaning": "The reverse voltage an inductor produces when its current is interrupted. Suppression parts control this energy.",
+  "lesson": 10
+ },
+ "flyback diode": {
+  "term": "flyback diode",
+  "meaning": "A diode across an inductive load that gives the coil current a path when switched off, preventing high voltage spikes.",
+  "lesson": 10
  },
  "frequency": {
   "term": "Frequency",
@@ -304,6 +379,11 @@
   "meaning": "The international standard for contactors and motor starters. It defines utilization categories, ratings and mirror contacts.",
   "lesson": 25
  },
+ "iec 61000-4-5": {
+  "term": "IEC 61000-4-5",
+  "meaning": "The EMC test standard for surge immunity, defining surge pulses that equipment must withstand.",
+  "lesson": 10
+ },
  "iec 61131-2": {
   "term": "IEC 61131-2",
   "meaning": "The PLC hardware standard that defines 24 V DC tolerance and digital input thresholds.",
@@ -313,6 +393,11 @@
   "term": "incident energy",
   "meaning": "The heat energy reaching a worker during an arc flash, measured in cal/cm². PPE is chosen to withstand it.",
   "lesson": 8
+ },
+ "inductor": {
+  "term": "inductor",
+  "meaning": "A coil of wire that stores energy in a magnetic field and opposes changes in current. Used in filters and power converters.",
+  "lesson": 9
  },
  "input card": {
   "term": "input card",
@@ -374,6 +459,11 @@
   "meaning": "Apparent energy. Billing on kVAh charges for poor power factor automatically, since kVAh exceeds kWh when PF is low.",
   "lesson": 5
  },
+ "led": {
+  "term": "LED",
+  "meaning": "Light Emitting Diode, used in indicators. It needs a series resistor to limit its current.",
+  "lesson": 9
+ },
  "line voltage": {
   "term": "line voltage",
   "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India.",
@@ -388,6 +478,11 @@
   "term": "LOTO",
   "meaning": "Lockout/tagout, the procedure of isolating, locking and tagging energy sources before work, so no one can switch them on.",
   "lesson": 3
+ },
+ "low-pass filter": {
+  "term": "low-pass filter",
+  "meaning": "A circuit that passes slow signals and reduces fast noise above its cut-off frequency.",
+  "lesson": 9
  },
  "magnetic trip": {
   "term": "magnetic trip",
@@ -556,8 +651,8 @@
  },
  "rc snubbers": {
   "term": "RC snubbers",
-  "meaning": "A resistor and capacitor in series placed across a coil or contact to absorb voltage spikes. They protect contacts and reduce electrical noise.",
-  "lesson": 25
+  "meaning": "A resistor and capacitor in series used across AC coils or contacts to absorb switching spikes.",
+  "lesson": 10
  },
  "rcd": {
   "term": "RCD",
@@ -584,10 +679,25 @@
   "meaning": "How much a material opposes current, measured in ohms (Ω). Coils, heaters and long wires all have resistance.",
   "lesson": 2
  },
+ "resistor": {
+  "term": "resistor",
+  "meaning": "A component that limits current and drops voltage, turning energy into heat. Used in LEDs, sensors and signal circuits.",
+  "lesson": 9
+ },
  "resonance": {
   "term": "resonance",
   "meaning": "A condition where capacitor and system inductance amplify a harmonic, causing overvoltage and capacitor failure.",
   "lesson": 5
+ },
+ "reverse recovery": {
+  "term": "reverse recovery",
+  "meaning": "The brief time a normal diode conducts backwards when switched off. It causes losses and noise in fast circuits.",
+  "lesson": 10
+ },
+ "ripple": {
+  "term": "ripple",
+  "meaning": "Leftover AC variation on a DC supply. Too much ripple disturbs PLCs and analog signals.",
+  "lesson": 9
  },
  "rpi": {
   "term": "RPI",
@@ -604,6 +714,11 @@
   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom.",
   "lesson": 48
  },
+ "saturate": {
+  "term": "saturate",
+  "meaning": "When an inductor's core cannot hold more flux, inductance drops sharply and current rises fast.",
+  "lesson": 9
+ },
  "saturates": {
   "term": "saturates",
   "meaning": "When a motor's iron cannot carry more magnetic flux, current rises sharply and heat increases.",
@@ -613,6 +728,11 @@
   "term": "scan time",
   "meaning": "The time a PLC takes to complete one loop of input read, logic solve and output write. It is shown in the PLC's diagnostics and is usually a few milliseconds.",
   "lesson": 48
+ },
+ "schottky": {
+  "term": "Schottky",
+  "meaning": "A diode with low forward drop and almost no reverse recovery. Used in fast switching power supplies.",
+  "lesson": 10
  },
  "selectivity": {
   "term": "Selectivity",
@@ -689,6 +809,11 @@
   "meaning": "Code organized as numbered steps, where each scan checks only the current step's conditions. It lets long sequences run without blocking the scan.",
   "lesson": 48
  },
+ "stopping time": {
+  "term": "stopping time",
+  "meaning": "Time from a stop command until hazardous motion stops. It is used to calculate the safety distance of guards.",
+  "lesson": 10
+ },
  "stored charge": {
   "term": "stored charge",
   "meaning": "Energy left in capacitors after power is removed. VFDs and power supplies can hold dangerous voltage for minutes.",
@@ -734,6 +859,11 @@
   "meaning": "The current name of the RS-485 electrical standard (formerly EIA-485). It defines differential signalling, driver levels and the unit load concept.",
   "lesson": 1
  },
+ "time constant": {
+  "term": "time constant",
+  "meaning": "R × C (or L ÷ R), the time for a circuit to reach about 63% of its final value after a step.",
+  "lesson": 9
+ },
  "tj": {
   "term": "Tj",
   "meaning": "Junction temperature, the temperature inside the semiconductor. Exceeding the maximum Tj destroys the SSR.",
@@ -764,6 +894,11 @@
   "meaning": "The delay between a slave receiving a request and starting its reply. Slow devices can take tens of milliseconds, which often dominates the poll cycle.",
   "lesson": 1
  },
+ "tvs": {
+  "term": "TVS",
+  "meaning": "Transient Voltage Suppressor diode, which clamps fast voltage spikes such as surges and ESD.",
+  "lesson": 10
+ },
  "twisted pair": {
   "term": "twisted pair",
   "meaning": "Two wires twisted around each other so outside noise affects both equally and cancels out. RS-485 networks use a twisted pair, often with a shield.",
@@ -789,6 +924,11 @@
   "meaning": "A block of several solenoid valves on one manifold, often with a fieldbus connection. It draws peaks when many valves switch together.",
   "lesson": 2
  },
+ "varistors": {
+  "term": "varistors",
+  "meaning": "Components whose resistance drops sharply above a set voltage, clamping surges. Used across AC coils and on supply inputs.",
+  "lesson": 10
+ },
  "vfd": {
   "term": "VFD",
   "meaning": "Variable Frequency Drive that controls motor speed. It stores high voltage internally even after switch-off.",
@@ -813,6 +953,21 @@
   "term": "watchdog",
   "meaning": "A timer that faults the CPU if a scan takes too long. It protects the machine from a PLC stuck in a loop.",
   "lesson": 48
+ },
+ "x7r": {
+  "term": "X7R",
+  "meaning": "A ceramic capacitor dielectric class with moderate stability, −55 to +125 °C. Its capacitance drops under DC bias.",
+  "lesson": 9
+ },
+ "zener": {
+  "term": "Zener",
+  "meaning": "A diode that conducts in reverse at a set breakdown voltage, used here to raise the clamp level for faster release.",
+  "lesson": 10
+ },
+ "zener diode": {
+  "term": "Zener diode",
+  "meaning": "A diode designed to conduct in reverse at a set voltage. It is used for voltage clamping and simple regulation.",
+  "lesson": 10
  },
  "zero-cross": {
   "term": "zero-cross",

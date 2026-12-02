@@ -1,0 +1,105 @@
+{
+ "title": "Forward-reverse control and motor braking",
+ "summary": "Swapping any two phases reverses a three-phase motor, and interlocks make sure the forward and reverse contactors can never close together.",
+ "why_it_matters": "Without proper interlocks, a reversing starter can short two phases and blow up the contactors.",
+ "key_points": [
+  "Two contactors: forward feeds L1-L2-L3, reverse feeds L3-L2-L1 (two phases swapped).",
+  "Electrical interlock: each contactor's NC auxiliary contact is in the other's coil circuit.",
+  "Mechanical interlock is a small lever between the two contactors that physically blocks both closing.",
+  "Braking options: mechanical brake, DC injection braking, or a VFD with braking resistor."
+ ],
+ "field_example": {
+  "scenario": "A hoist must go up and down safely using push buttons.",
+  "steps": [
+   "Fit forward and reverse contactors with mechanical interlock.",
+   "Wire NC auxiliary contacts and button interlocks in the coil circuits.",
+   "Add limit switches to stop travel at the top and bottom."
+  ]
+ },
+ "numbers": {
+  "title": "Reversing time delay",
+  "working": [
+   "Motor coasts down from 1440 rpm in about 3 s",
+   "Set a 3–5 s delay before reverse is allowed"
+  ],
+  "result": "Waiting until the motor stops avoids huge current and mechanical shock when reversing."
+ },
+ "mistakes": [
+  {
+   "mistake": "Only push-button interlock, no contactor interlock",
+   "fix": "Use both NC auxiliary and mechanical interlocks."
+  },
+  {
+   "mistake": "Reversing a running motor instantly",
+   "fix": "Stop first or add a delay; plugging stresses the motor."
+  }
+ ],
+ "pro_tip": "Buy forward-reverse contactor pairs as a kit; they come with the mechanical interlock and matching wiring links.",
+ "quiz": [
+  {
+   "q": "How do you reverse a three-phase motor?",
+   "options": [
+    "Swap any two phases",
+    "Swap all three",
+    "Reverse neutral",
+    "Lower voltage"
+   ],
+   "answer": 0,
+   "why": "Swapping two phases reverses the rotating field."
+  },
+  {
+   "q": "What does the electrical interlock use?",
+   "options": [
+    "NO contacts",
+    "NC auxiliary contacts of the other contactor",
+    "Fuses",
+    "Timers only"
+   ],
+   "answer": 1,
+   "why": "The NC contact opens when the other contactor is on, blocking this coil."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Electrical interlock",
+   "meaning": "Wiring NC contacts so one contactor cannot be energized while the other is on."
+  },
+  {
+   "term": "Mechanical interlock",
+   "meaning": "A physical lever between two contactors that stops both closing together."
+  },
+  {
+   "term": "DC injection braking",
+   "meaning": "Feeding DC into the stator to create a braking torque that stops the motor faster."
+  },
+  {
+   "term": "braking resistor",
+   "meaning": "A resistor that burns off energy from a slowing motor driven by a VFD."
+  },
+  {
+   "term": "limit switches",
+   "meaning": "Mechanical switches that detect end of travel and stop motion."
+  },
+  {
+   "term": "plugging",
+   "meaning": "Reversing a running motor to brake it; very harsh on motor and machine."
+  }
+ ],
+ "try_today": "Draw a forward-reverse power circuit and mark which two phases are swapped.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 29,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Forward and reverse control with interlocking, and motor braking"
+}

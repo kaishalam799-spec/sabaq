@@ -1,0 +1,105 @@
+{
+ "title": "DOL and star-delta starters",
+ "summary": "A DOL starter connects the motor straight to full voltage, while a star-delta starter starts in star to cut starting current, then switches to delta.",
+ "why_it_matters": "Choosing the right starter keeps big motors from tripping breakers and dipping the plant's voltage.",
+ "key_points": [
+  "DOL (direct on line): one contactor and overload; simple, but starting current is 6–8 times running current.",
+  "Star-delta uses three contactors: main, star and delta; starting current and torque drop to about one third.",
+  "A timer switches from star to delta after the motor speeds up, usually 5–10 seconds.",
+  "Auxiliary contacts make the start button self-hold and stop star and delta contactors closing together."
+ ],
+ "field_example": {
+  "scenario": "A new 30 kW pump keeps tripping the supply breaker when started DOL.",
+  "steps": [
+   "Measure starting current and compare with the breaker setting.",
+   "Check the motor has six terminals and a delta rating at 415 V.",
+   "Change to a star-delta starter with a 6–8 second timer."
+  ]
+ },
+ "numbers": {
+  "title": "Starting current comparison",
+  "working": [
+   "30 kW motor full-load current ≈ 55 A; DOL start ≈ 7 × 55 = 385 A",
+   "Star-delta start ≈ 385 ÷ 3 ≈ 128 A"
+  ],
+  "result": "Star-delta cuts the starting current by two thirds, so the breaker stops tripping."
+ },
+ "mistakes": [
+  {
+   "mistake": "No interlock between star and delta contactors",
+   "fix": "Wire NC auxiliary contacts so both can never close together."
+  },
+  {
+   "mistake": "Timer set too short",
+   "fix": "Switch to delta only after the motor nears full speed."
+  }
+ ],
+ "pro_tip": "Listen to the changeover: a loud bang and current spike means the timer is too short or the load is too heavy for star.",
+ "quiz": [
+  {
+   "q": "Star-delta starting current is about:",
+   "options": [
+    "Same as DOL",
+    "One third of DOL",
+    "Twice DOL",
+    "Zero"
+   ],
+   "answer": 1,
+   "why": "In star each winding gets 1/√3 voltage, so line current is about one third."
+  },
+  {
+   "q": "What holds the motor running after you release the start button?",
+   "options": [
+    "Overload",
+    "Auxiliary self-hold contact",
+    "Fuse",
+    "Timer"
+   ],
+   "answer": 1,
+   "why": "An NO auxiliary contact in parallel with the start button keeps the coil on."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "DOL",
+   "meaning": "Direct On Line starting: the motor gets full voltage at once. Used for small motors."
+  },
+  {
+   "term": "Star-delta",
+   "meaning": "A starting method that runs the motor in star first, then delta, to reduce starting current."
+  },
+  {
+   "term": "Auxiliary contacts",
+   "meaning": "Small extra contacts on a contactor used in the control circuit for holding and interlocks."
+  },
+  {
+   "term": "self-hold",
+   "meaning": "A contact that keeps the contactor coil energized after the start button is released."
+  },
+  {
+   "term": "interlock",
+   "meaning": "A wiring rule that stops two contactors from closing at the same time."
+  },
+  {
+   "term": "timer",
+   "meaning": "A relay that switches after a set delay; here it changes star to delta."
+  }
+ ],
+ "try_today": "Draw the control circuit of a DOL starter with start, stop, self-hold and overload contact.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 28,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "DOL and star-delta starters with auxiliary contacts"
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Starter design: DOL, star-delta and transitions",
+ "summary": "Pick a starting method from supply strength, load torque curve and allowed voltage dip, and size star-delta contactors and overloads for phase currents.",
+ "why_it_matters": "Wrong starter sizing gives welded contactors, transition transients and stalled loads.",
+ "key_points": [
+  "Star-delta contactors: main and delta carry phase current In/√3 ≈ 0.58 In; star contactor about 0.33 In.",
+  "Place the overload after the main contactor in the phase circuit and set it to 0.58 × motor FLC.",
+  "Open transition causes current and torque transients up to 15–20 × In; closed transition (with resistors) avoids them.",
+  "Star-delta suits low starting torque loads (fans, centrifugal pumps); not high-breakaway loads like loaded conveyors."
+ ],
+ "field_example": {
+  "scenario": "A star-delta compressor starter's delta contactor contacts weld every few months.",
+  "steps": [
+   "Record transition current with a power analyser; look for re-closing spikes.",
+   "Add a 50–100 ms dead time between star drop-out and delta pick-up.",
+   "Check contactor AC-3 rating against phase current and switching frequency."
+  ]
+ },
+ "numbers": {
+  "title": "Sizing star-delta components for a 75 kW motor",
+  "working": [
+   "FLC ≈ 135 A at 415 V; phase current = 135 × 0.58 ≈ 78 A",
+   "Main and delta: ≥ 80 A AC-3; star: ≥ 135 × 0.33 ≈ 45 A AC-3; overload set 78 A"
+  ],
+  "result": "Three contactors of 80/80/50 A replace one 150 A DOL contactor and cut starting current to a third."
+ },
+ "mistakes": [
+  {
+   "mistake": "Overload in the line set to full FLC in star-delta",
+   "fix": "If in the phase circuit, set it to 0.58 × FLC."
+  },
+  {
+   "mistake": "Star-delta on high breakaway torque loads",
+   "fix": "Use soft starter with torque control or VFD."
+  }
+ ],
+ "pro_tip": "Use a dedicated star-delta timer with built-in dead time instead of an on-delay plus separate auxiliaries.",
+ "quiz": [
+  {
+   "q": "In star-delta, main and delta contactors carry about:",
+   "options": [
+    "1.0 × In",
+    "0.58 × In",
+    "0.33 × In",
+    "2 × In"
+   ],
+   "answer": 1,
+   "why": "They carry phase current, which is line current ÷ √3."
+  },
+  {
+   "q": "What causes the big transient at star-to-delta changeover?",
+   "options": [
+    "Overload relay",
+    "Residual motor voltage out of phase with supply",
+    "Timer coil",
+    "Earthing"
+   ],
+   "answer": 1,
+   "why": "The open-transition reconnects while back EMF is out of phase."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "AC-3",
+   "meaning": "Utilization category for contactors switching squirrel cage motors: start and switch off while running."
+  },
+  {
+   "term": "open transition",
+   "meaning": "Changeover where the motor is briefly disconnected between star and delta."
+  },
+  {
+   "term": "closed transition",
+   "meaning": "Changeover where resistors keep the motor connected, avoiding transients."
+  },
+  {
+   "term": "dead time",
+   "meaning": "Short pause between one contactor opening and the next closing to avoid short circuits."
+  },
+  {
+   "term": "breakaway torque",
+   "meaning": "Torque needed to start a load moving from standstill."
+  },
+  {
+   "term": "soft starter",
+   "meaning": "Thyristor device that ramps voltage to give smooth, controlled starting."
+  },
+  {
+   "term": "phase current",
+   "meaning": "Current in each motor winding; in delta it is line current ÷ √3."
+  }
+ ],
+ "try_today": "Calculate contactor and overload sizes for a star-delta starter on a 37 kW motor.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 28,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "DOL and star-delta starters with auxiliary contacts"
+}

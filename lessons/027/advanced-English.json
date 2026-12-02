@@ -1,0 +1,109 @@
+{
+ "title": "Induction motor performance from the nameplate",
+ "summary": "Nameplate data plus the torque-speed curve tell you torque, slip, efficiency class, starting behaviour and how the motor responds to voltage and frequency changes.",
+ "why_it_matters": "Correct motor selection and diagnosis depend on understanding torque, slip and losses, not just kW.",
+ "key_points": [
+  "Rated torque T = 9550 × P(kW) ÷ n(rpm); locked-rotor torque is typically 1.5–2.5 × rated, breakdown torque 2–3 ×.",
+  "Slip rises roughly linearly with load in the normal region; measured speed gives a quick load estimate.",
+  "IEC 60034-30-1 efficiency classes IE1–IE4; IE3 is now the minimum for most motors 0.75–1000 kW in many regions.",
+  "Torque ∝ V²: a 10% undervoltage cuts torque ~19% and raises current and slip, overheating the motor."
+ ],
+ "field_example": {
+  "scenario": "A 22 kW compressor motor runs hot though its current is only 85% of nameplate.",
+  "steps": [
+   "Measure voltage unbalance; 2% unbalance can cause ~8% extra winding heating.",
+   "Check cooling: fan cover blocked, ambient temperature, altitude derating.",
+   "Check harmonics and supply voltage against nameplate tolerance (±10%)."
+  ]
+ },
+ "numbers": {
+  "title": "Estimating load from speed",
+  "working": [
+   "4-pole, 50 Hz: Ns 1500 rpm; nameplate 1470 rpm → full-load slip 30 rpm",
+   "Measured 1482 rpm → slip 18 rpm → load ≈ 18 ÷ 30 = 60%"
+  ],
+  "result": "The motor carries about 60% load, so it may be oversized for this duty."
+ },
+ "mistakes": [
+  {
+   "mistake": "Selecting motors by kW only",
+   "fix": "Check starting torque, inertia, duty cycle (S1–S9) and ambient."
+  },
+  {
+   "mistake": "Ignoring voltage unbalance",
+   "fix": "Keep it under 1%; derate per NEMA MG1 or IEC 60034-26 if higher."
+  }
+ ],
+ "pro_tip": "A strobe or optical tachometer reading of slip is a cheap, non-invasive load meter during energy audits.",
+ "quiz": [
+  {
+   "q": "Rated torque of a 15 kW, 1460 rpm motor?",
+   "options": [
+    "~98 Nm",
+    "~10 Nm",
+    "~980 Nm",
+    "~50 Nm"
+   ],
+   "answer": 0,
+   "why": "T = 9550 × 15 ÷ 1460 ≈ 98 Nm."
+  },
+  {
+   "q": "A 10% voltage drop changes torque by about:",
+   "options": [
+    "−10%",
+    "−19%",
+    "+10%",
+    "0%"
+   ],
+   "answer": 1,
+   "why": "Torque ∝ V², so 0.9² = 0.81, about 19% less."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "locked-rotor torque",
+   "meaning": "Torque the motor produces at standstill when first energized."
+  },
+  {
+   "term": "breakdown torque",
+   "meaning": "The maximum torque before the motor stalls; also called pull-out torque."
+  },
+  {
+   "term": "IEC 60034-30-1",
+   "meaning": "Standard defining IE efficiency classes for line-operated AC motors."
+  },
+  {
+   "term": "voltage unbalance",
+   "meaning": "Difference between phase voltages; small unbalance causes large negative-sequence currents and heating."
+  },
+  {
+   "term": "duty cycle",
+   "meaning": "IEC duty types S1 to S9 describing how a motor is loaded over time."
+  },
+  {
+   "term": "NEMA MG1",
+   "meaning": "US motor standard that includes derating for voltage unbalance."
+  },
+  {
+   "term": "slip",
+   "meaning": "Difference between synchronous and actual speed, rising with load."
+  }
+ ],
+ "try_today": "Measure a running motor's speed with a tachometer and estimate its load from slip.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 27,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Three-phase induction motor: construction, synchronous speed, slip and nameplate"
+}

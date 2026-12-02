@@ -1,0 +1,105 @@
+{
+ "title": "24 V supplies, transformers, terminals and panel building",
+ "summary": "A control panel runs on a clean 24 V DC supply or a control transformer, with neat terminal blocks, ducts and DIN rails holding everything together.",
+ "why_it_matters": "A well-built panel with a correctly sized supply rarely fails and is quick to fault-find.",
+ "key_points": [
+  "An SMPS converts 230 V or 415 V AC into steady 24 V DC for PLCs, sensors and relays.",
+  "A control transformer steps 415 V down to 230 V or 110 V AC for coils and lamps, and isolates them from the mains.",
+  "Terminal blocks come as feed-through, earth (green-yellow), fuse and disconnect types, all clipped on DIN rail.",
+  "Good panel building: power at the top, control in the middle, terminals at the bottom, wires in ducts with ferrules."
+ ],
+ "field_example": {
+  "scenario": "All sensors on a machine flicker off when a solenoid valve switches on.",
+  "steps": [
+   "Measure the 24 V output while the solenoid switches; look for a voltage dip.",
+   "Add up all 24 V loads and compare with the SMPS rating.",
+   "Fit a bigger SMPS or a separate supply for solenoids."
+  ]
+ },
+ "numbers": {
+  "title": "Sizing a 24 V DC SMPS",
+  "working": [
+   "PLC 0.6 A + 20 sensors × 0.03 A + 8 valves × 0.2 A = 0.6 + 0.6 + 1.6 = 2.8 A",
+   "Add 25% margin: 2.8 × 1.25 = 3.5 A → choose a 5 A (120 W) SMPS"
+  ],
+  "result": "A 5 A supply runs cool and has room for future I/O."
+ },
+ "mistakes": [
+  {
+   "mistake": "Two wires of different sizes in one terminal",
+   "fix": "Use a twin ferrule or a double-level terminal."
+  },
+  {
+   "mistake": "No earth wire to the SMPS PE terminal",
+   "fix": "Always connect PE; it is needed for safety and noise filtering."
+  }
+ ],
+ "pro_tip": "Leave the SMPS with free air space above and below; heat shortens its life more than anything else.",
+ "quiz": [
+  {
+   "q": "What does an SMPS usually supply in a panel?",
+   "options": [
+    "415 V AC",
+    "24 V DC",
+    "110 V DC",
+    "11 kV"
+   ],
+   "answer": 1,
+   "why": "Most PLCs, sensors and relays use 24 V DC."
+  },
+  {
+   "q": "What colour is an earth terminal block?",
+   "options": [
+    "Grey",
+    "Blue",
+    "Green-yellow",
+    "Red"
+   ],
+   "answer": 2,
+   "why": "Earth terminals are green-yellow and clip to the DIN rail for bonding."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SMPS",
+   "meaning": "Switched-mode power supply. It converts mains AC to regulated DC, usually 24 V, for control devices."
+  },
+  {
+   "term": "control transformer",
+   "meaning": "A transformer that gives a lower, isolated AC voltage such as 230 V or 110 V for control circuits."
+  },
+  {
+   "term": "Terminal blocks",
+   "meaning": "Clip-on connectors on a DIN rail where wires are joined; types include feed-through, earth and fuse."
+  },
+  {
+   "term": "DIN rail",
+   "meaning": "A standard 35 mm metal rail on which breakers, terminals and small devices are mounted."
+  },
+  {
+   "term": "ducts",
+   "meaning": "Slotted plastic channels that hold and guide wires neatly inside the panel."
+  },
+  {
+   "term": "solenoid valve",
+   "meaning": "An electrically operated valve that switches air or fluid, often drawing a high current when switching."
+  }
+ ],
+ "try_today": "List every 24 V DC load in one panel and add up the current to check the SMPS size.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 26,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "SMPS 24 V DC supplies, control transformers, terminal blocks and panel building"
+}

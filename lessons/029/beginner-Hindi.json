@@ -1,0 +1,105 @@
+{
+ "title": "फ़ॉरवर्ड-रिवर्स कंट्रोल और मोटर ब्रेकिंग",
+ "summary": "कोई भी दो फ़ेज़ बदलने से थ्री-फ़ेज़ मोटर उलटी घूमती है, और interlock पक्का करते हैं कि फ़ॉरवर्ड और रिवर्स contactor कभी साथ बंद न हों।",
+ "why_it_matters": "सही interlock के बिना रिवर्सिंग स्टार्टर दो फ़ेज़ शॉर्ट कर सकता है और contactor उड़ सकते हैं।",
+ "key_points": [
+  "दो contactor: फ़ॉरवर्ड L1-L2-L3 देता है, रिवर्स L3-L2-L1 (दो फ़ेज़ बदले)।",
+  "Electrical interlock: हर contactor का NC auxiliary कॉन्टैक्ट दूसरे के कॉइल सर्किट में।",
+  "Mechanical interlock दोनों contactor के बीच छोटा लीवर है जो दोनों को एक साथ बंद होने से रोकता है।",
+  "ब्रेकिंग के तरीके: मैकेनिकल ब्रेक, DC injection braking, या braking resistor वाला VFD।"
+ ],
+ "field_example": {
+  "scenario": "होइस्ट को पुश बटन से सुरक्षित ऊपर-नीचे चलाना है।",
+  "steps": [
+   "Mechanical interlock के साथ फ़ॉरवर्ड और रिवर्स contactor लगाएँ।",
+   "कॉइल सर्किट में NC auxiliary कॉन्टैक्ट और बटन interlock वायर करें।",
+   "ऊपर और नीचे रोकने के लिए limit switches लगाएँ।"
+  ]
+ },
+ "numbers": {
+  "title": "रिवर्सिंग टाइम डिले",
+  "working": [
+   "मोटर 1440 rpm से लगभग 3 s में रुकती है",
+   "रिवर्स से पहले 3–5 s डिले सेट करें"
+  ],
+  "result": "मोटर रुकने तक इंतज़ार करने से रिवर्स पर भारी करंट और मैकेनिकल झटका नहीं लगता।"
+ },
+ "mistakes": [
+  {
+   "mistake": "सिर्फ़ पुश-बटन interlock, contactor interlock नहीं",
+   "fix": "NC auxiliary और mechanical interlock दोनों लगाएँ।"
+  },
+  {
+   "mistake": "चलती मोटर को तुरंत रिवर्स करना",
+   "fix": "पहले रोकें या डिले लगाएँ; plugging मोटर पर ज़ोर डालता है।"
+  }
+ ],
+ "pro_tip": "फ़ॉरवर्ड-रिवर्स contactor जोड़ी किट में खरीदें; उसमें mechanical interlock और मिलते वायरिंग लिंक आते हैं।",
+ "quiz": [
+  {
+   "q": "थ्री-फ़ेज़ मोटर को उलटा कैसे घुमाएँ?",
+   "options": [
+    "कोई भी दो फ़ेज़ बदलें",
+    "तीनों बदलें",
+    "न्यूट्रल उलटें",
+    "वोल्टेज घटाएँ"
+   ],
+   "answer": 0,
+   "why": "दो फ़ेज़ बदलने से घूमता क्षेत्र उलट जाता है।"
+  },
+  {
+   "q": "Electrical interlock में क्या इस्तेमाल होता है?",
+   "options": [
+    "NO कॉन्टैक्ट",
+    "दूसरे contactor का NC auxiliary कॉन्टैक्ट",
+    "फ़्यूज़",
+    "सिर्फ़ टाइमर"
+   ],
+   "answer": 1,
+   "why": "दूसरा contactor चालू होने पर NC कॉन्टैक्ट खुलकर इस कॉइल को रोकता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Electrical interlock",
+   "meaning": "NC कॉन्टैक्ट की वायरिंग ताकि एक contactor चालू रहते दूसरा चालू न हो।"
+  },
+  {
+   "term": "Mechanical interlock",
+   "meaning": "दो contactor के बीच भौतिक लीवर जो दोनों को साथ बंद होने से रोकता है।"
+  },
+  {
+   "term": "DC injection braking",
+   "meaning": "Stator में DC देकर ब्रेकिंग टॉर्क बनाना, ताकि मोटर जल्दी रुके।"
+  },
+  {
+   "term": "braking resistor",
+   "meaning": "VFD से चलती धीमी होती मोटर की ऊर्जा जलाने वाला रेज़िस्टर।"
+  },
+  {
+   "term": "limit switches",
+   "meaning": "मैकेनिकल स्विच जो यात्रा का अंत पहचानकर मूवमेंट रोकते हैं।"
+  },
+  {
+   "term": "plugging",
+   "meaning": "चलती मोटर को रिवर्स करके ब्रेक करना; मोटर और मशीन पर बहुत कठोर।"
+  }
+ ],
+ "try_today": "फ़ॉरवर्ड-रिवर्स पावर सर्किट बनाएँ और मार्क करें कौन से दो फ़ेज़ बदले गए।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 29,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Motor Control",
+ "topic": "Forward and reverse control with interlocking, and motor braking"
+}

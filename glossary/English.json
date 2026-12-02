@@ -84,6 +84,11 @@
   "meaning": "The positive side of a diode, where conventional current enters when it conducts.",
   "lesson": 10
  },
+ "anti-condensation heaters": {
+  "term": "anti-condensation heaters",
+  "meaning": "Small heaters in the motor that keep windings dry while it is stopped.",
+  "lesson": 30
+ },
  "apfc panel": {
   "term": "APFC panel",
   "meaning": "Automatic Power Factor Correction panel that switches capacitor steps on and off to keep power factor near 1.",
@@ -128,6 +133,11 @@
   "term": "AutoCAD Electrical",
   "meaning": "Autodesk software for drawing electrical schematics with smart symbols, wire numbers and reports.",
   "lesson": 22
+ },
+ "auxiliary contacts": {
+  "term": "Auxiliary contacts",
+  "meaning": "Small extra contacts on a contactor used in the control circuit for holding and interlocks.",
+  "lesson": 28
  },
  "backfeeds": {
   "term": "backfeeds",
@@ -183,6 +193,21 @@
   "term": "bootstrap",
   "meaning": "A capacitor-and-diode circuit that creates a gate voltage above the supply for high-side N-channel MOSFETs.",
   "lesson": 11
+ },
+ "braking resistor": {
+  "term": "braking resistor",
+  "meaning": "A resistor that burns off energy from a slowing motor driven by a VFD.",
+  "lesson": 29
+ },
+ "breakaway torque": {
+  "term": "breakaway torque",
+  "meaning": "Torque needed to start a load moving from standstill.",
+  "lesson": 28
+ },
+ "breakdown torque": {
+  "term": "breakdown torque",
+  "meaning": "The maximum torque before the motor stalls; also called pull-out torque.",
+  "lesson": 27
  },
  "breaking capacity": {
   "term": "breaking capacity",
@@ -304,6 +329,11 @@
   "meaning": "The shortest distance between conductors through air, preventing flashover.",
   "lesson": 18
  },
+ "closed transition": {
+  "term": "closed transition",
+  "meaning": "Changeover where resistors keep the motor connected, avoiding transients.",
+  "lesson": 28
+ },
  "cmrr": {
   "term": "CMRR",
   "meaning": "Common-Mode Rejection Ratio, how well an amplifier ignores voltage present on both inputs. Given in dB.",
@@ -419,6 +449,11 @@
   "meaning": "A label fixed with the lock that shows who isolated the equipment, when and why.",
   "lesson": 8
  },
+ "dar": {
+  "term": "DAR",
+  "meaning": "Dielectric absorption ratio, IR at 60 s divided by IR at 30 s; a quicker version of PI.",
+  "lesson": 30
+ },
  "datasheet": {
   "term": "datasheet",
   "meaning": "The manufacturer's document listing a part's ratings, characteristics, pinout and package.",
@@ -438,6 +473,21 @@
   "term": "DC bus",
   "meaning": "The internal high-voltage DC section of a VFD, held up by large capacitors.",
   "lesson": 8
+ },
+ "dc injection": {
+  "term": "DC injection",
+  "meaning": "Braking by passing DC through stator windings so the rotor slows against a stationary field.",
+  "lesson": 29
+ },
+ "dc injection braking": {
+  "term": "DC injection braking",
+  "meaning": "Feeding DC into the stator to create a braking torque that stops the motor faster.",
+  "lesson": 29
+ },
+ "dc ok": {
+  "term": "DC OK",
+  "meaning": "A relay or transistor output on a supply showing that the output voltage is healthy.",
+  "lesson": 26
  },
  "dc ripple": {
   "term": "DC ripple",
@@ -489,6 +539,11 @@
   "meaning": "Chips that pass digital signals across an isolation barrier using capacitive or magnetic coupling.",
   "lesson": 17
  },
+ "din rail": {
+  "term": "DIN rail",
+  "meaning": "A standard 35 mm metal rail on which breakers, terminals and small devices are mounted.",
+  "lesson": 26
+ },
  "diode": {
   "term": "diode",
   "meaning": "A semiconductor that lets current flow one way only. It is used for rectifying, protection and steering signals.",
@@ -509,10 +564,20 @@
   "meaning": "Power factor due only to the phase shift between fundamental voltage and current, written cos φ. Capacitors correct this part.",
   "lesson": 5
  },
+ "dol": {
+  "term": "DOL",
+  "meaning": "Direct On Line starting: the motor gets full voltage at once. Used for small motors.",
+  "lesson": 28
+ },
  "drop-out": {
   "term": "drop-out",
   "meaning": "The voltage below which a relay or contactor releases its contacts.",
   "lesson": 20
+ },
+ "ducts": {
+  "term": "ducts",
+  "meaning": "Slotted plastic channels that hold and guide wires neatly inside the panel.",
+  "lesson": 26
  },
  "duty cycle": {
   "term": "duty cycle",
@@ -544,6 +609,11 @@
   "meaning": "The resistance between the earthing system and the soil, measured with an earth tester. Lower is better.",
   "lesson": 6
  },
+ "electrical interlock": {
+  "term": "Electrical interlock",
+  "meaning": "Wiring NC contacts so one contactor cannot be energized while the other is on.",
+  "lesson": 29
+ },
  "electrical life": {
   "term": "electrical life",
   "meaning": "The number of switching operations a contactor can make under load before its contacts wear out. It falls sharply at higher currents.",
@@ -553,6 +623,11 @@
   "term": "Electrolytic capacitors",
   "meaning": "High-value polarized capacitors used in power supplies and drives. They age with heat and are a common failure point.",
   "lesson": 9
+ },
+ "electronic circuit breakers": {
+  "term": "electronic circuit breakers",
+  "meaning": "24 V DC protection modules that limit and trip branch currents selectively.",
+  "lesson": 26
  },
  "emc filter": {
   "term": "EMC filter",
@@ -759,6 +834,11 @@
   "meaning": "Human Machine Interface, the touch screen operators use to control and monitor a machine.",
   "lesson": 17
  },
+ "holding brakes": {
+  "term": "Holding brakes",
+  "meaning": "Brakes that keep a stopped load from moving, such as on hoists or vertical axes.",
+  "lesson": 29
+ },
  "holding register": {
   "term": "holding register",
   "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers.",
@@ -768,6 +848,11 @@
   "term": "holding VA",
   "meaning": "The lower power a contactor coil needs once closed.",
   "lesson": 20
+ },
+ "holdup": {
+  "term": "holdup",
+  "meaning": "How long a supply keeps its output during a short mains interruption, typically 20 ms or more.",
+  "lesson": 26
  },
  "i/o list": {
   "term": "I/O list",
@@ -788,6 +873,11 @@
   "term": "Icu",
   "meaning": "Ultimate short-circuit breaking capacity of a circuit breaker per IEC 60947-2.",
   "lesson": 7
+ },
+ "iec 60034-30-1": {
+  "term": "IEC 60034-30-1",
+  "meaning": "Standard defining IE efficiency classes for line-operated AC motors.",
+  "lesson": 27
  },
  "iec 60204-1": {
   "term": "IEC 60204-1",
@@ -844,6 +934,16 @@
   "meaning": "The standard for reference designation of industrial systems, using function, location and product aspects.",
   "lesson": 19
  },
+ "iec tr 60890": {
+  "term": "IEC TR 60890",
+  "meaning": "Technical report giving a calculation method for temperature rise in enclosures.",
+  "lesson": 26
+ },
+ "ieee 43": {
+  "term": "IEEE 43",
+  "meaning": "Recommended practice for testing insulation resistance of rotating machines.",
+  "lesson": 30
+ },
  "igbt": {
   "term": "IGBT",
   "meaning": "Insulated-Gate Bipolar Transistor, the main power switch in industrial drives from about 400 V upward.",
@@ -854,6 +954,11 @@
   "meaning": "Insulated-Gate Bipolar Transistors, high-voltage power switches used in VFDs, servo drives and inverters.",
   "lesson": 16
  },
+ "inching": {
+  "term": "Inching",
+  "meaning": "Short bursts of motor running for positioning; also called jogging.",
+  "lesson": 29
+ },
  "incident energy": {
   "term": "incident energy",
   "meaning": "The heat energy reaching a worker during an arc flash, measured in cal/cm². PPE is chosen to withstand it.",
@@ -863,6 +968,11 @@
   "term": "inductor",
   "meaning": "A coil of wire that stores energy in a magnetic field and opposes changes in current. Used in filters and power converters.",
   "lesson": 9
+ },
+ "inertia": {
+  "term": "inertia",
+  "meaning": "Resistance of a rotating mass to speed changes, in kg·m².",
+  "lesson": 29
  },
  "input card": {
   "term": "input card",
@@ -898,6 +1008,16 @@
   "term": "insulation monitoring",
   "meaning": "A device that watches insulation resistance of an unearthed supply and alarms on a first fault.",
   "lesson": 22
+ },
+ "insulation resistance": {
+  "term": "insulation resistance",
+  "meaning": "Resistance of the insulation between conductors and earth; high values mean healthy insulation.",
+  "lesson": 30
+ },
+ "interlock": {
+  "term": "interlock",
+  "meaning": "A wiring rule that stops two contactors from closing at the same time.",
+  "lesson": 28
  },
  "interposing relay": {
   "term": "interposing relay",
@@ -974,6 +1094,11 @@
   "meaning": "Single or double letters in IEC 81346-2 that classify a device by its purpose.",
   "lesson": 19
  },
+ "limit switches": {
+  "term": "limit switches",
+  "meaning": "Mechanical switches that detect end of travel and stop motion.",
+  "lesson": 29
+ },
  "line voltage": {
   "term": "line voltage",
   "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India.",
@@ -989,10 +1114,20 @@
   "meaning": "A weighing sensor that gives a very small voltage, a few millivolts, proportional to force.",
   "lesson": 12
  },
+ "lock out": {
+  "term": "lock out",
+  "meaning": "Locking the isolator off so nobody can switch the supply on during work.",
+  "lesson": 30
+ },
  "locked-rotor time": {
   "term": "locked-rotor time",
   "meaning": "Time a stalled motor can carry starting current before winding damage.",
   "lesson": 24
+ },
+ "locked-rotor torque": {
+  "term": "locked-rotor torque",
+  "meaning": "Torque the motor produces at standstill when first energized.",
+  "lesson": 27
  },
  "lockout/tagout": {
   "term": "Lockout/tagout",
@@ -1059,6 +1194,16 @@
   "meaning": "Moulded Case Circuit Breaker, a larger breaker with higher ratings and often adjustable trip settings.",
   "lesson": 23
  },
+ "mechanical interlock": {
+  "term": "Mechanical interlock",
+  "meaning": "A physical lever between two contactors that stops both closing together.",
+  "lesson": 29
+ },
+ "megger": {
+  "term": "megger",
+  "meaning": "An insulation resistance tester that applies high DC voltage and reads megohms.",
+  "lesson": 30
+ },
  "microcontroller": {
   "term": "microcontroller",
   "meaning": "A small computer on one chip with CPU, memory and I/O pins, used inside devices and boards.",
@@ -1079,10 +1224,20 @@
   "meaning": "Metal-Oxide-Semiconductor Field-Effect Transistor, a voltage-controlled switch used in power supplies, motor drivers and outputs.",
   "lesson": 11
  },
+ "motor protection relays": {
+  "term": "Motor protection relays",
+  "meaning": "Electronic relays modelling motor heating and detecting faults such as unbalance and earth fault.",
+  "lesson": 30
+ },
  "mpcb": {
   "term": "MPCB",
   "meaning": "Motor Protection Circuit Breaker, combining short-circuit and overload protection for a motor.",
   "lesson": 20
+ },
+ "mω": {
+  "term": "MΩ",
+  "meaning": "Megohm, one million ohms; insulation results are given in MΩ.",
+  "lesson": 30
  },
  "nameplate": {
   "term": "nameplate",
@@ -1159,6 +1314,11 @@
   "meaning": "Operational amplifier, a chip with very high gain used with resistors and capacitors to build amplifiers, filters and comparators.",
   "lesson": 12
  },
+ "open transition": {
+  "term": "open transition",
+  "meaning": "Changeover where the motor is briefly disconnected between star and delta.",
+  "lesson": 28
+ },
  "optocoupler": {
   "term": "optocoupler",
   "meaning": "A component that passes a signal using light, electrically isolating two circuits.",
@@ -1204,6 +1364,11 @@
   "meaning": "Power factor, the ratio of real power to apparent power. It appears in every three-phase power calculation.",
   "lesson": 4
  },
+ "phase current": {
+  "term": "phase current",
+  "meaning": "Current in each motor winding; in delta it is line current ÷ √3.",
+  "lesson": 28
+ },
  "phase sequence": {
   "term": "Phase sequence",
   "meaning": "The order in which the three phases reach their peak, such as R-Y-B. It sets the rotation direction of three-phase motors.",
@@ -1220,19 +1385,34 @@
   "lesson": 4
  },
  "phase-loss": {
-  "term": "Phase-loss",
-  "meaning": "Loss of one supply phase, also called single-phasing. A running motor then draws high current and can burn out.",
-  "lesson": 3
+  "term": "phase-loss",
+  "meaning": "Loss of one supply phase, which makes the motor overheat quickly.",
+  "lesson": 30
  },
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, an industrial controller with rugged 24 V I/O for running machines.",
   "lesson": 14
  },
+ "plugging": {
+  "term": "plugging",
+  "meaning": "Reversing a running motor to brake it; very harsh on motor and machine.",
+  "lesson": 29
+ },
  "pnp": {
   "term": "PNP",
   "meaning": "A sensor output type that switches the positive supply (+24 V) to the load. It is the most common type on European and Indian machines.",
   "lesson": 36
+ },
+ "polarisation index": {
+  "term": "Polarisation index",
+  "meaning": "Ratio of 10-minute to 1-minute insulation resistance; shows insulation condition.",
+  "lesson": 30
+ },
+ "poles": {
+  "term": "poles",
+  "meaning": "Magnetic north-south pairs in the winding; more poles mean lower speed.",
+  "lesson": 27
  },
  "potential-based": {
   "term": "potential-based",
@@ -1243,6 +1423,11 @@
   "term": "Power",
   "meaning": "The rate of doing work or making heat, measured in watts (W). For DC it is volts × amps.",
   "lesson": 2
+ },
+ "power boost": {
+  "term": "power boost",
+  "meaning": "An SMPS feature that briefly delivers more than rated current to start loads or trip breakers.",
+  "lesson": 26
  },
  "power circuit": {
   "term": "Power circuit",
@@ -1414,6 +1599,11 @@
   "meaning": "Leftover AC variation on a DC supply. Too much ripple disturbs PLCs and analog signals.",
   "lesson": 9
  },
+ "rotor": {
+  "term": "rotor",
+  "meaning": "The rotating inner part connected to the shaft.",
+  "lesson": 27
+ },
  "rpi": {
   "term": "RPI",
   "meaning": "Requested Packet Interval in Rockwell systems, the rate at which an I/O module or device exchanges data. It runs independently of the task scan.",
@@ -1483,6 +1673,11 @@
   "term": "Selectivity",
   "meaning": "Coordination so that only the protective device nearest to the fault trips, keeping the rest of the system running.",
   "lesson": 7
+ },
+ "self-hold": {
+  "term": "self-hold",
+  "meaning": "A contact that keeps the contactor coil energized after the start button is released.",
+  "lesson": 28
  },
  "selv": {
   "term": "SELV",
@@ -1554,6 +1749,11 @@
   "meaning": "Single Line Diagram, a simplified drawing of power distribution showing sources, busbars, breakers and loads.",
   "lesson": 20
  },
+ "slip": {
+  "term": "slip",
+  "meaning": "The percentage by which rotor speed is below synchronous speed.",
+  "lesson": 27
+ },
  "smps": {
   "term": "SMPS",
   "meaning": "Switched-Mode Power Supply, the box that turns 230 V AC into 24 V DC for PLCs, sensors and relays.",
@@ -1563,6 +1763,11 @@
   "term": "SOA",
   "meaning": "Safe Operating Area, the voltage-current-time region where a transistor can work without damage.",
   "lesson": 11
+ },
+ "soft starter": {
+  "term": "soft starter",
+  "meaning": "Thyristor device that ramps voltage to give smooth, controlled starting.",
+  "lesson": 28
  },
  "solenoid valve": {
   "term": "solenoid valve",
@@ -1584,6 +1789,11 @@
   "meaning": "Serial Peripheral Interface, a fast clocked link between a master chip and devices like displays, ADCs and memory.",
   "lesson": 15
  },
+ "squirrel cage": {
+  "term": "squirrel cage",
+  "meaning": "A rotor made of bars shorted by end rings, simple and very robust.",
+  "lesson": 27
+ },
  "ssr": {
   "term": "SSR",
   "meaning": "Short for solid-state relay. Widely used for heater control in plastic machines, ovens and packaging sealers.",
@@ -1600,14 +1810,19 @@
   "lesson": 4
  },
  "star-delta": {
-  "term": "star-delta",
-  "meaning": "A starting method that runs a delta motor in star first to cut starting current to one third, then switches to delta.",
-  "lesson": 4
+  "term": "Star-delta",
+  "meaning": "A starting method that runs the motor in star first, then delta, to reduce starting current.",
+  "lesson": 28
  },
  "state machine": {
   "term": "state machine",
   "meaning": "Code organized as numbered steps, where each scan checks only the current step's conditions. It lets long sequences run without blocking the scan.",
   "lesson": 48
+ },
+ "stator": {
+  "term": "stator",
+  "meaning": "The fixed outer part of the motor holding the windings that make the rotating field.",
+  "lesson": 27
  },
  "stm32": {
   "term": "STM32",
@@ -1634,6 +1849,11 @@
   "meaning": "The main isolator of a machine that cuts all incoming power and can be locked off.",
   "lesson": 8
  },
+ "surge testing": {
+  "term": "Surge testing",
+  "meaning": "Applying fast high-voltage pulses to compare winding waveforms and find turn faults.",
+  "lesson": 30
+ },
  "switching loss": {
   "term": "Switching loss",
   "meaning": "Energy lost each time a transistor turns on or off, while voltage and current overlap. It grows with frequency.",
@@ -1643,6 +1863,16 @@
   "term": "symbol libraries",
   "meaning": "Ready-made sets of standard drawing symbols such as contacts, coils and motors.",
   "lesson": 22
+ },
+ "synchronous speed": {
+  "term": "synchronous speed",
+  "meaning": "The speed of the rotating magnetic field, set by frequency and number of poles.",
+  "lesson": 27
+ },
+ "terminal blocks": {
+  "term": "Terminal blocks",
+  "meaning": "Clip-on connectors on a DIN rail where wires are joined; types include feed-through, earth and fuse.",
+  "lesson": 26
  },
  "terminal diagram": {
   "term": "terminal diagram",
@@ -1684,6 +1914,11 @@
   "meaning": "Total harmonic distortion of voltage. High THDv disturbs other equipment on the same bus.",
   "lesson": 5
  },
+ "thermal model": {
+  "term": "thermal model",
+  "meaning": "Calculation of winding temperature from current history, used for overload tripping.",
+  "lesson": 30
+ },
  "thermal overload relay": {
   "term": "thermal overload relay",
   "meaning": "A relay fitted under a motor contactor that trips when motor current stays above its setting. It protects motors from overheating.",
@@ -1693,6 +1928,11 @@
   "term": "thermal pads",
   "meaning": "Exposed metal pads under ICs that conduct heat into the PCB copper.",
   "lesson": 18
+ },
+ "thermistors": {
+  "term": "thermistors",
+  "meaning": "Temperature sensors built into windings that trip a relay when too hot.",
+  "lesson": 30
  },
  "three-phase": {
   "term": "three-phase",
@@ -1709,6 +1949,11 @@
   "meaning": "R × C (or L ÷ R), the time for a circuit to reach about 63% of its final value after a step.",
   "lesson": 9
  },
+ "timer": {
+  "term": "timer",
+  "meaning": "A relay that switches after a set delay; here it changes star to delta.",
+  "lesson": 28
+ },
  "tj": {
   "term": "Tj",
   "meaning": "Junction temperature, the temperature inside the semiconductor. Exceeding the maximum Tj destroys the SSR.",
@@ -1723,6 +1968,11 @@
   "term": "TN-S",
   "meaning": "An earthing system where neutral and protective earth are separate conductors from the transformer onward. It gives clean earthing for electronics.",
   "lesson": 4
+ },
+ "torque proving": {
+  "term": "torque proving",
+  "meaning": "Drive check that the motor produces torque before releasing the brake.",
+  "lesson": 29
  },
  "transistor": {
   "term": "transistor",

@@ -1,0 +1,109 @@
+{
+ "title": "Motor protection relays and insulation diagnostics",
+ "summary": "Combine electronic motor protection with trended insulation tests (IR, PI, DAR) to catch winding degradation before it becomes a failure.",
+ "why_it_matters": "Winding failures cause roughly a third of motor breakdowns; trending insulation data turns them into planned repairs.",
+ "key_points": [
+  "Motor protection relays add thermal model, unbalance (46), stall/jam, earth fault (50N/51N), underload and start counting.",
+  "IEEE 43: test voltage 500 V DC for ≤1000 V motors; correct IR to 40 °C (halves per 10 °C rise).",
+  "Polarisation index PI = IR(10 min) ÷ IR(1 min); PI ≥ 2.0 is good, below 1.0 indicates moisture or contamination.",
+  "Surge testing and winding resistance balance (≤ 2–3% difference) find turn-to-turn faults that IR misses."
+ ],
+ "field_example": {
+  "scenario": "A 110 kW motor shows IR of 60 MΩ but trips on earth fault during humid nights.",
+  "steps": [
+   "Run a 10-minute PI test; a PI near 1.1 suggests surface contamination.",
+   "Clean and dry the winding, then retest PI and IR.",
+   "Fit anti-condensation heaters wired to run when the motor is off."
+  ]
+ },
+ "numbers": {
+  "title": "Temperature-correcting IR to 40 °C",
+  "working": [
+   "Measured 80 MΩ at 20 °C; correction factor halves per 10 °C rise",
+   "IR at 40 °C ≈ 80 × 0.5 × 0.5 = 20 MΩ"
+  ],
+  "result": "Compare the corrected 20 MΩ with earlier corrected readings, not with the raw 80 MΩ."
+ },
+ "mistakes": [
+  {
+   "mistake": "Comparing IR readings taken at different temperatures",
+   "fix": "Correct every reading to 40 °C before trending."
+  },
+  {
+   "mistake": "Relying on IR alone for winding health",
+   "fix": "Add PI, resistance balance and surge tests."
+  }
+ ],
+ "pro_tip": "Test from the starter including the cable, then at the motor terminals; the difference tells you if the cable is the problem.",
+ "quiz": [
+  {
+   "q": "A PI of 0.9 most likely means:",
+   "options": [
+    "Excellent insulation",
+    "Moisture or contamination",
+    "Open winding",
+    "Wrong test voltage"
+   ],
+   "answer": 1,
+   "why": "IR falling over time shows leakage paths through moisture or dirt."
+  },
+  {
+   "q": "Which test finds turn-to-turn faults?",
+   "options": [
+    "IR at 500 V",
+    "Surge test",
+    "Earth continuity",
+    "Clamp meter"
+   ],
+   "answer": 1,
+   "why": "Surge tests stress inter-turn insulation with fast high-voltage pulses."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEEE 43",
+   "meaning": "Recommended practice for testing insulation resistance of rotating machines."
+  },
+  {
+   "term": "Polarisation index",
+   "meaning": "Ratio of 10-minute to 1-minute insulation resistance; shows insulation condition."
+  },
+  {
+   "term": "DAR",
+   "meaning": "Dielectric absorption ratio, IR at 60 s divided by IR at 30 s; a quicker version of PI."
+  },
+  {
+   "term": "Surge testing",
+   "meaning": "Applying fast high-voltage pulses to compare winding waveforms and find turn faults."
+  },
+  {
+   "term": "anti-condensation heaters",
+   "meaning": "Small heaters in the motor that keep windings dry while it is stopped."
+  },
+  {
+   "term": "Motor protection relays",
+   "meaning": "Electronic relays modelling motor heating and detecting faults such as unbalance and earth fault."
+  },
+  {
+   "term": "thermal model",
+   "meaning": "Calculation of winding temperature from current history, used for overload tripping."
+  }
+ ],
+ "try_today": "Pull the last few insulation readings for a critical motor and correct them to 40 °C to see the trend.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 30,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Motor protection and insulation testing with a megger"
+}

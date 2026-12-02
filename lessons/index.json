@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:35+05:30",
+ "updated": "2026-12-02T20:39+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -1169,6 +1169,166 @@
      "lang": "Hindi",
      "title": "Relay, contactor या solid-state relay?",
      "file": "lessons/025/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "of": 90,
+   "track": "Industrial Components",
+   "topic": "SMPS 24 V DC supplies, control transformers, terminal blocks and panel building",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Control power design and panel construction",
+     "file": "lessons/026/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "कंट्रोल पावर डिज़ाइन और पैनल निर्माण",
+     "file": "lessons/026/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "24 V supplies, transformers, terminals and panel building",
+     "file": "lessons/026/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "24 V सप्लाई, ट्रांसफ़ॉर्मर, टर्मिनल और पैनल बिल्डिंग",
+     "file": "lessons/026/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "of": 90,
+   "track": "Motor Control",
+   "topic": "Three-phase induction motor: construction, synchronous speed, slip and nameplate",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Induction motor performance from the nameplate",
+     "file": "lessons/027/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Nameplate से इंडक्शन मोटर का प्रदर्शन",
+     "file": "lessons/027/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Three-phase induction motor basics",
+     "file": "lessons/027/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "थ्री-फ़ेज़ इंडक्शन मोटर की बुनियाद",
+     "file": "lessons/027/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "of": 90,
+   "track": "Motor Control",
+   "topic": "DOL and star-delta starters with auxiliary contacts",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Starter design: DOL, star-delta and transitions",
+     "file": "lessons/028/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "स्टार्टर डिज़ाइन: DOL, स्टार-डेल्टा और ट्रांज़िशन",
+     "file": "lessons/028/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "DOL and star-delta starters",
+     "file": "lessons/028/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "DOL और स्टार-डेल्टा स्टार्टर",
+     "file": "lessons/028/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "of": 90,
+   "track": "Motor Control",
+   "topic": "Forward and reverse control with interlocking, and motor braking",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Reversing starters and braking design",
+     "file": "lessons/029/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "रिवर्सिंग स्टार्टर और ब्रेकिंग डिज़ाइन",
+     "file": "lessons/029/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Forward-reverse control and motor braking",
+     "file": "lessons/029/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "फ़ॉरवर्ड-रिवर्स कंट्रोल और मोटर ब्रेकिंग",
+     "file": "lessons/029/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "of": 90,
+   "track": "Motor Control",
+   "topic": "Motor protection and insulation testing with a megger",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Motor protection relays and insulation diagnostics",
+     "file": "lessons/030/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "मोटर प्रोटेक्शन रिले और इंसुलेशन डायग्नोस्टिक्स",
+     "file": "lessons/030/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Motor protection and megger testing",
+     "file": "lessons/030/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "मोटर प्रोटेक्शन और megger टेस्टिंग",
+     "file": "lessons/030/beginner-Hindi.json"
     }
    ]
   },

@@ -1,0 +1,109 @@
+{
+ "title": "Control power design and panel construction",
+ "summary": "Design control power for inrush, holdup, selectivity and heat, and build the panel for IEC 61439 temperature rise, EMC and maintainability.",
+ "why_it_matters": "Most intermittent machine faults trace back to sagging control power, poor 0 V references or overheated panels.",
+ "key_points": [
+  "Size SMPS for peak loads (valve banks, capacitive inputs); use units with power boost (e.g. 150% for 4 s) and DC OK contacts.",
+  "Split 24 V into circuits with electronic circuit breakers (1–10 A) so one short trips one branch, not the whole PLC supply.",
+  "Earth the 0 V at one point (IEC 60204-1 9.4.3) or use insulation monitoring; never float it unknowingly.",
+  "Panel heat: sum device losses; IEC 61439 / IEC TR 60890 temperature rise; add filter fans or AC unit to keep ≤ 35–40 °C inside."
+ ],
+ "field_example": {
+  "scenario": "Random PLC resets occur when a 24 V valve terminal shorts in the field.",
+  "steps": [
+   "Confirm the shared 24 V rail collapses during the short with a scope.",
+   "Separate PLC/CPU supply from field outputs with electronic breakers.",
+   "Add DC OK monitoring to log supply faults in the PLC."
+  ]
+ },
+ "numbers": {
+  "title": "Panel cooling requirement",
+  "working": [
+   "Losses: VFDs 450 W + SMPS 40 W + others 110 W = 600 W; ambient 40 °C, target 45 °C",
+   "Fan airflow V ≈ 3.1 × P ÷ ΔT = 3.1 × 600 ÷ 5 ≈ 372 m³/h"
+  ],
+  "result": "A 5 K rise needs ~370 m³/h of filtered air; if ambient is hotter, use an enclosure AC unit."
+ },
+ "mistakes": [
+  {
+   "mistake": "One 24 V supply for PLC and field loads",
+   "fix": "Separate them or use selective electronic breakers per branch."
+  },
+  {
+   "mistake": "Ignoring panel temperature rise",
+   "fix": "Do a heat calculation; electronics life halves every 10 °C rise."
+  }
+ ],
+ "pro_tip": "Wire the SMPS DC OK contact to a PLC input; when a supply starts failing you get an alarm instead of a mystery reset.",
+ "quiz": [
+  {
+   "q": "Why use electronic circuit breakers on 24 V branches?",
+   "options": [
+    "Cheaper than wire",
+    "Selective tripping of one branch",
+    "Increase voltage",
+    "Remove earthing"
+   ],
+   "answer": 1,
+   "why": "They trip the faulted branch fast and keep others powered."
+  },
+  {
+   "q": "Roughly how does electronic component life change per 10 °C rise?",
+   "options": [
+    "Doubles",
+    "Halves",
+    "No change",
+    "Triples"
+   ],
+   "answer": 1,
+   "why": "Arrhenius rule: life roughly halves for every 10 °C increase."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "power boost",
+   "meaning": "An SMPS feature that briefly delivers more than rated current to start loads or trip breakers."
+  },
+  {
+   "term": "DC OK",
+   "meaning": "A relay or transistor output on a supply showing that the output voltage is healthy."
+  },
+  {
+   "term": "electronic circuit breakers",
+   "meaning": "24 V DC protection modules that limit and trip branch currents selectively."
+  },
+  {
+   "term": "IEC 61439",
+   "meaning": "Standard for low-voltage switchgear assemblies, including temperature rise verification."
+  },
+  {
+   "term": "IEC TR 60890",
+   "meaning": "Technical report giving a calculation method for temperature rise in enclosures."
+  },
+  {
+   "term": "insulation monitoring",
+   "meaning": "A device that checks insulation of an unearthed supply and alarms on the first earth fault."
+  },
+  {
+   "term": "holdup",
+   "meaning": "How long a supply keeps its output during a short mains interruption, typically 20 ms or more."
+  }
+ ],
+ "try_today": "Add up the heat losses in one panel and check whether its fan or AC unit is big enough.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 26,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "SMPS 24 V DC supplies, control transformers, terminal blocks and panel building"
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Reversing starters and braking design",
+ "summary": "Reversing starters need triple interlocking and AC-4 rated contactors, and the braking method should match stopping time, energy and safety requirements.",
+ "why_it_matters": "Inching and plugging duty destroys undersized contactors, and wrong braking design leaves loads falling or overheating.",
+ "key_points": [
+  "Interlock three ways: mechanical, NC auxiliary, and push-button cross-wiring; in PLC logic add a direction-change dead time.",
+  "Inching, plugging and reversing are AC-4 duty; derate contactors heavily (often 30–50% of AC-3 rating) for frequent reversals.",
+  "DC injection: 1–2 × In DC for a few seconds; monitor winding temperature, as all braking energy heats the rotor.",
+  "Holding brakes must be fail-safe (spring-applied, power-released) and are not stop devices except in emergencies."
+ ],
+ "field_example": {
+  "scenario": "A reversing table motor's contactors fail after weeks under 600 reversals per hour.",
+  "steps": [
+   "Check contactor AC-4 electrical life at that switching rate in the datasheet.",
+   "Move to a VFD for reversing and use contactors only for isolation.",
+   "Use the VFD's ramp and braking resistor to control stopping."
+  ]
+ },
+ "numbers": {
+  "title": "Rotor heat in DC injection braking",
+  "working": [
+   "Load inertia J = 2 kg·m², speed 1450 rpm → ω = 152 rad/s",
+   "Kinetic energy = ½ × J × ω² = 0.5 × 2 × 152² ≈ 23 kJ per stop"
+  ],
+  "result": "Ten stops per minute put about 3.8 kW of heat into the rotor; check the motor's thermal capacity."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using AC-3 ratings for reversing duty",
+   "fix": "Select by AC-4 life curves or use a VFD."
+  },
+  {
+   "mistake": "Relying on a VFD ramp as the hoist holding brake",
+   "fix": "Use a spring-applied brake controlled by drive brake logic."
+  }
+ ],
+ "pro_tip": "For hoists, release the brake only after the drive confirms torque (pre-magnetisation and torque proving).",
+ "quiz": [
+  {
+   "q": "Which utilization category covers plugging and inching?",
+   "options": [
+    "AC-1",
+    "AC-3",
+    "AC-4",
+    "DC-13"
+   ],
+   "answer": 2,
+   "why": "AC-4 includes plugging, reversing and inching of squirrel cage motors."
+  },
+  {
+   "q": "A fail-safe motor brake is:",
+   "options": [
+    "Power-applied",
+    "Spring-applied, power-released",
+    "Hydraulic only",
+    "Software only"
+   ],
+   "answer": 1,
+   "why": "If power fails, springs apply the brake automatically."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "AC-4",
+   "meaning": "Contactor utilization category for plugging, inching and reversing duty, with far shorter contact life."
+  },
+  {
+   "term": "Inching",
+   "meaning": "Short bursts of motor running for positioning; also called jogging."
+  },
+  {
+   "term": "DC injection",
+   "meaning": "Braking by passing DC through stator windings so the rotor slows against a stationary field."
+  },
+  {
+   "term": "Holding brakes",
+   "meaning": "Brakes that keep a stopped load from moving, such as on hoists or vertical axes."
+  },
+  {
+   "term": "torque proving",
+   "meaning": "Drive check that the motor produces torque before releasing the brake."
+  },
+  {
+   "term": "inertia",
+   "meaning": "Resistance of a rotating mass to speed changes, in kg·m²."
+  },
+  {
+   "term": "dead time",
+   "meaning": "Enforced delay between one direction dropping out and the other being allowed."
+  }
+ ],
+ "try_today": "Calculate stopping energy for one machine axis and compare it with its braking method's rating.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 29,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Forward and reverse control with interlocking, and motor braking"
+}

@@ -1,0 +1,105 @@
+{
+ "title": "Motor protection and megger testing",
+ "summary": "Motors are protected against overload, short circuit, phase loss and overheating, and a megger test checks whether the winding insulation is still healthy.",
+ "why_it_matters": "A quick megger test before restarting a damp or tripped motor can prevent a burnt winding.",
+ "key_points": [
+  "Main motor protections: overload relay, short-circuit breaker or fuse, phase-loss detection and winding thermistors.",
+  "A megger (insulation tester) applies 500 V or 1000 V DC and measures insulation resistance in megohms.",
+  "Test each winding to earth and between windings, with the motor disconnected from the starter or VFD.",
+  "A common rule: at least 1 MΩ is acceptable for low-voltage motors; healthy new motors read hundreds of MΩ."
+ ],
+ "field_example": {
+  "scenario": "A pump motor tripped after heavy rain flooded the pit.",
+  "steps": [
+   "Isolate and lock out the supply; disconnect motor cables at the starter.",
+   "Megger each phase to earth at 500 V and record the readings.",
+   "If readings are low, dry the motor before testing and restarting."
+  ]
+ },
+ "numbers": {
+  "title": "Reading a megger result",
+  "working": [
+   "U-E: 250 MΩ, V-E: 240 MΩ, W-E: 0.3 MΩ",
+   "W-E is below 1 MΩ, while the others are high"
+  ],
+  "result": "Phase W has an insulation fault or moisture; do not start the motor."
+ },
+ "mistakes": [
+  {
+   "mistake": "Meggering with the VFD still connected",
+   "fix": "Disconnect the drive; test voltage can damage its electronics."
+  },
+  {
+   "mistake": "Touching the motor terminals right after testing",
+   "fix": "Let the tester discharge the winding first."
+  }
+ ],
+ "pro_tip": "Write down every megger reading with date and temperature; a falling trend warns you long before failure.",
+ "quiz": [
+  {
+   "q": "What does a megger measure?",
+   "options": [
+    "Current",
+    "Insulation resistance",
+    "Speed",
+    "Power factor"
+   ],
+   "answer": 1,
+   "why": "It measures resistance between windings and earth at high DC voltage."
+  },
+  {
+   "q": "What should you disconnect before a megger test?",
+   "options": [
+    "Nothing",
+    "VFD and electronics",
+    "The motor fan",
+    "Earth wire"
+   ],
+   "answer": 1,
+   "why": "Electronics can be damaged by the test voltage."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "megger",
+   "meaning": "An insulation resistance tester that applies high DC voltage and reads megohms."
+  },
+  {
+   "term": "insulation resistance",
+   "meaning": "Resistance of the insulation between conductors and earth; high values mean healthy insulation."
+  },
+  {
+   "term": "MΩ",
+   "meaning": "Megohm, one million ohms; insulation results are given in MΩ."
+  },
+  {
+   "term": "phase-loss",
+   "meaning": "Loss of one supply phase, which makes the motor overheat quickly."
+  },
+  {
+   "term": "thermistors",
+   "meaning": "Temperature sensors built into windings that trip a relay when too hot."
+  },
+  {
+   "term": "lock out",
+   "meaning": "Locking the isolator off so nobody can switch the supply on during work."
+  }
+ ],
+ "try_today": "Ask to watch an insulation test on a motor and note the readings for each phase.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 30,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Motor protection and insulation testing with a megger"
+}

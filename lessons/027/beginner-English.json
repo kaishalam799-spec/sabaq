@@ -1,0 +1,109 @@
+{
+ "title": "Three-phase induction motor basics",
+ "summary": "A three-phase induction motor turns because a rotating magnetic field drags the rotor along, always slightly slower than the field: that gap is slip.",
+ "why_it_matters": "Most machines in a plant use induction motors, so reading their nameplate and speed is a daily skill.",
+ "key_points": [
+  "The stator holds three windings; three-phase supply makes a magnetic field that rotates at synchronous speed.",
+  "Synchronous speed Ns = 120 × f ÷ P, where f is supply frequency and P is the number of poles.",
+  "The rotor (usually squirrel cage) runs a little slower than Ns; this difference is called slip, typically 2–5%.",
+  "The nameplate gives kW, voltage, current, speed, frequency, power factor, efficiency class and connection (star/delta)."
+ ],
+ "field_example": {
+  "scenario": "You must replace a pump motor and only have the old motor's nameplate.",
+  "steps": [
+   "Note kW, voltage, current, rpm, frame size and mounting type.",
+   "Match the poles from rpm: about 1440 rpm means 4 poles at 50 Hz.",
+   "Check the connection: star or delta for the supply voltage."
+  ]
+ },
+ "numbers": {
+  "title": "Speed and slip of a 4-pole motor",
+  "working": [
+   "Ns = 120 × 50 ÷ 4 = 1500 rpm",
+   "Nameplate speed 1450 rpm → slip = (1500 − 1450) ÷ 1500 ≈ 3.3%"
+  ],
+  "result": "The motor runs about 3% below synchronous speed at full load, which is normal."
+ },
+ "mistakes": [
+  {
+   "mistake": "Thinking a 4-pole motor runs exactly at 1500 rpm",
+   "fix": "Expect slightly less, about 1440–1470 rpm at load."
+  },
+  {
+   "mistake": "Ignoring the star/delta marking",
+   "fix": "Connect for the voltage shown on the nameplate."
+  }
+ ],
+ "pro_tip": "Take a photo of every motor nameplate when it's new; after years of paint and dirt it may be unreadable.",
+ "quiz": [
+  {
+   "q": "Synchronous speed of a 2-pole motor at 50 Hz?",
+   "options": [
+    "1500 rpm",
+    "3000 rpm",
+    "1000 rpm",
+    "750 rpm"
+   ],
+   "answer": 1,
+   "why": "Ns = 120 × 50 ÷ 2 = 3000 rpm."
+  },
+  {
+   "q": "What is slip?",
+   "options": [
+    "Belt slipping",
+    "Difference between field speed and rotor speed",
+    "Voltage drop",
+    "Bearing wear"
+   ],
+   "answer": 1,
+   "why": "Slip is how much slower the rotor turns than the rotating field."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "stator",
+   "meaning": "The fixed outer part of the motor holding the windings that make the rotating field."
+  },
+  {
+   "term": "rotor",
+   "meaning": "The rotating inner part connected to the shaft."
+  },
+  {
+   "term": "synchronous speed",
+   "meaning": "The speed of the rotating magnetic field, set by frequency and number of poles."
+  },
+  {
+   "term": "squirrel cage",
+   "meaning": "A rotor made of bars shorted by end rings, simple and very robust."
+  },
+  {
+   "term": "slip",
+   "meaning": "The percentage by which rotor speed is below synchronous speed."
+  },
+  {
+   "term": "poles",
+   "meaning": "Magnetic north-south pairs in the winding; more poles mean lower speed."
+  },
+  {
+   "term": "nameplate",
+   "meaning": "The metal plate on the motor listing its ratings."
+  }
+ ],
+ "try_today": "Read one motor nameplate and calculate its synchronous speed and slip.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 27,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Three-phase induction motor: construction, synchronous speed, slip and nameplate"
+}

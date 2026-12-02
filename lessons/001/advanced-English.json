@@ -122,9 +122,9 @@
   "terms": "Terms",
   "today": "Try today"
  },
- "date": "2026-12-02",
  "level": "advanced",
  "lang": "English",
  "track": "Industrial Networks",
- "topic": "Modbus RTU over RS-485: wiring, termination and addressing"
+ "topic": "Modbus RTU over RS-485: wiring, termination and addressing",
+ "lesson": 1
 }

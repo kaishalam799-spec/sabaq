@@ -146,10 +146,11 @@ dl.gloss dd{margin:0;color:var(--muted)}
 
 /* history */
 .hist{display:flex;flex-direction:column}
-.hist button{display:grid;grid-template-columns:118px 1fr auto;gap:10px;align-items:baseline;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;color:var(--ink)}
+.hist button{display:grid;grid-template-columns:82px 1fr auto;gap:10px;align-items:baseline;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;color:var(--ink)}
 .hist button:first-child{border-top:0}
 .hist .d{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
 .hist .ck{font-family:var(--f-mono);font-size:12px;color:var(--ok)}
+.hist button[aria-current="true"] span:nth-child(2){font-weight:600}
 .next{font-size:15px;color:var(--muted)}
 .next b{color:var(--ink);font-weight:600}
 </style>
@@ -195,7 +196,7 @@ dl.gloss dd{margin:0;color:var(--muted)}
       <input id="lookIn" type="search" placeholder="Type a term, e.g. Modbus, HMI, PWM" autocomplete="off">
     </form>
     <div class="hits" id="hits"></div>
-    <p class="hint" id="shHint">Every term from past lessons is here. The list grows each day.</p>
+    <p class="hint" id="shHint">Every term from the course is here.</p>
   </div>
 </div>
 
@@ -223,8 +224,32 @@ const keyOf = d => d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 async function getJSON(url){ const r = await fetch(url, {cache:"no-cache"}); if (!r.ok) throw new Error(r.status); return r.json(); }
 
 let INDEX = null, level = ls.get("sabaq.level") || "beginner", lang = ls.get("sabaq.lang") || "English";
-let viewing = null; // date string
-const done = ls.get("sabaq.done") || {}; // "date|level|lang" -> true
+let viewing = null; // lesson number on screen
+const done = ls.get("sabaq.done") || {};  // "n|level|lang" -> date it was marked learned
+const seen = ls.get("sabaq.seen") || {};  // n -> true once opened
+
+/* A new lesson opens every day at 6:00 AM India time (UTC+5:30), so the
+   "lesson day" is India time minus 6 hours, i.e. UTC minus 30 minutes. */
+const lessonDay = () => new Date(Date.now() - 30*60*1000).toISOString().slice(0,10);
+const daysBetween = (a,b) => Math.round((Date.parse(b+"T00:00:00Z") - Date.parse(a+"T00:00:00Z")) / 864e5);
+let unlocked = ls.get("sabaq.unlocked"), dropDay = ls.get("sabaq.dropDay");
+function total(){ return (INDEX && INDEX.of) || 90; }
+function tick(){
+  const today = lessonDay();
+  if (!unlocked || !dropDay){ unlocked = 1; dropDay = today; }
+  const gap = daysBetween(dropDay, today);
+  if (gap > 0){ unlocked = Math.min(total(), unlocked + gap); dropDay = today; }
+  ls.set("sabaq.unlocked", unlocked); ls.set("sabaq.dropDay", dropDay);
+}
+// Earlier versions keyed progress by date ("2026-12-02|level|lang"); that day was lesson 1.
+for (const k of Object.keys(done)) if (/^\d{4}-\d\d-\d\d\|/.test(k)){
+  const [d, lv, lg] = k.split("|");
+  if (done[k]) done["1|"+lv+"|"+lg] = d;
+  delete done[k]; seen[1] = true;
+}
+ls.set("sabaq.done", done); ls.set("sabaq.seen", seen);
+const lessonInfo = n => INDEX.lessons.find(x=>x.n===n);
+const topicOf = n => (INDEX.topics && INDEX.topics[n-1]) || {};
 
 /* ---------- tappable terms ---------- */
 let TERMS = new Map(), TERM_RE = null;
@@ -268,7 +293,7 @@ function search(q){
   if (!q) return;
   const all = Object.values(GLOSS);
   const hits = all.filter(g => g.term.toLowerCase().includes(q)).concat(all.filter(g => !g.term.toLowerCase().includes(q) && g.meaning.toLowerCase().includes(q))).slice(0, 12);
-  if (!hits.length){ list.append(h("p",{class:"hint"},"Not in Sabaq yet. Terms are added as new lessons come out.")); return; }
+  if (!hits.length){ list.append(h("p",{class:"hint"},"Not in Sabaq yet.")); return; }
   for (const g of hits) list.append(h("button",{type:"button",class:"hit",onclick:()=>openTerm(g.term,g.meaning)}, h("b",null,g.term), h("span",null,g.meaning)));
 }
 $("shClose").addEventListener("click", hideSheet);
@@ -286,19 +311,19 @@ function statusPanel(msg, live, extra){
   return h("section",{class:"panel"},
     h("div",{class:"status"}, h("span",{class:"led"+(live?"":" off"),"aria-hidden":"true"}), h("div",{class:"stack"}, h("p",null,msg), extra||null)));
 }
-function setHeader(day, L){
-  const d = new Date(day.date+"T12:00:00");
-  $("dateTxt").textContent = d.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short",year:"numeric"});
-  $("dayTxt").textContent = "Lesson "+day.n+" / "+day.of;
-  $("trackTxt").textContent = day.track;
-  $("titleTxt").textContent = (L && L.title) || day.topic;
+function setHeader(n, L){
+  const t = lessonInfo(n) || topicOf(n);
+  $("dateTxt").textContent = n === unlocked ? (seen[n] ? "Today's lesson" : "New today") : (n < unlocked ? (seen[n] ? "Logbook" : "Catch up") : "");
+  $("dayTxt").textContent = "Lesson "+n+" / "+total();
+  $("trackTxt").textContent = t.track || "";
+  $("titleTxt").textContent = (L && L.title) || t.topic || "Lesson "+n;
   $("summaryTxt").replaceChildren(...(L ? rich(L.summary) : []));
   $("lvlB").setAttribute("aria-pressed", String(level==="beginner"));
   $("lvlA").setAttribute("aria-pressed", String(level==="advanced"));
 }
-function renderLesson(L, day){
+function renderLesson(L, n){
   setTerms(L.glossary);
-  setHeader(day, L);
+  setHeader(n, L);
   const T = Object.assign({}, LABELS_EN, L.labels || {});
   const b = $("body"); b.replaceChildren();
   if (TERMS.size) b.append(h("p",{class:"note"},"Tap any underlined word for a quick explanation. Use “? Look up” for anything else."));
@@ -326,31 +351,55 @@ function renderLesson(L, day){
     h("dl",{class:"gloss"}, L.glossary.map(g=>[h("dt",null,h("button",{type:"button",class:"term",onclick:()=>openTerm(g.term,g.meaning)},g.term)),h("dd",null,g.meaning)]))));
   if (L.try_today) b.append(h("section",{class:"panel"}, h("div",{class:"label"},T.today), h("p",null,rich(L.try_today))));
 
-  const k = day.date+"|"+L.level+"|"+L.lang;
+  const k = n+"|"+L.level+"|"+L.lang;
   const btn = h("button",{type:"button",class:"btn",id:"doneBtn"}, done[k] ? "Completed ✓" : "Mark as learned");
   btn.disabled = !!done[k];
-  btn.addEventListener("click", ()=>{ done[k] = true; ls.set("sabaq.done", done); btn.disabled = true; btn.textContent = "Completed ✓"; refreshLog(); });
-  const acts = [btn];
-  const latest = INDEX.days[0];
-  if (latest && day.date !== latest.date) acts.push(h("button",{type:"button",class:"btn ghost",onclick:()=>openDay(latest.date)},"Back to today"));
-  b.append(h("div",{class:"done"}, acts));
+  btn.addEventListener("click", ()=>{ done[k] = keyOf(new Date()); ls.set("sabaq.done", done); btn.disabled = true; btn.textContent = "Completed ✓"; refreshLog(); });
+  b.append(h("div",{class:"done"}, btn));
+  b.append(navPanel(n));
+}
+
+function navPanel(n){
+  const acts = [];
+  if (n > 1) acts.push(h("button",{type:"button",class:"btn ghost",onclick:()=>openLesson(n-1)},"← Lesson "+(n-1)));
+  const notes = [];
+  if (n < unlocked) acts.push(h("button",{type:"button",class:"btn",onclick:()=>openLesson(n+1)},"Lesson "+(n+1)+" →"));
+  else if (n < total()){
+    const ready = !!lessonInfo(n+1);
+    const nb = h("button",{type:"button",class:"btn",onclick:()=>{ unlocked = n+1; ls.set("sabaq.unlocked", unlocked); refreshLog(); openLesson(n+1); }},"Read next lesson →");
+    nb.disabled = !ready;
+    acts.push(nb);
+    notes.push(ready
+      ? "Want more today? Read Lesson "+(n+1)+" now. Your next new lesson still comes tomorrow at 6:00 AM."
+      : "Lesson "+(n+1)+" is still being written. Check back soon.");
+  } else notes.push("You've reached the last lesson of the course. Well done!");
+  return h("section",{class:"panel"}, h("div",{class:"label"},"Keep going"),
+    notes.length ? h("p",{class:"note"},notes) : null,
+    h("div",{class:"done"}, acts));
 }
 
 function pickVariant(day){
   const v = day.variants;
   return v.find(x=>x.level===level && x.lang===lang) || v.find(x=>x.level===level && x.lang==="English") || v.find(x=>x.lang===lang) || v[0];
 }
-async function openDay(date){
-  const day = INDEX.days.find(d=>d.date===date) || INDEX.days[0];
-  viewing = day.date;
-  setHeader(day, null);
+async function openLesson(n){
+  n = Math.max(1, Math.min(n, unlocked));
+  viewing = n;
+  setHeader(n, null);
+  const info = lessonInfo(n);
+  if (!info){
+    $("body").replaceChildren(statusPanel("This lesson is still being written. It will appear here soon.", false), navPanel(n));
+    window.scrollTo({top:0}); return;
+  }
   $("body").replaceChildren(statusPanel("Loading…", true));
-  const v = pickVariant(day);
+  const v = pickVariant(info);
   try{
     const L = await getJSON(v.file);
-    if (viewing !== day.date) return;
-    renderLesson(L, day);
-    if (v.level !== level || v.lang !== lang) $("body").prepend(h("p",{class:"note"},"This day has no "+level+" lesson in "+lang+", so you're seeing "+v.level+" in "+v.lang+"."));
+    if (viewing !== n) return;
+    seen[n] = true; ls.set("sabaq.seen", seen);
+    renderLesson(L, n);
+    if (v.level !== level || v.lang !== lang) $("body").prepend(h("p",{class:"note"},"This lesson has no "+level+" version in "+lang+", so you're seeing "+v.level+" in "+v.lang+"."));
+    refreshLog();
   }catch(e){
     $("body").replaceChildren(statusPanel("This lesson couldn't load. Check your internet connection, then pull down to refresh.", false));
   }
@@ -359,21 +408,23 @@ async function openDay(date){
 
 function refreshLog(){
   // streak = consecutive days (ending today or yesterday) with anything marked learned
-  const doneDays = new Set(Object.keys(done).filter(k=>done[k]).map(k=>k.split("|")[0]));
+  const doneDays = new Set(Object.values(done).filter(v=>typeof v==="string"));
   let s = 0; const c = new Date();
   if (!doneDays.has(keyOf(c))) c.setDate(c.getDate()-1);
   while (doneDays.has(keyOf(c))){ s++; c.setDate(c.getDate()-1); }
   $("streakN").textContent = s;
-  const nx = INDEX.next;
-  $("nextTxt").replaceChildren(...(nx ? ["Tomorrow: ", h("b",null,nx.topic), " · "+nx.track] : []));
+  const nx = unlocked + 1, t = topicOf(nx);
+  $("nextTxt").replaceChildren(...(nx <= total()
+    ? ["Tomorrow 6:00 AM · Lesson "+nx+": ", h("b",null,t.topic||""), " · "+(t.track||""), h("br"), (total()-unlocked)+" lessons still to come."]
+    : ["All "+total()+" lessons are open."]));
   const list = $("hist"); list.replaceChildren();
-  for (const d of INDEX.days.slice(0, 30)){
-    const v = pickVariant(d);
-    const isDone = d.variants.some(x=>done[d.date+"|"+x.level+"|"+x.lang]);
-    list.append(h("button",{type:"button",onclick:()=>openDay(d.date)},
-      h("span",{class:"d"}, d.date.slice(5).replace("-","/")),
-      h("span",null, v.title || d.topic),
-      h("span",{class:"ck"}, isDone ? "✓" : "")));
+  for (let n = unlocked; n >= 1; n--){
+    const info = lessonInfo(n);
+    const isDone = Object.keys(done).some(k=>k.startsWith(n+"|"));
+    list.append(h("button",{type:"button",onclick:()=>openLesson(n),"aria-current":n===viewing?"true":null},
+      h("span",{class:"d"}, "Lesson "+n),
+      h("span",null, info ? pickVariant(info).title : (topicOf(n).topic||"")),
+      h("span",{class:"ck"}, isDone ? "✓" : (seen[n] ? "" : "NEW"))));
   }
 }
 
@@ -387,9 +438,9 @@ function fillLangs(){
   $("lvlB").hidden = !levels.includes("beginner"); $("lvlA").hidden = !levels.includes("advanced");
   if (!levels.includes(level)) level = levels[0];
 }
-$("lvlB").addEventListener("click",()=>{ level="beginner"; ls.set("sabaq.level",level); openDay(viewing); refreshLog(); });
-$("lvlA").addEventListener("click",()=>{ level="advanced"; ls.set("sabaq.level",level); openDay(viewing); refreshLog(); });
-$("lang").addEventListener("change",e=>{ lang=e.target.value; ls.set("sabaq.lang",lang); openDay(viewing); refreshLog(); });
+$("lvlB").addEventListener("click",()=>{ level="beginner"; ls.set("sabaq.level",level); openLesson(viewing); refreshLog(); });
+$("lvlA").addEventListener("click",()=>{ level="advanced"; ls.set("sabaq.level",level); openLesson(viewing); refreshLog(); });
+$("lang").addEventListener("change",e=>{ lang=e.target.value; ls.set("sabaq.lang",lang); openLesson(viewing); refreshLog(); });
 
 /* install hint */
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
@@ -397,17 +448,25 @@ if (!standalone) $("installNote").textContent = /iPhone|iPad/.test(navigator.use
   ? "Install Sabaq: tap Share, then “Add to Home Screen”."
   : "Install Sabaq: open your browser menu (⋮), then “Install app” or “Add to Home screen”.";
 
+document.addEventListener("visibilitychange", ()=>{
+  if (document.visibilityState !== "visible" || !INDEX) return;
+  const before = unlocked; tick();
+  if (unlocked !== before){ refreshLog(); openLesson(unlocked); }
+});
+
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
 
 (async function boot(){
   $("body").replaceChildren(statusPanel("Opening today's lesson…", true));
   try{ INDEX = await getJSON("lessons/index.json"); }catch(e){ INDEX = null; }
-  if (!INDEX || !arr(INDEX.days).length){
+  if (!INDEX || !arr(INDEX.lessons).length){
     $("titleTxt").textContent = "No lessons yet";
-    $("body").replaceChildren(statusPanel("The first lesson hasn't been published yet. It comes out every morning at 6:00 AM India time.", false));
+    $("body").replaceChildren(statusPanel("The first lesson hasn't been published yet.", false));
     $("histPanel").hidden = true; return;
   }
-  fillLangs(); refreshLog(); openDay(INDEX.days[0].date);
+  fillLangs(); tick(); refreshLog();
+  let first = 1; while (first < unlocked && seen[first]) first++;
+  openLesson(first);
 })();
 })();
 </script>

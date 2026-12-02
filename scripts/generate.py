@@ -1,16 +1,20 @@
-"""Write today's Sabaq lessons.
+"""Write Sabaq lessons with the Claude API (optional; needs API credit).
 
-Runs once a day from GitHub Actions (see .github/workflows/daily.yml).
-For today's topic it asks Claude for one short study card per level and
-language, saves each one under lessons/<date>/, and updates
-lessons/index.json and glossary/<language>.json, which the app reads.
+The course is 90 numbered lessons (CURRICULUM below). Each lesson is saved
+under lessons/NNN/<level>-<lang>.json, and lessons/index.json plus
+glossary/<language>.json are rebuilt so the app can read them. The app
+itself decides which lessons are open: one new lesson every day at
+6:00 AM India time, plus any the reader opens early with "Read next".
+
+Lessons can also be written without an API key: see save_lessons.py.
 
 Settings (environment variables):
-  ANTHROPIC_API_KEY  your Claude API key (a GitHub secret)
+  ANTHROPIC_API_KEY  your Claude API key
   SABAQ_LEVELS       e.g. "beginner,advanced"
   SABAQ_LANGS        e.g. "English,Hindi"
   SABAQ_MODEL        Claude model id (default: claude-opus-5-5)
-  SABAQ_DATE         optional YYYY-MM-DD to (re)make a specific day
+  SABAQ_LESSONS      which lessons to write, e.g. "5" or "5-12"
+                     (default: the first lesson that is missing)
 """
 
 import datetime as dt
@@ -30,15 +34,14 @@ TZ = ZoneInfo("Asia/Kolkata")
 MODEL = os.environ.get("SABAQ_MODEL", "claude-opus-5-5")
 LEVELS = [x.strip() for x in os.environ.get("SABAQ_LEVELS", "beginner,advanced").split(",") if x.strip()]
 LANGS = [x.strip() for x in os.environ.get("SABAQ_LANGS", "English,Hindi").split(",") if x.strip()]
-KEEP_DAYS = 120  # how many days the app's logbook lists
 
 CURRICULUM = [
+    ("Industrial Networks", "Modbus RTU over RS-485: wiring, termination and addressing"),
     ("PLC Basics", "Scan cycle of a PLC: input read, logic solve, output write"),
     ("Sensors", "NPN vs PNP sensors and sinking vs sourcing I/O"),
     ("Electronics", "Relays vs contactors vs solid-state relays: choosing the right switch"),
     ("Motors & Drives", "Star-delta starting vs DOL vs soft starter for induction motors"),
     ("PLC Programming", "Ladder logic latching: seal-in circuits vs SET/RESET coils"),
-    ("Industrial Networks", "Modbus RTU over RS-485: wiring, termination and addressing"),
     ("Robotics", "Robot coordinate frames: world, base, tool (TCP) and user frames"),
     ("Sensors", "Inductive, capacitive and photoelectric proximity sensors compared"),
     ("Control Theory", "PID control explained with a real temperature loop"),
@@ -81,14 +84,59 @@ CURRICULUM = [
     ("SCADA & HMI", "Alarm management: priorities, shelving and avoiding alarm floods"),
     ("Robotics", "Robot programming: teach pendant, offline programming and simulation"),
     ("Maintenance", "Troubleshooting a machine that stopped: a systematic fault-finding method"),
+    ("Electrical", "Three-phase power basics: line vs phase voltage, star and delta"),
+    ("Electronics", "Multimeter skills: measuring voltage, current, continuity and diodes safely"),
+    ("Sensors", "Ultrasonic and laser distance sensors"),
+    ("PLC Programming", "Structured Text basics in IEC 61131-3"),
+    ("PLC Basics", "PLC I/O modules: digital, analog, high-speed counters and remote I/O"),
+    ("Motors & Drives", "VFD braking: braking resistors, DC injection and regenerative units"),
+    ("Industrial Networks", "IO-Link: smart sensors over a standard 3-wire cable"),
+    ("Robotics", "Reading a robot datasheet: payload, reach and repeatability"),
+    ("Safety", "Safety light curtains and safety distance calculation (ISO 13855)"),
+    ("Control Theory", "Cascade and ratio control"),
+    ("Pneumatics", "Compressed air preparation: FRL units, pressure and air consumption"),
+    ("Hydraulics", "Hydraulic basics: pumps, valves, cylinders and pressure to force"),
+    ("Electronics", "Op-amps in signal conditioning: buffers, amplifiers and filters"),
+    ("Embedded", "ADC and DAC: resolution, sampling rate and aliasing"),
+    ("Embedded", "UART, SPI and I2C: board-level communication"),
+    ("SCADA & HMI", "SCADA architecture: tags, historians and redundancy"),
+    ("IIoT", "OEE: availability, performance and quality"),
+    ("Motion Control", "Homing, limit switches and soft limits"),
+    ("Motion Control", "Electronic gearing and camming"),
+    ("Robotics", "Robot to PLC handshaking: I/O signals and interlocks"),
+    ("Machine Vision", "Barcode and 2D code reading: Data Matrix and QR"),
+    ("Sensors", "Pressure and flow measurement: transmitters and flowmeters"),
+    ("Sensors", "Level measurement: float, radar, ultrasonic and hydrostatic"),
+    ("Electrical", "Cable sizing and voltage drop"),
+    ("Electrical", "Circuit breakers vs fuses: MCB and MCCB trip curves and selectivity"),
+    ("Electrical", "Power factor and capacitor banks"),
+    ("Motors & Drives", "Servo drives vs VFDs: what is actually different"),
+    ("Motors & Drives", "BLDC and PMSM motors: field-oriented control basics"),
+    ("PLC Programming", "PLC data types and memory: BOOL, INT, DINT, REAL and addressing"),
+    ("PLC Programming", "Writing robust interlock and alarm logic"),
+    ("PLC Programming", "Backups, version control and commenting PLC projects"),
+    ("Safety", "SIL vs PL: IEC 62061 and IEC 61508 basics"),
+    ("Safety", "Machine risk assessment with ISO 12100"),
+    ("Industrial Networks", "CAN bus and CANopen"),
+    ("Industrial Networks", "OT cybersecurity basics: network zones and IEC 62443"),
+    ("Robotics", "Robot motion types: joint, linear and circular moves"),
+    ("Robotics", "Robot calibration and teaching the TCP"),
+    ("Control Theory", "Sensor noise and filtering: moving average and first-order filters"),
+    ("Maintenance", "Root cause analysis: 5 Whys and fishbone diagrams"),
+    ("IIoT", "Digital twins and virtual commissioning"),
+    ("Electronics", "Inside a drive: rectifier, DC bus and IGBT inverter"),
+    ("Maintenance", "Commissioning a machine: I/O check, FAT, SAT and handover"),
 ]
 
 
-def topic_for(day: dt.date) -> dict:
-    """Same rule as the app: days since 1970-01-01, modulo the list length."""
-    n = (day - dt.date(1970, 1, 1)).days % len(CURRICULUM)
-    track, topic = CURRICULUM[n]
-    return {"n": n + 1, "of": len(CURRICULUM), "track": track, "topic": topic}
+def topic_for(n: int) -> dict:
+    """Lesson n (1-based) of the course."""
+    track, topic = CURRICULUM[n - 1]
+    return {"n": n, "of": len(CURRICULUM), "track": track, "topic": topic}
+
+
+def lesson_dir(n: int) -> Path:
+    return LESSONS / f"{n:03d}"
 
 
 def _obj(props: dict) -> dict:
@@ -187,66 +235,83 @@ def save_json(path: Path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def main() -> int:
-    day = dt.date.fromisoformat(os.environ["SABAQ_DATE"]) if os.environ.get("SABAQ_DATE") else dt.datetime.now(TZ).date()
-    key = day.isoformat()
-    t = topic_for(day)
-    print(f"{key}: lesson {t['n']}/{t['of']} - {t['topic']}  (model {MODEL})")
+def save_lesson(n: int, level: str, lang: str, lesson: dict) -> None:
+    t = topic_for(n)
+    lesson.update({"lesson": n, "level": level, "lang": lang, "track": t["track"], "topic": t["topic"]})
+    save_json(lesson_dir(n) / f"{level}-{lang}.json", lesson)
 
-    client = anthropic.Anthropic()
-    day_dir = LESSONS / key
-    made, failed = 0, 0
-    for level in LEVELS:
-        for lang in LANGS:
-            path = day_dir / f"{level}-{lang}.json"
-            if path.exists():
-                print(f"  exists: {level}/{lang}")
-                continue
-            try:
-                lesson = write_lesson(client, t, level, lang)
-            except anthropic.RateLimitError:
-                print(f"  rate limited: {level}/{lang}")
-                lesson = None
-            except anthropic.APIStatusError as e:
-                print(f"  API error {e.status_code}: {level}/{lang}: {e.message}")
-                lesson = None
-            except anthropic.APIConnectionError:
-                print(f"  network error: {level}/{lang}")
-                lesson = None
-            if lesson is None:
-                failed += 1
-                continue
-            lesson.update({"date": key, "level": level, "lang": lang, "track": t["track"], "topic": t["topic"]})
-            save_json(path, lesson)
-            made += 1
 
-            # Add this lesson's terms to the language's look-up glossary.
-            gpath = GLOSSARY / f"{lang}.json"
-            gloss = load_json(gpath, {})
-            for g in lesson["glossary"]:
-                k = g["term"].strip().lower()
-                if k and (k not in gloss or level == "beginner"):
-                    gloss[k] = {"term": g["term"].strip(), "meaning": g["meaning"].strip(), "date": key}
-            save_json(gpath, dict(sorted(gloss.items())))
-
-    # Rebuild the index the app reads.
-    days = []
-    for d in sorted((p for p in LESSONS.iterdir() if p.is_dir()), reverse=True)[:KEEP_DAYS]:
+def rebuild_index() -> None:
+    """Rebuild lessons/index.json and glossary/<language>.json from every saved lesson."""
+    lessons, glossaries = [], {}
+    for n in range(1, len(CURRICULUM) + 1):
+        d = lesson_dir(n)
+        if not d.is_dir():
+            continue
         variants = []
         for f in sorted(d.glob("*.json")):
             les = load_json(f, None)
-            if les:
-                variants.append({"level": les["level"], "lang": les["lang"], "title": les["title"], "file": f"lessons/{d.name}/{f.name}"})
+            if not les:
+                continue
+            variants.append({"level": les["level"], "lang": les["lang"], "title": les["title"], "file": f"lessons/{d.name}/{f.name}"})
+            # Every term goes into the language's look-up glossary; beginner wording wins.
+            gloss = glossaries.setdefault(les["lang"], {})
+            for g in les.get("glossary", []):
+                k = g["term"].strip().lower()
+                if k and (k not in gloss or (les["level"] == "beginner" and gloss[k]["level"] != "beginner")):
+                    gloss[k] = {"term": g["term"].strip(), "meaning": g["meaning"].strip(), "lesson": n, "level": les["level"]}
         if variants:
-            dd = dt.date.fromisoformat(d.name)
-            days.append({"date": d.name, **topic_for(dd), "variants": variants})
-    tomorrow = topic_for(day + dt.timedelta(days=1))
+            lessons.append({**topic_for(n), "variants": variants})
+    for lang, gloss in glossaries.items():
+        save_json(GLOSSARY / f"{lang}.json", {k: {kk: vv for kk, vv in v.items() if kk != "level"} for k, v in sorted(gloss.items())})
     save_json(LESSONS / "index.json", {
         "updated": dt.datetime.now(TZ).isoformat(timespec="minutes"),
+        "of": len(CURRICULUM),
         "levels": LEVELS, "langs": LANGS,
-        "next": {"date": (day + dt.timedelta(days=1)).isoformat(), **tomorrow},
-        "days": days,
+        "topics": [{"track": a, "topic": b} for a, b in CURRICULUM],
+        "lessons": lessons,
     })
+
+
+def wanted_lessons() -> list[int]:
+    spec = os.environ.get("SABAQ_LESSONS", "").strip()
+    if spec:
+        lo, _, hi = spec.partition("-")
+        return list(range(int(lo), int(hi or lo) + 1))
+    for n in range(1, len(CURRICULUM) + 1):
+        if any(not (lesson_dir(n) / f"{lv}-{lg}.json").exists() for lv in LEVELS for lg in LANGS):
+            return [n]
+    return []
+
+
+def main() -> int:
+    client = anthropic.Anthropic()
+    made, failed = 0, 0
+    for n in wanted_lessons():
+        t = topic_for(n)
+        print(f"lesson {n}/{t['of']} - {t['topic']}  (model {MODEL})")
+        for level in LEVELS:
+            for lang in LANGS:
+                if (lesson_dir(n) / f"{level}-{lang}.json").exists():
+                    print(f"  exists: {level}/{lang}")
+                    continue
+                try:
+                    lesson = write_lesson(client, t, level, lang)
+                except anthropic.RateLimitError:
+                    print(f"  rate limited: {level}/{lang}")
+                    lesson = None
+                except anthropic.APIStatusError as e:
+                    print(f"  API error {e.status_code}: {level}/{lang}: {e.message}")
+                    lesson = None
+                except anthropic.APIConnectionError:
+                    print(f"  network error: {level}/{lang}")
+                    lesson = None
+                if lesson is None:
+                    failed += 1
+                    continue
+                save_lesson(n, level, lang, lesson)
+                made += 1
+    rebuild_index()
     print(f"made {made}, failed {failed}")
     return 1 if failed and not made else 0
 

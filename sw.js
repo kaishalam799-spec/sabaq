@@ -1,6 +1,6 @@
 // Sabaq service worker: the app shell works offline; lessons load fresh
 // when online and fall back to the last copy when not.
-const SHELL = "sabaq-shell-v3";
+const SHELL = "sabaq-shell-v4";
 const DATA = "sabaq-data";
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 

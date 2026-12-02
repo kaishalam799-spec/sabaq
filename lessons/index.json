@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-01T23:54+05:30",
+ "updated": "2026-12-02T09:15+05:30",
+ "of": 90,
  "levels": [
   "beginner",
   "advanced"
@@ -8,18 +9,372 @@
   "English",
   "Hindi"
  ],
- "next": {
-  "date": "2026-12-03",
-  "n": 7,
-  "of": 48,
-  "track": "Robotics",
-  "topic": "Robot coordinate frames: world, base, tool (TCP) and user frames"
- },
- "days": [
+ "topics": [
   {
-   "date": "2026-12-02",
-   "n": 6,
-   "of": 48,
+   "track": "Industrial Networks",
+   "topic": "Modbus RTU over RS-485: wiring, termination and addressing"
+  },
+  {
+   "track": "PLC Basics",
+   "topic": "Scan cycle of a PLC: input read, logic solve, output write"
+  },
+  {
+   "track": "Sensors",
+   "topic": "NPN vs PNP sensors and sinking vs sourcing I/O"
+  },
+  {
+   "track": "Electronics",
+   "topic": "Relays vs contactors vs solid-state relays: choosing the right switch"
+  },
+  {
+   "track": "Motors & Drives",
+   "topic": "Star-delta starting vs DOL vs soft starter for induction motors"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "Ladder logic latching: seal-in circuits vs SET/RESET coils"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot coordinate frames: world, base, tool (TCP) and user frames"
+  },
+  {
+   "track": "Sensors",
+   "topic": "Inductive, capacitive and photoelectric proximity sensors compared"
+  },
+  {
+   "track": "Control Theory",
+   "topic": "PID control explained with a real temperature loop"
+  },
+  {
+   "track": "Motors & Drives",
+   "topic": "VFD fundamentals: V/f control, carrier frequency and parameters to set first"
+  },
+  {
+   "track": "Electronics",
+   "topic": "24 V DC control panel power: SMPS sizing, fusing and 0 V grounding"
+  },
+  {
+   "track": "Safety",
+   "topic": "Emergency stop circuits, safety relays and Category/PL basics (ISO 13849)"
+  },
+  {
+   "track": "Sensors",
+   "topic": "4-20 mA current loops: why live zero, 2-wire vs 4-wire transmitters"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "Timers and counters: TON, TOF, TP, CTU in IEC 61131-3"
+  },
+  {
+   "track": "Motion Control",
+   "topic": "Stepper vs servo motors: when to use which"
+  },
+  {
+   "track": "Industrial Networks",
+   "topic": "PROFINET vs EtherNet/IP vs EtherCAT: what actually differs"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot kinematics: forward vs inverse kinematics in practice"
+  },
+  {
+   "track": "Electronics",
+   "topic": "Optocouplers and isolation in industrial I/O"
+  },
+  {
+   "track": "Pneumatics",
+   "topic": "Solenoid valves 3/2 and 5/2, cylinders and flow control"
+  },
+  {
+   "track": "SCADA & HMI",
+   "topic": "Designing an HMI screen operators can actually use (ISA-101 ideas)"
+  },
+  {
+   "track": "Sensors",
+   "topic": "Encoders: incremental vs absolute, A/B/Z channels and resolution"
+  },
+  {
+   "track": "Control Theory",
+   "topic": "Tuning a PID loop on site: Ziegler-Nichols and practical shortcuts"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "Analog scaling: raw counts to engineering units"
+  },
+  {
+   "track": "Electrical",
+   "topic": "Reading electrical schematics and panel wiring diagrams (IEC symbols)"
+  },
+  {
+   "track": "Motion Control",
+   "topic": "Servo tuning: position, velocity and current loops"
+  },
+  {
+   "track": "Industrial Networks",
+   "topic": "OPC UA: what it is and why IIoT projects use it"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot end-effectors: vacuum, pneumatic and electric grippers"
+  },
+  {
+   "track": "Electronics",
+   "topic": "EMI/EMC in control panels: shielding, cable routing and ferrites"
+  },
+  {
+   "track": "Safety",
+   "topic": "Lockout-tagout and safe commissioning practices"
+  },
+  {
+   "track": "Sensors",
+   "topic": "Load cells and strain gauges: wiring, excitation and signal conditioning"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "State machines in PLC code for sequential processes"
+  },
+  {
+   "track": "Motors & Drives",
+   "topic": "Motor nameplate reading and protection: overload, MPCB, thermistor"
+  },
+  {
+   "track": "Machine Vision",
+   "topic": "Machine vision basics: lighting, lenses and pass/fail inspection"
+  },
+  {
+   "track": "Industrial Networks",
+   "topic": "Industrial Ethernet troubleshooting: IP, subnet, managed switches"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Collaborative robots: power and force limiting (ISO/TS 15066)"
+  },
+  {
+   "track": "Electronics",
+   "topic": "MOSFET and transistor drivers for solenoids and inductive loads (flyback diodes)"
+  },
+  {
+   "track": "Control Theory",
+   "topic": "Open loop vs closed loop and feedforward control"
+  },
+  {
+   "track": "Embedded",
+   "topic": "Microcontrollers vs PLCs: when an ESP32/STM32 makes sense in industry"
+  },
+  {
+   "track": "Maintenance",
+   "topic": "Predictive maintenance: vibration, temperature and current signature"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "Function blocks and reusable code structure"
+  },
+  {
+   "track": "Sensors",
+   "topic": "Temperature sensing: thermocouples vs RTD PT100"
+  },
+  {
+   "track": "Robotics",
+   "topic": "AGVs and AMRs: navigation, safety scanners and fleet management"
+  },
+  {
+   "track": "IIoT",
+   "topic": "Edge gateways and MQTT for sending machine data to the cloud"
+  },
+  {
+   "track": "Motion Control",
+   "topic": "Ball screws, belts and gearboxes: converting motor torque to linear force"
+  },
+  {
+   "track": "Electrical",
+   "topic": "Earthing, PE and bonding in industrial panels"
+  },
+  {
+   "track": "SCADA & HMI",
+   "topic": "Alarm management: priorities, shelving and avoiding alarm floods"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot programming: teach pendant, offline programming and simulation"
+  },
+  {
+   "track": "Maintenance",
+   "topic": "Troubleshooting a machine that stopped: a systematic fault-finding method"
+  },
+  {
+   "track": "Electrical",
+   "topic": "Three-phase power basics: line vs phase voltage, star and delta"
+  },
+  {
+   "track": "Electronics",
+   "topic": "Multimeter skills: measuring voltage, current, continuity and diodes safely"
+  },
+  {
+   "track": "Sensors",
+   "topic": "Ultrasonic and laser distance sensors"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "Structured Text basics in IEC 61131-3"
+  },
+  {
+   "track": "PLC Basics",
+   "topic": "PLC I/O modules: digital, analog, high-speed counters and remote I/O"
+  },
+  {
+   "track": "Motors & Drives",
+   "topic": "VFD braking: braking resistors, DC injection and regenerative units"
+  },
+  {
+   "track": "Industrial Networks",
+   "topic": "IO-Link: smart sensors over a standard 3-wire cable"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Reading a robot datasheet: payload, reach and repeatability"
+  },
+  {
+   "track": "Safety",
+   "topic": "Safety light curtains and safety distance calculation (ISO 13855)"
+  },
+  {
+   "track": "Control Theory",
+   "topic": "Cascade and ratio control"
+  },
+  {
+   "track": "Pneumatics",
+   "topic": "Compressed air preparation: FRL units, pressure and air consumption"
+  },
+  {
+   "track": "Hydraulics",
+   "topic": "Hydraulic basics: pumps, valves, cylinders and pressure to force"
+  },
+  {
+   "track": "Electronics",
+   "topic": "Op-amps in signal conditioning: buffers, amplifiers and filters"
+  },
+  {
+   "track": "Embedded",
+   "topic": "ADC and DAC: resolution, sampling rate and aliasing"
+  },
+  {
+   "track": "Embedded",
+   "topic": "UART, SPI and I2C: board-level communication"
+  },
+  {
+   "track": "SCADA & HMI",
+   "topic": "SCADA architecture: tags, historians and redundancy"
+  },
+  {
+   "track": "IIoT",
+   "topic": "OEE: availability, performance and quality"
+  },
+  {
+   "track": "Motion Control",
+   "topic": "Homing, limit switches and soft limits"
+  },
+  {
+   "track": "Motion Control",
+   "topic": "Electronic gearing and camming"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot to PLC handshaking: I/O signals and interlocks"
+  },
+  {
+   "track": "Machine Vision",
+   "topic": "Barcode and 2D code reading: Data Matrix and QR"
+  },
+  {
+   "track": "Sensors",
+   "topic": "Pressure and flow measurement: transmitters and flowmeters"
+  },
+  {
+   "track": "Sensors",
+   "topic": "Level measurement: float, radar, ultrasonic and hydrostatic"
+  },
+  {
+   "track": "Electrical",
+   "topic": "Cable sizing and voltage drop"
+  },
+  {
+   "track": "Electrical",
+   "topic": "Circuit breakers vs fuses: MCB and MCCB trip curves and selectivity"
+  },
+  {
+   "track": "Electrical",
+   "topic": "Power factor and capacitor banks"
+  },
+  {
+   "track": "Motors & Drives",
+   "topic": "Servo drives vs VFDs: what is actually different"
+  },
+  {
+   "track": "Motors & Drives",
+   "topic": "BLDC and PMSM motors: field-oriented control basics"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "PLC data types and memory: BOOL, INT, DINT, REAL and addressing"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "Writing robust interlock and alarm logic"
+  },
+  {
+   "track": "PLC Programming",
+   "topic": "Backups, version control and commenting PLC projects"
+  },
+  {
+   "track": "Safety",
+   "topic": "SIL vs PL: IEC 62061 and IEC 61508 basics"
+  },
+  {
+   "track": "Safety",
+   "topic": "Machine risk assessment with ISO 12100"
+  },
+  {
+   "track": "Industrial Networks",
+   "topic": "CAN bus and CANopen"
+  },
+  {
+   "track": "Industrial Networks",
+   "topic": "OT cybersecurity basics: network zones and IEC 62443"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot motion types: joint, linear and circular moves"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot calibration and teaching the TCP"
+  },
+  {
+   "track": "Control Theory",
+   "topic": "Sensor noise and filtering: moving average and first-order filters"
+  },
+  {
+   "track": "Maintenance",
+   "topic": "Root cause analysis: 5 Whys and fishbone diagrams"
+  },
+  {
+   "track": "IIoT",
+   "topic": "Digital twins and virtual commissioning"
+  },
+  {
+   "track": "Electronics",
+   "topic": "Inside a drive: rectifier, DC bus and IGBT inverter"
+  },
+  {
+   "track": "Maintenance",
+   "topic": "Commissioning a machine: I/O check, FAT, SAT and handover"
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "of": 90,
    "track": "Industrial Networks",
    "topic": "Modbus RTU over RS-485: wiring, termination and addressing",
    "variants": [
@@ -27,25 +382,57 @@
      "level": "advanced",
      "lang": "English",
      "title": "Modbus RTU over RS-485: design and debug",
-     "file": "lessons/2026-12-02/advanced-English.json"
+     "file": "lessons/001/advanced-English.json"
     },
     {
      "level": "advanced",
      "lang": "Hindi",
      "title": "RS-485 पर Modbus RTU: डिज़ाइन और डीबग",
-     "file": "lessons/2026-12-02/advanced-Hindi.json"
+     "file": "lessons/001/advanced-Hindi.json"
     },
     {
      "level": "beginner",
      "lang": "English",
      "title": "Modbus RTU on RS-485: wire it right",
-     "file": "lessons/2026-12-02/beginner-English.json"
+     "file": "lessons/001/beginner-English.json"
     },
     {
      "level": "beginner",
      "lang": "Hindi",
      "title": "RS-485 पर Modbus RTU: सही वायरिंग",
-     "file": "lessons/2026-12-02/beginner-Hindi.json"
+     "file": "lessons/001/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "of": 90,
+   "track": "PLC Basics",
+   "topic": "Scan cycle of a PLC: input read, logic solve, output write",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Scan cycle timing and its side effects",
+     "file": "lessons/002/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Scan cycle की टाइमिंग और उसके असर",
+     "file": "lessons/002/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "How a PLC thinks: the scan cycle",
+     "file": "lessons/002/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "PLC कैसे सोचता है: scan cycle",
+     "file": "lessons/002/beginner-Hindi.json"
     }
    ]
   }

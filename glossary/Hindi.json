@@ -2,106 +2,181 @@
  "8e1": {
   "term": "8E1",
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "baud rate": {
   "term": "baud rate",
   "meaning": "लाइन की स्पीड, बिट प्रति सेकंड में, जैसे 9600 या 19200। लाइन पर हर डिवाइस का baud rate एक जैसा होना चाहिए।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "character times": {
   "term": "character times",
   "meaning": "एक बाइट भेजने का समय, start, parity और stop बिट मिलाकर, Modbus RTU में 11 बिट। 3.5 अक्षर की खामोशी जैसे टाइमिंग नियम इसी इकाई में गिने जाते हैं।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "crc": {
   "term": "CRC",
   "meaning": "Cyclic Redundancy Check, हर Modbus RTU फ़्रेम के आख़िर का 16-bit चेकसम। CRC एरर का मतलब है तार पर बिट खराब हुए, आमतौर पर नॉइज़, रिफ़्लेक्शन या गलत टाइमिंग से।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "cyclic interrupt": {
+  "term": "cyclic interrupt",
+  "meaning": "Siemens का OB30–OB38 जैसा block जो तय अंतराल पर, जैसे हर 5 ms, चलता है। PID और समय-संवेदनशील लॉजिक के लिए इस्तेमाल होता है।",
+  "lesson": 2
  },
  "daisy chain": {
   "term": "daisy chain",
   "meaning": "वायरिंग जिसमें केबल पहले डिवाइस से दूसरे, फिर तीसरे तक एक लाइन में जाती है। RS-485 में सिग्नल साफ़ रखने के लिए यही तरीका ज़रूरी है।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "energy meter": {
   "term": "energy meter",
   "meaning": "पैनल में वोल्टेज, करंट और kWh नापने वाला मीटर। कई energy meter में Modbus RTU पोर्ट होता है ताकि PLC या SCADA उनकी रीडिंग पढ़ सके।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "fail-safe bias": {
   "term": "fail-safe bias",
   "meaning": "pull-up और pull-down रेज़िस्टर की जोड़ी जो खाली बस को तय हालत में रखती है। इसके बिना, जब कोई डिवाइस नहीं भेज रहा, रिसीवर नॉइज़ को डेटा समझ सकता है।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "fc03": {
   "term": "FC03",
   "meaning": "Modbus function code 3, Read Holding Registers। यह एक रिक्वेस्ट में 125 तक लगातार 16-bit रजिस्टर पढ़ता है।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "high-speed counter": {
+  "term": "high-speed counter",
+  "meaning": "PLC का ख़ास इनपुट जो scan से अलग, हार्डवेयर में पल्स गिनता है। यह encoder और तेज़ सेंसर के लिए इस्तेमाल होता है।",
+  "lesson": 2
  },
  "holding register": {
   "term": "holding register",
   "meaning": "पढ़ने-लिखने वाला 16-bit Modbus डेटा मान, मैनुअल में अक्सर 4xxxx लिखा होता है। सेटपॉइंट, स्पीड रेफ़रेंस और पैरामीटर आमतौर पर holding register में होते हैं।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "input image": {
+  "term": "input image",
+  "meaning": "वह मेमोरी टेबल जिसमें PLC हर scan की शुरुआत में सारे इनपुट की तस्वीर रखता है। प्रोग्राम यही कॉपी पढ़ता है, सीधे टर्मिनल नहीं।",
+  "lesson": 2
+ },
+ "interrupt input": {
+  "term": "interrupt input",
+  "meaning": "ऐसा इनपुट जो PLC को साधारण scan रोककर तुरंत एक छोटा प्रोग्राम चलाने पर मजबूर करता है। जब scan time से तेज़ प्रतिक्रिया चाहिए, तब काम आता है।",
+  "lesson": 2
+ },
+ "iot": {
+  "term": "IOT",
+  "meaning": "Rockwell Logix का Immediate Output निर्देश, जो आउटपुट वैल्यू सामान्य अपडेट का इंतज़ार किए बिना तुरंत मॉड्यूल को भेजता है।",
+  "lesson": 2
+ },
+ "jitter": {
+  "term": "jitter",
+  "meaning": "एक cycle से दूसरे cycle तक समय में होने वाला बदलाव। Scan jitter एक तय reaction time को एक रेंज बना देता है, जो तेज़ reject और cut-off सिस्टम में मायने रखता है।",
+  "lesson": 2
  },
  "master": {
   "term": "master",
   "meaning": "Modbus नेटवर्क पर हर बातचीत शुरू करने वाला डिवाइस, आमतौर पर PLC, HMI या SCADA कंप्यूटर। एक Modbus RTU लाइन पर सिर्फ़ एक master हो सकता है।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "modbus rtu": {
   "term": "Modbus RTU",
   "meaning": "एक आसान और बहुत आम प्रोटोकॉल, जिसमें master नंबर वाले सवाल पूछता है और डिवाइस छोटे बाइनरी संदेशों में जवाब देते हैं। ड्राइव, energy meter, टेम्परेचर कंट्रोलर और PLC में इसका खूब इस्तेमाल होता है।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "ob1": {
+  "term": "OB1",
+  "meaning": "Siemens S7 PLC का मुख्य program cycle organization block। यह लगातार चलता है और इसका cycle time ही पारंपरिक 'scan time' है।",
+  "lesson": 2
+ },
+ "output coil": {
+  "term": "output coil",
+  "meaning": "Rung के दाएँ सिरे का निर्देश जो आउटपुट को ON या OFF करता है। यह आमतौर पर रिले, कॉन्टैक्टर, वाल्व या लैंप चलाता है।",
+  "lesson": 2
  },
  "parity": {
   "term": "parity",
   "meaning": "हर अक्षर के साथ जाने वाला एक जाँच बिट (even, odd या none)। अगर एक डिवाइस even पर और दूसरा none पर है, तो वे एक-दूसरे को नहीं समझ पाएँगे।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "plc": {
+  "term": "PLC",
+  "meaning": "Programmable Logic Controller, एक इंडस्ट्रियल कंप्यूटर जो सेंसर पढ़ता है और मोटर, वाल्व व लैंप चलाता है। ज़्यादातर मशीनों का दिमाग यही होता है।",
+  "lesson": 2
+ },
+ "process image": {
+  "term": "process image",
+  "meaning": "इनपुट और आउटपुट की मेमोरी कॉपी जिसे PLC हर cycle में एक बार अपडेट करता है। लॉजिक इसी image को पढ़ता-लिखता है, ताकि scan भर डेटा एक जैसा रहे।",
+  "lesson": 2
+ },
+ "rpi": {
+  "term": "RPI",
+  "meaning": "Rockwell सिस्टम में Requested Packet Interval, यानी I/O मॉड्यूल या डिवाइस किस दर से डेटा बदलता है। यह task scan से अलग चलता है।",
+  "lesson": 2
  },
  "rs-485": {
   "term": "RS-485",
   "meaning": "दो तारों पर उलटे सिग्नल भेजकर डेटा भेजने का इलेक्ट्रिकल स्टैंडर्ड। यह शोर वाली फ़ैक्टरी में लंबी केबल पर भी चलता है, इसलिए Modbus RTU अक्सर इसी पर चलता है।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "rung": {
+  "term": "rung",
+  "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
+  "lesson": 2
+ },
+ "scan time": {
+  "term": "scan time",
+  "meaning": "PLC को input read, logic solve और output write का एक पूरा लूप करने में लगने वाला समय। यह डायग्नॉस्टिक्स में दिखता है और आमतौर पर कुछ मिलीसेकंड होता है।",
+  "lesson": 2
  },
  "shielded twisted pair": {
   "term": "shielded twisted pair",
   "meaning": "twisted pair केबल जिसके चारों ओर फ़ॉइल या ब्रेड की शील्ड होती है। RS-485 में शील्ड आमतौर पर एक ही जगह PE से जोड़ी जाती है ताकि पास की मोटर केबल का नॉइज़ निकल जाए।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "slave": {
   "term": "slave",
   "meaning": "वह डिवाइस जो सिर्फ़ master के पूछने पर जवाब देता है, जैसे ड्राइव या मीटर। नए दस्तावेज़ों में इसे server कहा जाता है।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "state machine": {
+  "term": "state machine",
+  "meaning": "क्रमांकित स्टेप में बना कोड, जिसमें हर scan सिर्फ़ मौजूदा स्टेप की शर्तें देखता है। इससे लंबे sequence scan को ब्लॉक किए बिना चलते हैं।",
+  "lesson": 2
  },
  "terminator": {
   "term": "terminator",
   "meaning": "केबल के हर सिरे पर A और B के बीच लगा 120 Ω का रेज़िस्टर। यह सिरे पर सिग्नल को सोख लेता है ताकि वह वापस लौटकर डेटा खराब न करे।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "tia-485": {
   "term": "TIA-485",
   "meaning": "RS-485 इलेक्ट्रिकल स्टैंडर्ड का आज का नाम (पहले EIA-485)। यह डिफ़रेंशियल सिग्नलिंग, ड्राइवर लेवल और unit load की परिभाषा देता है।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "turnaround": {
   "term": "turnaround",
   "meaning": "slave को रिक्वेस्ट मिलने और जवाब शुरू करने के बीच की देरी। धीमे डिवाइस दसियों मिलीसेकंड लेते हैं, जो अक्सर poll cycle का बड़ा हिस्सा होता है।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "twisted pair": {
   "term": "twisted pair",
   "meaning": "दो तार जो आपस में लिपटे होते हैं, ताकि बाहर का नॉइज़ दोनों पर बराबर पड़े और कट जाए। RS-485 नेटवर्क में twisted pair केबल, अक्सर शील्ड के साथ, लगती है।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "unit load": {
   "term": "unit load",
   "meaning": "एक RS-485 रिसीवर का मानक इनपुट लोड। एक सेगमेंट 32 unit load चला सकता है, इसलिए कम लोड वाले ट्रांसीवर से ज़्यादा डिवाइस लगते हैं।",
-  "date": "2026-12-02"
+  "lesson": 1
  },
  "vfd": {
   "term": "VFD",
   "meaning": "Variable Frequency Drive, जो आउटपुट फ़्रीक्वेंसी बदलकर मोटर की स्पीड कंट्रोल करती है। इसका तेज़ स्विचिंग आउटपुट पास की RS-485 केबल के लिए बड़ा नॉइज़ स्रोत है।",
-  "date": "2026-12-02"
+  "lesson": 1
+ },
+ "watchdog": {
+  "term": "watchdog",
+  "meaning": "एक टाइमर जो scan बहुत लंबा होने पर CPU को fault में डाल देता है। यह मशीन को लूप में फँसे PLC से बचाता है।",
+  "lesson": 2
  }
 }

@@ -1,9 +1,15 @@
-name: Daily lesson
+name: Write lessons with the Claude API
 
+# Optional. All 90 lessons are already in the repo and the app opens one a
+# day by itself, so nothing needs to run daily. Use this only if you have
+# Claude API credit and want to (re)write lessons: Actions tab -> this
+# workflow -> Run workflow.
 on:
-  schedule:
-    - cron: "30 0 * * *"   # 00:30 UTC = 06:00 India time, every day
-  workflow_dispatch:         # lets you run it by hand from the Actions tab
+  workflow_dispatch:
+    inputs:
+      lessons:
+        description: 'Lesson numbers to write, e.g. 5 or 5-12 (blank = first missing)'
+        required: false
 
 permissions:
   contents: write
@@ -31,6 +37,7 @@ jobs:
           SABAQ_LEVELS: ${{ vars.SABAQ_LEVELS || 'beginner,advanced' }}
           SABAQ_LANGS: ${{ vars.SABAQ_LANGS || 'English,Hindi' }}
           SABAQ_MODEL: ${{ vars.SABAQ_MODEL || 'claude-opus-5-5' }}
+          SABAQ_LESSONS: ${{ inputs.lessons }}
         run: python scripts/generate.py
 
       - name: Publish
@@ -41,6 +48,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing new."
           else
-            git commit -m "Lesson for $(TZ=Asia/Kolkata date +%F)"
+            git commit -m "Write lessons with the Claude API"
             git push
           fi

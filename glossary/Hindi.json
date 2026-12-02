@@ -44,6 +44,16 @@
   "meaning": "असली पावर जो उपयोगी काम करती है, kW में। मोटर इसे यांत्रिक काम में और हीटर गर्मी में बदलते हैं।",
   "lesson": 5
  },
+ "aliasing": {
+  "term": "aliasing",
+  "meaning": "Sampling rate के आधे से ऊपर के सिग्नल sampling के बाद नकली धीमे सिग्नल की तरह दिखना।",
+  "lesson": 12
+ },
+ "analog input": {
+  "term": "analog input",
+  "meaning": "PLC का इनपुट जो सिर्फ़ ON/OFF नहीं, बदलता वोल्टेज या करंट पढ़ता है, जैसे 0–10 V या 4–20 mA।",
+  "lesson": 12
+ },
  "anode": {
   "term": "anode",
   "meaning": "Diode का पॉज़िटिव हिस्सा, जहाँ से चलते समय करंट अंदर जाता है।",
@@ -84,6 +94,11 @@
   "meaning": "दो धातुएँ जुड़ी हुई जो गरम होने पर मुड़ती हैं। ब्रेकर और overload relay में लगातार ज़्यादा करंट पर ये कॉन्टैक्ट ट्रिप करती हैं।",
   "lesson": 7
  },
+ "bjt": {
+  "term": "BJT",
+  "meaning": "Bipolar Junction Transistor, base करंट से कंट्रोल होता है। सेंसर और छोटे ड्राइवर में NPN और PNP रूप में आम।",
+  "lesson": 11
+ },
  "bleed resistor": {
   "term": "bleed resistor",
   "meaning": "इनपुट के आर-पार लगाया गया रेज़िस्टर जो leakage current को रास्ता देकर वोल्टेज नीचे रखता है। इससे सेंसर OFF होने पर इनपुट पक्का OFF पढ़ता है।",
@@ -93,6 +108,11 @@
   "term": "Bonding",
   "meaning": "धातु हिस्सों को तार से आपस में जोड़ना ताकि उनका वोल्टेज एक जैसा रहे। इससे दो छूने लायक हिस्सों के बीच करंट नहीं लगता।",
   "lesson": 6
+ },
+ "bootstrap": {
+  "term": "bootstrap",
+  "meaning": "कैपेसिटर और diode का सर्किट जो high-side N-channel MOSFET के लिए सप्लाई से ऊपर gate वोल्टेज बनाता है।",
+  "lesson": 11
  },
  "breaking capacity": {
   "term": "Breaking capacity",
@@ -108,6 +128,11 @@
   "term": "brownout",
   "meaning": "सप्लाई वोल्टेज में छोटी गिरावट, जो PLC, HMI या सेंसर को पूरी तरह बंद किए बिना रीसेट कर देती है।",
   "lesson": 2
+ },
+ "buffer": {
+  "term": "Buffer",
+  "meaning": "Gain 1 वाला सर्किट जो सिग्नल की कॉपी करता है और स्रोत को आगे के लोड से अलग रखता है।",
+  "lesson": 12
  },
  "c-curve": {
   "term": "C-curve",
@@ -149,10 +174,20 @@
   "meaning": "ऐसा मीटर जो तार काटे बिना उसके चारों ओर क्लैम्प लगाकर करंट नापता है।",
   "lesson": 7
  },
+ "cmrr": {
+  "term": "CMRR",
+  "meaning": "Common-Mode Rejection Ratio, एम्पलीफ़ायर दोनों इनपुट पर मौजूद वोल्टेज को कितना नज़रअंदाज़ करता है। dB में।",
+  "lesson": 12
+ },
  "coil voltage": {
   "term": "coil voltage",
   "meaning": "Relay या contactor की कॉइल चलाने के लिए ज़रूरी वोल्टेज, जैसे 24 V DC या 230 V AC। यह कंट्रोल सर्किट से मेल खाना चाहिए।",
   "lesson": 25
+ },
+ "comparator": {
+  "term": "Comparator",
+  "meaning": "ऐसा सर्किट जिसका आउटपुट इनपुट के तय थ्रेशोल्ड पार करने पर बदल जाता है। अलार्म और लेवल डिटेक्शन में इस्तेमाल।",
+  "lesson": 12
  },
  "contactor": {
   "term": "contactor",
@@ -289,6 +324,11 @@
   "meaning": "Siemens का कॉम्पैक्ट distributed I/O सिस्टम, आमतौर पर PROFINET पर। इसमें sinking और sourcing दोनों तरह के डिजिटल इनपुट मॉड्यूल मिलते हैं।",
   "lesson": 36
  },
+ "excitation": {
+  "term": "excitation",
+  "meaning": "Load cell जैसे bridge सेंसर को दिया गया सप्लाई वोल्टेज। उसका आउटपुट इसी के अनुपात में होता है।",
+  "lesson": 12
+ },
  "fail-safe bias": {
   "term": "fail-safe bias",
   "meaning": "pull-up और pull-down रेज़िस्टर की जोड़ी जो खाली बस को तय हालत में रखती है। इसके बिना, जब कोई डिवाइस नहीं भेज रहा, रिसीवर नॉइज़ को डेटा समझ सकता है।",
@@ -314,6 +354,11 @@
   "meaning": "Modbus function code 3, Read Holding Registers। यह एक रिक्वेस्ट में 125 तक लगातार 16-bit रजिस्टर पढ़ता है।",
   "lesson": 1
  },
+ "feedback": {
+  "term": "feedback",
+  "meaning": "आउटपुट का कुछ हिस्सा वापस इनपुट पर देना। Negative feedback स्थिर और तय gain देता है।",
+  "lesson": 12
+ },
  "flyback": {
   "term": "flyback",
   "meaning": "करंट रुकने पर inductor का बनाया उल्टा वोल्टेज। Suppression पार्ट इस ऊर्जा को कंट्रोल करते हैं।",
@@ -334,6 +379,26 @@
   "meaning": "पतले एलिमेंट वाला डिवाइस जो ज़्यादा करंट पर पिघलकर सर्किट तोड़ देता है। चलने के बाद इसे बदलना पड़ता है।",
   "lesson": 7
  },
+ "gain": {
+  "term": "gain",
+  "meaning": "सर्किट अपने इनपुट सिग्नल को कितने गुना करता है। 10 का gain 0.1 V को 1 V बनाता है।",
+  "lesson": 12
+ },
+ "gate": {
+  "term": "gate",
+  "meaning": "MOSFET का कंट्रोल टर्मिनल। Source के मुक़ाबले इस पर वोल्टेज देने से डिवाइस ON होता है।",
+  "lesson": 11
+ },
+ "gate charge": {
+  "term": "Gate charge",
+  "meaning": "MOSFET gate को स्विच करने के लिए ज़रूरी कुल चार्ज, Qg। यही तय करता है कि gate driver कितना मज़बूत हो।",
+  "lesson": 11
+ },
+ "gate driver": {
+  "term": "gate driver",
+  "meaning": "ऐसा IC जो पावर transistor के gate को जल्दी चार्ज और डिस्चार्ज करने के लिए ऊँचा peak करंट देता है।",
+  "lesson": 11
+ },
  "hasp": {
   "term": "hasp",
   "meaning": "कई छेद वाला धातु क्लिप, ताकि कई कर्मचारी एक ही isolator पर अपना-अपना ताला लगा सकें।",
@@ -343,6 +408,11 @@
   "term": "heatsink",
   "meaning": "फ़िन वाला धातु का ब्लॉक जो इलेक्ट्रॉनिक पार्ट की गर्मी बाहर निकालता है। SSR को इसकी ज़रूरत होती है क्योंकि करंट चलते समय वह गरम होता है।",
   "lesson": 25
+ },
+ "high-side": {
+  "term": "High-side",
+  "meaning": "सप्लाई और लोड के बीच लगी स्विचिंग। PNP-स्टाइल PLC आउटपुट high-side स्विच हैं।",
+  "lesson": 11
  },
  "high-speed counter": {
   "term": "high-speed counter",
@@ -414,6 +484,11 @@
   "meaning": "ऑन करते समय कुछ देर के लिए लोड का लिया ऊँचा करंट, जैसे कॉइल या कैपेसिटर चार्ज होते समय। लिमिट पर चल रही सप्लाई इससे ट्रिप हो सकती है।",
   "lesson": 2
  },
+ "instrumentation amplifier": {
+  "term": "instrumentation amplifier",
+  "meaning": "ऊँचे input impedance और CMRR वाला precision differential एम्पलीफ़ायर, एक gain रेज़िस्टर से सेट होता है। Bridge और थर्मोकपल के लिए।",
+  "lesson": 12
+ },
  "interposing relay": {
   "term": "interposing relay",
   "meaning": "फ़ील्ड डिवाइस और PLC के बीच लगा छोटा रिले, जो वोल्टेज लेवल या सिग्नल polarity बदलता है। यह PLC को फ़ील्ड की गड़बड़ियों से भी अलग रखता है।",
@@ -469,10 +544,25 @@
   "meaning": "थ्री-फ़ेज़ सप्लाई की किन्हीं दो लाइनों के बीच का वोल्टेज, भारत में लगभग 415 V।",
   "lesson": 4
  },
+ "linear-mode": {
+  "term": "Linear-mode",
+  "meaning": "Transistor को आधा ON, एक बदलते रेज़िस्टर की तरह चलाना। इसमें ज़्यादा गर्मी और तनाव होता है।",
+  "lesson": 11
+ },
+ "load cell": {
+  "term": "load cell",
+  "meaning": "वज़न नापने वाला सेंसर जो बल के अनुपात में बहुत छोटा, कुछ मिलीवोल्ट, वोल्टेज देता है।",
+  "lesson": 12
+ },
  "lockout/tagout": {
   "term": "Lockout/tagout",
   "meaning": "मेंटेनेंस के समय ऊर्जा स्रोतों को आइसोलेट करके ताले और टैग से सुरक्षित करने की प्रक्रिया।",
   "lesson": 8
+ },
+ "logic-level": {
+  "term": "logic-level",
+  "meaning": "ऐसा MOSFET जो gate पर 3.3 V या 5 V से पूरी तरह ON हो जाए, सीधे माइक्रोकंट्रोलर से चलाने लायक।",
+  "lesson": 11
  },
  "loto": {
   "term": "LOTO",
@@ -519,6 +609,11 @@
   "meaning": "एक आसान और बहुत आम प्रोटोकॉल, जिसमें master नंबर वाले सवाल पूछता है और डिवाइस छोटे बाइनरी संदेशों में जवाब देते हैं। ड्राइव, energy meter, टेम्परेचर कंट्रोलर और PLC में इसका खूब इस्तेमाल होता है।",
   "lesson": 1
  },
+ "mosfet": {
+  "term": "MOSFET",
+  "meaning": "Metal-Oxide-Semiconductor Field-Effect Transistor, वोल्टेज से कंट्रोल होने वाला स्विच, जो पावर सप्लाई, मोटर ड्राइवर और आउटपुट में लगता है।",
+  "lesson": 11
+ },
  "nameplate": {
   "term": "nameplate",
   "meaning": "मोटर पर लगा धातु का लेबल जिसमें वोल्टेज, करंट, पावर, स्पीड और कनेक्शन लिखा होता है। वायरिंग से पहले इसे ज़रूर पढ़ें।",
@@ -544,15 +639,30 @@
   "meaning": "सेंसर आउटपुट का प्रकार जो लोड को 0 V से जोड़ता है। जापानी और पुरानी मशीनों पर यह आम है।",
   "lesson": 36
  },
+ "nyquist": {
+  "term": "Nyquist",
+  "meaning": "Sampling फ़्रीक्वेंसी का आधा। इससे ऊपर के सिग्नल ADC से पहले फ़िल्टर करने ज़रूरी हैं।",
+  "lesson": 12
+ },
  "ob1": {
   "term": "OB1",
   "meaning": "Siemens S7 PLC का मुख्य program cycle organization block। यह लगातार चलता है और इसका cycle time ही पारंपरिक 'scan time' है।",
   "lesson": 48
  },
+ "offset voltage": {
+  "term": "offset voltage",
+  "meaning": "Op-amp के इनपुट पर छोटा गलत वोल्टेज, जो बिना सिग्नल के भी होता है और gain से गुणा होता है।",
+  "lesson": 12
+ },
  "ohm's law": {
   "term": "Ohm's law",
   "meaning": "नियम V = I × R, जो वोल्टेज, करंट और रेज़िस्टेंस को जोड़ता है। लोड जाँचने और फ़ॉल्ट ढूँढने का पहला औज़ार यही है।",
   "lesson": 2
+ },
+ "op-amp": {
+  "term": "Op-amp",
+  "meaning": "Operational amplifier, बहुत ऊँचे gain वाली चिप, जिससे रेज़िस्टर और कैपेसिटर के साथ एम्पलीफ़ायर, फ़िल्टर और comparator बनते हैं।",
+  "lesson": 12
  },
  "output coil": {
   "term": "output coil",
@@ -649,6 +759,26 @@
   "meaning": "बिना छुए वस्तु पहचानने वाला सेंसर, जैसे मेटल पहचानने वाला inductive सेंसर। लगभग हर मशीन पर पोज़िशन जाँचने में लगता है।",
   "lesson": 36
  },
+ "pull-down resistor": {
+  "term": "Pull-down resistor",
+  "meaning": "सिग्नल से 0 V तक लगा रेज़िस्टर, जो कुछ न चलाने पर सिग्नल को LOW रखता है।",
+  "lesson": 11
+ },
+ "pwm": {
+  "term": "PWM",
+  "meaning": "Pulse Width Modulation, हीटर, मोटर या LED की औसत पावर कंट्रोल करने के लिए तेज़ी से ON-OFF करना।",
+  "lesson": 11
+ },
+ "rail-to-rail": {
+  "term": "rail-to-rail",
+  "meaning": "ऐसा op-amp जिसका आउटपुट लगभग सप्लाई वोल्टेज तक जा सकता है, कम वोल्टेज सप्लाई पर काम का।",
+  "lesson": 12
+ },
+ "ratiometric": {
+  "term": "ratiometric",
+  "meaning": "सेंसर आउटपुट को उसके excitation वोल्टेज के अनुपात में नापना, ताकि सप्लाई ड्रिफ़्ट कट जाए।",
+  "lesson": 12
+ },
  "rc snubbers": {
   "term": "RC snubbers",
   "meaning": "सीरीज़ में रेज़िस्टर और कैपेसिटर, जो AC कॉइल या कॉन्टैक्ट पर स्विचिंग स्पाइक सोखते हैं।",
@@ -658,6 +788,11 @@
   "term": "RCD",
   "meaning": "Residual Current Device, जो अर्थ में लीक करंट लगभग 30 mA से ज़्यादा होने पर ट्रिप होता है। यह लोगों को करंट से बचाता है।",
   "lesson": 6
+ },
+ "rds(on)": {
+  "term": "RDS(on)",
+  "meaning": "पूरी तरह ON होने पर MOSFET का रेज़िस्टेंस। कम वैल्यू का मतलब ज़्यादा करंट पर कम गर्मी।",
+  "lesson": 11
  },
  "reactive power": {
   "term": "Reactive power",
@@ -713,6 +848,11 @@
   "term": "rung",
   "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
   "lesson": 48
+ },
+ "sallen-key": {
+  "term": "Sallen-Key",
+  "meaning": "एक op-amp, दो रेज़िस्टर और दो कैपेसिटर वाली आसान active फ़िल्टर बनावट, 2nd-order फ़िल्टरिंग के लिए।",
+  "lesson": 12
  },
  "saturate": {
   "term": "saturate",
@@ -774,6 +914,11 @@
   "meaning": "Switched-Mode Power Supply, जो 230 V AC को PLC, सेंसर और रिले के लिए 24 V DC में बदलता है।",
   "lesson": 2
  },
+ "soa": {
+  "term": "SOA",
+  "meaning": "Safe Operating Area, वोल्टेज-करंट-समय का वह क्षेत्र जिसमें transistor बिना नुकसान काम कर सकता है।",
+  "lesson": 11
+ },
  "solenoid valve": {
   "term": "solenoid valve",
   "meaning": "बिजली की कॉइल से खुलने-बंद होने वाला वाल्व। मशीनों पर एयर सिलेंडर और लिक्विड फ़्लो कंट्रोल करने में लगता है।",
@@ -823,6 +968,11 @@
   "term": "supply disconnecting device",
   "meaning": "मशीन का मेन isolator जो सारी आने वाली पावर काटता है और OFF में ताला लग सकता है।",
   "lesson": 8
+ },
+ "switching loss": {
+  "term": "Switching loss",
+  "meaning": "हर बार transistor के ON या OFF होने पर, वोल्टेज और करंट के एक साथ रहने से खोई ऊर्जा। फ़्रीक्वेंसी के साथ बढ़ती है।",
+  "lesson": 11
  },
  "terminator": {
   "term": "terminator",
@@ -878,6 +1028,11 @@
   "term": "TN-S",
   "meaning": "अर्थिंग सिस्टम जिसमें ट्रांसफ़ॉर्मर से आगे न्यूट्रल और प्रोटेक्टिव अर्थ अलग तार होते हैं। इलेक्ट्रॉनिक्स के लिए साफ़ अर्थिंग देता है।",
   "lesson": 4
+ },
+ "transistor": {
+  "term": "transistor",
+  "meaning": "करंट को बढ़ाने या स्विच करने वाला सेमीकंडक्टर डिवाइस। सारी इलेक्ट्रॉनिक्स की बुनियादी ईंट।",
+  "lesson": 11
  },
  "triplen harmonics": {
   "term": "Triplen harmonics",

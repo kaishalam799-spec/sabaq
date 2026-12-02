@@ -1,0 +1,114 @@
+{
+ "title": "Power switch design: SOA, gate drive and protection",
+ "summary": "Reliable MOSFET and BJT switching depends on gate drive strength, safe operating area, avalanche rating and thermal design, not just voltage and current ratings.",
+ "why_it_matters": "Switches fail from slow gate drive, linear-mode heating and unclamped inductive spikes far more often than from simple overcurrent.",
+ "key_points": [
+  "Switching loss ≈ ½ × V × I × (tr + tf) × f; stronger gate drivers shorten transitions and cut losses at high PWM frequency.",
+  "Gate charge Qg sets driver current: I = Qg ÷ t; a 50 nC gate switched in 50 ns needs about 1 A peak.",
+  "Check SOA curves for linear-mode use (soft start, current limit); modern trench MOSFETs can fail there despite high ratings.",
+  "High-side switching needs P-channel, bootstrap or isolated drivers; IEC 61131-2 PLC outputs add short-circuit and thermal shutdown."
+ ],
+ "field_example": {
+  "scenario": "A custom 24 V, 10 A PWM heater board overheats its MOSFET at 20 kHz.",
+  "steps": [
+   "Scope gate voltage and drain voltage; measure rise and fall times.",
+   "Replace the microcontroller-pin drive with a gate driver IC.",
+   "Recalculate conduction and switching losses and size the heatsink."
+  ]
+ },
+ "numbers": {
+  "title": "MOSFET losses at 10 A, 24 V, 20 kHz",
+  "working": [
+   "Conduction: I² × RDS(on) (hot, 15 mΩ) = 100 × 0.015 = 1.5 W",
+   "Switching with weak drive (tr + tf = 1 µs): 0.5 × 24 × 10 × 1e-6 × 20 000 = 2.4 W",
+   "With driver (tr + tf = 100 ns): 0.24 W → total ≈ 1.74 W instead of 3.9 W"
+  ],
+  "result": "A proper gate driver more than halves the losses and removes the overheating."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using RDS(on) at 25 °C for loss calculations",
+   "fix": "Use the hot value; RDS(on) rises about 1.5–2× at 125 °C."
+  },
+  {
+   "mistake": "Driving large gates directly from MCU pins at high frequency",
+   "fix": "Add a gate driver sized from gate charge and switching time."
+  }
+ ],
+ "pro_tip": "Always look at the gate waveform with a scope during commissioning of a new power board; a slow or ringing edge predicts most failures.",
+ "quiz": [
+  {
+   "q": "Gate charge 40 nC must switch in 40 ns. Peak gate current?",
+   "options": [
+    "0.1 A",
+    "1 A",
+    "10 A",
+    "0.01 A"
+   ],
+   "answer": 1,
+   "why": "I = Qg ÷ t = 40 nC ÷ 40 ns = 1 A."
+  },
+  {
+   "q": "Why check the SOA curve for a MOSFET used in soft-start?",
+   "options": [
+    "It reduces cost",
+    "Linear operation concentrates heat and can cause failure",
+    "It improves EMC",
+    "It only matters for BJTs"
+   ],
+   "answer": 1,
+   "why": "In linear mode both voltage and current are high at once, and SOA limits show what the die can survive."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Switching loss",
+   "meaning": "Energy lost each time a transistor turns on or off, while voltage and current overlap. It grows with frequency."
+  },
+  {
+   "term": "Gate charge",
+   "meaning": "The total charge needed to switch a MOSFET gate, written Qg. It sets how strong the gate driver must be."
+  },
+  {
+   "term": "SOA",
+   "meaning": "Safe Operating Area, the voltage-current-time region where a transistor can work without damage."
+  },
+  {
+   "term": "linear-mode",
+   "meaning": "Operating a transistor partly on, as a variable resistor. It produces high heat and stresses the device."
+  },
+  {
+   "term": "High-side",
+   "meaning": "Switching placed between the supply and the load. PNP-style PLC outputs are high-side switches."
+  },
+  {
+   "term": "bootstrap",
+   "meaning": "A capacitor-and-diode circuit that creates a gate voltage above the supply for high-side N-channel MOSFETs."
+  },
+  {
+   "term": "gate driver",
+   "meaning": "An IC that delivers high peak current to charge and discharge a power transistor's gate quickly."
+  },
+  {
+   "term": "PWM",
+   "meaning": "Pulse Width Modulation, switching on and off rapidly to control average power to heaters, motors or LEDs."
+  }
+ ],
+ "try_today": "Pick a MOSFET datasheet and find its Qg, hot RDS(on) and SOA curve, then estimate losses for one load you know.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 11,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Transistors and MOSFETs as switches: driving loads from logic"
+}

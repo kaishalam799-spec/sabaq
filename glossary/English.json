@@ -44,6 +44,16 @@
   "meaning": "The real power that does useful work, measured in kW. Motors convert it into mechanical output and heaters into heat.",
   "lesson": 5
  },
+ "aliasing": {
+  "term": "aliasing",
+  "meaning": "When signals above half the sampling rate appear as false low-frequency signals after sampling.",
+  "lesson": 12
+ },
+ "analog input": {
+  "term": "analog input",
+  "meaning": "A PLC input that reads a varying voltage or current, such as 0–10 V or 4–20 mA, instead of just ON/OFF.",
+  "lesson": 12
+ },
  "anode": {
   "term": "anode",
   "meaning": "The positive side of a diode, where conventional current enters when it conducts.",
@@ -84,6 +94,11 @@
   "meaning": "Two metals bonded together that bend when heated. In breakers and overload relays they trip the contacts on sustained overcurrent.",
   "lesson": 7
  },
+ "bjt": {
+  "term": "BJT",
+  "meaning": "Bipolar Junction Transistor, controlled by base current. Common as NPN and PNP types in sensors and small drivers.",
+  "lesson": 11
+ },
  "bleed resistor": {
   "term": "bleed resistor",
   "meaning": "A resistor added across an input to carry leakage current and pull the voltage down. It ensures the input reads OFF when the sensor is OFF.",
@@ -93,6 +108,11 @@
   "term": "Bonding",
   "meaning": "Connecting metal parts together with conductors so they are at the same voltage. It prevents shock between two touchable parts.",
   "lesson": 6
+ },
+ "bootstrap": {
+  "term": "bootstrap",
+  "meaning": "A capacitor-and-diode circuit that creates a gate voltage above the supply for high-side N-channel MOSFETs.",
+  "lesson": 11
  },
  "breaking capacity": {
   "term": "Breaking capacity",
@@ -108,6 +128,11 @@
   "term": "brownout",
   "meaning": "A short dip in supply voltage that can reset PLCs, HMIs or sensors without fully switching them off.",
   "lesson": 2
+ },
+ "buffer": {
+  "term": "Buffer",
+  "meaning": "A circuit with gain 1 that copies a signal and isolates the source from what it drives.",
+  "lesson": 12
  },
  "c-curve": {
   "term": "C-curve",
@@ -149,10 +174,20 @@
   "meaning": "A meter that measures current by clamping around one conductor without disconnecting it.",
   "lesson": 7
  },
+ "cmrr": {
+  "term": "CMRR",
+  "meaning": "Common-Mode Rejection Ratio, how well an amplifier ignores voltage present on both inputs. Given in dB.",
+  "lesson": 12
+ },
  "coil voltage": {
   "term": "coil voltage",
   "meaning": "The voltage needed to operate a relay or contactor coil, such as 24 V DC or 230 V AC. It must match the control circuit.",
   "lesson": 25
+ },
+ "comparator": {
+  "term": "Comparator",
+  "meaning": "A circuit whose output switches when the input passes a set threshold. Used for alarms and level detection.",
+  "lesson": 12
  },
  "contactor": {
   "term": "contactor",
@@ -289,6 +324,11 @@
   "meaning": "Siemens' compact distributed I/O system, usually on PROFINET. It offers both sinking and sourcing digital input modules.",
   "lesson": 36
  },
+ "excitation": {
+  "term": "excitation",
+  "meaning": "The supply voltage applied to a bridge sensor such as a load cell. Its output scales with it.",
+  "lesson": 12
+ },
  "fail-safe bias": {
   "term": "fail-safe bias",
   "meaning": "A pull-up and pull-down resistor pair that holds the idle bus in a defined state. Without it, receivers can read noise as data when no device is transmitting.",
@@ -314,6 +354,11 @@
   "meaning": "Modbus function code 3, Read Holding Registers. It reads up to 125 consecutive 16-bit registers in one request.",
   "lesson": 1
  },
+ "feedback": {
+  "term": "feedback",
+  "meaning": "Feeding part of the output back to the input. Negative feedback sets a stable, predictable gain.",
+  "lesson": 12
+ },
  "flyback": {
   "term": "flyback",
   "meaning": "The reverse voltage an inductor produces when its current is interrupted. Suppression parts control this energy.",
@@ -334,6 +379,26 @@
   "meaning": "A device with a thin element that melts and breaks the circuit on excess current. It must be replaced after operating.",
   "lesson": 7
  },
+ "gain": {
+  "term": "gain",
+  "meaning": "How many times a circuit multiplies its input signal. A gain of 10 turns 0.1 V into 1 V.",
+  "lesson": 12
+ },
+ "gate": {
+  "term": "gate",
+  "meaning": "The control terminal of a MOSFET. A voltage on it relative to the source turns the device on.",
+  "lesson": 11
+ },
+ "gate charge": {
+  "term": "Gate charge",
+  "meaning": "The total charge needed to switch a MOSFET gate, written Qg. It sets how strong the gate driver must be.",
+  "lesson": 11
+ },
+ "gate driver": {
+  "term": "gate driver",
+  "meaning": "An IC that delivers high peak current to charge and discharge a power transistor's gate quickly.",
+  "lesson": 11
+ },
  "hasp": {
   "term": "hasp",
   "meaning": "A metal clip with many holes so several workers can each fit their own lock on one isolator.",
@@ -343,6 +408,11 @@
   "term": "heatsink",
   "meaning": "A metal block with fins that carries heat away from electronic parts. SSRs need one because they get hot while conducting current.",
   "lesson": 25
+ },
+ "high-side": {
+  "term": "High-side",
+  "meaning": "Switching placed between the supply and the load. PNP-style PLC outputs are high-side switches.",
+  "lesson": 11
  },
  "high-speed counter": {
   "term": "high-speed counter",
@@ -414,6 +484,11 @@
   "meaning": "The high current a load draws for a short time when switched on, such as a coil or capacitor charging. It can trip supplies set to their limit.",
   "lesson": 2
  },
+ "instrumentation amplifier": {
+  "term": "instrumentation amplifier",
+  "meaning": "A precision differential amplifier with high input impedance and CMRR, set by one gain resistor. Used for bridges and thermocouples.",
+  "lesson": 12
+ },
  "interposing relay": {
   "term": "interposing relay",
   "meaning": "A small relay placed between a field device and the PLC to change voltage levels or signal polarity. It also isolates the PLC from field faults.",
@@ -469,10 +544,25 @@
   "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India.",
   "lesson": 4
  },
+ "linear-mode": {
+  "term": "linear-mode",
+  "meaning": "Operating a transistor partly on, as a variable resistor. It produces high heat and stresses the device.",
+  "lesson": 11
+ },
+ "load cell": {
+  "term": "load cell",
+  "meaning": "A weighing sensor that gives a very small voltage, a few millivolts, proportional to force.",
+  "lesson": 12
+ },
  "lockout/tagout": {
   "term": "Lockout/tagout",
   "meaning": "A safety procedure for isolating energy sources and securing them with locks and tags during maintenance.",
   "lesson": 8
+ },
+ "logic-level": {
+  "term": "logic-level",
+  "meaning": "A MOSFET that turns fully on with 3.3 V or 5 V at its gate, suitable for direct microcontroller drive.",
+  "lesson": 11
  },
  "loto": {
   "term": "LOTO",
@@ -519,6 +609,11 @@
   "meaning": "A simple, very common protocol where a master asks numbered questions and devices reply in compact binary messages. It is used on drives, energy meters, temperature controllers and PLCs.",
   "lesson": 1
  },
+ "mosfet": {
+  "term": "MOSFET",
+  "meaning": "Metal-Oxide-Semiconductor Field-Effect Transistor, a voltage-controlled switch used in power supplies, motor drivers and outputs.",
+  "lesson": 11
+ },
  "nameplate": {
   "term": "nameplate",
   "meaning": "The metal label on a motor with its voltage, current, power, speed and connection. Always read it before wiring.",
@@ -544,15 +639,30 @@
   "meaning": "A sensor output type that switches the load to 0 V. It is common on Japanese machines and older equipment.",
   "lesson": 36
  },
+ "nyquist": {
+  "term": "Nyquist",
+  "meaning": "Half the sampling frequency. Signals above it must be filtered out before the ADC.",
+  "lesson": 12
+ },
  "ob1": {
   "term": "OB1",
   "meaning": "The main program cycle organization block in Siemens S7 PLCs. It runs continuously and its cycle time is the classic 'scan time'.",
   "lesson": 48
  },
+ "offset voltage": {
+  "term": "offset voltage",
+  "meaning": "A small error voltage at an op-amp's input that appears even with no signal, multiplied by the gain.",
+  "lesson": 12
+ },
  "ohm's law": {
   "term": "Ohm's law",
   "meaning": "The rule V = I × R linking voltage, current and resistance. It is the first tool for checking loads and finding faults.",
   "lesson": 2
+ },
+ "op-amp": {
+  "term": "op-amp",
+  "meaning": "Operational amplifier, a chip with very high gain used with resistors and capacitors to build amplifiers, filters and comparators.",
+  "lesson": 12
  },
  "output coil": {
   "term": "output coil",
@@ -649,6 +759,26 @@
   "meaning": "A sensor that detects an object without touching it, such as an inductive sensor that detects metal. They are used for position checks on almost every machine.",
   "lesson": 36
  },
+ "pull-down resistor": {
+  "term": "pull-down resistor",
+  "meaning": "A resistor from a signal to 0 V that holds it low when nothing drives it.",
+  "lesson": 11
+ },
+ "pwm": {
+  "term": "PWM",
+  "meaning": "Pulse Width Modulation, switching on and off rapidly to control average power to heaters, motors or LEDs.",
+  "lesson": 11
+ },
+ "rail-to-rail": {
+  "term": "rail-to-rail",
+  "meaning": "An op-amp whose output can swing almost to its supply voltages, useful on low-voltage supplies.",
+  "lesson": 12
+ },
+ "ratiometric": {
+  "term": "ratiometric",
+  "meaning": "Measuring a sensor output relative to its excitation voltage so supply drift cancels out.",
+  "lesson": 12
+ },
  "rc snubbers": {
   "term": "RC snubbers",
   "meaning": "A resistor and capacitor in series used across AC coils or contacts to absorb switching spikes.",
@@ -658,6 +788,11 @@
   "term": "RCD",
   "meaning": "Residual Current Device that trips when current leaking to earth exceeds about 30 mA. It protects people from electric shock.",
   "lesson": 6
+ },
+ "rds(on)": {
+  "term": "RDS(on)",
+  "meaning": "The resistance of a MOSFET when fully on. Lower values mean less heat at high current.",
+  "lesson": 11
  },
  "reactive power": {
   "term": "Reactive power",
@@ -713,6 +848,11 @@
   "term": "rung",
   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom.",
   "lesson": 48
+ },
+ "sallen-key": {
+  "term": "Sallen-Key",
+  "meaning": "A simple active filter topology using one op-amp, two resistors and two capacitors for 2nd-order filtering.",
+  "lesson": 12
  },
  "saturate": {
   "term": "saturate",
@@ -774,6 +914,11 @@
   "meaning": "Switched-Mode Power Supply, the box that turns 230 V AC into 24 V DC for PLCs, sensors and relays.",
   "lesson": 2
  },
+ "soa": {
+  "term": "SOA",
+  "meaning": "Safe Operating Area, the voltage-current-time region where a transistor can work without damage.",
+  "lesson": 11
+ },
  "solenoid valve": {
   "term": "solenoid valve",
   "meaning": "A valve opened or closed by an electric coil. It is used to control air cylinders and liquid flow on machines.",
@@ -823,6 +968,11 @@
   "term": "supply disconnecting device",
   "meaning": "The main isolator of a machine that cuts all incoming power and can be locked off.",
   "lesson": 8
+ },
+ "switching loss": {
+  "term": "Switching loss",
+  "meaning": "Energy lost each time a transistor turns on or off, while voltage and current overlap. It grows with frequency.",
+  "lesson": 11
  },
  "terminator": {
   "term": "terminator",
@@ -878,6 +1028,11 @@
   "term": "TN-S",
   "meaning": "An earthing system where neutral and protective earth are separate conductors from the transformer onward. It gives clean earthing for electronics.",
   "lesson": 4
+ },
+ "transistor": {
+  "term": "transistor",
+  "meaning": "A semiconductor device that amplifies or switches current. It is the basic building block of all electronics.",
+  "lesson": 11
  },
  "triplen harmonics": {
   "term": "Triplen harmonics",

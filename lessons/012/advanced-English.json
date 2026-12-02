@@ -1,0 +1,114 @@
+{
+ "title": "Precision signal conditioning with op-amps",
+ "summary": "Instrumentation amplifiers, offset and drift, common-mode rejection and active filtering decide whether millivolt sensor signals survive a noisy plant.",
+ "why_it_matters": "Small errors in offset, CMRR or filtering become large errors in weight, pressure or temperature readings and in control loop stability.",
+ "key_points": [
+  "Use an instrumentation amplifier for bridges and thermocouples: high CMRR (>100 dB) rejects noise common to both wires.",
+  "Input offset voltage multiplies by gain: 0.5 mV offset × gain 200 = 100 mV error at the output.",
+  "A 2nd-order Sallen-Key low-pass filter before the ADC limits noise and prevents aliasing above Nyquist.",
+  "A V-to-I stage (e.g. XTR115/XTR117) turns a signal into 4–20 mA for long, noise-immune cable runs."
+ ],
+ "field_example": {
+  "scenario": "A weighing system using a 2 mV/V load cell drifts by several kilograms through the day.",
+  "steps": [
+   "Check excitation voltage stability and use ratiometric measurement.",
+   "Replace the general-purpose op-amp with a zero-drift instrumentation amplifier.",
+   "Shield and twist signal pairs and verify temperature compensation."
+  ]
+ },
+ "numbers": {
+  "title": "Load cell signal and required gain",
+  "working": [
+   "2 mV/V × 10 V excitation = 20 mV at full scale",
+   "ADC input range 0–2.5 V → gain = 2.5 ÷ 0.02 = 125",
+   "INA gain resistor (e.g. G = 1 + 49.4 kΩ ÷ RG) → RG ≈ 49.4 k ÷ 124 ≈ 398 Ω"
+  ],
+  "result": "A gain of about 125 maps full load to the ADC range; offset below 25 µV keeps error under 0.1%."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using a single-ended amplifier for a bridge sensor",
+   "fix": "Use an instrumentation amplifier to reject common-mode voltage."
+  },
+  {
+   "mistake": "Skipping the anti-aliasing filter before an ADC",
+   "fix": "Filter below half the sampling rate, with margin."
+  }
+ ],
+ "pro_tip": "Measure with a shorted input first: the reading you get is your offset and noise floor, and it tells you whether the sensor or the electronics is the problem.",
+ "quiz": [
+  {
+   "q": "Op-amp offset 1 mV with gain 100 gives output error of...",
+   "options": [
+    "1 mV",
+    "10 mV",
+    "100 mV",
+    "1 V"
+   ],
+   "answer": 2,
+   "why": "Offset is amplified by the gain: 1 mV × 100 = 100 mV."
+  },
+  {
+   "q": "Why is high CMRR important for bridge sensors?",
+   "options": [
+    "It increases gain",
+    "It rejects noise appearing equally on both signal lines",
+    "It reduces power",
+    "It linearizes the sensor"
+   ],
+   "answer": 1,
+   "why": "Bridge outputs sit on a common-mode voltage with noise; CMRR removes what is common and keeps the small difference."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "instrumentation amplifier",
+   "meaning": "A precision differential amplifier with high input impedance and CMRR, set by one gain resistor. Used for bridges and thermocouples."
+  },
+  {
+   "term": "CMRR",
+   "meaning": "Common-Mode Rejection Ratio, how well an amplifier ignores voltage present on both inputs. Given in dB."
+  },
+  {
+   "term": "offset voltage",
+   "meaning": "A small error voltage at an op-amp's input that appears even with no signal, multiplied by the gain."
+  },
+  {
+   "term": "Sallen-Key",
+   "meaning": "A simple active filter topology using one op-amp, two resistors and two capacitors for 2nd-order filtering."
+  },
+  {
+   "term": "aliasing",
+   "meaning": "When signals above half the sampling rate appear as false low-frequency signals after sampling."
+  },
+  {
+   "term": "Nyquist",
+   "meaning": "Half the sampling frequency. Signals above it must be filtered out before the ADC."
+  },
+  {
+   "term": "ratiometric",
+   "meaning": "Measuring a sensor output relative to its excitation voltage so supply drift cancels out."
+  },
+  {
+   "term": "excitation",
+   "meaning": "The supply voltage applied to a bridge sensor such as a load cell. Its output scales with it."
+  }
+ ],
+ "try_today": "Find an instrumentation amplifier datasheet (INA128 or AD620) and note its gain formula, CMRR and offset drift.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 12,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Op-amps in signal conditioning: buffers, amplifiers and filters"
+}

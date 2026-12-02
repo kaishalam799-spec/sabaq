@@ -1,0 +1,113 @@
+{
+ "title": "Op-amps: shaping signals for the PLC",
+ "summary": "An op-amp is a small chip that copies, amplifies, compares or filters a signal, turning tiny sensor outputs into clean voltages a PLC or microcontroller can read.",
+ "why_it_matters": "Every analog transmitter, load cell amplifier and signal isolator in a plant has op-amps inside it.",
+ "key_points": [
+  "An op-amp has two inputs (+ and −) and one output; with feedback resistors, the resistor ratio sets the gain.",
+  "Buffer (voltage follower): output copies the input exactly but can drive more current, so the sensor is not loaded.",
+  "Non-inverting amplifier: gain = 1 + Rf ÷ Rg, used to boost small sensor signals such as from a load cell.",
+  "Comparator: output switches high or low when the input crosses a threshold, like a simple level switch."
+ ],
+ "field_example": {
+  "scenario": "A 0–100 mV sensor signal must go into a 0–10 V PLC analog input.",
+  "steps": [
+   "Calculate the needed gain: 10 V ÷ 0.1 V = 100.",
+   "Build a non-inverting amplifier with Rf = 99 kΩ and Rg = 1 kΩ.",
+   "Power the op-amp from a supply above 10 V, such as 15 V or 24 V."
+  ]
+ },
+ "numbers": {
+  "title": "Gain of a non-inverting amplifier",
+  "working": [
+   "Rf = 47 kΩ, Rg = 4.7 kΩ",
+   "Gain = 1 + 47 ÷ 4.7 = 1 + 10 = 11"
+  ],
+  "result": "A 0.5 V input becomes 5.5 V at the output."
+ },
+ "mistakes": [
+  {
+   "mistake": "Expecting the output to reach the supply voltage",
+   "fix": "Most op-amps stop 1–2 V short; use rail-to-rail types if needed."
+  },
+  {
+   "mistake": "Leaving an unused op-amp's inputs floating",
+   "fix": "Wire it as a buffer to a fixed voltage to avoid oscillation."
+  }
+ ],
+ "pro_tip": "In noisy panels, put a small capacitor across the feedback resistor; it filters high-frequency noise without changing the DC gain.",
+ "quiz": [
+  {
+   "q": "What does a voltage follower do?",
+   "options": [
+    "Doubles the voltage",
+    "Copies the input while giving more drive current",
+    "Inverts the signal",
+    "Converts AC to DC"
+   ],
+   "answer": 1,
+   "why": "A follower has gain 1 and high input impedance, so it isolates the source from the load."
+  },
+  {
+   "q": "Non-inverting amplifier with Rf = 9 kΩ and Rg = 1 kΩ has gain of...",
+   "options": [
+    "9",
+    "10",
+    "0.1",
+    "1"
+   ],
+   "answer": 1,
+   "why": "Gain = 1 + 9 ÷ 1 = 10."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "op-amp",
+   "meaning": "Operational amplifier, a chip with very high gain used with resistors and capacitors to build amplifiers, filters and comparators."
+  },
+  {
+   "term": "gain",
+   "meaning": "How many times a circuit multiplies its input signal. A gain of 10 turns 0.1 V into 1 V."
+  },
+  {
+   "term": "Buffer",
+   "meaning": "A circuit with gain 1 that copies a signal and isolates the source from what it drives."
+  },
+  {
+   "term": "Comparator",
+   "meaning": "A circuit whose output switches when the input passes a set threshold. Used for alarms and level detection."
+  },
+  {
+   "term": "load cell",
+   "meaning": "A weighing sensor that gives a very small voltage, a few millivolts, proportional to force."
+  },
+  {
+   "term": "rail-to-rail",
+   "meaning": "An op-amp whose output can swing almost to its supply voltages, useful on low-voltage supplies."
+  },
+  {
+   "term": "feedback",
+   "meaning": "Feeding part of the output back to the input. Negative feedback sets a stable, predictable gain."
+  },
+  {
+   "term": "analog input",
+   "meaning": "A PLC input that reads a varying voltage or current, such as 0–10 V or 4–20 mA, instead of just ON/OFF."
+  }
+ ],
+ "try_today": "Draw a non-inverting amplifier with gain 5 and choose standard resistor values for Rf and Rg.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 12,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Op-amps in signal conditioning: buffers, amplifiers and filters"
+}

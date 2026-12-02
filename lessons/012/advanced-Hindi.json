@@ -1,0 +1,114 @@
+{
+ "title": "Op-amp से precision सिग्नल कंडीशनिंग",
+ "summary": "Instrumentation amplifier, offset और drift, common-mode rejection और active filtering तय करते हैं कि मिलीवोल्ट सेंसर सिग्नल नॉइज़ वाले प्लांट में बचेंगे या नहीं।",
+ "why_it_matters": "Offset, CMRR या फ़िल्टरिंग की छोटी गलतियाँ वज़न, प्रेशर या तापमान की रीडिंग में और कंट्रोल लूप की स्थिरता में बड़ी गलती बनती हैं।",
+ "key_points": [
+  "Bridge और थर्मोकपल के लिए instrumentation amplifier लें: ऊँचा CMRR (>100 dB) दोनों तारों पर एक जैसे नॉइज़ को हटाता है।",
+  "Input offset voltage gain से गुणा होता है: 0.5 mV offset × gain 200 = आउटपुट पर 100 mV गलती।",
+  "ADC से पहले 2nd-order Sallen-Key low-pass फ़िल्टर नॉइज़ सीमित करता है और Nyquist से ऊपर aliasing रोकता है।",
+  "V-to-I स्टेज (जैसे XTR115/XTR117) सिग्नल को लंबी, नॉइज़-रोधी केबल के लिए 4–20 mA में बदलता है।"
+ ],
+ "field_example": {
+  "scenario": "2 mV/V load cell वाला वज़न सिस्टम दिन भर में कई किलो ड्रिफ़्ट करता है।",
+  "steps": [
+   "Excitation वोल्टेज की स्थिरता जाँचें और ratiometric माप इस्तेमाल करें।",
+   "साधारण op-amp की जगह zero-drift instrumentation amplifier लगाएँ।",
+   "सिग्नल जोड़ी को शील्ड और ट्विस्ट करें, और तापमान compensation जाँचें।"
+  ]
+ },
+ "numbers": {
+  "title": "Load cell सिग्नल और ज़रूरी gain",
+  "working": [
+   "2 mV/V × 10 V excitation = फ़ुल स्केल पर 20 mV",
+   "ADC इनपुट रेंज 0–2.5 V → gain = 2.5 ÷ 0.02 = 125",
+   "INA gain रेज़िस्टर (जैसे G = 1 + 49.4 kΩ ÷ RG) → RG ≈ 49.4 k ÷ 124 ≈ 398 Ω"
+  ],
+  "result": "लगभग 125 का gain पूरे लोड को ADC रेंज पर लाता है; 25 µV से कम offset गलती को 0.1% से नीचे रखता है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "Bridge सेंसर के लिए single-ended एम्पलीफ़ायर लगाना",
+   "fix": "Common-mode वोल्टेज हटाने के लिए instrumentation amplifier लें।"
+  },
+  {
+   "mistake": "ADC से पहले anti-aliasing फ़िल्टर छोड़ना",
+   "fix": "Sampling rate के आधे से नीचे, मार्जिन के साथ फ़िल्टर करें।"
+  }
+ ],
+ "pro_tip": "पहले इनपुट शॉर्ट करके नापें: जो रीडिंग मिले वही आपका offset और नॉइज़ फ़्लोर है, और इससे पता चलता है कि समस्या सेंसर में है या इलेक्ट्रॉनिक्स में।",
+ "quiz": [
+  {
+   "q": "1 mV offset और gain 100 से आउटपुट गलती कितनी?",
+   "options": [
+    "1 mV",
+    "10 mV",
+    "100 mV",
+    "1 V"
+   ],
+   "answer": 2,
+   "why": "Offset gain से गुणा होता है: 1 mV × 100 = 100 mV।"
+  },
+  {
+   "q": "Bridge सेंसर के लिए ऊँचा CMRR क्यों ज़रूरी है?",
+   "options": [
+    "Gain बढ़ाता है",
+    "दोनों सिग्नल लाइनों पर बराबर आने वाला नॉइज़ हटाता है",
+    "पावर घटाता है",
+    "सेंसर linear करता है"
+   ],
+   "answer": 1,
+   "why": "Bridge आउटपुट नॉइज़ वाले common-mode वोल्टेज पर होता है; CMRR साझा हिस्सा हटाकर छोटा अंतर रखता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "instrumentation amplifier",
+   "meaning": "ऊँचे input impedance और CMRR वाला precision differential एम्पलीफ़ायर, एक gain रेज़िस्टर से सेट होता है। Bridge और थर्मोकपल के लिए।"
+  },
+  {
+   "term": "CMRR",
+   "meaning": "Common-Mode Rejection Ratio, एम्पलीफ़ायर दोनों इनपुट पर मौजूद वोल्टेज को कितना नज़रअंदाज़ करता है। dB में।"
+  },
+  {
+   "term": "offset voltage",
+   "meaning": "Op-amp के इनपुट पर छोटा गलत वोल्टेज, जो बिना सिग्नल के भी होता है और gain से गुणा होता है।"
+  },
+  {
+   "term": "Sallen-Key",
+   "meaning": "एक op-amp, दो रेज़िस्टर और दो कैपेसिटर वाली आसान active फ़िल्टर बनावट, 2nd-order फ़िल्टरिंग के लिए।"
+  },
+  {
+   "term": "aliasing",
+   "meaning": "Sampling rate के आधे से ऊपर के सिग्नल sampling के बाद नकली धीमे सिग्नल की तरह दिखना।"
+  },
+  {
+   "term": "Nyquist",
+   "meaning": "Sampling फ़्रीक्वेंसी का आधा। इससे ऊपर के सिग्नल ADC से पहले फ़िल्टर करने ज़रूरी हैं।"
+  },
+  {
+   "term": "ratiometric",
+   "meaning": "सेंसर आउटपुट को उसके excitation वोल्टेज के अनुपात में नापना, ताकि सप्लाई ड्रिफ़्ट कट जाए।"
+  },
+  {
+   "term": "excitation",
+   "meaning": "Load cell जैसे bridge सेंसर को दिया गया सप्लाई वोल्टेज। उसका आउटपुट इसी के अनुपात में होता है।"
+  }
+ ],
+ "try_today": "किसी instrumentation amplifier (INA128 या AD620) की datasheet में gain फ़ॉर्मूला, CMRR और offset drift देखें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 12,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Op-amps in signal conditioning: buffers, amplifiers and filters"
+}

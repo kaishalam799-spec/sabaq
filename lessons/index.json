@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:41+05:30",
+ "updated": "2026-12-02T09:44+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -689,6 +689,70 @@
      "lang": "Hindi",
      "title": "Diode: करंट का एकतरफ़ा वाल्व",
      "file": "lessons/010/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Transistors and MOSFETs as switches: driving loads from logic",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Power switch design: SOA, gate drive and protection",
+     "file": "lessons/011/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "पावर स्विच डिज़ाइन: SOA, gate ड्राइव और सुरक्षा",
+     "file": "lessons/011/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Transistors and MOSFETs as electronic switches",
+     "file": "lessons/011/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Transistor और MOSFET इलेक्ट्रॉनिक स्विच के रूप में",
+     "file": "lessons/011/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Op-amps in signal conditioning: buffers, amplifiers and filters",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Precision signal conditioning with op-amps",
+     "file": "lessons/012/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Op-amp से precision सिग्नल कंडीशनिंग",
+     "file": "lessons/012/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Op-amps: shaping signals for the PLC",
+     "file": "lessons/012/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Op-amp: PLC के लिए सिग्नल तैयार करना",
+     "file": "lessons/012/beginner-Hindi.json"
     }
    ]
   },

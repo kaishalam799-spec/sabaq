@@ -1,0 +1,113 @@
+{
+ "title": "Transistor और MOSFET इलेक्ट्रॉनिक स्विच के रूप में",
+ "summary": "Transistor या MOSFET में छोटा सिग्नल बहुत बड़ा लोड करंट स्विच करता है, बिना किसी हिलते पार्ट के; PLC के ट्रांज़िस्टर आउटपुट और सेंसर आउटपुट ऐसे ही काम करते हैं।",
+ "why_it_matters": "इन स्विच को समझने से पता चलता है कि ट्रांज़िस्टर आउटपुट तेज़ क्यों हैं पर करंट में सीमित क्यों, और ओवरलोड पर ख़राब क्यों होते हैं।",
+ "key_points": [
+  "बाइपोलर transistor (BJT) में base, collector और emitter होते हैं; छोटा base करंट बड़ा collector करंट कंट्रोल करता है।",
+  "MOSFET में gate, drain और source होते हैं; इसे gate वोल्टेज (करंट नहीं) स्विच करता है, इसलिए ड्राइव पावर लगभग शून्य चाहिए।",
+  "NPN और PNP सेंसर आउटपुट असल में transistor ही हैं जो सिग्नल को 0 V या +24 V पर स्विच करते हैं।",
+  "Transistor आउटपुट तेज़ स्विच करते हैं और कभी घिसते नहीं, पर आमतौर पर सिर्फ़ 0.5–2 A संभालते हैं और कॉइल स्पाइक से सुरक्षा चाहते हैं।"
+ ],
+ "field_example": {
+  "scenario": "Arduino या ESP32 से 24 V, 1 A का solenoid वाल्व चलाना है।",
+  "steps": [
+   "24 V और 1 A से काफ़ी ऊपर रेटेड logic-level N-channel MOSFET लें।",
+   "माइक्रोकंट्रोलर पिन को 100 Ω रेज़िस्टर से gate पर जोड़ें, और gate से source तक 10 kΩ लगाएँ।",
+   "वाल्व कॉइल के आर-पार flyback diode लगाएँ और दोनों के 0 V आपस में जोड़ें।"
+  ]
+ },
+ "numbers": {
+  "title": "MOSFET स्विच में गर्मी",
+  "working": [
+   "MOSFET का ON रेज़िस्टेंस RDS(on) = 0.05 Ω, लोड करंट = 2 A",
+   "पावर लॉस P = I² × R = 2 × 2 × 0.05 = 0.2 W"
+  ],
+  "result": "सिर्फ़ 0.2 W गर्मी, इसलिए यह MOSFET बिना heatsink के ठंडा रहता है, रिले कॉइल या पुराने transistor की तरह नहीं।"
+ },
+ "mistakes": [
+  {
+   "mistake": "3.3 V माइक्रोकंट्रोलर पिन से 10 V वाला MOSFET चलाना",
+   "fix": "3.3 V gate ड्राइव पर रेटेड logic-level MOSFET लें, या ड्राइवर लगाएँ।"
+  },
+  {
+   "mistake": "MOSFET का gate खुला छोड़ देना",
+   "fix": "Pull-down resistor लगाएँ ताकि बूट के समय वह OFF रहे।"
+  }
+ ],
+ "pro_tip": "PLC का transistor आउटपुट ख़राब हो तो मॉड्यूल बदलने से पहले लोड करंट और कॉइल suppression जाँचें, नहीं तो नया भी ख़राब होगा।",
+ "quiz": [
+  {
+   "q": "MOSFET को क्या कंट्रोल करता है?",
+   "options": [
+    "Gate वोल्टेज",
+    "Base करंट",
+    "Collector की गर्मी",
+    "Drain का रंग"
+   ],
+   "answer": 0,
+   "why": "MOSFET वोल्टेज से कंट्रोल होते हैं: gate-to-source वोल्टेज उन्हें ON करता है।"
+  },
+  {
+   "q": "आम PLC transistor आउटपुट लगभग कितना करंट स्विच करता है?",
+   "options": [
+    "50 A",
+    "0.5 A",
+    "10 kA",
+    "0.001 A"
+   ],
+   "answer": 1,
+   "why": "ज़्यादातर PLC transistor आउटपुट प्रति पॉइंट लगभग 0.5 A रेटेड होते हैं; बड़े लोड के लिए रिले या contactor चाहिए।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "transistor",
+   "meaning": "करंट को बढ़ाने या स्विच करने वाला सेमीकंडक्टर डिवाइस। सारी इलेक्ट्रॉनिक्स की बुनियादी ईंट।"
+  },
+  {
+   "term": "BJT",
+   "meaning": "Bipolar Junction Transistor, base करंट से कंट्रोल होता है। सेंसर और छोटे ड्राइवर में NPN और PNP रूप में आम।"
+  },
+  {
+   "term": "MOSFET",
+   "meaning": "Metal-Oxide-Semiconductor Field-Effect Transistor, वोल्टेज से कंट्रोल होने वाला स्विच, जो पावर सप्लाई, मोटर ड्राइवर और आउटपुट में लगता है।"
+  },
+  {
+   "term": "gate",
+   "meaning": "MOSFET का कंट्रोल टर्मिनल। Source के मुक़ाबले इस पर वोल्टेज देने से डिवाइस ON होता है।"
+  },
+  {
+   "term": "RDS(on)",
+   "meaning": "पूरी तरह ON होने पर MOSFET का रेज़िस्टेंस। कम वैल्यू का मतलब ज़्यादा करंट पर कम गर्मी।"
+  },
+  {
+   "term": "logic-level",
+   "meaning": "ऐसा MOSFET जो gate पर 3.3 V या 5 V से पूरी तरह ON हो जाए, सीधे माइक्रोकंट्रोलर से चलाने लायक।"
+  },
+  {
+   "term": "Pull-down resistor",
+   "meaning": "सिग्नल से 0 V तक लगा रेज़िस्टर, जो कुछ न चलाने पर सिग्नल को LOW रखता है।"
+  },
+  {
+   "term": "flyback diode",
+   "meaning": "कॉइल के आर-पार लगा diode, जो स्विच-ऑफ़ पर वोल्टेज स्पाइक सोखकर transistor बचाता है।"
+  }
+ ],
+ "try_today": "IRLZ44N जैसे किसी MOSFET की datasheet देखें और उसका अधिकतम वोल्टेज, करंट और RDS(on) ढूँढें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 11,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Transistors and MOSFETs as switches: driving loads from logic"
+}

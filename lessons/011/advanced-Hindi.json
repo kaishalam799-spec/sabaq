@@ -1,0 +1,114 @@
+{
+ "title": "पावर स्विच डिज़ाइन: SOA, gate ड्राइव और सुरक्षा",
+ "summary": "भरोसेमंद MOSFET और BJT स्विचिंग gate ड्राइव की ताक़त, safe operating area, avalanche रेटिंग और thermal डिज़ाइन पर निर्भर है, सिर्फ़ वोल्टेज और करंट रेटिंग पर नहीं।",
+ "why_it_matters": "स्विच साधारण ओवरकरंट से कहीं ज़्यादा धीमी gate ड्राइव, linear-mode गर्मी और बिना clamp के inductive स्पाइक से ख़राब होते हैं।",
+ "key_points": [
+  "Switching loss ≈ ½ × V × I × (tr + tf) × f; मज़बूत gate driver ट्रांज़िशन छोटा करके ऊँची PWM फ़्रीक्वेंसी पर लॉस घटाते हैं।",
+  "Gate charge Qg से ड्राइवर करंट तय होता है: I = Qg ÷ t; 50 nC का gate 50 ns में स्विच करने को लगभग 1 A peak चाहिए।",
+  "Linear-mode इस्तेमाल (soft start, करंट लिमिट) के लिए SOA कर्व देखें; आधुनिक trench MOSFET ऊँची रेटिंग के बावजूद वहाँ फ़ेल हो सकते हैं।",
+  "High-side स्विचिंग के लिए P-channel, bootstrap या isolated ड्राइवर चाहिए; IEC 61131-2 PLC आउटपुट में short-circuit और thermal shutdown होता है।"
+ ],
+ "field_example": {
+  "scenario": "कस्टम 24 V, 10 A PWM हीटर बोर्ड का MOSFET 20 kHz पर गरम हो रहा है।",
+  "steps": [
+   "स्कोप से gate और drain वोल्टेज देखें; rise और fall टाइम नापें।",
+   "माइक्रोकंट्रोलर पिन ड्राइव की जगह gate driver IC लगाएँ।",
+   "Conduction और switching लॉस दोबारा निकालें और heatsink का साइज़ तय करें।"
+  ]
+ },
+ "numbers": {
+  "title": "10 A, 24 V, 20 kHz पर MOSFET लॉस",
+  "working": [
+   "Conduction: I² × RDS(on) (गरम, 15 mΩ) = 100 × 0.015 = 1.5 W",
+   "कमज़ोर ड्राइव से स्विचिंग (tr + tf = 1 µs): 0.5 × 24 × 10 × 1e-6 × 20 000 = 2.4 W",
+   "ड्राइवर के साथ (tr + tf = 100 ns): 0.24 W → कुल ≈ 1.74 W, 3.9 W की जगह"
+  ],
+  "result": "सही gate driver लॉस आधे से भी कम कर देता है और गर्मी की समस्या ख़त्म करता है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "लॉस गणना में 25 °C वाला RDS(on) इस्तेमाल करना",
+   "fix": "गरम वैल्यू लें; 125 °C पर RDS(on) लगभग 1.5–2 गुना बढ़ता है।"
+  },
+  {
+   "mistake": "ऊँची फ़्रीक्वेंसी पर बड़े gate सीधे MCU पिन से चलाना",
+   "fix": "Gate charge और स्विचिंग टाइम से चुना gate driver लगाएँ।"
+  }
+ ],
+ "pro_tip": "नए पावर बोर्ड की commissioning में हमेशा स्कोप पर gate waveform देखें; धीमा या ringing वाला edge ज़्यादातर फ़ेलियर पहले ही बता देता है।",
+ "quiz": [
+  {
+   "q": "40 nC gate charge को 40 ns में स्विच करना है। Peak gate करंट?",
+   "options": [
+    "0.1 A",
+    "1 A",
+    "10 A",
+    "0.01 A"
+   ],
+   "answer": 1,
+   "why": "I = Qg ÷ t = 40 nC ÷ 40 ns = 1 A।"
+  },
+  {
+   "q": "Soft-start में लगे MOSFET का SOA कर्व क्यों जाँचें?",
+   "options": [
+    "लागत घटाने",
+    "Linear ऑपरेशन में गर्मी एक जगह जमा होकर फ़ेलियर कर सकती है",
+    "EMC सुधारने",
+    "सिर्फ़ BJT के लिए ज़रूरी"
+   ],
+   "answer": 1,
+   "why": "Linear mode में वोल्टेज और करंट दोनों एक साथ ऊँचे होते हैं, और SOA लिमिट बताती हैं कि die कितना सह सकता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Switching loss",
+   "meaning": "हर बार transistor के ON या OFF होने पर, वोल्टेज और करंट के एक साथ रहने से खोई ऊर्जा। फ़्रीक्वेंसी के साथ बढ़ती है।"
+  },
+  {
+   "term": "Gate charge",
+   "meaning": "MOSFET gate को स्विच करने के लिए ज़रूरी कुल चार्ज, Qg। यही तय करता है कि gate driver कितना मज़बूत हो।"
+  },
+  {
+   "term": "SOA",
+   "meaning": "Safe Operating Area, वोल्टेज-करंट-समय का वह क्षेत्र जिसमें transistor बिना नुकसान काम कर सकता है।"
+  },
+  {
+   "term": "Linear-mode",
+   "meaning": "Transistor को आधा ON, एक बदलते रेज़िस्टर की तरह चलाना। इसमें ज़्यादा गर्मी और तनाव होता है।"
+  },
+  {
+   "term": "High-side",
+   "meaning": "सप्लाई और लोड के बीच लगी स्विचिंग। PNP-स्टाइल PLC आउटपुट high-side स्विच हैं।"
+  },
+  {
+   "term": "bootstrap",
+   "meaning": "कैपेसिटर और diode का सर्किट जो high-side N-channel MOSFET के लिए सप्लाई से ऊपर gate वोल्टेज बनाता है।"
+  },
+  {
+   "term": "gate driver",
+   "meaning": "ऐसा IC जो पावर transistor के gate को जल्दी चार्ज और डिस्चार्ज करने के लिए ऊँचा peak करंट देता है।"
+  },
+  {
+   "term": "PWM",
+   "meaning": "Pulse Width Modulation, हीटर, मोटर या LED की औसत पावर कंट्रोल करने के लिए तेज़ी से ON-OFF करना।"
+  }
+ ],
+ "try_today": "किसी MOSFET की datasheet में उसका Qg, गरम RDS(on) और SOA कर्व ढूँढें, फिर अपने जाने-पहचाने किसी लोड के लिए लॉस का अनुमान लगाएँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 11,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Transistors and MOSFETs as switches: driving loads from logic"
+}

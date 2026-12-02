@@ -1,0 +1,113 @@
+{
+ "title": "Transistors and MOSFETs as electronic switches",
+ "summary": "A small signal into a transistor or MOSFET switches a much bigger load current, with no moving parts, which is how PLC transistor outputs and sensor outputs work.",
+ "why_it_matters": "Understanding these switches explains why transistor outputs are fast but limited in current, and why they fail when overloaded.",
+ "key_points": [
+  "A bipolar transistor (BJT) has base, collector and emitter; a small base current controls a larger collector current.",
+  "A MOSFET has gate, drain and source; a gate voltage (not current) switches it, so it needs almost no drive power.",
+  "NPN and PNP sensor outputs are just transistors switching the signal to 0 V or to +24 V.",
+  "Transistor outputs switch fast and never wear out, but usually handle only 0.5–2 A and need protection from coil spikes."
+ ],
+ "field_example": {
+  "scenario": "An Arduino or ESP32 must switch a 24 V, 1 A solenoid valve.",
+  "steps": [
+   "Use a logic-level N-channel MOSFET rated well above 24 V and 1 A.",
+   "Connect the microcontroller pin to the gate through a 100 Ω resistor, with 10 kΩ gate to source.",
+   "Fit a flyback diode across the valve coil and share the 0 V grounds."
+  ]
+ },
+ "numbers": {
+  "title": "Heat in a MOSFET switch",
+  "working": [
+   "MOSFET on-resistance RDS(on) = 0.05 Ω, load current = 2 A",
+   "Power loss P = I² × R = 2 × 2 × 0.05 = 0.2 W"
+  ],
+  "result": "Only 0.2 W of heat, so this MOSFET stays cool without a heatsink, unlike a relay coil or old transistor."
+ },
+ "mistakes": [
+  {
+   "mistake": "Driving a 10 V MOSFET from a 3.3 V microcontroller pin",
+   "fix": "Choose a logic-level MOSFET specified at 3.3 V gate drive, or use a driver."
+  },
+  {
+   "mistake": "Leaving the MOSFET gate floating",
+   "fix": "Add a pull-down resistor so it stays OFF during boot."
+  }
+ ],
+ "pro_tip": "When a PLC transistor output dies, check the load current and coil suppression before replacing the module, or the new one dies too.",
+ "quiz": [
+  {
+   "q": "What controls a MOSFET?",
+   "options": [
+    "Gate voltage",
+    "Base current",
+    "Collector heat",
+    "Drain colour"
+   ],
+   "answer": 0,
+   "why": "MOSFETs are voltage-controlled devices: gate-to-source voltage turns them on."
+  },
+  {
+   "q": "A typical PLC transistor output can switch about...",
+   "options": [
+    "50 A",
+    "0.5 A",
+    "10 kA",
+    "0.001 A"
+   ],
+   "answer": 1,
+   "why": "Most PLC transistor outputs are rated around 0.5 A per point; bigger loads need relays or contactors."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "transistor",
+   "meaning": "A semiconductor device that amplifies or switches current. It is the basic building block of all electronics."
+  },
+  {
+   "term": "BJT",
+   "meaning": "Bipolar Junction Transistor, controlled by base current. Common as NPN and PNP types in sensors and small drivers."
+  },
+  {
+   "term": "MOSFET",
+   "meaning": "Metal-Oxide-Semiconductor Field-Effect Transistor, a voltage-controlled switch used in power supplies, motor drivers and outputs."
+  },
+  {
+   "term": "gate",
+   "meaning": "The control terminal of a MOSFET. A voltage on it relative to the source turns the device on."
+  },
+  {
+   "term": "RDS(on)",
+   "meaning": "The resistance of a MOSFET when fully on. Lower values mean less heat at high current."
+  },
+  {
+   "term": "logic-level",
+   "meaning": "A MOSFET that turns fully on with 3.3 V or 5 V at its gate, suitable for direct microcontroller drive."
+  },
+  {
+   "term": "pull-down resistor",
+   "meaning": "A resistor from a signal to 0 V that holds it low when nothing drives it."
+  },
+  {
+   "term": "flyback diode",
+   "meaning": "A diode across a coil that absorbs the voltage spike at switch-off, protecting the transistor."
+  }
+ ],
+ "try_today": "Look up the datasheet of one MOSFET such as IRLZ44N and find its maximum voltage, current and RDS(on).",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 11,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Transistors and MOSFETs as switches: driving loads from logic"
+}

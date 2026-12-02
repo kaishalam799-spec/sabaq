@@ -1,0 +1,113 @@
+{
+ "title": "SLD, power circuit and control circuit",
+ "summary": "The single line diagram shows the big picture of power flow, the power circuit shows how each motor is fed, and the control circuit shows the logic that switches it.",
+ "why_it_matters": "Knowing which drawing to open first saves time: SLD for 'where does power come from', control circuit for 'why does it not start'.",
+ "key_points": [
+  "SLD (single line diagram) draws three-phase circuits as one line, showing transformer, incomer, busbars, breakers and feeders.",
+  "Power circuit shows all three phases: breaker or MPCB, contactor main contacts, overload relay and motor.",
+  "Control circuit runs at 24 V DC or 230 V AC and shows buttons, interlocks, relay contacts and contactor coils.",
+  "Ladder-style control diagrams have rungs between two supply rails, read left to right, top to bottom."
+ ],
+ "field_example": {
+  "scenario": "A new technician must find why pump P-101 has no power at its starter.",
+  "steps": [
+   "Open the SLD and find which feeder breaker in which MCC feeds P-101.",
+   "Check that breaker is ON and its incomer and busbar are live.",
+   "Then open the pump's power circuit page and test each device downstream."
+  ]
+ },
+ "numbers": {
+  "title": "Control voltage from a control transformer",
+  "working": [
+   "Control transformer: 415 V primary, 230 V secondary, 250 VA",
+   "Maximum control current = 250 ÷ 230 ≈ 1.09 A"
+  ],
+  "result": "All coils, lamps and relays together on this circuit must stay below about 1 A, including inrush."
+ },
+ "mistakes": [
+  {
+   "mistake": "Looking for a start fault in the power circuit only",
+   "fix": "Check the control circuit first; most 'won't start' faults are there."
+  },
+  {
+   "mistake": "Treating the SLD as a wiring diagram",
+   "fix": "SLD shows topology only; use detailed circuit pages for wiring."
+  }
+ ],
+ "pro_tip": "Print the plant's main SLD on A3 and keep it in your tool bag; it answers 'what feeds this?' in seconds.",
+ "quiz": [
+  {
+   "q": "Which drawing shows transformers, busbars and feeders as single lines?",
+   "options": [
+    "Control circuit",
+    "SLD",
+    "Terminal diagram",
+    "Panel layout"
+   ],
+   "answer": 1,
+   "why": "The single line diagram represents three-phase power distribution with one line per circuit."
+  },
+  {
+   "q": "Where are push buttons and contactor coils drawn?",
+   "options": [
+    "SLD",
+    "Control circuit",
+    "BOM",
+    "Cable schedule"
+   ],
+   "answer": 1,
+   "why": "Buttons and coils are part of the control circuit logic."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SLD",
+   "meaning": "Single Line Diagram, a simplified drawing of power distribution showing sources, busbars, breakers and loads."
+  },
+  {
+   "term": "Power circuit",
+   "meaning": "The drawing of the main current path to a load such as a motor, through breaker, contactor and overload."
+  },
+  {
+   "term": "Control circuit",
+   "meaning": "The lower-voltage circuit with buttons, contacts and coils that decides when power devices switch."
+  },
+  {
+   "term": "busbars",
+   "meaning": "Thick copper bars in a switchboard that distribute power to many feeders."
+  },
+  {
+   "term": "MCC",
+   "meaning": "Motor Control Centre, a switchboard containing starters and drives for many motors."
+  },
+  {
+   "term": "feeder",
+   "meaning": "A circuit from a switchboard to a load or another board, protected by its own breaker."
+  },
+  {
+   "term": "control transformer",
+   "meaning": "A transformer that provides isolated, lower voltage for control circuits, e.g. 415 V to 230 V or 110 V."
+  },
+  {
+   "term": "MPCB",
+   "meaning": "Motor Protection Circuit Breaker, combining short-circuit and overload protection for a motor."
+  }
+ ],
+ "try_today": "Sketch a single line diagram of your home or workplace: meter, main switch, distribution board and main circuits.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 20,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "Single line diagram (SLD), power circuit and control circuit diagrams"
+}

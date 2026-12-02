@@ -1,0 +1,113 @@
+{
+ "title": "SLD, power circuit और control circuit",
+ "summary": "Single line diagram पावर के बहाव की बड़ी तस्वीर दिखाता है, power circuit बताता है हर मोटर को सप्लाई कैसे मिलती है, और control circuit वह लॉजिक दिखाता है जो उसे चालू-बंद करता है।",
+ "why_it_matters": "पहले कौन सी ड्रॉइंग खोलनी है यह जानने से समय बचता है: 'पावर कहाँ से आती है' के लिए SLD, 'स्टार्ट क्यों नहीं हो रही' के लिए control circuit।",
+ "key_points": [
+  "SLD (single line diagram) थ्री-फ़ेज़ सर्किट को एक लाइन में दिखाता है: ट्रांसफ़ॉर्मर, इनकमर, busbars, ब्रेकर और feeder।",
+  "Power circuit तीनों फ़ेज़ दिखाता है: ब्रेकर या MPCB, contactor के मेन कॉन्टैक्ट, overload relay और मोटर।",
+  "Control circuit 24 V DC या 230 V AC पर चलता है और बटन, इंटरलॉक, रिले कॉन्टैक्ट और contactor कॉइल दिखाता है।",
+  "Ladder जैसी कंट्रोल ड्रॉइंग में दो सप्लाई रेल के बीच rung होते हैं, बाएँ से दाएँ, ऊपर से नीचे पढ़े जाते हैं।"
+ ],
+ "field_example": {
+  "scenario": "नए टेक्नीशियन को पता करना है कि पंप P-101 के स्टार्टर पर पावर क्यों नहीं है।",
+  "steps": [
+   "SLD खोलें और देखें कि किस MCC का कौन सा feeder ब्रेकर P-101 को सप्लाई देता है।",
+   "जाँचें कि वह ब्रेकर ON है और उसका इनकमर और busbar चालू है।",
+   "फिर पंप का power circuit पेज खोलें और आगे के हर डिवाइस को टेस्ट करें।"
+  ]
+ },
+ "numbers": {
+  "title": "Control transformer से कंट्रोल वोल्टेज",
+  "working": [
+   "Control transformer: 415 V प्राइमरी, 230 V सेकंडरी, 250 VA",
+   "अधिकतम कंट्रोल करंट = 250 ÷ 230 ≈ 1.09 A"
+  ],
+  "result": "इस सर्किट पर सारी कॉइल, लैंप और रिले मिलाकर, inrush समेत, लगभग 1 A से कम रहने चाहिए।"
+ },
+ "mistakes": [
+  {
+   "mistake": "स्टार्ट फ़ॉल्ट सिर्फ़ power circuit में ढूँढना",
+   "fix": "पहले control circuit जाँचें; ज़्यादातर 'स्टार्ट नहीं' फ़ॉल्ट वहीं होते हैं।"
+  },
+  {
+   "mistake": "SLD को वायरिंग डायग्राम समझना",
+   "fix": "SLD सिर्फ़ ढाँचा दिखाता है; वायरिंग के लिए विस्तृत सर्किट पेज देखें।"
+  }
+ ],
+ "pro_tip": "प्लांट का मेन SLD A3 पर छापकर टूल बैग में रखें; 'इसे सप्लाई कहाँ से मिलती है?' का जवाब सेकंडों में मिलता है।",
+ "quiz": [
+  {
+   "q": "कौन सी ड्रॉइंग ट्रांसफ़ॉर्मर, busbar और feeder को एक लाइन में दिखाती है?",
+   "options": [
+    "Control circuit",
+    "SLD",
+    "टर्मिनल डायग्राम",
+    "पैनल लेआउट"
+   ],
+   "answer": 1,
+   "why": "Single line diagram हर सर्किट के लिए एक लाइन से थ्री-फ़ेज़ पावर डिस्ट्रीब्यूशन दिखाता है।"
+  },
+  {
+   "q": "पुश बटन और contactor कॉइल कहाँ बनाए जाते हैं?",
+   "options": [
+    "SLD",
+    "Control circuit",
+    "BOM",
+    "केबल शेड्यूल"
+   ],
+   "answer": 1,
+   "why": "बटन और कॉइल control circuit के लॉजिक का हिस्सा हैं।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SLD",
+   "meaning": "Single Line Diagram, पावर डिस्ट्रीब्यूशन की सरल ड्रॉइंग जिसमें स्रोत, busbar, ब्रेकर और लोड दिखते हैं।"
+  },
+  {
+   "term": "Power circuit",
+   "meaning": "मोटर जैसे लोड तक मुख्य करंट के रास्ते की ड्रॉइंग, ब्रेकर, contactor और overload से होकर।"
+  },
+  {
+   "term": "Control circuit",
+   "meaning": "बटन, कॉन्टैक्ट और कॉइल वाला कम वोल्टेज सर्किट, जो तय करता है पावर डिवाइस कब स्विच हों।"
+  },
+  {
+   "term": "busbars",
+   "meaning": "स्विचबोर्ड में मोटी तांबे की पट्टियाँ जो कई feeder को पावर बाँटती हैं।"
+  },
+  {
+   "term": "MCC",
+   "meaning": "Motor Control Centre, कई मोटरों के स्टार्टर और ड्राइव वाला स्विचबोर्ड।"
+  },
+  {
+   "term": "feeder",
+   "meaning": "स्विचबोर्ड से किसी लोड या दूसरे बोर्ड तक का सर्किट, अपने ब्रेकर से सुरक्षित।"
+  },
+  {
+   "term": "Control transformer",
+   "meaning": "कंट्रोल सर्किट के लिए अलग, कम वोल्टेज देने वाला ट्रांसफ़ॉर्मर, जैसे 415 V से 230 V या 110 V।"
+  },
+  {
+   "term": "MPCB",
+   "meaning": "Motor Protection Circuit Breaker, जो मोटर के लिए short-circuit और overload सुरक्षा एक साथ देता है।"
+  }
+ ],
+ "try_today": "अपने घर या कार्यस्थल का single line diagram बनाएँ: मीटर, मेन स्विच, डिस्ट्रीब्यूशन बोर्ड और मुख्य सर्किट।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 20,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Electrical Drawings",
+ "topic": "Single line diagram (SLD), power circuit and control circuit diagrams"
+}

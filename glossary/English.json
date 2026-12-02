@@ -1,4 +1,9 @@
 {
+ "%z": {
+  "term": "%Z",
+  "meaning": "Transformer impedance in percent. It sets the maximum fault current the transformer can deliver.",
+  "lesson": 20
+ },
  "2-wire dc sensors": {
   "term": "2-wire DC sensors",
   "meaning": "Sensors powered through the same two wires as the signal, so they always pass a small leakage current. They save wiring but cause problems with sensitive inputs.",
@@ -104,6 +109,11 @@
   "meaning": "A rule that chemical ageing rate roughly doubles per 10 °C rise. It is used to estimate electrolytic capacitor life.",
   "lesson": 9
  },
+ "autocad electrical": {
+  "term": "AutoCAD Electrical",
+  "meaning": "Autodesk's electrical design software with symbol libraries, wire numbering and reports.",
+  "lesson": 19
+ },
  "backfeeds": {
   "term": "backfeeds",
   "meaning": "Power arriving from an unexpected direction, such as from a generator, UPS or solar inverter, into an isolated circuit.",
@@ -194,6 +204,11 @@
   "meaning": "A CAN error state where a node with too many errors disconnects itself to protect the bus.",
   "lesson": 15
  },
+ "busbars": {
+  "term": "busbars",
+  "meaning": "Thick copper bars in a switchboard that distribute power to many feeders.",
+  "lesson": 20
+ },
  "c-curve": {
   "term": "C-curve",
   "meaning": "An MCB characteristic that trips magnetically at 5–10 times rated current, used for motors and inductive loads.",
@@ -279,6 +294,11 @@
   "meaning": "An IEC 61131-3 PLC programming environment that runs on many hardware platforms, including Raspberry Pi.",
   "lesson": 14
  },
+ "coil": {
+  "term": "coil",
+  "meaning": "The electromagnet of a relay or contactor. When powered, it moves the contacts.",
+  "lesson": 19
+ },
  "coil voltage": {
   "term": "coil voltage",
   "meaning": "The voltage needed to operate a relay or contactor coil, such as 24 V DC or 230 V AC. It must match the control circuit.",
@@ -304,6 +324,16 @@
   "meaning": "A complete, low-resistance path between two points. A multimeter beeps when it finds continuity.",
   "lesson": 6
  },
+ "control circuit": {
+  "term": "Control circuit",
+  "meaning": "The lower-voltage circuit with buttons, contacts and coils that decides when power devices switch.",
+  "lesson": 20
+ },
+ "control transformer": {
+  "term": "control transformer",
+  "meaning": "A transformer that provides isolated, lower voltage for control circuits, e.g. 415 V to 230 V or 110 V.",
+  "lesson": 20
+ },
  "coupling paths": {
   "term": "Coupling paths",
   "meaning": "The ways noise travels from source to victim: conductive, capacitive, inductive or radiated.",
@@ -318,6 +348,11 @@
   "term": "Creepage",
   "meaning": "The shortest distance between conductors along a surface. Needed to prevent tracking on dirty or humid boards.",
   "lesson": 18
+ },
+ "cross-reference": {
+  "term": "cross-reference",
+  "meaning": "A page and column pointer that links a coil to its contacts on other pages.",
+  "lesson": 19
  },
  "current": {
   "term": "Current",
@@ -369,6 +404,11 @@
   "meaning": "The small AC variation left on a DC supply after rectification. Too much ripple disturbs analog signals and electronics.",
   "lesson": 3
  },
+ "de-energize-to-stop": {
+  "term": "de-energize-to-stop",
+  "meaning": "A design where removing power or signal causes a stop, so failures lead to a safe state.",
+  "lesson": 20
+ },
  "dead time": {
   "term": "dead time",
   "meaning": "A short delay between turning one switch off and the other on, preventing shoot-through.",
@@ -399,6 +439,11 @@
   "meaning": "Inductors in series with capacitors that shift resonance below the dominant harmonics, protecting the capacitors.",
   "lesson": 5
  },
+ "device tags": {
+  "term": "Device tags",
+  "meaning": "Short codes like -K12 or -Q3 that identify each device on drawings and in the panel.",
+  "lesson": 19
+ },
  "digital isolators": {
   "term": "Digital isolators",
   "meaning": "Chips that pass digital signals across an isolation barrier using capacitive or magnetic coupling.",
@@ -409,10 +454,20 @@
   "meaning": "A semiconductor that lets current flow one way only. It is used for rectifying, protection and steering signals.",
   "lesson": 10
  },
+ "discrimination": {
+  "term": "discrimination",
+  "meaning": "Another word for selectivity: only the protective device nearest the fault operates.",
+  "lesson": 20
+ },
  "displacement pf": {
   "term": "Displacement PF",
   "meaning": "Power factor due only to the phase shift between fundamental voltage and current, written cos φ. Capacitors correct this part.",
   "lesson": 5
+ },
+ "drop-out": {
+  "term": "drop-out",
+  "meaning": "The voltage below which a relay or contactor releases its contacts.",
+  "lesson": 20
  },
  "duty cycle": {
   "term": "duty cycle",
@@ -474,6 +529,11 @@
   "meaning": "Effective Number Of Bits, the real resolution after noise and distortion are counted.",
   "lesson": 13
  },
+ "eplan": {
+  "term": "EPLAN",
+  "meaning": "A widely used electrical CAE software that manages schematics as a database and generates reports.",
+  "lesson": 19
+ },
  "equipotential bonding": {
   "term": "equipotential bonding",
   "meaning": "Connecting metal structures together so they share the same potential, preventing shock and reducing noise currents.",
@@ -529,6 +589,11 @@
   "meaning": "Diodes made to switch off quickly with small reverse recovery charge, for converters and drives.",
   "lesson": 10
  },
+ "fault levels": {
+  "term": "fault levels",
+  "meaning": "Prospective short-circuit currents at each point of the system, needed to select breakers.",
+  "lesson": 20
+ },
  "fault-loop impedance": {
   "term": "fault-loop impedance",
   "meaning": "The total impedance of the path a fault current takes, written Zs. It decides how much current flows and whether protection trips fast enough.",
@@ -543,6 +608,11 @@
   "term": "feedback",
   "meaning": "Feeding part of the output back to the input. Negative feedback sets a stable, predictable gain.",
   "lesson": 12
+ },
+ "feeder": {
+  "term": "feeder",
+  "meaning": "A circuit from a switchboard to a load or another board, protected by its own breaker.",
+  "lesson": 20
  },
  "ferrites": {
   "term": "Ferrites",
@@ -624,6 +694,16 @@
   "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers.",
   "lesson": 1
  },
+ "holding va": {
+  "term": "holding VA",
+  "meaning": "The lower power a contactor coil needs once closed.",
+  "lesson": 20
+ },
+ "i/o list": {
+  "term": "I/O list",
+  "meaning": "A table of all PLC inputs and outputs with addresses, tags and descriptions.",
+  "lesson": 19
+ },
  "i2c": {
   "term": "I2C",
   "meaning": "Inter-Integrated Circuit, a two-wire bus connecting many addressed chips such as sensors and displays.",
@@ -643,6 +723,11 @@
   "term": "IEC 60364",
   "meaning": "The international standard for low-voltage electrical installations, including earthing and disconnection times.",
   "lesson": 6
+ },
+ "iec 60617": {
+  "term": "IEC 60617",
+  "meaning": "The international library of graphical symbols for electrical diagrams.",
+  "lesson": 19
  },
  "iec 60947-2": {
   "term": "IEC 60947-2",
@@ -664,10 +749,20 @@
   "meaning": "The EMC immunity standard for industrial environments.",
   "lesson": 14
  },
+ "iec 61082": {
+  "term": "IEC 61082",
+  "meaning": "The standard for preparing documents used in electrotechnology.",
+  "lesson": 19
+ },
  "iec 61131-2": {
   "term": "IEC 61131-2",
   "meaning": "The PLC hardware standard that defines 24 V DC tolerance and digital input thresholds.",
   "lesson": 2
+ },
+ "iec 81346": {
+  "term": "IEC 81346",
+  "meaning": "The standard for reference designation of industrial systems, using function, location and product aspects.",
+  "lesson": 19
  },
  "igbt": {
   "term": "IGBT",
@@ -708,6 +803,11 @@
   "term": "inrush",
   "meaning": "The high current a load draws for a short time when switched on, such as a coil or capacitor charging. It can trip supplies set to their limit.",
   "lesson": 2
+ },
+ "inrush va": {
+  "term": "inrush VA",
+  "meaning": "The high apparent power a contactor coil takes while pulling in, before dropping to holding VA.",
+  "lesson": 20
  },
  "instrumentation amplifier": {
   "term": "instrumentation amplifier",
@@ -779,6 +879,11 @@
   "meaning": "Light Emitting Diode, used in indicators. It needs a series resistor to limit its current.",
   "lesson": 9
  },
+ "letter codes": {
+  "term": "letter codes",
+  "meaning": "Single or double letters in IEC 81346-2 that classify a device by its purpose.",
+  "lesson": 19
+ },
  "line voltage": {
   "term": "line voltage",
   "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India.",
@@ -844,6 +949,11 @@
   "meaning": "Miniature Circuit Breaker that trips on overload or short circuit. It needs a high fault current to trip quickly.",
   "lesson": 6
  },
+ "mcc": {
+  "term": "MCC",
+  "meaning": "Motor Control Centre, a switchboard containing starters and drives for many motors.",
+  "lesson": 20
+ },
  "mccb": {
   "term": "MCCB",
   "meaning": "Moulded Case Circuit Breaker, rated about 16–1600 A, often with adjustable trip settings.",
@@ -869,10 +979,20 @@
   "meaning": "Metal-Oxide-Semiconductor Field-Effect Transistor, a voltage-controlled switch used in power supplies, motor drivers and outputs.",
   "lesson": 11
  },
+ "mpcb": {
+  "term": "MPCB",
+  "meaning": "Motor Protection Circuit Breaker, combining short-circuit and overload protection for a motor.",
+  "lesson": 20
+ },
  "nameplate": {
   "term": "nameplate",
   "meaning": "The metal label on a motor with its voltage, current, power, speed and connection. Always read it before wiring.",
   "lesson": 4
+ },
+ "nc": {
+  "term": "NC",
+  "meaning": "Normally closed: a contact that is closed at rest and opens when the device operates.",
+  "lesson": 19
  },
  "near-field probe": {
   "term": "near-field probe",
@@ -893,6 +1013,11 @@
   "term": "neutral",
   "meaning": "The return conductor connected to the star point of the transformer. It normally carries current, unlike earth.",
   "lesson": 4
+ },
+ "no contact": {
+  "term": "NO contact",
+  "meaning": "Normally open contact: open at rest, closes when the device is energised.",
+  "lesson": 19
  },
  "no/nc": {
   "term": "NO/NC",
@@ -1003,6 +1128,11 @@
   "term": "Power",
   "meaning": "The rate of doing work or making heat, measured in watts (W). For DC it is volts × amps.",
   "lesson": 2
+ },
+ "power circuit": {
+  "term": "Power circuit",
+  "meaning": "The drawing of the main current path to a load such as a motor, through breaker, contactor and overload.",
+  "lesson": 20
  },
  "power electronics": {
   "term": "Power electronics",
@@ -1149,6 +1279,11 @@
   "meaning": "The brief time a normal diode conducts backwards when switched off. It causes losses and noise in fast circuits.",
   "lesson": 10
  },
+ "revision block": {
+  "term": "revision block",
+  "meaning": "The table on each drawing showing version, date and what changed.",
+  "lesson": 19
+ },
  "ripple": {
   "term": "ripple",
   "meaning": "Leftover AC variation on a DC supply. Too much ripple disturbs PLCs and analog signals.",
@@ -1284,6 +1419,11 @@
   "meaning": "A device that only answers when the master asks it, such as a drive or meter. Newer documents call it a server.",
   "lesson": 1
  },
+ "sld": {
+  "term": "SLD",
+  "meaning": "Single Line Diagram, a simplified drawing of power distribution showing sources, busbars, breakers and loads.",
+  "lesson": 20
+ },
  "smps": {
   "term": "SMPS",
   "meaning": "Switched-Mode Power Supply, the box that turns 230 V AC into 24 V DC for PLCs, sensors and relays.",
@@ -1363,6 +1503,11 @@
   "term": "Switching loss",
   "meaning": "Energy lost each time a transistor turns on or off, while voltage and current overlap. It grows with frequency.",
   "lesson": 11
+ },
+ "terminal plans": {
+  "term": "terminal plans",
+  "meaning": "Reports listing each terminal with its internal and external connections.",
+  "lesson": 19
  },
  "terminator": {
   "term": "terminator",

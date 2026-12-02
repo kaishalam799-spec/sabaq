@@ -1,0 +1,114 @@
+{
+ "title": "Structured drawing sets: IEC 81346 and documentation quality",
+ "summary": "Reference designation per IEC 81346, consistent page structure and complete cross-referencing turn drawings into a maintainable model of the machine.",
+ "why_it_matters": "Poorly structured documentation multiplies commissioning time and makes every modification risky.",
+ "key_points": [
+  "IEC 81346 aspects: '=' function, '+' location, '-' product; e.g. =CONV1+CAB2-K12 locates a relay exactly.",
+  "IEC 81346-2 letter codes: Q switching power, K processing signals, B sensing, M driving, F protecting, X connecting.",
+  "IEC 61082 sets document rules; IEC 60204-1 requires documentation for installation, operation and maintenance.",
+  "Generate terminal plans, cable lists and BOM from the schematic database (EPLAN, AutoCAD Electrical), never by hand."
+ ],
+ "field_example": {
+  "scenario": "A machine builder's drawings use different tags in the PLC program, panel labels and schematics.",
+  "steps": [
+   "Define one tagging standard based on IEC 81346 for the project.",
+   "Align PLC symbol names, panel labels and drawing tags to it.",
+   "Export the I/O list from drawings and import it into the PLC project."
+  ]
+ },
+ "numbers": {
+  "title": "Time saved by consistent tagging",
+  "working": [
+   "Average fault search with mismatched tags ≈ 45 min; with consistent tags ≈ 15 min",
+   "30 faults per year × 30 min saved = 15 hours per machine per year",
+   "20 machines → 300 engineer-hours per year"
+  ],
+  "result": "Good documentation pays back quickly even before counting reduced downtime."
+ },
+ "mistakes": [
+  {
+   "mistake": "Drawings updated only at project end",
+   "fix": "Update the master database with every change during commissioning."
+  },
+  {
+   "mistake": "Different names for one signal in PLC and drawings",
+   "fix": "Use the drawing tag as the PLC symbol or comment."
+  }
+ ],
+ "pro_tip": "Ask suppliers for native EPLAN or AutoCAD Electrical files, not just PDFs; editable drawings save weeks over a machine's life.",
+ "quiz": [
+  {
+   "q": "In IEC 81346, which prefix denotes location?",
+   "options": [
+    "=",
+    "+",
+    "-",
+    "#"
+   ],
+   "answer": 1,
+   "why": "'+' is the location aspect, '=' function, '-' product."
+  },
+  {
+   "q": "Which IEC 81346-2 class letter is used for sensors?",
+   "options": [
+    "B",
+    "K",
+    "Q",
+    "M"
+   ],
+   "answer": 0,
+   "why": "B covers converting a physical quantity into a signal, i.e. sensing."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 81346",
+   "meaning": "The standard for reference designation of industrial systems, using function, location and product aspects."
+  },
+  {
+   "term": "IEC 61082",
+   "meaning": "The standard for preparing documents used in electrotechnology."
+  },
+  {
+   "term": "IEC 60204-1",
+   "meaning": "Machinery electrical standard that also requires proper documentation."
+  },
+  {
+   "term": "EPLAN",
+   "meaning": "A widely used electrical CAE software that manages schematics as a database and generates reports."
+  },
+  {
+   "term": "AutoCAD Electrical",
+   "meaning": "Autodesk's electrical design software with symbol libraries, wire numbering and reports."
+  },
+  {
+   "term": "terminal plans",
+   "meaning": "Reports listing each terminal with its internal and external connections."
+  },
+  {
+   "term": "I/O list",
+   "meaning": "A table of all PLC inputs and outputs with addresses, tags and descriptions."
+  },
+  {
+   "term": "letter codes",
+   "meaning": "Single or double letters in IEC 81346-2 that classify a device by its purpose."
+  }
+ ],
+ "try_today": "Rewrite the tag of three devices in your plant using full IEC 81346 function, location and product aspects.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 19,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "Electrical symbols and how to read a drawing set"
+}

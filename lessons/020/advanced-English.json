@@ -1,0 +1,114 @@
+{
+ "title": "From SLD to control logic: design checks",
+ "summary": "Good power and control diagrams prove protection, discrimination, voltage drop, control supply sizing and fail-safe logic before anything is wired.",
+ "why_it_matters": "Design errors caught on paper cost minutes; errors found during commissioning cost days and sometimes equipment.",
+ "key_points": [
+  "SLD must state transformer kVA and %Z, fault levels, breaker ratings (In, Icu), cable sizes and earthing system.",
+  "IEC 60204-1: control circuits ≤ 230 V AC (preferably 24 V DC), fed via transformer or SMPS, one side earthed or monitored.",
+  "Stop and safety functions use NC contacts and de-energize-to-stop logic, so a broken wire causes a stop, not a start.",
+  "Control transformer sizing must include inrush VA of contactor coils (often 5–10 × holding VA) at 95% voltage."
+ ],
+ "field_example": {
+  "scenario": "When five large contactors close together, the 230 V control voltage dips and others drop out.",
+  "steps": [
+   "Add up pull-in VA of all coils energized at once from datasheets.",
+   "Check transformer rating at its inrush curve with acceptable voltage drop.",
+   "Upsize the transformer, stagger starts, or move to 24 V DC electronic coils."
+  ]
+ },
+ "numbers": {
+  "title": "Control transformer for simultaneous pull-in",
+  "working": [
+   "5 contactors × pull-in 180 VA = 900 VA; holding load of other devices = 150 VA",
+   "Inrush total ≈ 1050 VA; transformer inrush capacity ≈ 4 × rated VA at 95% voltage",
+   "Required rating ≥ 1050 ÷ 4 ≈ 263 VA → choose 400 VA for margin"
+  ],
+  "result": "A 250 VA transformer would sag; 400 VA keeps voltage above the coils' drop-out level."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using NO contacts for stop or E-stop inputs",
+   "fix": "Use NC contacts so wire breaks stop the machine."
+  },
+  {
+   "mistake": "SLD without fault levels and earthing system",
+   "fix": "Add them; protection selection depends on both."
+  }
+ ],
+ "pro_tip": "Review the control circuit by asking for each rung: 'What happens if this wire breaks or shorts to earth?'",
+ "quiz": [
+  {
+   "q": "Why are stop circuits wired with NC contacts?",
+   "options": [
+    "Cheaper",
+    "A wire break then causes a stop",
+    "Faster operation",
+    "Lower voltage"
+   ],
+   "answer": 1,
+   "why": "With NC, the healthy state carries current; any break de-energizes and stops."
+  },
+  {
+   "q": "Which voltage does IEC 60204-1 prefer for control circuits?",
+   "options": [
+    "415 V AC",
+    "230 V AC",
+    "24 V DC",
+    "110 V DC"
+   ],
+   "answer": 2,
+   "why": "Low DC control voltage is safer and widely preferred, though up to 230 V AC is allowed."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "%Z",
+   "meaning": "Transformer impedance in percent. It sets the maximum fault current the transformer can deliver."
+  },
+  {
+   "term": "fault levels",
+   "meaning": "Prospective short-circuit currents at each point of the system, needed to select breakers."
+  },
+  {
+   "term": "IEC 60204-1",
+   "meaning": "Machinery electrical standard covering control circuit voltage, supply and earthing rules."
+  },
+  {
+   "term": "de-energize-to-stop",
+   "meaning": "A design where removing power or signal causes a stop, so failures lead to a safe state."
+  },
+  {
+   "term": "inrush VA",
+   "meaning": "The high apparent power a contactor coil takes while pulling in, before dropping to holding VA."
+  },
+  {
+   "term": "holding VA",
+   "meaning": "The lower power a contactor coil needs once closed."
+  },
+  {
+   "term": "drop-out",
+   "meaning": "The voltage below which a relay or contactor releases its contacts."
+  },
+  {
+   "term": "discrimination",
+   "meaning": "Another word for selectivity: only the protective device nearest the fault operates."
+  }
+ ],
+ "try_today": "Take one motor's control circuit and list what happens if each wire in the start-stop rung breaks.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 20,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "Single line diagram (SLD), power circuit and control circuit diagrams"
+}

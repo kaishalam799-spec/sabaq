@@ -1,0 +1,113 @@
+{
+ "title": "Electrical symbols and drawing sets",
+ "summary": "Electrical drawings use standard IEC symbols and a fixed page structure, so anyone can find a motor, contact or terminal quickly once they know the code.",
+ "why_it_matters": "Fault finding is fast when you can read the drawings, and slow guesswork when you cannot.",
+ "key_points": [
+  "IEC 60617 symbols: circle with M for motor, rectangle for coil, two parallel lines for NO contact, slanted line through for NC.",
+  "Device tags show function: -Q breaker, -K contactor or relay, -F fuse or overload, -S push button, -B sensor, -M motor.",
+  "Each page has a grid (columns 0–9, rows A–F); a cross-reference like '5.3' means page 5, column 3.",
+  "A drawing set usually goes: cover, index, power, control, PLC I/O, terminals, panel layout, BOM."
+ ],
+ "field_example": {
+  "scenario": "A motor will not start and the drawing shows coil -K12 on page 14.",
+  "steps": [
+   "Find -K12's coil on page 14 and read the cross-references under it for its contacts.",
+   "Follow the control circuit up from the coil to find each contact or button in series.",
+   "Measure 24 V step by step along that path to find where it stops."
+  ]
+ },
+ "numbers": {
+  "title": "Reading a cross-reference",
+  "working": [
+   "Under coil -K12 it says: 13-14 → 8.4, 23-24 → 15.2",
+   "Contact 13-14 of K12 is on page 8, column 4; contact 23-24 is on page 15, column 2"
+  ],
+  "result": "You can jump directly to every place K12's contacts are used, without searching."
+ },
+ "mistakes": [
+  {
+   "mistake": "Assuming the drawing shows contacts in their energised state",
+   "fix": "Drawings show devices de-energised and at rest."
+  },
+  {
+   "mistake": "Ignoring the revision block",
+   "fix": "Check the revision date matches the panel; old drawings mislead."
+  }
+ ],
+ "pro_tip": "Keep a marked-up copy of the drawings in the panel pocket and record every wiring change on it the same day.",
+ "quiz": [
+  {
+   "q": "What does device tag -K usually mean?",
+   "options": [
+    "Motor",
+    "Contactor or relay",
+    "Fuse",
+    "Sensor"
+   ],
+   "answer": 1,
+   "why": "In IEC 81346-style tagging, K is used for contactors and relays."
+  },
+  {
+   "q": "A cross-reference '12.6' means...",
+   "options": [
+    "12 amps, 6 volts",
+    "Page 12, column 6",
+    "Terminal 12, wire 6",
+    "Revision 12.6"
+   ],
+   "answer": 1,
+   "why": "Cross-references point to page and column on the drawing grid."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60617",
+   "meaning": "The international library of graphical symbols for electrical diagrams."
+  },
+  {
+   "term": "NO contact",
+   "meaning": "Normally open contact: open at rest, closes when the device is energised."
+  },
+  {
+   "term": "NC",
+   "meaning": "Normally closed: a contact that is closed at rest and opens when the device operates."
+  },
+  {
+   "term": "Device tags",
+   "meaning": "Short codes like -K12 or -Q3 that identify each device on drawings and in the panel."
+  },
+  {
+   "term": "cross-reference",
+   "meaning": "A page and column pointer that links a coil to its contacts on other pages."
+  },
+  {
+   "term": "revision block",
+   "meaning": "The table on each drawing showing version, date and what changed."
+  },
+  {
+   "term": "BOM",
+   "meaning": "Bill of Materials, the list of all parts used in the panel."
+  },
+  {
+   "term": "coil",
+   "meaning": "The electromagnet of a relay or contactor. When powered, it moves the contacts."
+  }
+ ],
+ "try_today": "Draw the IEC symbols for a motor, a contactor coil, an NO contact, an NC contact and a push button from memory.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 19,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "Electrical symbols and how to read a drawing set"
+}

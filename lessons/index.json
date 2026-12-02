@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:13+05:30",
+ "updated": "2026-12-02T18:03+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -945,6 +945,70 @@
      "lang": "Hindi",
      "title": "Schematic, datasheet और PCB पढ़ना",
      "file": "lessons/018/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "of": 90,
+   "track": "Electrical Drawings",
+   "topic": "Electrical symbols and how to read a drawing set",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Structured drawing sets: IEC 81346 and documentation quality",
+     "file": "lessons/019/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "व्यवस्थित ड्रॉइंग सेट: IEC 81346 और दस्तावेज़ की गुणवत्ता",
+     "file": "lessons/019/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Electrical symbols and drawing sets",
+     "file": "lessons/019/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "इलेक्ट्रिकल चिह्न और ड्रॉइंग सेट",
+     "file": "lessons/019/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "of": 90,
+   "track": "Electrical Drawings",
+   "topic": "Single line diagram (SLD), power circuit and control circuit diagrams",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "From SLD to control logic: design checks",
+     "file": "lessons/020/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "SLD से control लॉजिक तक: डिज़ाइन जाँच",
+     "file": "lessons/020/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "SLD, power circuit and control circuit",
+     "file": "lessons/020/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "SLD, power circuit और control circuit",
+     "file": "lessons/020/beginner-Hindi.json"
     }
    ]
   },

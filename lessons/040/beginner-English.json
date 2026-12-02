@@ -1,0 +1,105 @@
+{
+ "title": "Sensor calibration and troubleshooting",
+ "summary": "Calibration compares a sensor with a trusted reference and corrects it, and troubleshooting works step by step from the sensor to the PLC.",
+ "why_it_matters": "An uncalibrated or faulty sensor makes the whole machine do the wrong thing with full confidence.",
+ "key_points": [
+  "Calibrate at several points, usually 0%, 25%, 50%, 75% and 100% of range, going up and down.",
+  "Record 'as found' readings before adjusting and 'as left' after adjusting.",
+  "Troubleshoot in order: power to the sensor, sensor output, wiring, PLC input, then program and scaling.",
+  "Use the sensor LED, a multimeter and the PLC online view to find where the signal stops."
+ ],
+ "field_example": {
+  "scenario": "A temperature reads 8 °C higher on the HMI than on a handheld thermometer.",
+  "steps": [
+   "Measure the transmitter's mA output and convert it to °C.",
+   "If the mA is correct, check PLC scaling; if not, calibrate the transmitter.",
+   "Record as-found and as-left values in the calibration log."
+  ]
+ },
+ "numbers": {
+  "title": "Calibration error in percent",
+  "working": [
+   "Range 0–10 bar; reference 5.00 bar; transmitter shows 5.15 bar",
+   "Error = (5.15 − 5.00) ÷ 10 × 100 = 1.5% of span"
+  ],
+  "result": "If allowed tolerance is 0.5%, this transmitter must be adjusted or replaced."
+ },
+ "mistakes": [
+  {
+   "mistake": "Adjusting before recording as-found values",
+   "fix": "Always record first; it shows how far it drifted."
+  },
+  {
+   "mistake": "Changing PLC scaling to hide a faulty sensor",
+   "fix": "Fix the sensor; keep scaling matching the datasheet."
+  }
+ ],
+ "pro_tip": "Label each instrument with its last calibration date; an overdue sticker is the first clue during a fault.",
+ "quiz": [
+  {
+   "q": "What is recorded before adjusting a sensor?",
+   "options": [
+    "As-left",
+    "As-found",
+    "Nothing",
+    "Serial number only"
+   ],
+   "answer": 1,
+   "why": "As-found data shows the drift and whether past products were affected."
+  },
+  {
+   "q": "First thing to check when a sensor input does not change?",
+   "options": [
+    "PLC program",
+    "Sensor power and LED",
+    "HMI screen",
+    "Network"
+   ],
+   "answer": 1,
+   "why": "Start at the source: no power means no signal."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Calibrate",
+   "meaning": "Compare an instrument with a trusted reference and adjust it to read correctly."
+  },
+  {
+   "term": "as found",
+   "meaning": "Readings taken before any adjustment during calibration."
+  },
+  {
+   "term": "as left",
+   "meaning": "Readings taken after adjustment, showing the final accuracy."
+  },
+  {
+   "term": "scaling",
+   "meaning": "Converting raw signal values, such as mA or counts, into engineering units in the PLC."
+  },
+  {
+   "term": "span",
+   "meaning": "The difference between the top and bottom of an instrument's range."
+  },
+  {
+   "term": "tolerance",
+   "meaning": "The largest error allowed before an instrument must be adjusted."
+  }
+ ],
+ "try_today": "Compare one plant temperature or pressure reading with a handheld reference and calculate the error.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 40,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Sensor calibration and troubleshooting"
+}

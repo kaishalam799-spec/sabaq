@@ -139,6 +139,8 @@ dl.gloss dd{margin:0;color:var(--muted)}
 .more{white-space:pre-wrap}
 .lookup{display:flex;gap:8px}
 .lookup input{flex:1;min-width:0;font:inherit;background:var(--tint);color:var(--ink);border:1.5px solid var(--line);border-radius:4px;padding:9px 12px}
+.lookup .go{font:inherit;font-weight:700;background:var(--accent);color:var(--accent-ink);border:0;border-radius:4px;padding:9px 14px;cursor:pointer}
+.web{color:var(--ink);font-weight:600;padding:10px 0}
 .lookup input:focus-visible{outline:3px solid var(--signal);outline-offset:1px}
 .fab{position:fixed;z-index:6;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
   background:var(--accent);color:var(--accent-ink);border:0;border-radius:28px;padding:12px 18px;font-family:var(--f-display);font-weight:700;font-size:17px;letter-spacing:.05em;text-transform:uppercase;box-shadow:0 4px 14px rgba(0,0,0,.25)}
@@ -193,7 +195,8 @@ dl.gloss dd{margin:0;color:var(--muted)}
     <p id="shMeaning"></p>
     <form class="lookup" id="lookForm">
       <label for="lookIn" class="sr">Look up a term</label>
-      <input id="lookIn" type="search" placeholder="Type a term, e.g. Modbus, HMI, PWM" autocomplete="off">
+      <input id="lookIn" type="search" placeholder="Type a term, e.g. Modbus, HMI, PWM" autocomplete="off" enterkeyhint="search">
+      <button type="submit" class="go">Search</button>
     </form>
     <div class="hits" id="hits"></div>
     <p class="hint" id="shHint">Every term from the course is here.</p>
@@ -285,16 +288,22 @@ function showSheet(){ $("scrim").hidden = false; $("sheet").hidden = false; }
 function hideSheet(){ $("scrim").hidden = true; $("sheet").hidden = true; }
 function openTerm(term, meaning){
   $("shTitle").textContent = term; $("shMeaning").textContent = meaning || ""; $("shMeaning").hidden = !meaning;
-  $("lookIn").value = ""; $("hits").replaceChildren(); showSheet(); $("shClose").focus();
+  $("lookIn").value = ""; $("hits").replaceChildren(webLink(term)); showSheet(); $("shClose").focus(); loadGloss();
 }
-function search(q){
-  q = q.trim().toLowerCase();
+const webLink = q => h("a",{class:"web",href:"https://www.google.com/search?q="+encodeURIComponent(q+" industrial automation"),target:"_blank",rel:"noopener"},"Search the web for \u201c"+q+"\u201d \u2192");
+let searchSeq = 0;
+async function search(q){
+  const my = ++searchSeq;
+  await loadGloss();
+  if (my !== searchSeq) return;
+  const raw = q.trim(); q = raw.toLowerCase();
   const list = $("hits"); list.replaceChildren();
   if (!q) return;
   const all = Object.values(GLOSS);
   const hits = all.filter(g => g.term.toLowerCase().includes(q)).concat(all.filter(g => !g.term.toLowerCase().includes(q) && g.meaning.toLowerCase().includes(q))).slice(0, 12);
-  if (!hits.length){ list.append(h("p",{class:"hint"},"Not in Sabaq yet.")); return; }
+  if (!hits.length){ list.append(h("p",{class:"hint"},"Not in Sabaq yet."), webLink(raw)); return; }
   for (const g of hits) list.append(h("button",{type:"button",class:"hit",onclick:()=>openTerm(g.term,g.meaning)}, h("b",null,g.term), h("span",null,g.meaning)));
+  list.append(webLink(raw));
 }
 $("shClose").addEventListener("click", hideSheet);
 $("scrim").addEventListener("click", hideSheet);

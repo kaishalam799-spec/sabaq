@@ -1,0 +1,109 @@
+{
+ "title": "Calibration programmes and systematic sensor diagnosis",
+ "summary": "Run a risk-based calibration programme with traceability, measurement uncertainty and interval optimisation, and isolate faults by half-splitting the signal path.",
+ "why_it_matters": "Audits (ISO 9001, IATF 16949, GMP) require traceable calibration, and systematic diagnosis avoids replacing parts by guesswork.",
+ "key_points": [
+  "Traceability: reference standards need ISO/IEC 17025 calibration with stated uncertainty; keep test uncertainty ratio ≥ 4:1.",
+  "Set intervals from as-found history: extend if consistently within tolerance, shorten after repeated out-of-tolerance finds.",
+  "For HART or IO-Link devices, separate sensor trim (digital) from analog output trim (D/A); trim the right one.",
+  "Half-splitting: measure the signal at a midpoint (marshalling terminal), then move upstream or downstream until the fault is isolated."
+ ],
+ "field_example": {
+  "scenario": "A flow transmitter reads 2% high; the HART value and the PLC value disagree.",
+  "steps": [
+   "Compare PV and loop mA using a HART communicator.",
+   "If PV is right but mA is wrong, trim only the D/A output.",
+   "Recheck mA at the PLC and record as-left results."
+  ]
+ },
+ "numbers": {
+  "title": "Test uncertainty ratio",
+  "working": [
+   "Transmitter tolerance ±0.2% span (0–10 bar) = ±0.02 bar",
+   "Reference gauge uncertainty ±0.004 bar → TUR = 0.02 ÷ 0.004 = 5:1"
+  ],
+  "result": "5:1 meets ≥ 4:1, so the reference is accurate enough for this calibration."
+ },
+ "mistakes": [
+  {
+   "mistake": "Sensor trimming when the D/A is wrong",
+   "fix": "Compare PV versus mA first to decide which trim is needed."
+  },
+  {
+   "mistake": "Using a reference without a traceable certificate",
+   "fix": "Keep valid certificates from an ISO/IEC 17025 lab."
+  }
+ ],
+ "pro_tip": "Fit disconnect-type terminals at marshalling; breaking the loop to measure and simulate mA then takes seconds.",
+ "quiz": [
+  {
+   "q": "Typical minimum test uncertainty ratio?",
+   "options": [
+    "1:1",
+    "2:1",
+    "4:1",
+    "10:1 mandatory"
+   ],
+   "answer": 2,
+   "why": "4:1 is the widely accepted minimum."
+  },
+  {
+   "q": "HART PV correct, loop mA wrong: what to trim?",
+   "options": [
+    "Sensor trim",
+    "D/A output trim",
+    "PLC scaling",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "The digital measurement is fine; the error is in the analog output stage."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Traceability",
+   "meaning": "Linking a measurement to national standards through an unbroken calibration chain."
+  },
+  {
+   "term": "ISO/IEC 17025",
+   "meaning": "Standard for competence of testing and calibration laboratories."
+  },
+  {
+   "term": "test uncertainty ratio",
+   "meaning": "Ratio of device tolerance to reference uncertainty."
+  },
+  {
+   "term": "HART",
+   "meaning": "Protocol sending digital data over 4-20 mA for configuration and diagnostics."
+  },
+  {
+   "term": "sensor trim",
+   "meaning": "Correcting the digital measurement (PV) inside a transmitter against a reference."
+  },
+  {
+   "term": "marshalling",
+   "meaning": "Terminal area cross-wiring field cables to controller I/O."
+  },
+  {
+   "term": "measurement uncertainty",
+   "meaning": "Range of doubt around a measurement, including all error sources."
+  }
+ ],
+ "try_today": "Check your calibration reference's certificate and calculate the TUR for one instrument.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 40,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Sensor calibration and troubleshooting"
+}

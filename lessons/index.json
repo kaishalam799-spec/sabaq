@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:45+05:30",
+ "updated": "2026-12-02T20:48+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -1553,6 +1553,102 @@
      "lang": "Hindi",
      "title": "4-20 mA transmitter, RTD और थर्मोकपल",
      "file": "lessons/037/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "of": 90,
+   "track": "Sensors & Instrumentation",
+   "topic": "Encoders (incremental, absolute, A/B/Z) and high-speed counters",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Encoder interfaces and high-speed counting",
+     "file": "lessons/038/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Encoder इंटरफ़ेस और हाई-स्पीड काउंटिंग",
+     "file": "lessons/038/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Encoders and high-speed counters",
+     "file": "lessons/038/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Encoder और high-speed counter",
+     "file": "lessons/038/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "of": 90,
+   "track": "Sensors & Instrumentation",
+   "topic": "Load cells, pressure, flow and level measurement",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Process measurement selection and installation",
+     "file": "lessons/039/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "प्रोसेस मापन का चयन और इंस्टॉलेशन",
+     "file": "lessons/039/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Load cells, pressure, flow and level",
+     "file": "lessons/039/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "लोड सेल, प्रेशर, फ़्लो और लेवल",
+     "file": "lessons/039/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "of": 90,
+   "track": "Sensors & Instrumentation",
+   "topic": "Sensor calibration and troubleshooting",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Calibration programmes and systematic sensor diagnosis",
+     "file": "lessons/040/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "कैलिब्रेशन प्रोग्राम और व्यवस्थित सेंसर डायग्नोसिस",
+     "file": "lessons/040/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Sensor calibration and troubleshooting",
+     "file": "lessons/040/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "सेंसर कैलिब्रेशन और ट्रबलशूटिंग",
+     "file": "lessons/040/beginner-Hindi.json"
     }
    ]
   },

@@ -1,0 +1,105 @@
+{
+ "title": "Load cells, pressure, flow and level",
+ "summary": "Load cells measure weight, pressure transmitters measure fluid pressure, and flow and level instruments tell you how much is moving or stored.",
+ "why_it_matters": "Batching, filling, dosing and tank safety all rely on these measurements being right.",
+ "key_points": [
+  "A load cell bends slightly under load; strain gauges turn that into a millivolt signal for a weighing indicator.",
+  "Pressure transmitters read gauge, absolute or differential pressure, usually in bar, and send 4-20 mA.",
+  "Common flowmeters: electromagnetic for conductive liquids, vortex for steam and gas, Coriolis for mass flow.",
+  "Level can be measured by pressure at the bottom, radar or ultrasonic from the top, or float switches."
+ ],
+ "field_example": {
+  "scenario": "A filling machine's weights drift during the day.",
+  "steps": [
+   "Check for cables, hoses or product touching the weighing frame.",
+   "Re-zero the scale with the empty container.",
+   "Calibrate with a known test weight."
+  ]
+ },
+ "numbers": {
+  "title": "Level from pressure",
+  "working": [
+   "Water: pressure rises about 0.098 bar per metre",
+   "Reading 0.29 bar → level ≈ 0.29 ÷ 0.098 ≈ 3.0 m"
+  ],
+  "result": "A bottom pressure transmitter shows the tank holds about 3 m of water."
+ },
+ "mistakes": [
+  {
+   "mistake": "Standing on or welding near load cells",
+   "fix": "Protect cells; welding current through them destroys them."
+  },
+  {
+   "mistake": "Magnetic flowmeter on oil or pure water",
+   "fix": "Mag meters need conductive liquids; use another type."
+  }
+ ],
+ "pro_tip": "Always isolate and vent a pressure transmitter through its valve manifold before removing it.",
+ "quiz": [
+  {
+   "q": "Which flowmeter needs a conductive liquid?",
+   "options": [
+    "Coriolis",
+    "Electromagnetic",
+    "Vortex",
+    "Ultrasonic"
+   ],
+   "answer": 1,
+   "why": "It measures voltage induced in a conductive liquid moving through a magnetic field."
+  },
+  {
+   "q": "What does a load cell measure?",
+   "options": [
+    "Temperature",
+    "Force or weight",
+    "Flow",
+    "Speed"
+   ],
+   "answer": 1,
+   "why": "Its strain gauges respond to force."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "load cell",
+   "meaning": "A force sensor using strain gauges, used for weighing tanks, hoppers and scales."
+  },
+  {
+   "term": "strain gauges",
+   "meaning": "Thin resistive foils whose resistance changes as they stretch."
+  },
+  {
+   "term": "Pressure transmitters",
+   "meaning": "Instruments that convert pressure into a 4-20 mA or digital signal."
+  },
+  {
+   "term": "electromagnetic",
+   "meaning": "Flowmeter type using a magnetic field to measure conductive liquid flow."
+  },
+  {
+   "term": "Coriolis",
+   "meaning": "Flowmeter that measures mass flow directly from tube vibration."
+  },
+  {
+   "term": "radar",
+   "meaning": "Level measurement using microwave reflections from the surface."
+  }
+ ],
+ "try_today": "Identify one pressure, flow or level instrument in your plant and note its range and output type.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 39,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Load cells, pressure, flow and level measurement"
+}

@@ -24,10 +24,25 @@
   "meaning": "Standard analog current signal where 4 mA is minimum and 20 mA is maximum of a range.",
   "lesson": 37
  },
+ "4× counting": {
+  "term": "4× counting",
+  "meaning": "Counting every rising and falling edge of A and B, giving four counts per pulse.",
+  "lesson": 38
+ },
+ "5-valve manifold": {
+  "term": "5-valve manifold",
+  "meaning": "Valve block for isolating, equalising and venting DP transmitters.",
+  "lesson": 39
+ },
  "8e1": {
   "term": "8E1",
   "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults.",
   "lesson": 1
+ },
+ "absolute encoder": {
+  "term": "absolute encoder",
+  "meaning": "An encoder that reports a unique position value even after power loss.",
+  "lesson": 38
  },
  "absolute maximum ratings": {
   "term": "Absolute Maximum Ratings",
@@ -139,6 +154,16 @@
   "meaning": "A rule that chemical ageing rate roughly doubles per 10 °C rise. It is used to estimate electrolytic capacitor life.",
   "lesson": 9
  },
+ "as found": {
+  "term": "as found",
+  "meaning": "Readings taken before any adjustment during calibration.",
+  "lesson": 40
+ },
+ "as left": {
+  "term": "as left",
+  "meaning": "Readings taken after adjustment, showing the final accuracy.",
+  "lesson": 40
+ },
  "as-built": {
   "term": "as-built",
   "meaning": "The drawing revision that matches what was actually installed after commissioning.",
@@ -213,6 +238,11 @@
   "term": "bimetal",
   "meaning": "Two metals bonded together that bend when heated. In breakers and overload relays they trip the contacts on sustained overcurrent.",
   "lesson": 7
+ },
+ "biss-c": {
+  "term": "BiSS-C",
+  "meaning": "Open bidirectional serial encoder protocol with fast cycle times.",
+  "lesson": 38
  },
  "bits": {
   "term": "bits",
@@ -323,6 +353,11 @@
   "term": "cable schedule",
   "meaning": "A table of every cable in a project with its tag, type, size, length and both ends.",
   "lesson": 21
+ },
+ "calibrate": {
+  "term": "Calibrate",
+  "meaning": "Compare an instrument with a trusted reference and adjust it to read correctly.",
+  "lesson": 40
  },
  "can": {
   "term": "CAN",
@@ -488,6 +523,11 @@
   "term": "coordination study",
   "meaning": "An engineering study of fault levels and device curves to set all protection correctly.",
   "lesson": 23
+ },
+ "coriolis": {
+  "term": "Coriolis",
+  "meaning": "Flowmeter that measures mass flow directly from tube vibration.",
+  "lesson": 39
  },
  "corner-cube reflectors": {
   "term": "corner-cube reflectors",
@@ -754,6 +794,11 @@
   "meaning": "High-value polarized capacitors used in power supplies and drives. They age with heat and are a common failure point.",
   "lesson": 9
  },
+ "electromagnetic": {
+  "term": "electromagnetic",
+  "meaning": "Flowmeter type using a magnetic field to measure conductive liquid flow.",
+  "lesson": 39
+ },
  "electronic circuit breakers": {
   "term": "electronic circuit breakers",
   "meaning": "24 V DC protection modules that limit and trip branch currents selectively.",
@@ -773,6 +818,11 @@
   "term": "encoder",
   "meaning": "A sensor on the motor shaft that reports its position or speed.",
   "lesson": 31
+ },
+ "endat": {
+  "term": "EnDat",
+  "meaning": "Heidenhain's bidirectional encoder interface with diagnostics.",
+  "lesson": 38
  },
  "energy meter": {
   "term": "energy meter",
@@ -843,6 +893,11 @@
   "term": "fail-safe bias",
   "meaning": "A pull-up and pull-down resistor pair that holds the idle bus in a defined state. Without it, receivers can read noise as data when no device is transmitting.",
   "lesson": 1
+ },
+ "false-echo suppression": {
+  "term": "false-echo suppression",
+  "meaning": "Radar function mapping and ignoring reflections from tank internals.",
+  "lesson": 39
  },
  "farads": {
   "term": "farads",
@@ -984,6 +1039,16 @@
   "meaning": "Magnetic sensors that detect rotor magnet position for commutation.",
   "lesson": 32
  },
+ "hardware latch": {
+  "term": "hardware latch",
+  "meaning": "Counter feature that captures the count instantly on an input edge.",
+  "lesson": 38
+ },
+ "hart": {
+  "term": "HART",
+  "meaning": "Protocol sending digital data over 4-20 mA for configuration and diagnostics.",
+  "lesson": 40
+ },
  "hasp": {
   "term": "hasp",
   "meaning": "A metal clip with many holes so several workers can each fit their own lock on one isolator.",
@@ -1006,8 +1071,8 @@
  },
  "high-speed counter": {
   "term": "high-speed counter",
-  "meaning": "A special PLC input that counts pulses in hardware, independent of the scan. It is used for encoders and fast sensors that normal inputs would miss.",
-  "lesson": 48
+  "meaning": "Special PLC hardware that counts fast pulses independent of the scan.",
+  "lesson": 38
  },
  "hmi": {
   "term": "HMI",
@@ -1033,6 +1098,11 @@
   "term": "holdup",
   "meaning": "How long a supply keeps its output during a short mains interruption, typically 20 ms or more.",
   "lesson": 26
+ },
+ "htl": {
+  "term": "HTL",
+  "meaning": "High Threshold Logic encoder output at 10–30 V, noise-tolerant but slower.",
+  "lesson": 38
  },
  "hysteresis": {
   "term": "hysteresis",
@@ -1154,6 +1224,11 @@
   "meaning": "The heat energy reaching a worker during an arc flash, measured in cal/cm². PPE is chosen to withstand it.",
   "lesson": 8
  },
+ "incremental encoder": {
+  "term": "incremental encoder",
+  "meaning": "An encoder that outputs pulses as the shaft turns; position is found by counting.",
+  "lesson": 38
+ },
  "inductive proximity sensors": {
   "term": "Inductive proximity sensors",
   "meaning": "Sensors that detect metal using a magnetic field, with no contact.",
@@ -1248,6 +1323,11 @@
   "term": "Ir",
   "meaning": "Overload current setting of the relay or MPCB, normally the motor full-load current.",
   "lesson": 24
+ },
+ "iso/iec 17025": {
+  "term": "ISO/IEC 17025",
+  "meaning": "Standard for competence of testing and calibration laboratories.",
+  "lesson": 40
  },
  "isolation": {
   "term": "Isolation",
@@ -1389,6 +1469,11 @@
   "meaning": "A temporary breaker setting that removes intentional delays so faults clear much faster during live work.",
   "lesson": 8
  },
+ "marshalling": {
+  "term": "marshalling",
+  "meaning": "Terminal area cross-wiring field cables to controller I/O.",
+  "lesson": 40
+ },
  "master": {
   "term": "master",
   "meaning": "The device that starts every conversation on a Modbus network, usually a PLC, HMI or SCADA computer. Only one master is allowed on a Modbus RTU line.",
@@ -1408,6 +1493,11 @@
   "term": "MCCB",
   "meaning": "Moulded Case Circuit Breaker, a larger breaker with higher ratings and often adjustable trip settings.",
   "lesson": 23
+ },
+ "measurement uncertainty": {
+  "term": "measurement uncertainty",
+  "meaning": "Range of doubt around a measurement, including all error sources.",
+  "lesson": 40
  },
  "mechanical interlock": {
   "term": "Mechanical interlock",
@@ -1458,6 +1548,11 @@
   "term": "MTPA",
   "meaning": "Maximum Torque Per Ampere: choosing id and iq for the most torque per current.",
   "lesson": 32
+ },
+ "mv/v": {
+  "term": "mV/V",
+  "meaning": "Load cell sensitivity: millivolts output per volt of excitation at full capacity.",
+  "lesson": 39
  },
  "mω": {
   "term": "MΩ",
@@ -1538,6 +1633,11 @@
   "term": "Ohm's law",
   "meaning": "The rule V = I × R linking voltage, current and resistance. It is the first tool for checking loads and finding faults.",
   "lesson": 2
+ },
+ "oiml r76": {
+  "term": "OIML R76",
+  "meaning": "International recommendation for non-automatic weighing instruments used in trade.",
+  "lesson": 39
  },
  "op-amp": {
   "term": "op-amp",
@@ -1714,6 +1814,16 @@
   "meaning": "Personal protective equipment such as arc-rated clothing, face shields and insulated gloves.",
   "lesson": 8
  },
+ "ppr": {
+  "term": "PPR",
+  "meaning": "Pulses Per Revolution, the number of pulses per turn on one channel.",
+  "lesson": 38
+ },
+ "pressure transmitters": {
+  "term": "Pressure transmitters",
+  "meaning": "Instruments that convert pressure into a 4-20 mA or digital signal.",
+  "lesson": 39
+ },
  "process image": {
   "term": "process image",
   "meaning": "The memory copy of inputs and outputs that a PLC updates once per cycle. Logic reads and writes the image, so data stays consistent through the scan.",
@@ -1773,6 +1883,11 @@
   "term": "PWM",
   "meaning": "Pulse Width Modulation: switching on and off rapidly, with the ON-time ratio setting the average power.",
   "lesson": 16
+ },
+ "radar": {
+  "term": "radar",
+  "meaning": "Level measurement using microwave reflections from the surface.",
+  "lesson": 39
  },
  "rail-to-rail": {
   "term": "rail-to-rail",
@@ -1954,6 +2069,11 @@
   "meaning": "When a motor's iron cannot carry more magnetic flux, current rises sharply and heat increases.",
   "lesson": 3
  },
+ "scaling": {
+  "term": "scaling",
+  "meaning": "Converting raw signal values, such as mA or counts, into engineering units in the PLC.",
+  "lesson": 40
+ },
  "scan time": {
   "term": "scan time",
   "meaning": "The time a PLC takes to complete one loop of input read, logic solve and output write. It is shown in the PLC's diagnostics and is usually a few milliseconds.",
@@ -1989,6 +2109,11 @@
   "meaning": "Safety Extra-Low Voltage, a circuit kept safe to touch by isolation from mains.",
   "lesson": 18
  },
+ "sensor trim": {
+  "term": "sensor trim",
+  "meaning": "Correcting the digital measurement (PV) inside a transmitter against a reference.",
+  "lesson": 40
+ },
  "series": {
   "term": "series",
   "meaning": "Connected one after another in the same path, so the same current flows through all parts. An ammeter must be in series with the load.",
@@ -2016,8 +2141,8 @@
  },
  "shielded twisted pair": {
   "term": "shielded twisted pair",
-  "meaning": "A twisted pair cable with a foil or braid screen around it. On RS-485 the shield is usually bonded to PE at one point to drain noise from nearby motor cables.",
-  "lesson": 1
+  "meaning": "Cable with twisted wire pairs and a metal screen to reduce noise.",
+  "lesson": 38
  },
  "shoot-through": {
   "term": "shoot-through",
@@ -2104,15 +2229,30 @@
   "meaning": "An input or output that supplies current from +24 V. A sourcing PLC input is used with NPN sensors.",
   "lesson": 36
  },
+ "span": {
+  "term": "span",
+  "meaning": "The difference between the top and bottom of an instrument's range.",
+  "lesson": 40
+ },
  "spi": {
   "term": "SPI",
   "meaning": "Serial Peripheral Interface, a fast clocked link between a master chip and devices like displays, ADCs and memory.",
   "lesson": 15
  },
+ "square-root extraction": {
+  "term": "square-root extraction",
+  "meaning": "Converting a DP signal to linear flow by taking the square root.",
+  "lesson": 39
+ },
  "squirrel cage": {
   "term": "squirrel cage",
   "meaning": "A rotor made of bars shorted by end rings, simple and very robust.",
   "lesson": 27
+ },
+ "ssi": {
+  "term": "SSI",
+  "meaning": "Synchronous Serial Interface for reading absolute encoder positions.",
+  "lesson": 38
  },
  "ssr": {
   "term": "SSR",
@@ -2168,6 +2308,16 @@
   "term": "stored charge",
   "meaning": "Energy left in capacitors after power is removed. VFDs and power supplies can hold dangerous voltage for minutes.",
   "lesson": 8
+ },
+ "straight runs": {
+  "term": "straight runs",
+  "meaning": "Lengths of straight pipe upstream and downstream needed for a stable flow profile.",
+  "lesson": 39
+ },
+ "strain gauges": {
+  "term": "strain gauges",
+  "meaning": "Thin resistive foils whose resistance changes as they stretch.",
+  "lesson": 39
  },
  "supply disconnecting device": {
   "term": "supply disconnecting device",
@@ -2243,6 +2393,11 @@
   "term": "test conditions",
   "meaning": "The temperature, voltage and load under which a datasheet value was measured. Real conditions may differ.",
   "lesson": 18
+ },
+ "test uncertainty ratio": {
+  "term": "test uncertainty ratio",
+  "meaning": "Ratio of device tolerance to reference uncertainty.",
+  "lesson": 40
  },
  "thdi": {
   "term": "THDi",
@@ -2324,10 +2479,20 @@
   "meaning": "An earthing system where neutral and protective earth are separate conductors from the transformer onward. It gives clean earthing for electronics.",
   "lesson": 4
  },
+ "tolerance": {
+  "term": "tolerance",
+  "meaning": "The largest error allowed before an instrument must be adjusted.",
+  "lesson": 40
+ },
  "torque proving": {
   "term": "torque proving",
   "meaning": "Drive check that the motor produces torque before releasing the brake.",
   "lesson": 29
+ },
+ "traceability": {
+  "term": "Traceability",
+  "meaning": "Linking a measurement to national standards through an unbroken calibration chain.",
+  "lesson": 40
  },
  "transistor": {
   "term": "transistor",
@@ -2368,6 +2533,11 @@
   "term": "turnaround",
   "meaning": "The delay between a slave receiving a request and starting its reply. Slow devices can take tens of milliseconds, which often dominates the poll cycle.",
   "lesson": 1
+ },
+ "turndown": {
+  "term": "turndown",
+  "meaning": "Ratio of maximum to minimum measurable flow with stated accuracy.",
+  "lesson": 39
  },
  "tvs": {
   "term": "TVS",
@@ -2453,6 +2623,11 @@
   "term": "watchdog",
   "meaning": "A timer that resets the processor if software stops refreshing it, recovering from hangs.",
   "lesson": 14
+ },
+ "wiegand": {
+  "term": "Wiegand",
+  "meaning": "Battery-free multi-turn counting using magnetic wire pulses.",
+  "lesson": 38
  },
  "worm gearboxes": {
   "term": "Worm gearboxes",

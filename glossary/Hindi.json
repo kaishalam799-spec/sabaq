@@ -24,10 +24,25 @@
   "meaning": "स्टैंडर्ड एनालॉग करंट सिग्नल जिसमें 4 mA रेंज का न्यूनतम और 20 mA अधिकतम है।",
   "lesson": 37
  },
+ "4× counting": {
+  "term": "4× counting",
+  "meaning": "A और B के हर उठते-गिरते एज को गिनना, प्रति पल्स चार काउंट।",
+  "lesson": 38
+ },
+ "5-valve manifold": {
+  "term": "5-valve manifold",
+  "meaning": "DP transmitter को आइसोलेट, इक्वलाइज़ और वेंट करने का वाल्व ब्लॉक।",
+  "lesson": 39
+ },
  "8e1": {
   "term": "8E1",
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
   "lesson": 1
+ },
+ "absolute encoder": {
+  "term": "Absolute encoder",
+  "meaning": "पावर जाने के बाद भी अनोखा पोज़िशन मान बताने वाला encoder।",
+  "lesson": 38
  },
  "absolute maximum ratings": {
   "term": "Absolute Maximum Ratings",
@@ -139,6 +154,16 @@
   "meaning": "नियम कि रासायनिक ageing की दर हर 10 °C बढ़ने पर लगभग दोगुनी होती है। Electrolytic capacitor की लाइफ़ का अनुमान इसी से लगता है।",
   "lesson": 9
  },
+ "as found": {
+  "term": "as found",
+  "meaning": "कैलिब्रेशन में किसी भी एडजस्टमेंट से पहले ली गई रीडिंग।",
+  "lesson": 40
+ },
+ "as left": {
+  "term": "as left",
+  "meaning": "एडजस्टमेंट के बाद ली गई रीडिंग, अंतिम सटीकता दिखाती है।",
+  "lesson": 40
+ },
  "as-built": {
   "term": "as-built",
   "meaning": "कमिशनिंग के बाद असल में लगी चीज़ों से मेल खाने वाला ड्रॉइंग रिविज़न।",
@@ -213,6 +238,11 @@
   "term": "bimetal",
   "meaning": "दो धातुएँ जुड़ी हुई जो गरम होने पर मुड़ती हैं। ब्रेकर और overload relay में लगातार ज़्यादा करंट पर ये कॉन्टैक्ट ट्रिप करती हैं।",
   "lesson": 7
+ },
+ "biss-c": {
+  "term": "BiSS-C",
+  "meaning": "तेज़ साइकिल समय वाला खुला द्विदिशी सीरियल encoder प्रोटोकॉल।",
+  "lesson": 38
  },
  "bits": {
   "term": "bits",
@@ -323,6 +353,11 @@
   "term": "Cable schedule",
   "meaning": "प्रोजेक्ट की हर केबल की तालिका: टैग, टाइप, साइज़, लंबाई और दोनों सिरे।",
   "lesson": 21
+ },
+ "calibrate": {
+  "term": "Calibrate",
+  "meaning": "इंस्ट्रूमेंट को भरोसेमंद रेफ़रेंस से मिलाकर सही पढ़ने के लिए एडजस्ट करना।",
+  "lesson": 40
  },
  "can": {
   "term": "CAN",
@@ -488,6 +523,11 @@
   "term": "Coordination study",
   "meaning": "फ़ॉल्ट लेवल और डिवाइस curve का इंजीनियरिंग अध्ययन, ताकि सारा प्रोटेक्शन सही सेट हो।",
   "lesson": 23
+ },
+ "coriolis": {
+  "term": "Coriolis",
+  "meaning": "ट्यूब कंपन से सीधे मास फ़्लो मापने वाला फ़्लोमीटर।",
+  "lesson": 39
  },
  "corner-cube reflectors": {
   "term": "Corner-cube reflectors",
@@ -754,6 +794,11 @@
   "meaning": "पावर सप्लाई और ड्राइव में लगने वाले ऊँची वैल्यू के polarized capacitor। गर्मी से पुराने होते हैं और अक्सर ख़राब होते हैं।",
   "lesson": 9
  },
+ "electromagnetic": {
+  "term": "electromagnetic",
+  "meaning": "चुंबकीय क्षेत्र से चालक तरल का फ़्लो मापने वाला फ़्लोमीटर टाइप।",
+  "lesson": 39
+ },
  "electronic circuit breakers": {
   "term": "electronic circuit breakers",
   "meaning": "24 V DC प्रोटेक्शन मॉड्यूल जो ब्रांच करंट सीमित करते और selective ट्रिप करते हैं।",
@@ -773,6 +818,11 @@
   "term": "encoder",
   "meaning": "मोटर शाफ़्ट पर सेंसर जो पोज़िशन या स्पीड बताता है।",
   "lesson": 31
+ },
+ "endat": {
+  "term": "EnDat",
+  "meaning": "Heidenhain का डायग्नोस्टिक्स वाला द्विदिशी encoder इंटरफ़ेस।",
+  "lesson": 38
  },
  "energy meter": {
   "term": "energy meter",
@@ -843,6 +893,11 @@
   "term": "fail-safe bias",
   "meaning": "pull-up और pull-down रेज़िस्टर की जोड़ी जो खाली बस को तय हालत में रखती है। इसके बिना, जब कोई डिवाइस नहीं भेज रहा, रिसीवर नॉइज़ को डेटा समझ सकता है।",
   "lesson": 1
+ },
+ "false-echo suppression": {
+  "term": "false-echo suppression",
+  "meaning": "Radar फ़ंक्शन जो टैंक के अंदरूनी हिस्सों के परावर्तन मैप करके नज़रअंदाज़ करता है।",
+  "lesson": 39
  },
  "farads": {
   "term": "farads",
@@ -979,6 +1034,16 @@
   "meaning": "चुंबकीय सेंसर जो कम्यूटेशन के लिए रोटर चुंबक की पोज़िशन पकड़ते हैं।",
   "lesson": 32
  },
+ "hardware latch": {
+  "term": "hardware latch",
+  "meaning": "काउंटर फ़ीचर जो इनपुट एज पर तुरंत काउंट पकड़ लेता है।",
+  "lesson": 38
+ },
+ "hart": {
+  "term": "HART",
+  "meaning": "4-20 mA पर डिजिटल डेटा भेजने वाला प्रोटोकॉल, कॉन्फ़िगरेशन और डायग्नोस्टिक्स के लिए।",
+  "lesson": 40
+ },
  "hasp": {
   "term": "hasp",
   "meaning": "कई छेद वाला धातु क्लिप, ताकि कई कर्मचारी एक ही isolator पर अपना-अपना ताला लगा सकें।",
@@ -1001,8 +1066,8 @@
  },
  "high-speed counter": {
   "term": "high-speed counter",
-  "meaning": "PLC का ख़ास इनपुट जो scan से अलग, हार्डवेयर में पल्स गिनता है। यह encoder और तेज़ सेंसर के लिए इस्तेमाल होता है।",
-  "lesson": 48
+  "meaning": "PLC का विशेष हार्डवेयर जो स्कैन से अलग तेज़ पल्स गिनता है।",
+  "lesson": 38
  },
  "hmi": {
   "term": "HMI",
@@ -1028,6 +1093,11 @@
   "term": "holdup",
   "meaning": "छोटे मेन कट में सप्लाई कितनी देर आउटपुट बनाए रखती है, आमतौर पर 20 ms या ज़्यादा।",
   "lesson": 26
+ },
+ "htl": {
+  "term": "HTL",
+  "meaning": "10–30 V पर High Threshold Logic encoder आउटपुट, नॉइज़ सहने वाला पर धीमा।",
+  "lesson": 38
  },
  "hysteresis": {
   "term": "hysteresis",
@@ -1149,6 +1219,11 @@
   "meaning": "Arc flash में कर्मचारी तक पहुँचने वाली गर्मी ऊर्जा, cal/cm² में। PPE इसे सहने लायक चुना जाता है।",
   "lesson": 8
  },
+ "incremental encoder": {
+  "term": "Incremental encoder",
+  "meaning": "शाफ़्ट घूमने पर पल्स देने वाला encoder; पोज़िशन गिनकर मिलती है।",
+  "lesson": 38
+ },
  "inductive proximity sensors": {
   "term": "Inductive proximity sensors",
   "meaning": "चुंबकीय क्षेत्र से बिना छुए धातु पकड़ने वाले सेंसर।",
@@ -1243,6 +1318,11 @@
   "term": "Ir",
   "meaning": "Relay या MPCB की ओवरलोड करंट सेटिंग, आमतौर पर मोटर का full-load current।",
   "lesson": 24
+ },
+ "iso/iec 17025": {
+  "term": "ISO/IEC 17025",
+  "meaning": "टेस्टिंग और कैलिब्रेशन लैब की क्षमता का स्टैंडर्ड।",
+  "lesson": 40
  },
  "isolation": {
   "term": "Isolation",
@@ -1384,6 +1464,11 @@
   "meaning": "ब्रेकर की अस्थायी सेटिंग जो जानबूझकर रखी delay हटाती है, ताकि चालू काम के दौरान फ़ॉल्ट बहुत जल्दी कटे।",
   "lesson": 8
  },
+ "marshalling": {
+  "term": "Marshalling",
+  "meaning": "फ़ील्ड केबल और कंट्रोलर I/O के बीच क्रॉस-वायरिंग टर्मिनल क्षेत्र।",
+  "lesson": 40
+ },
  "master": {
   "term": "master",
   "meaning": "Modbus नेटवर्क पर हर बातचीत शुरू करने वाला डिवाइस, आमतौर पर PLC, HMI या SCADA कंप्यूटर। एक Modbus RTU लाइन पर सिर्फ़ एक master हो सकता है।",
@@ -1403,6 +1488,11 @@
   "term": "MCCB",
   "meaning": "Moulded Case Circuit Breaker, ऊँची रेटिंग वाला बड़ा ब्रेकर, अक्सर ट्रिप सेटिंग बदलने योग्य।",
   "lesson": 23
+ },
+ "measurement uncertainty": {
+  "term": "measurement uncertainty",
+  "meaning": "माप के आसपास संदेह की सीमा, जिसमें सभी त्रुटि स्रोत शामिल हों।",
+  "lesson": 40
  },
  "mechanical interlock": {
   "term": "Mechanical interlock",
@@ -1453,6 +1543,11 @@
   "term": "MTPA",
   "meaning": "Maximum Torque Per Ampere: प्रति करंट सबसे ज़्यादा टॉर्क के लिए id और iq चुनना।",
   "lesson": 32
+ },
+ "mv/v": {
+  "term": "mV/V",
+  "meaning": "लोड सेल संवेदनशीलता: पूरी क्षमता पर प्रति वोल्ट एक्साइटेशन मिलीवोल्ट आउटपुट।",
+  "lesson": 39
  },
  "mω": {
   "term": "MΩ",
@@ -1533,6 +1628,11 @@
   "term": "Ohm's law",
   "meaning": "नियम V = I × R, जो वोल्टेज, करंट और रेज़िस्टेंस को जोड़ता है। लोड जाँचने और फ़ॉल्ट ढूँढने का पहला औज़ार यही है।",
   "lesson": 2
+ },
+ "oiml r76": {
+  "term": "OIML R76",
+  "meaning": "व्यापार में इस्तेमाल होने वाले नॉन-ऑटोमैटिक वेइंग इंस्ट्रूमेंट की अंतरराष्ट्रीय सिफ़ारिश।",
+  "lesson": 39
  },
  "op-amp": {
   "term": "Op-amp",
@@ -1714,6 +1814,16 @@
   "meaning": "व्यक्तिगत सुरक्षा उपकरण, जैसे arc-rated कपड़े, फ़ेस शील्ड और इंसुलेटेड दस्ताने।",
   "lesson": 8
  },
+ "ppr": {
+  "term": "PPR",
+  "meaning": "Pulses Per Revolution, एक चैनल पर प्रति चक्कर पल्स की संख्या।",
+  "lesson": 38
+ },
+ "pressure transmitters": {
+  "term": "Pressure transmitters",
+  "meaning": "इंस्ट्रूमेंट जो प्रेशर को 4-20 mA या डिजिटल सिग्नल में बदलते हैं।",
+  "lesson": 39
+ },
  "process image": {
   "term": "process image",
   "meaning": "इनपुट और आउटपुट की मेमोरी कॉपी जिसे PLC हर cycle में एक बार अपडेट करता है। लॉजिक इसी image को पढ़ता-लिखता है, ताकि scan भर डेटा एक जैसा रहे।",
@@ -1773,6 +1883,11 @@
   "term": "PWM",
   "meaning": "Pulse Width Modulation: तेज़ी से ON-OFF करना, जिसमें ON-टाइम का अनुपात औसत पावर तय करता है।",
   "lesson": 16
+ },
+ "radar": {
+  "term": "radar",
+  "meaning": "सतह से माइक्रोवेव परावर्तन से लेवल माप।",
+  "lesson": 39
  },
  "rail-to-rail": {
   "term": "rail-to-rail",
@@ -1954,6 +2069,11 @@
   "meaning": "जब मोटर का लोहा और चुंबकीय flux नहीं ले पाता, तो करंट तेज़ी से बढ़ता है और गर्मी बढ़ती है।",
   "lesson": 3
  },
+ "scaling": {
+  "term": "scaling",
+  "meaning": "PLC में mA या काउंट जैसे कच्चे मान को इंजीनियरिंग यूनिट में बदलना।",
+  "lesson": 40
+ },
  "scan time": {
   "term": "scan time",
   "meaning": "PLC को input read, logic solve और output write का एक पूरा लूप करने में लगने वाला समय। यह डायग्नॉस्टिक्स में दिखता है और आमतौर पर कुछ मिलीसेकंड होता है।",
@@ -2015,9 +2135,9 @@
   "lesson": 17
  },
  "shielded twisted pair": {
-  "term": "shielded twisted pair",
-  "meaning": "twisted pair केबल जिसके चारों ओर फ़ॉइल या ब्रेड की शील्ड होती है। RS-485 में शील्ड आमतौर पर एक ही जगह PE से जोड़ी जाती है ताकि पास की मोटर केबल का नॉइज़ निकल जाए।",
-  "lesson": 1
+  "term": "Shielded twisted pair",
+  "meaning": "मुड़े तार जोड़ों और धातु स्क्रीन वाली केबल जो नॉइज़ घटाती है।",
+  "lesson": 38
  },
  "shoot-through": {
   "term": "shoot-through",
@@ -2104,15 +2224,30 @@
   "meaning": "ऐसा इनपुट या आउटपुट जो +24 V से करंट देता है। NPN सेंसर के साथ sourcing PLC इनपुट लगता है।",
   "lesson": 36
  },
+ "span": {
+  "term": "span",
+  "meaning": "इंस्ट्रूमेंट रेंज के ऊपर और नीचे का अंतर।",
+  "lesson": 40
+ },
  "spi": {
   "term": "SPI",
   "meaning": "Serial Peripheral Interface, मास्टर चिप और डिस्प्ले, ADC व मेमोरी जैसे डिवाइस के बीच तेज़ क्लॉक वाला लिंक।",
   "lesson": 15
  },
+ "square-root extraction": {
+  "term": "square-root extraction",
+  "meaning": "वर्गमूल लेकर DP सिग्नल को रैखिक फ़्लो में बदलना।",
+  "lesson": 39
+ },
  "squirrel cage": {
   "term": "squirrel cage",
   "meaning": "छड़ों और सिरे की रिंग से बना रोटर, सरल और बहुत मज़बूत।",
   "lesson": 27
+ },
+ "ssi": {
+  "term": "SSI",
+  "meaning": "Absolute encoder पोज़िशन पढ़ने का Synchronous Serial Interface।",
+  "lesson": 38
  },
  "ssr": {
   "term": "SSR",
@@ -2168,6 +2303,16 @@
   "term": "stored charge",
   "meaning": "पावर हटाने के बाद कैपेसिटर में बची ऊर्जा। VFD और पावर सप्लाई मिनटों तक ख़तरनाक वोल्टेज रख सकते हैं।",
   "lesson": 8
+ },
+ "straight runs": {
+  "term": "straight runs",
+  "meaning": "स्थिर फ़्लो प्रोफ़ाइल के लिए ऊपर और नीचे ज़रूरी सीधी पाइप लंबाई।",
+  "lesson": 39
+ },
+ "strain gauges": {
+  "term": "strain gauges",
+  "meaning": "पतली रेज़िस्टिव पन्नी जिसका रेज़िस्टेंस खिंचने पर बदलता है।",
+  "lesson": 39
  },
  "supply disconnecting device": {
   "term": "supply disconnecting device",
@@ -2233,6 +2378,11 @@
   "term": "test conditions",
   "meaning": "वह तापमान, वोल्टेज और लोड जिस पर datasheet की वैल्यू नापी गई। असली हालात अलग हो सकते हैं।",
   "lesson": 18
+ },
+ "test uncertainty ratio": {
+  "term": "test uncertainty ratio",
+  "meaning": "डिवाइस tolerance और रेफ़रेंस अनिश्चितता का अनुपात।",
+  "lesson": 40
  },
  "thdi": {
   "term": "THDi",
@@ -2309,10 +2459,20 @@
   "meaning": "अर्थिंग सिस्टम जिसमें ट्रांसफ़ॉर्मर से आगे न्यूट्रल और प्रोटेक्टिव अर्थ अलग तार होते हैं। इलेक्ट्रॉनिक्स के लिए साफ़ अर्थिंग देता है।",
   "lesson": 4
  },
+ "tolerance": {
+  "term": "tolerance",
+  "meaning": "इंस्ट्रूमेंट एडजस्ट करने से पहले अनुमत सबसे बड़ी त्रुटि।",
+  "lesson": 40
+ },
  "torque proving": {
   "term": "torque proving",
   "meaning": "ब्रेक खोलने से पहले ड्राइव की जाँच कि मोटर टॉर्क बना रही है।",
   "lesson": 29
+ },
+ "traceability": {
+  "term": "Traceability",
+  "meaning": "माप को अटूट कैलिब्रेशन श्रृंखला से राष्ट्रीय स्टैंडर्ड तक जोड़ना।",
+  "lesson": 40
  },
  "transistor": {
   "term": "transistor",
@@ -2353,6 +2513,11 @@
   "term": "turnaround",
   "meaning": "slave को रिक्वेस्ट मिलने और जवाब शुरू करने के बीच की देरी। धीमे डिवाइस दसियों मिलीसेकंड लेते हैं, जो अक्सर poll cycle का बड़ा हिस्सा होता है।",
   "lesson": 1
+ },
+ "turndown": {
+  "term": "turndown",
+  "meaning": "बताई सटीकता के साथ अधिकतम और न्यूनतम मापने योग्य फ़्लो का अनुपात।",
+  "lesson": 39
  },
  "tvs": {
   "term": "TVS",
@@ -2439,6 +2604,11 @@
   "meaning": "ऐसा टाइमर जो सॉफ़्टवेयर के रीफ़्रेश बंद करने पर प्रोसेसर रीसेट करता है, हैंग से उबारता है।",
   "lesson": 14
  },
+ "wiegand": {
+  "term": "Wiegand",
+  "meaning": "चुंबकीय तार पल्स से बिना बैटरी मल्टी-टर्न गिनती।",
+  "lesson": 38
+ },
  "worm gearboxes": {
   "term": "Worm gearboxes",
   "meaning": "Worm स्क्रू वाले समकोण गियरबॉक्स; छोटे आकार में ऊँचा अनुपात पर कम एफ़िशिएंसी।",
@@ -2484,10 +2654,20 @@
   "meaning": "करंट इतिहास से वाइंडिंग तापमान की गणना, ओवरलोड ट्रिप के लिए।",
   "lesson": 30
  },
+ "लोड सेल": {
+  "term": "लोड सेल",
+  "meaning": "Strain gauges वाला बल सेंसर, टैंक, हॉपर और स्केल तौलने के लिए।",
+  "lesson": 39
+ },
  "सिंबल लाइब्रेरी": {
   "term": "सिंबल लाइब्रेरी",
   "meaning": "कॉन्टैक्ट, कॉइल, मोटर जैसे स्टैंडर्ड सिंबल का तैयार सेट।",
   "lesson": 22
+ },
+ "सेंसर ट्रिम": {
+  "term": "सेंसर ट्रिम",
+  "meaning": "Transmitter के अंदर डिजिटल माप (PV) को रेफ़रेंस से सुधारना।",
+  "lesson": 40
  },
  "स्टार-डेल्टा": {
   "term": "स्टार-डेल्टा",

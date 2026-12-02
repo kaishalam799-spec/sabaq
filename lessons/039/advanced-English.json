@@ -1,0 +1,109 @@
+{
+ "title": "Process measurement selection and installation",
+ "summary": "Instrument accuracy depends as much on installation (straight runs, mounting, impulse lines, mechanical isolation) as on the sensor specification.",
+ "why_it_matters": "Poor installation commonly adds several percent error, costing product giveaway and causing control instability.",
+ "key_points": [
+  "Weighing: mV/V output (e.g. 2 mV/V), excitation 10 V; use flexible connections, check stops and calibrate per OIML R76 if legal-for-trade.",
+  "DP flow (orifice): flow ∝ √ΔP; turndown only ~4:1; square-root extraction at transmitter or PLC, never both.",
+  "Mag and vortex meters need straight runs (e.g. 5D/2D, 15D/5D); Coriolis needs none but is sensitive to vibration and entrained gas.",
+  "Hydrostatic level depends on density; radar (80 GHz) is unaffected by density but needs a correct tank map and false-echo suppression."
+ ],
+ "field_example": {
+  "scenario": "A hopper scale reads 3% high only when the discharge screw is running.",
+  "steps": [
+   "Check for rigid connection between screw and hopper transferring force.",
+   "Fit a flexible bellows and recheck zero with the screw running.",
+   "Recalibrate with test weights across the range."
+  ]
+ },
+ "numbers": {
+  "title": "Load cell signal level",
+  "working": [
+   "3 × 500 kg cells, 2 mV/V, 10 V excitation → full-scale = 20 mV",
+   "Load 300 kg on 1500 kg capacity → 20 × 300 ÷ 1500 = 4 mV"
+  ],
+  "result": "Small mV signals need a dedicated weighing module with high resolution and shielded 6-wire cable."
+ },
+ "mistakes": [
+  {
+   "mistake": "Square-root applied twice on DP flow",
+   "fix": "Configure extraction in one place only and document it."
+  },
+  {
+   "mistake": "Ignoring density change in hydrostatic level",
+   "fix": "Compensate density or use radar for varying products."
+  }
+ ],
+ "pro_tip": "For DP transmitters, use a 5-valve manifold and equalise before zeroing; never open the vent with the equalising valve shut on high pressure.",
+ "quiz": [
+  {
+   "q": "Orifice DP flow is proportional to:",
+   "options": [
+    "ΔP",
+    "√ΔP",
+    "ΔP²",
+    "1/ΔP"
+   ],
+   "answer": 1,
+   "why": "Bernoulli gives flow proportional to the square root of differential pressure."
+  },
+  {
+   "q": "Which flowmeter needs no straight pipe run?",
+   "options": [
+    "Magnetic",
+    "Vortex",
+    "Coriolis",
+    "Orifice"
+   ],
+   "answer": 2,
+   "why": "Coriolis measures mass directly and is insensitive to flow profile."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "mV/V",
+   "meaning": "Load cell sensitivity: millivolts output per volt of excitation at full capacity."
+  },
+  {
+   "term": "OIML R76",
+   "meaning": "International recommendation for non-automatic weighing instruments used in trade."
+  },
+  {
+   "term": "turndown",
+   "meaning": "Ratio of maximum to minimum measurable flow with stated accuracy."
+  },
+  {
+   "term": "square-root extraction",
+   "meaning": "Converting a DP signal to linear flow by taking the square root."
+  },
+  {
+   "term": "straight runs",
+   "meaning": "Lengths of straight pipe upstream and downstream needed for a stable flow profile."
+  },
+  {
+   "term": "false-echo suppression",
+   "meaning": "Radar function mapping and ignoring reflections from tank internals."
+  },
+  {
+   "term": "5-valve manifold",
+   "meaning": "Valve block for isolating, equalising and venting DP transmitters."
+  }
+ ],
+ "try_today": "Check one flowmeter installation for required straight runs and compare with the datasheet.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 39,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Load cells, pressure, flow and level measurement"
+}

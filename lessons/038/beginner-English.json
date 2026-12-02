@@ -1,0 +1,105 @@
+{
+ "title": "Encoders and high-speed counters",
+ "summary": "Encoders turn shaft rotation into pulses or position codes, and a PLC's high-speed counter counts those pulses faster than a normal input can.",
+ "why_it_matters": "Length cutting, positioning and speed measurement all depend on reading encoders correctly.",
+ "key_points": [
+  "An incremental encoder gives pulses on channels A and B; Z gives one pulse per turn as a reference.",
+  "A and B are 90° apart, so the PLC can tell direction from which one comes first.",
+  "An absolute encoder gives a unique position code and remembers position after power loss.",
+  "Normal PLC inputs are too slow for fast pulses; use the PLC's high-speed counter (HSC) inputs."
+ ],
+ "field_example": {
+  "scenario": "A cut-to-length machine cuts pieces slightly longer each time.",
+  "steps": [
+   "Check the encoder wheel for slipping or wear on the material.",
+   "Confirm the HSC counts pulses correctly by turning a known distance.",
+   "Correct the pulses-per-mm setting in the PLC."
+  ]
+ },
+ "numbers": {
+  "title": "Pulses per millimetre",
+  "working": [
+   "Encoder 1000 PPR on a wheel of 200 mm circumference",
+   "1000 ÷ 200 = 5 pulses per mm; with 4× counting = 20 pulses per mm"
+  ],
+  "result": "Each pulse represents 0.05 mm when counting all A/B edges."
+ },
+ "mistakes": [
+  {
+   "mistake": "Wiring encoder to normal PLC inputs",
+   "fix": "Use HSC inputs rated for the pulse frequency."
+  },
+  {
+   "mistake": "Unshielded encoder cable next to motor cable",
+   "fix": "Use shielded twisted pair, routed away from power cables."
+  }
+ ],
+ "pro_tip": "Turn the shaft slowly by hand and watch the PLC count; it should change smoothly and in the right direction.",
+ "quiz": [
+  {
+   "q": "What does the Z channel give?",
+   "options": [
+    "Direction",
+    "One pulse per revolution",
+    "Speed only",
+    "Power"
+   ],
+   "answer": 1,
+   "why": "Z is the index or reference pulse."
+  },
+  {
+   "q": "Which encoder remembers position after power loss?",
+   "options": [
+    "Incremental",
+    "Absolute",
+    "Tachogenerator",
+    "Hall switch"
+   ],
+   "answer": 1,
+   "why": "An absolute encoder outputs a unique code for each position."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "incremental encoder",
+   "meaning": "An encoder that outputs pulses as the shaft turns; position is found by counting."
+  },
+  {
+   "term": "absolute encoder",
+   "meaning": "An encoder that reports a unique position value even after power loss."
+  },
+  {
+   "term": "high-speed counter",
+   "meaning": "Special PLC hardware that counts fast pulses independent of the scan."
+  },
+  {
+   "term": "PPR",
+   "meaning": "Pulses Per Revolution, the number of pulses per turn on one channel."
+  },
+  {
+   "term": "4× counting",
+   "meaning": "Counting every rising and falling edge of A and B, giving four counts per pulse."
+  },
+  {
+   "term": "shielded twisted pair",
+   "meaning": "Cable with twisted wire pairs and a metal screen to reduce noise."
+  }
+ ],
+ "try_today": "Read an encoder's label and calculate its pulses per mm on the machine it measures.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 38,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Encoders (incremental, absolute, A/B/Z) and high-speed counters"
+}

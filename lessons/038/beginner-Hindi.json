@@ -1,0 +1,105 @@
+{
+ "title": "Encoder और high-speed counter",
+ "summary": "Encoder शाफ़्ट घुमाव को पल्स या पोज़िशन कोड में बदलता है, और PLC का high-speed counter इन पल्स को सामान्य इनपुट से तेज़ गिनता है।",
+ "why_it_matters": "लंबाई काटना, पोज़िशनिंग और स्पीड मापना सब encoder सही पढ़ने पर निर्भर है।",
+ "key_points": [
+  "Incremental encoder चैनल A और B पर पल्स देता है; Z हर चक्कर में एक रेफ़रेंस पल्स देता है।",
+  "A और B 90° अलग होते हैं, इसलिए PLC पहले आने वाले से दिशा जानता है।",
+  "Absolute encoder अनोखा पोज़िशन कोड देता है और पावर जाने के बाद भी पोज़िशन याद रखता है।",
+  "सामान्य PLC इनपुट तेज़ पल्स के लिए धीमे हैं; PLC के high-speed counter (HSC) इनपुट इस्तेमाल करें।"
+ ],
+ "field_example": {
+  "scenario": "कट-टू-लेंथ मशीन हर बार टुकड़े थोड़े लंबे काटती है।",
+  "steps": [
+   "Encoder व्हील का मटेरियल पर फिसलना या घिसाव देखें।",
+   "ज्ञात दूरी घुमाकर पक्का करें HSC सही गिन रहा है।",
+   "PLC में pulses-per-mm सेटिंग सुधारें।"
+  ]
+ },
+ "numbers": {
+  "title": "प्रति मिलीमीटर पल्स",
+  "working": [
+   "1000 PPR encoder, 200 mm परिधि वाले व्हील पर",
+   "1000 ÷ 200 = 5 पल्स प्रति mm; 4× counting से = 20 पल्स प्रति mm"
+  ],
+  "result": "सभी A/B एज गिनने पर हर पल्स 0.05 mm दर्शाती है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "Encoder को सामान्य PLC इनपुट पर जोड़ना",
+   "fix": "पल्स फ़्रीक्वेंसी के लिए रेटेड HSC इनपुट इस्तेमाल करें।"
+  },
+  {
+   "mistake": "मोटर केबल के पास बिना शील्ड encoder केबल",
+   "fix": "Shielded twisted pair लें, पावर केबल से दूर चलाएँ।"
+  }
+ ],
+ "pro_tip": "शाफ़्ट को हाथ से धीरे घुमाएँ और PLC काउंट देखें; यह आसानी से और सही दिशा में बदलना चाहिए।",
+ "quiz": [
+  {
+   "q": "Z चैनल क्या देता है?",
+   "options": [
+    "दिशा",
+    "हर चक्कर में एक पल्स",
+    "सिर्फ़ स्पीड",
+    "पावर"
+   ],
+   "answer": 1,
+   "why": "Z इंडेक्स या रेफ़रेंस पल्स है।"
+  },
+  {
+   "q": "पावर जाने के बाद कौन सा encoder पोज़िशन याद रखता है?",
+   "options": [
+    "Incremental",
+    "Absolute",
+    "टैकोजनरेटर",
+    "Hall स्विच"
+   ],
+   "answer": 1,
+   "why": "Absolute encoder हर पोज़िशन का अनोखा कोड देता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Incremental encoder",
+   "meaning": "शाफ़्ट घूमने पर पल्स देने वाला encoder; पोज़िशन गिनकर मिलती है।"
+  },
+  {
+   "term": "Absolute encoder",
+   "meaning": "पावर जाने के बाद भी अनोखा पोज़िशन मान बताने वाला encoder।"
+  },
+  {
+   "term": "high-speed counter",
+   "meaning": "PLC का विशेष हार्डवेयर जो स्कैन से अलग तेज़ पल्स गिनता है।"
+  },
+  {
+   "term": "PPR",
+   "meaning": "Pulses Per Revolution, एक चैनल पर प्रति चक्कर पल्स की संख्या।"
+  },
+  {
+   "term": "4× counting",
+   "meaning": "A और B के हर उठते-गिरते एज को गिनना, प्रति पल्स चार काउंट।"
+  },
+  {
+   "term": "Shielded twisted pair",
+   "meaning": "मुड़े तार जोड़ों और धातु स्क्रीन वाली केबल जो नॉइज़ घटाती है।"
+  }
+ ],
+ "try_today": "किसी encoder का लेबल पढ़ें और जिस मशीन पर लगा है वहाँ उसके pulses per mm निकालें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 38,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Sensors & Instrumentation",
+ "topic": "Encoders (incremental, absolute, A/B/Z) and high-speed counters"
+}

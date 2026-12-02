@@ -1,0 +1,109 @@
+{
+ "title": "Encoder interfaces and high-speed counting",
+ "summary": "Choose encoder type, output electronics and counter mode so the maximum pulse frequency, noise immunity and position integrity meet the axis requirements.",
+ "why_it_matters": "Missed counts silently corrupt position, causing scrap and crashes that are hard to trace.",
+ "key_points": [
+  "Outputs: HTL push-pull (10–30 V, robust, slower) or TTL/RS-422 line driver (5 V differential, up to MHz, long cables).",
+  "Max frequency = PPR × rpm ÷ 60; ensure counter and input filter exceed it with margin.",
+  "Absolute interfaces: SSI, BiSS-C, EnDat, or fieldbus (PROFINET, EtherCAT); multi-turn uses gears or battery/Wiegand counters.",
+  "Use differential signals and monitor A/A̅ complements to detect broken wires; latch Z or a sensor input for registration."
+ ],
+ "field_example": {
+  "scenario": "A flying-shear axis loses position occasionally when a nearby VFD starts.",
+  "steps": [
+   "Scope A and A̅ during VFD start to check common-mode noise.",
+   "Switch to RS-422 differential input, ground shield at both ends via 360° clamps.",
+   "Enable encoder wire-break detection in the counter module."
+  ]
+ },
+ "numbers": {
+  "title": "Pulse frequency check",
+  "working": [
+   "2500 PPR encoder at 3000 rpm: f = 2500 × 3000 ÷ 60 = 125 kHz",
+   "PLC HSC rated 100 kHz in 1× mode → insufficient"
+  ],
+  "result": "Use a 200 kHz+ counter or a lower-PPR encoder; check the 4× edge rate too."
+ },
+ "mistakes": [
+  {
+   "mistake": "Single-ended TTL over long cable",
+   "fix": "Use RS-422 differential with termination."
+  },
+  {
+   "mistake": "Assuming multi-turn absolute without checking battery",
+   "fix": "Monitor battery alarms; replace before position is lost."
+  }
+ ],
+ "pro_tip": "Use the hardware latch (capture) on Z or a registration sensor instead of reading the count in the scan; scan jitter can be milliseconds.",
+ "quiz": [
+  {
+   "q": "Which output type is best for long cables at high frequency?",
+   "options": [
+    "HTL single-ended",
+    "RS-422 differential",
+    "Relay",
+    "Open collector"
+   ],
+   "answer": 1,
+   "why": "Differential signals reject noise and support high rates over distance."
+  },
+  {
+   "q": "Frequency of a 1024 PPR encoder at 1500 rpm?",
+   "options": [
+    "25.6 kHz",
+    "1.5 kHz",
+    "256 kHz",
+    "15 kHz"
+   ],
+   "answer": 0,
+   "why": "1024 × 1500 ÷ 60 = 25,600 Hz."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "HTL",
+   "meaning": "High Threshold Logic encoder output at 10–30 V, noise-tolerant but slower."
+  },
+  {
+   "term": "RS-422",
+   "meaning": "Differential line driver standard allowing fast signals over long cables."
+  },
+  {
+   "term": "SSI",
+   "meaning": "Synchronous Serial Interface for reading absolute encoder positions."
+  },
+  {
+   "term": "BiSS-C",
+   "meaning": "Open bidirectional serial encoder protocol with fast cycle times."
+  },
+  {
+   "term": "EnDat",
+   "meaning": "Heidenhain's bidirectional encoder interface with diagnostics."
+  },
+  {
+   "term": "Wiegand",
+   "meaning": "Battery-free multi-turn counting using magnetic wire pulses."
+  },
+  {
+   "term": "hardware latch",
+   "meaning": "Counter feature that captures the count instantly on an input edge."
+  }
+ ],
+ "try_today": "Calculate the maximum pulse frequency for an encoder in your plant and compare it with the counter rating.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 38,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Encoders (incremental, absolute, A/B/Z) and high-speed counters"
+}

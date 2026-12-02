@@ -1,0 +1,105 @@
+{
+ "title": "MPCB and thermal overload relays",
+ "summary": "An MPCB and a thermal overload relay both protect a motor from overheating; the MPCB also cuts short circuits by itself.",
+ "why_it_matters": "Correct motor protection saves motors from burning out, which costs money and days of downtime.",
+ "key_points": [
+  "Overload means the motor draws a bit more than its rated current for too long, so it slowly overheats.",
+  "A thermal overload relay sits under the contactor and opens its NC contact to drop the contactor on overload.",
+  "An MPCB combines overload and short-circuit protection in one device, with a dial to set motor current.",
+  "Set the overload dial to the motor's full-load current from the nameplate, not higher."
+ ],
+ "field_example": {
+  "scenario": "A conveyor motor's overload relay trips every afternoon.",
+  "steps": [
+   "Check the nameplate current and the overload dial setting.",
+   "Measure running current in all three phases with a clamp meter.",
+   "Look for mechanical causes: jammed rollers, heavy load or a tight belt."
+  ]
+ },
+ "numbers": {
+  "title": "Setting an MPCB",
+  "working": [
+   "Motor nameplate: 5.5 kW, 415 V, 11 A",
+   "Choose MPCB range 9–14 A, set dial to 11 A"
+  ],
+  "result": "The motor runs normally and the MPCB trips if current stays above about 11 A for long."
+ },
+ "mistakes": [
+  {
+   "mistake": "Turning the overload dial up to stop trips",
+   "fix": "Find why current is high; the motor may burn."
+  },
+  {
+   "mistake": "Resetting again and again without checking",
+   "fix": "Let it cool, find the cause, then reset."
+  }
+ ],
+ "pro_tip": "If an overload trips only on one phase's high current, check for a loose connection or a blown fuse first.",
+ "quiz": [
+  {
+   "q": "What should the overload be set to?",
+   "options": [
+    "Twice the nameplate current",
+    "Nameplate full-load current",
+    "Breaker rating",
+    "Zero"
+   ],
+   "answer": 1,
+   "why": "The relay must trip slightly above normal running current."
+  },
+  {
+   "q": "What does an MPCB add over a thermal relay?",
+   "options": [
+    "Speed control",
+    "Short-circuit protection",
+    "Reversing",
+    "Timer"
+   ],
+   "answer": 1,
+   "why": "The MPCB has a magnetic trip for short circuits."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "MPCB",
+   "meaning": "Motor Protection Circuit Breaker, giving overload and short-circuit protection for a motor in one unit."
+  },
+  {
+   "term": "thermal overload relay",
+   "meaning": "A device under the contactor that heats with motor current and trips on long overload."
+  },
+  {
+   "term": "Overload",
+   "meaning": "Current slightly above rated for a long time, which overheats the motor winding."
+  },
+  {
+   "term": "full-load current",
+   "meaning": "The current the motor draws at rated power, printed on the nameplate."
+  },
+  {
+   "term": "NC contact",
+   "meaning": "Normally closed contact that opens when the device trips, used in the control circuit."
+  },
+  {
+   "term": "contactor",
+   "meaning": "An electrically operated switch that turns the motor on and off."
+  }
+ ],
+ "try_today": "Find a motor starter and compare the overload or MPCB dial with the motor's nameplate current.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 24,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "MPCB and thermal overload relays"
+}

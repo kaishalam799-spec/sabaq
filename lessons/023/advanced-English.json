@@ -1,0 +1,109 @@
+{
+ "title": "Selecting breakers and fuses: ratings and selectivity",
+ "summary": "Select protection on In, Icu/Ics, trip characteristic, selectivity and let-through energy, not just on load current.",
+ "why_it_matters": "Under-rated breaking capacity can destroy a panel; poor selectivity shuts down a whole plant for one feeder fault.",
+ "key_points": [
+  "Icu is ultimate breaking capacity; Ics is service capacity (25–100% of Icu); specify Ics ≥ prospective fault current for critical feeders.",
+  "MCCB/ACB electronic trip units (LSI/LSIG) set long-time Ir, short-time Isd with delay, instantaneous Ii and ground fault Ig.",
+  "Selectivity: upstream Isd and time delay above downstream instantaneous; verify with manufacturer selectivity tables, not curves alone.",
+  "Fuses (gG, aM, aR) limit let-through I²t; aR fuses protect VFD and SCR semiconductors where breakers are too slow."
+ ],
+ "field_example": {
+  "scenario": "A short circuit on one 32 A feeder tripped the 630 A MCCB incomer and stopped the whole line.",
+  "steps": [
+   "Compare incomer Isd/tsd settings with the feeder's instantaneous trip.",
+   "Check the maker's selectivity table for that breaker pair and fault level.",
+   "Add short-time delay or change the feeder device to restore selectivity."
+  ]
+ },
+ "numbers": {
+  "title": "Prospective fault current at a panel",
+  "working": [
+   "1000 kVA, 415 V, 5% Z transformer: In = 1000000 ÷ (√3 × 415) ≈ 1391 A",
+   "Isc ≈ In ÷ Z = 1391 ÷ 0.05 ≈ 27.8 kA at the LV terminals (ignoring cable)"
+  ],
+  "result": "Main devices need Icu ≥ 36 kA class; a 25 kA MCCB near the transformer is unsafe."
+ },
+ "mistakes": [
+  {
+   "mistake": "Selecting breakers only by load current",
+   "fix": "Check fault level, Icu/Ics and selectivity for each device."
+  },
+  {
+   "mistake": "Leaving trip units at factory default settings",
+   "fix": "Set Ir, Isd, tsd and Ii from a coordination study."
+  }
+ ],
+ "pro_tip": "Photograph every trip unit setting at commissioning; after a nuisance trip you'll know if someone changed it.",
+ "quiz": [
+  {
+   "q": "What does Ics represent?",
+   "options": [
+    "Rated current",
+    "Service short-circuit breaking capacity",
+    "Instantaneous setting",
+    "Earth fault setting"
+   ],
+   "answer": 1,
+   "why": "Ics is the fault current the breaker can break and remain in service."
+  },
+  {
+   "q": "Which fuse class protects VFD rectifiers?",
+   "options": [
+    "gG",
+    "aM",
+    "aR",
+    "None"
+   ],
+   "answer": 2,
+   "why": "aR semiconductor fuses have very low I²t to protect diodes and thyristors."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Icu",
+   "meaning": "Ultimate short-circuit breaking capacity of a breaker, tested once; the device may need replacing after."
+  },
+  {
+   "term": "Ics",
+   "meaning": "Service short-circuit breaking capacity; after breaking it, the breaker stays usable."
+  },
+  {
+   "term": "LSIG",
+   "meaning": "Trip unit functions: Long-time, Short-time, Instantaneous and Ground fault protection."
+  },
+  {
+   "term": "Selectivity",
+   "meaning": "Coordination so only the device nearest the fault trips, keeping the rest of the plant running."
+  },
+  {
+   "term": "I²t",
+   "meaning": "Let-through energy during a fault; lower values mean less heating and damage downstream."
+  },
+  {
+   "term": "aR",
+   "meaning": "Partial-range semiconductor fuse class for protecting power electronics against short circuit."
+  },
+  {
+   "term": "coordination study",
+   "meaning": "An engineering study of fault levels and device curves to set all protection correctly."
+  }
+ ],
+ "try_today": "Calculate the transformer-terminal fault current for your plant's main transformer and compare it with the incomer's Icu.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 23,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "MCB, MCCB, ACB and fuses: choosing circuit protection"
+}

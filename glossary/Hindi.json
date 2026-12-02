@@ -44,6 +44,11 @@
   "meaning": "मोटर की inching, plugging और reversing की utilization category। यह सबसे कठिन ड्यूटी है और इसमें रेटेड करंट और लाइफ़ सबसे कम होती है।",
   "lesson": 25
  },
+ "acb": {
+  "term": "ACB",
+  "meaning": "Air Circuit Breaker, मेन इनकमर के लिए बड़ा ब्रेकर, अक्सर ड्रॉआउट टाइप और इलेक्ट्रॉनिक ट्रिप यूनिट के साथ।",
+  "lesson": 23
+ },
  "active harmonic filter": {
   "term": "active harmonic filter",
   "meaning": "पावर इलेक्ट्रॉनिक डिवाइस जो बस पर नापे गए harmonics को काटने के लिए उल्टा करंट डालता है।",
@@ -89,6 +94,11 @@
   "meaning": "सप्लाई को देनी पड़ने वाली कुल पावर, kVA में, जिसमें active और reactive दोनों शामिल हैं। ट्रांसफ़ॉर्मर और जनरेटर की रेटिंग kVA में होती है।",
   "lesson": 5
  },
+ "ar": {
+  "term": "aR",
+  "meaning": "पावर इलेक्ट्रॉनिक्स को शॉर्ट सर्किट से बचाने वाली partial-range सेमीकंडक्टर फ़्यूज़ क्लास।",
+  "lesson": 23
+ },
  "arbitration": {
   "term": "arbitration",
   "meaning": "कई नोड एक साथ शुरू करें तो कौन भेजेगा, यह तय करने का तरीका। CAN में यह bit-wise और बिना डेटा नष्ट किए होता है।",
@@ -109,10 +119,15 @@
   "meaning": "नियम कि रासायनिक ageing की दर हर 10 °C बढ़ने पर लगभग दोगुनी होती है। Electrolytic capacitor की लाइफ़ का अनुमान इसी से लगता है।",
   "lesson": 9
  },
+ "as-built": {
+  "term": "as-built",
+  "meaning": "कमिशनिंग के बाद असल में लगी चीज़ों से मेल खाने वाला ड्रॉइंग रिविज़न।",
+  "lesson": 21
+ },
  "autocad electrical": {
   "term": "AutoCAD Electrical",
-  "meaning": "Autodesk का इलेक्ट्रिकल डिज़ाइन सॉफ़्टवेयर, चिह्न लाइब्रेरी, wire numbering और रिपोर्ट के साथ।",
-  "lesson": 19
+  "meaning": "Autodesk का सॉफ़्टवेयर, जो स्मार्ट सिंबल, वायर नंबर और रिपोर्ट के साथ स्कीमैटिक बनाता है।",
+  "lesson": 22
  },
  "backfeeds": {
   "term": "Backfeeds",
@@ -170,9 +185,9 @@
   "lesson": 11
  },
  "breaking capacity": {
-  "term": "Breaking capacity",
-  "meaning": "सबसे बड़ा फ़ॉल्ट करंट जिसे सुरक्षा उपकरण सुरक्षित रूप से काट सकता है। इससे ज़्यादा होने पर उपकरण ज़ोर से फ़ेल हो सकता है।",
-  "lesson": 7
+  "term": "breaking capacity",
+  "meaning": "सबसे बड़ा फ़ॉल्ट करंट जिसे डिवाइस सुरक्षित तोड़ सकता है, kA में।",
+  "lesson": 23
  },
  "bridge rectifier": {
   "term": "Bridge rectifier",
@@ -214,6 +229,11 @@
   "meaning": "MCB की ऐसी विशेषता जो रेटेड करंट के 5–10 गुना पर मैग्नेटिक ट्रिप करती है, मोटर और inductive लोड के लिए।",
   "lesson": 6
  },
+ "cable schedule": {
+  "term": "Cable schedule",
+  "meaning": "प्रोजेक्ट की हर केबल की तालिका: टैग, टाइप, साइज़, लंबाई और दोनों सिरे।",
+  "lesson": 21
+ },
  "can": {
   "term": "CAN",
   "meaning": "Controller Area Network, गाड़ियों, रोबोट और इंडस्ट्रियल डिवाइस में लगने वाली मज़बूत differential बस।",
@@ -253,6 +273,11 @@
   "term": "cathode",
   "meaning": "Diode का धारी वाला हिस्सा, जहाँ से चलते समय करंट बाहर निकलता है।",
   "lesson": 10
+ },
+ "ce marking": {
+  "term": "CE marking",
+  "meaning": "यूरोपीय अनुरूपता चिह्न; मशीन इलेक्ट्रिक्स के लिए आमतौर पर IEC 60204-1 से कंप्लायंस दिखाया जाता है।",
+  "lesson": 22
  },
  "character times": {
   "term": "character times",
@@ -316,8 +341,8 @@
  },
  "contactor": {
   "term": "contactor",
-  "meaning": "मोटर, हीटर और बड़े करंट वाले लोड के लिए बना बड़ा relay। मोटर स्टार्टर का मुख्य स्विच यही होता है।",
-  "lesson": 25
+  "meaning": "बिजली से चलने वाला स्विच जो मोटर चालू-बंद करता है।",
+  "lesson": 24
  },
  "continuity": {
   "term": "continuity",
@@ -333,6 +358,11 @@
   "term": "Control transformer",
   "meaning": "कंट्रोल सर्किट के लिए अलग, कम वोल्टेज देने वाला ट्रांसफ़ॉर्मर, जैसे 415 V से 230 V या 110 V।",
   "lesson": 20
+ },
+ "coordination study": {
+  "term": "Coordination study",
+  "meaning": "फ़ॉल्ट लेवल और डिवाइस curve का इंजीनियरिंग अध्ययन, ताकि सारा प्रोटेक्शन सही सेट हो।",
+  "lesson": 23
  },
  "coupling paths": {
   "term": "Coupling paths",
@@ -353,6 +383,16 @@
   "term": "cross-reference",
   "meaning": "पेज और कॉलम का संकेत, जो coil को दूसरे पेजों पर उसके कॉन्टैक्ट से जोड़ता है।",
   "lesson": 19
+ },
+ "cross-referencing": {
+  "term": "cross-referencing",
+  "meaning": "अपने-आप बने नोट जो बताते हैं कॉइल के कॉन्टैक्ट किन पेजों पर हैं, और उल्टा भी।",
+  "lesson": 22
+ },
+ "csa": {
+  "term": "CSA",
+  "meaning": "कंडक्टर का cross-sectional area (mm²), जिससे करंट क्षमता और वोल्टेज ड्रॉप तय होते हैं।",
+  "lesson": 21
  },
  "current": {
   "term": "Current",
@@ -453,6 +493,11 @@
   "term": "diode",
   "meaning": "सेमीकंडक्टर जो करंट को सिर्फ़ एक दिशा में जाने देता है। Rectifying, सुरक्षा और सिग्नल दिशा देने में इस्तेमाल होता है।",
   "lesson": 10
+ },
+ "disconnecting device": {
+  "term": "disconnecting device",
+  "meaning": "मेन स्विच जो मशीन की पूरी पावर काटता है। इसे OFF में लॉक होना चाहिए।",
+  "lesson": 22
  },
  "discrimination": {
   "term": "discrimination",
@@ -564,6 +609,11 @@
   "meaning": "Siemens का कॉम्पैक्ट distributed I/O सिस्टम, आमतौर पर PROFINET पर। इसमें sinking और sourcing दोनों तरह के डिजिटल इनपुट मॉड्यूल मिलते हैं।",
   "lesson": 36
  },
+ "excepted circuits": {
+  "term": "excepted circuits",
+  "meaning": "मेन डिस्कनेक्ट के बाद भी चालू रहने की अनुमति वाले सर्किट, जैसे लाइटिंग; इन्हें मार्क करना ज़रूरी है।",
+  "lesson": 22
+ },
  "excitation": {
   "term": "excitation",
   "meaning": "Load cell जैसे bridge सेंसर को दिया गया सप्लाई वोल्टेज। उसका आउटपुट इसी के अनुपात में होता है।",
@@ -588,6 +638,11 @@
   "term": "fast-recovery",
   "meaning": "छोटे reverse recovery चार्ज के साथ जल्दी बंद होने वाले diode, कन्वर्टर और ड्राइव के लिए।",
   "lesson": 10
+ },
+ "fat": {
+  "term": "FAT",
+  "meaning": "Factory Acceptance Test: शिपमेंट से पहले बिल्डर की जगह पर मशीन की जाँच।",
+  "lesson": 22
  },
  "fault levels": {
   "term": "fault levels",
@@ -619,6 +674,11 @@
   "meaning": "केबल पर क्लैम्प किए चुंबकीय कोर, जो हाई-फ़्रीक्वेंसी common-mode नॉइज़ दबाते हैं।",
   "lesson": 17
  },
+ "ferrules": {
+  "term": "ferrules",
+  "meaning": "तार के सिरों पर छोटी छपी स्लीव या क्रिम्प ट्यूब। छपी वाली पर वायर नंबर होता है।",
+  "lesson": 21
+ },
  "flyback": {
   "term": "flyback",
   "meaning": "करंट रुकने पर inductor का बनाया उल्टा वोल्टेज। Suppression पार्ट इस ऊर्जा को कंट्रोल करते हैं।",
@@ -633,6 +693,11 @@
   "term": "Frequency",
   "meaning": "हर सेकंड कितने पूरे AC cycle होते हैं, हर्ट्ज़ (Hz) में। मोटर की स्पीड सीधे इस पर निर्भर करती है।",
   "lesson": 3
+ },
+ "full-load current": {
+  "term": "full-load current",
+  "meaning": "रेटेड पावर पर मोटर का करंट, नेमप्लेट पर छपा होता है।",
+  "lesson": 24
  },
  "fuse": {
   "term": "fuse",
@@ -658,6 +723,11 @@
   "term": "gate driver",
   "meaning": "ऐसा IC जो पावर transistor के gate को जल्दी चार्ज और डिस्चार्ज करने के लिए ऊँचा peak करंट देता है।",
   "lesson": 11
+ },
+ "gg": {
+  "term": "gG",
+  "meaning": "जनरल पर्पस फ़्यूज़ टाइप जो केबल को ओवरलोड और शॉर्ट सर्किट से बचाता है।",
+  "lesson": 23
  },
  "h-bridge": {
   "term": "H-bridge",
@@ -709,6 +779,11 @@
   "meaning": "Inter-Integrated Circuit, दो तारों की बस जो सेंसर और डिस्प्ले जैसी कई address वाली चिप जोड़ती है।",
   "lesson": 15
  },
+ "ics": {
+  "term": "Ics",
+  "meaning": "सर्विस शॉर्ट-सर्किट breaking capacity; इसे तोड़ने के बाद ब्रेकर इस्तेमाल लायक रहता है।",
+  "lesson": 23
+ },
  "icu": {
   "term": "Icu",
   "meaning": "IEC 60947-2 के अनुसार सर्किट ब्रेकर की ultimate short-circuit breaking capacity।",
@@ -716,8 +791,8 @@
  },
  "iec 60204-1": {
   "term": "IEC 60204-1",
-  "meaning": "मशीनों के इलेक्ट्रिकल उपकरण का स्टैंडर्ड। इसमें सप्लाई टॉलरेंस, तार के रंग, सुरक्षा और कंट्रोल सर्किट के नियम हैं।",
-  "lesson": 3
+  "meaning": "मशीनों के इलेक्ट्रिकल उपकरण का अंतरराष्ट्रीय स्टैंडर्ड। ज़्यादातर मशीन बिल्डर इसे मानते हैं।",
+  "lesson": 22
  },
  "iec 60364": {
   "term": "IEC 60364",
@@ -736,8 +811,8 @@
  },
  "iec 60947-4-1": {
   "term": "IEC 60947-4-1",
-  "meaning": "Contactor और मोटर स्टार्टर का अंतरराष्ट्रीय स्टैंडर्ड। इसमें utilization category, रेटिंग और mirror contacts परिभाषित हैं।",
-  "lesson": 25
+  "meaning": "Contactor और मोटर स्टार्टर का स्टैंडर्ड, जो trip class और coordination टाइप तय करता है।",
+  "lesson": 24
  },
  "iec 61000-4-5": {
   "term": "IEC 61000-4-5",
@@ -758,6 +833,11 @@
   "term": "IEC 61131-2",
   "meaning": "PLC हार्डवेयर स्टैंडर्ड, जो 24 V DC टॉलरेंस और डिजिटल इनपुट थ्रेशोल्ड तय करता है।",
   "lesson": 2
+ },
+ "iec 61439": {
+  "term": "IEC 61439",
+  "meaning": "लो-वोल्टेज स्विचगियर और कंट्रोलगियर असेंबली का स्टैंडर्ड, तापमान वृद्धि जाँच सहित।",
+  "lesson": 21
  },
  "iec 81346": {
   "term": "IEC 81346",
@@ -814,6 +894,11 @@
   "meaning": "ऊँचे input impedance और CMRR वाला precision differential एम्पलीफ़ायर, एक gain रेज़िस्टर से सेट होता है। Bridge और थर्मोकपल के लिए।",
   "lesson": 12
  },
+ "insulation monitoring": {
+  "term": "insulation monitoring",
+  "meaning": "डिवाइस जो बिना अर्थ वाली सप्लाई का इंसुलेशन रेज़िस्टेंस देखता है और पहले फ़ॉल्ट पर अलार्म देता है।",
+  "lesson": 22
+ },
  "interposing relay": {
   "term": "interposing relay",
   "meaning": "फ़ील्ड डिवाइस और PLC के बीच लगा छोटा रिले, जो वोल्टेज लेवल या सिग्नल polarity बदलता है। यह PLC को फ़ील्ड की गड़बड़ियों से भी अलग रखता है।",
@@ -838,6 +923,11 @@
   "term": "IPC-2221",
   "meaning": "सामान्य PCB डिज़ाइन स्टैंडर्ड, जिसमें ट्रैक चौड़ाई, दूरी और via की गाइडेंस है।",
   "lesson": 18
+ },
+ "ir": {
+  "term": "Ir",
+  "meaning": "Relay या MPCB की ओवरलोड करंट सेटिंग, आमतौर पर मोटर का full-load current।",
+  "lesson": 24
  },
  "isolation": {
   "term": "Isolation",
@@ -899,6 +989,11 @@
   "meaning": "वज़न नापने वाला सेंसर जो बल के अनुपात में बहुत छोटा, कुछ मिलीवोल्ट, वोल्टेज देता है।",
   "lesson": 12
  },
+ "locked-rotor time": {
+  "term": "locked-rotor time",
+  "meaning": "रुकी हुई मोटर कितनी देर स्टार्टिंग करंट झेल सकती है, वाइंडिंग खराब होने से पहले।",
+  "lesson": 24
+ },
  "lockout/tagout": {
   "term": "Lockout/tagout",
   "meaning": "मेंटेनेंस के समय ऊर्जा स्रोतों को आइसोलेट करके ताले और टैग से सुरक्षित करने की प्रक्रिया।",
@@ -929,6 +1024,11 @@
   "meaning": "ऐसा सर्किट जो धीमे सिग्नल जाने देता है और cut-off फ़्रीक्वेंसी से ऊपर का तेज़ नॉइज़ घटाता है।",
   "lesson": 9
  },
+ "lsig": {
+  "term": "LSIG",
+  "meaning": "ट्रिप यूनिट फ़ंक्शन: Long-time, Short-time, Instantaneous और Ground fault प्रोटेक्शन।",
+  "lesson": 23
+ },
  "magnetic trip": {
   "term": "magnetic trip",
   "meaning": "ब्रेकर के अंदर का इलेक्ट्रोमैग्नेट जो बहुत ज़्यादा करंट पर तुरंत ट्रिप लीवर खींच लेता है।",
@@ -956,8 +1056,8 @@
  },
  "mccb": {
   "term": "MCCB",
-  "meaning": "Moulded Case Circuit Breaker, लगभग 16–1600 A रेटिंग, अक्सर एडजस्ट होने वाली ट्रिप सेटिंग के साथ।",
-  "lesson": 7
+  "meaning": "Moulded Case Circuit Breaker, ऊँची रेटिंग वाला बड़ा ब्रेकर, अक्सर ट्रिप सेटिंग बदलने योग्य।",
+  "lesson": 23
  },
  "microcontroller": {
   "term": "Microcontroller",
@@ -993,6 +1093,11 @@
   "term": "NC",
   "meaning": "Normally closed: आराम में बंद कॉन्टैक्ट, जो डिवाइस चलने पर खुलता है।",
   "lesson": 19
+ },
+ "nc contact": {
+  "term": "NC contact",
+  "meaning": "Normally closed contact जो डिवाइस ट्रिप होने पर खुलता है, कंट्रोल सर्किट में लगता है।",
+  "lesson": 24
  },
  "near-field probe": {
   "term": "Near-field probe",
@@ -1074,6 +1179,11 @@
   "meaning": "लंबे समय तक रेटिंग से थोड़ा ज़्यादा करंट। यह केबल और मोटर को धीरे-धीरे गरम करता है।",
   "lesson": 7
  },
+ "panel layout": {
+  "term": "Panel layout",
+  "meaning": "पैनल की स्केल ड्रॉइंग जो हर कंपोनेंट और ट्रंकिंग की जगह दिखाती है।",
+  "lesson": 21
+ },
  "parity": {
   "term": "parity",
   "meaning": "हर अक्षर के साथ जाने वाला एक जाँच बिट (even, odd या none)। अगर एक डिवाइस even पर और दूसरा none पर है, तो वे एक-दूसरे को नहीं समझ पाएँगे।",
@@ -1124,6 +1234,11 @@
   "meaning": "सेंसर आउटपुट का प्रकार जो लोड को पॉज़िटिव सप्लाई (+24 V) देता है। भारत और यूरोप की मशीनों पर यही सबसे आम है।",
   "lesson": 36
  },
+ "potential-based": {
+  "term": "potential-based",
+  "meaning": "वायर नंबरिंग जिसमें एक ही इलेक्ट्रिकल नोड के सभी तारों का एक नंबर होता है।",
+  "lesson": 21
+ },
  "power": {
   "term": "Power",
   "meaning": "काम करने या गर्मी बनाने की दर, वॉट (W) में नापी जाती है। DC में यह वोल्ट × एम्पियर है।",
@@ -1159,6 +1274,11 @@
   "meaning": "किसी पॉइंट पर पूरे शॉर्ट में बहने वाला करंट, अगर कोई सुरक्षा उपकरण उसे सीमित न करे।",
   "lesson": 7
  },
+ "protective bonding": {
+  "term": "Protective bonding",
+  "meaning": "सभी खुले धातु हिस्सों को PE से जोड़ना, ताकि फ़ॉल्ट पर प्रोटेक्शन ट्रिप हो और हिस्से लाइव न हों।",
+  "lesson": 22
+ },
  "protective bonding circuit": {
   "term": "protective bonding circuit",
   "meaning": "मशीन के सारे PE तार और bonding कनेक्शन। हैंडओवर से पहले इसकी continuity जाँचनी ज़रूरी है।",
@@ -1173,6 +1293,11 @@
   "term": "proximity sensor",
   "meaning": "बिना छुए वस्तु पहचानने वाला सेंसर, जैसे मेटल पहचानने वाला inductive सेंसर। लगभग हर मशीन पर पोज़िशन जाँचने में लगता है।",
   "lesson": 36
+ },
+ "ptc": {
+  "term": "PTC",
+  "meaning": "वाइंडिंग में लगा थर्मिस्टर जिसका रेज़िस्टेंस तय तापमान पर तेज़ी से बढ़ता है; सीधी वाइंडिंग सुरक्षा के लिए।",
+  "lesson": 24
  },
  "pull-down resistor": {
   "term": "Pull-down resistor",
@@ -1349,6 +1474,11 @@
   "meaning": "कम forward drop और लगभग शून्य reverse recovery वाला diode। तेज़ स्विचिंग पावर सप्लाई में लगता है।",
   "lesson": 10
  },
+ "segregation class": {
+  "term": "segregation class",
+  "meaning": "सिग्नल टाइप (पावर, कंट्रोल, इंस्ट्रूमेंट) के हिसाब से केबल का समूह, ताकि इंटरफ़ेरेंस कम हो।",
+  "lesson": 21
+ },
  "selectivity": {
   "term": "Selectivity",
   "meaning": "ऐसा तालमेल कि सिर्फ़ फ़ॉल्ट के सबसे पास का सुरक्षा उपकरण ट्रिप हो और बाकी सिस्टम चलता रहे।",
@@ -1484,6 +1614,11 @@
   "meaning": "STMicroelectronics का 32-bit ARM माइक्रोकंट्रोलर परिवार, प्रोफ़ेशनल प्रोडक्ट और मोटर कंट्रोलर में।",
   "lesson": 14
  },
+ "stop categories": {
+  "term": "stop categories",
+  "meaning": "IEC 60204-1 की कैटेगरी 0, 1 और 2, जो बताती हैं रुकते समय पावर कैसे हटती है।",
+  "lesson": 22
+ },
  "stopping time": {
   "term": "stopping time",
   "meaning": "स्टॉप कमांड से ख़तरनाक गति रुकने तक का समय। गार्ड की सेफ़्टी दूरी इसी से निकलती है।",
@@ -1504,10 +1639,20 @@
   "meaning": "हर बार transistor के ON या OFF होने पर, वोल्टेज और करंट के एक साथ रहने से खोई ऊर्जा। फ़्रीक्वेंसी के साथ बढ़ती है।",
   "lesson": 11
  },
+ "terminal diagram": {
+  "term": "Terminal diagram",
+  "meaning": "ड्रॉइंग जो हर terminal strip और उस पर लगे तार दिखाती है। फ़ील्ड केबल को पैनल से जोड़ने में काम आती है।",
+  "lesson": 21
+ },
  "terminal plans": {
   "term": "Terminal plans",
   "meaning": "हर टर्मिनल और उसके अंदरूनी व बाहरी कनेक्शन की सूची वाली रिपोर्ट।",
   "lesson": 19
+ },
+ "terminal strip": {
+  "term": "terminal strip",
+  "meaning": "DIN रेल पर टर्मिनल ब्लॉक की कतार, जहाँ फ़ील्ड और पैनल के तार मिलते हैं।",
+  "lesson": 21
  },
  "terminator": {
   "term": "terminator",
@@ -1578,6 +1723,16 @@
   "term": "transistor",
   "meaning": "करंट को बढ़ाने या स्विच करने वाला सेमीकंडक्टर डिवाइस। सारी इलेक्ट्रॉनिक्स की बुनियादी ईंट।",
   "lesson": 11
+ },
+ "trip classes": {
+  "term": "trip classes",
+  "meaning": "Class 10, 20, 30, जो 7.2 × सेट करंट पर अधिकतम ट्रिप समय बताती हैं, स्टार्ट ड्यूटी के अनुसार।",
+  "lesson": 24
+ },
+ "trip curve": {
+  "term": "trip curve",
+  "meaning": "ग्राफ़ जो बताता है अलग ओवरलोड करंट पर ब्रेकर कितनी जल्दी ट्रिप होगा; B, C, D आम हैं।",
+  "lesson": 23
  },
  "triplen harmonics": {
   "term": "Triplen harmonics",
@@ -1698,6 +1853,11 @@
   "term": "Zs",
   "meaning": "सर्किट के किसी पॉइंट पर loop tester से नापा गया earth fault loop impedance।",
   "lesson": 6
+ },
+ "सिंबल लाइब्रेरी": {
+  "term": "सिंबल लाइब्रेरी",
+  "meaning": "कॉन्टैक्ट, कॉइल, मोटर जैसे स्टैंडर्ड सिंबल का तैयार सेट।",
+  "lesson": 22
  },
  "√3": {
   "term": "√3",

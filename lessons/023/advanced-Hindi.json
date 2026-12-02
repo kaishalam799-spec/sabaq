@@ -1,0 +1,109 @@
+{
+ "title": "ब्रेकर और फ़्यूज़ चयन: रेटिंग और selectivity",
+ "summary": "प्रोटेक्शन सिर्फ़ लोड करंट से नहीं, बल्कि In, Icu/Ics, ट्रिप कैरेक्टरिस्टिक, selectivity और let-through ऊर्जा से चुनें।",
+ "why_it_matters": "कम breaking capacity पैनल नष्ट कर सकती है; खराब selectivity एक feeder फ़ॉल्ट पर पूरा प्लांट रोक देती है।",
+ "key_points": [
+  "Icu अंतिम breaking capacity है; Ics सर्विस क्षमता (Icu का 25–100%); ज़रूरी feeder के लिए Ics ≥ संभावित फ़ॉल्ट करंट रखें।",
+  "MCCB/ACB इलेक्ट्रॉनिक ट्रिप यूनिट (LSI/LSIG) में long-time Ir, short-time Isd डिले के साथ, instantaneous Ii और ग्राउंड फ़ॉल्ट Ig सेट होते हैं।",
+  "Selectivity: ऊपर वाले का Isd और डिले नीचे वाले instantaneous से ऊपर; सिर्फ़ curve नहीं, मेकर की selectivity टेबल से जाँचें।",
+  "फ़्यूज़ (gG, aM, aR) let-through I²t सीमित करते हैं; aR फ़्यूज़ VFD और SCR सेमीकंडक्टर बचाते हैं जहाँ ब्रेकर धीमे हैं।"
+ ],
+ "field_example": {
+  "scenario": "एक 32 A feeder पर शॉर्ट सर्किट से 630 A MCCB इनकमर ट्रिप हुआ और पूरी लाइन रुक गई।",
+  "steps": [
+   "इनकमर की Isd/tsd सेटिंग को feeder के instantaneous ट्रिप से मिलाएँ।",
+   "उस ब्रेकर जोड़ी और फ़ॉल्ट लेवल के लिए मेकर की selectivity टेबल देखें।",
+   "Short-time डिले जोड़ें या feeder डिवाइस बदलें ताकि selectivity लौटे।"
+  ]
+ },
+ "numbers": {
+  "title": "पैनल पर संभावित फ़ॉल्ट करंट",
+  "working": [
+   "1000 kVA, 415 V, 5% Z ट्रांसफ़ॉर्मर: In = 1000000 ÷ (√3 × 415) ≈ 1391 A",
+   "Isc ≈ In ÷ Z = 1391 ÷ 0.05 ≈ 27.8 kA LV टर्मिनल पर (केबल छोड़कर)"
+  ],
+  "result": "मुख्य डिवाइस को Icu ≥ 36 kA क्लास चाहिए; ट्रांसफ़ॉर्मर के पास 25 kA MCCB असुरक्षित है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "सिर्फ़ लोड करंट से ब्रेकर चुनना",
+   "fix": "हर डिवाइस के लिए फ़ॉल्ट लेवल, Icu/Ics और selectivity जाँचें।"
+  },
+  {
+   "mistake": "ट्रिप यूनिट फ़ैक्टरी सेटिंग पर छोड़ना",
+   "fix": "Coordination study से Ir, Isd, tsd और Ii सेट करें।"
+  }
+ ],
+ "pro_tip": "कमिशनिंग पर हर ट्रिप यूनिट सेटिंग की फ़ोटो लें; बेवजह ट्रिप के बाद पता चलेगा किसी ने बदली या नहीं।",
+ "quiz": [
+  {
+   "q": "Ics क्या दर्शाता है?",
+   "options": [
+    "रेटेड करंट",
+    "सर्विस शॉर्ट-सर्किट breaking capacity",
+    "Instantaneous सेटिंग",
+    "अर्थ फ़ॉल्ट सेटिंग"
+   ],
+   "answer": 1,
+   "why": "Ics वह फ़ॉल्ट करंट है जिसे तोड़कर ब्रेकर सेवा में बना रहता है।"
+  },
+  {
+   "q": "VFD रेक्टिफ़ायर को कौन सी फ़्यूज़ क्लास बचाती है?",
+   "options": [
+    "gG",
+    "aM",
+    "aR",
+    "कोई नहीं"
+   ],
+   "answer": 2,
+   "why": "aR सेमीकंडक्टर फ़्यूज़ का I²t बहुत कम होता है, जो डायोड और थायरिस्टर बचाता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Icu",
+   "meaning": "ब्रेकर की अंतिम शॉर्ट-सर्किट breaking capacity, एक बार टेस्ट; इसके बाद डिवाइस बदलना पड़ सकता है।"
+  },
+  {
+   "term": "Ics",
+   "meaning": "सर्विस शॉर्ट-सर्किट breaking capacity; इसे तोड़ने के बाद ब्रेकर इस्तेमाल लायक रहता है।"
+  },
+  {
+   "term": "LSIG",
+   "meaning": "ट्रिप यूनिट फ़ंक्शन: Long-time, Short-time, Instantaneous और Ground fault प्रोटेक्शन।"
+  },
+  {
+   "term": "Selectivity",
+   "meaning": "ऐसा तालमेल कि सिर्फ़ फ़ॉल्ट के सबसे पास वाला डिवाइस ट्रिप हो और बाकी प्लांट चलता रहे।"
+  },
+  {
+   "term": "I²t",
+   "meaning": "फ़ॉल्ट के दौरान let-through ऊर्जा; कम मान मतलब नीचे कम गर्मी और नुकसान।"
+  },
+  {
+   "term": "aR",
+   "meaning": "पावर इलेक्ट्रॉनिक्स को शॉर्ट सर्किट से बचाने वाली partial-range सेमीकंडक्टर फ़्यूज़ क्लास।"
+  },
+  {
+   "term": "Coordination study",
+   "meaning": "फ़ॉल्ट लेवल और डिवाइस curve का इंजीनियरिंग अध्ययन, ताकि सारा प्रोटेक्शन सही सेट हो।"
+  }
+ ],
+ "try_today": "अपने प्लांट के मेन ट्रांसफ़ॉर्मर का टर्मिनल फ़ॉल्ट करंट निकालें और इनकमर के Icu से तुलना करें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 23,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Industrial Components",
+ "topic": "MCB, MCCB, ACB and fuses: choosing circuit protection"
+}

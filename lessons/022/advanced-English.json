@@ -1,0 +1,109 @@
+{
+ "title": "Applying IEC 60204-1 in a CAD-driven design",
+ "summary": "Design to IEC 60204-1 clause by clause, and let AutoCAD Electrical's project database enforce tags, wire numbers and reports.",
+ "why_it_matters": "Non-compliance found at FAT or by a notified body means redesign, rewiring and delayed CE marking.",
+ "key_points": [
+  "Clause 5: supply disconnect (Type A/B/C devices), lockable, with excepted circuits marked orange and documented.",
+  "Clause 7: protection against overcurrent, motor overload (>0.5 kW), abnormal temperature and unexpected restart after supply loss.",
+  "Clause 9: control functions; stop categories 0, 1 and 2; E-stop must be Category 0 or 1 and override everything.",
+  "AutoCAD Electrical: catalog lookup, PLC I/O from spreadsheet, cross-referencing of coils and contacts, and DWG title-block updates."
+ ],
+ "field_example": {
+  "scenario": "An exported machine fails a pre-shipment check because the control transformer secondary is unearthed and unmonitored.",
+  "steps": [
+   "Earth one side of the secondary per clause 9.4.3, or fit insulation monitoring.",
+   "Add secondary protection sized to the transformer rating.",
+   "Update the schematic, rerun reports, and record the change."
+  ]
+ },
+ "numbers": {
+  "title": "Protective bonding continuity check (clause 18.2)",
+  "working": [
+   "Test current ≥ 0.2 A at 50 Hz between PE terminal and each exposed part",
+   "Measured 0.08 Ω for 15 m of 2.5 mm² Cu: expected R = 0.0175 × 15 ÷ 2.5 ≈ 0.105 Ω"
+  ],
+  "result": "Measured value is at or below the calculated loop, so bonding is continuous and properly made."
+ },
+ "mistakes": [
+  {
+   "mistake": "No restart protection after power returns",
+   "fix": "Use self-holding start circuits so restart needs a deliberate command."
+  },
+  {
+   "mistake": "Manual cross-references in schematics",
+   "fix": "Use AutoCAD Electrical parent/child links so references update automatically."
+  }
+ ],
+ "pro_tip": "Keep an IEC 60204-1 checklist mapped to drawing pages; at FAT you can answer every clause question by page number.",
+ "quiz": [
+  {
+   "q": "Which stop category removes power immediately?",
+   "options": [
+    "Category 0",
+    "Category 1",
+    "Category 2",
+    "Category 3"
+   ],
+   "answer": 0,
+   "why": "Category 0 is uncontrolled stop by immediate power removal."
+  },
+  {
+   "q": "What colour marks circuits that stay live after the main disconnect is off?",
+   "options": [
+    "Red",
+    "Orange",
+    "Blue",
+    "White"
+   ],
+   "answer": 1,
+   "why": "IEC 60204-1 recommends orange for such excepted circuits."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "stop categories",
+   "meaning": "IEC 60204-1 classes 0, 1 and 2 describing how power is removed when stopping."
+  },
+  {
+   "term": "excepted circuits",
+   "meaning": "Circuits allowed to stay live after the main disconnect, such as lighting; they must be marked."
+  },
+  {
+   "term": "FAT",
+   "meaning": "Factory Acceptance Test: testing the machine at the builder's site before shipment."
+  },
+  {
+   "term": "CE marking",
+   "meaning": "European conformity mark; machine electrics normally use IEC 60204-1 to show compliance."
+  },
+  {
+   "term": "insulation monitoring",
+   "meaning": "A device that watches insulation resistance of an unearthed supply and alarms on a first fault."
+  },
+  {
+   "term": "cross-referencing",
+   "meaning": "Automatic notes showing where a coil's contacts appear on other pages, and the reverse."
+  },
+  {
+   "term": "protective bonding",
+   "meaning": "Connecting all exposed metal parts to PE so a fault trips protection instead of making parts live."
+  }
+ ],
+ "try_today": "Pick five IEC 60204-1 clauses and check one of your machines against them, noting page references.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 22,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "IEC 60204-1 essentials and the AutoCAD Electrical workflow"
+}

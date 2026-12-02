@@ -1,0 +1,109 @@
+{
+ "title": "Motor protection coordination: MPCB vs overload relay",
+ "summary": "Choose MPCB or fuse/breaker plus overload relay by trip class, coordination type and phase-loss sensitivity, matched to the motor's thermal limits.",
+ "why_it_matters": "Wrong trip class or coordination means burnt windings on heavy starts or welded contactors after a short circuit.",
+ "key_points": [
+  "IEC 60947-4-1 trip classes 10, 20, 30: maximum trip time at 7.2 × Ir is 10, 20 or 30 s; heavy-inertia loads need class 20/30.",
+  "Type 1 coordination allows contactor damage after a short circuit; Type 2 allows only light welding that separates easily.",
+  "Thermal relays include differential phase-loss detection; electronic relays add ground fault, jam and underload functions.",
+  "MPCB magnetic trip is fixed near 12–13 × Ie; check it rides through IE3 motor inrush (up to 8–10 × In peak)."
+ ],
+ "field_example": {
+  "scenario": "A large fan with high inertia trips its class 10 overload during each 15 s acceleration.",
+  "steps": [
+   "Measure start current and acceleration time with a recording clamp meter.",
+   "Confirm motor locked-rotor time allows a longer trip class.",
+   "Change to a class 20 relay or soft starter; keep Ir at nameplate current."
+  ]
+ },
+ "numbers": {
+  "title": "Checking start time against trip class",
+  "working": [
+   "Start current 6.5 × In for 14 s; class 10 trips ≤ 10 s at 7.2 × Ir",
+   "Class 20 allows up to 20 s at 7.2 × Ir → ~25 s at 6.5 × Ir (curve)"
+  ],
+  "result": "Class 20 rides through the start while still tripping well before the 30 s locked-rotor limit."
+ },
+ "mistakes": [
+  {
+   "mistake": "Specifying any MPCB without checking coordination tables",
+   "fix": "Use the maker's Type 2 table for MPCB-contactor pairs."
+  },
+  {
+   "mistake": "Setting Ir to motor current × service factor blindly",
+   "fix": "Set to actual nameplate FLC; add SF only if motor is rated for it."
+  }
+ ],
+ "pro_tip": "On VFD-fed motors, use the drive's electronic motor thermal model and a PTC or PT100 input; line-side overloads see distorted current.",
+ "quiz": [
+  {
+   "q": "A class 20 relay must trip at 7.2 × Ir within:",
+   "options": [
+    "10 s",
+    "20 s",
+    "30 s",
+    "2 s"
+   ],
+   "answer": 1,
+   "why": "Trip class numbers give the maximum trip time in seconds at 7.2 × Ir."
+  },
+  {
+   "q": "Type 2 coordination after a short circuit means:",
+   "options": [
+    "Contactor must be replaced",
+    "No damage except light contact welding",
+    "Overload must be replaced",
+    "Fuse not needed"
+   ],
+   "answer": 1,
+   "why": "Type 2 allows easily separable contact welding but no other damage."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60947-4-1",
+   "meaning": "Standard for contactors and motor starters, defining trip classes and coordination types."
+  },
+  {
+   "term": "trip classes",
+   "meaning": "Classes 10, 20, 30 giving maximum trip time at 7.2 × set current, matched to motor start duty."
+  },
+  {
+   "term": "Type 2 coordination",
+   "meaning": "Starter combination tested so after a short circuit only light, separable welding occurs."
+  },
+  {
+   "term": "phase-loss",
+   "meaning": "Loss of one supply phase; the motor overheats quickly and relays detect current imbalance."
+  },
+  {
+   "term": "locked-rotor time",
+   "meaning": "Time a stalled motor can carry starting current before winding damage."
+  },
+  {
+   "term": "PTC",
+   "meaning": "Thermistor embedded in the winding whose resistance jumps at a set temperature, used for direct winding protection."
+  },
+  {
+   "term": "Ir",
+   "meaning": "Overload current setting of the relay or MPCB, normally the motor full-load current."
+  }
+ ],
+ "try_today": "Check one heavy-start motor: record start time and compare it to its overload's trip class curve.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 24,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "MPCB and thermal overload relays"
+}

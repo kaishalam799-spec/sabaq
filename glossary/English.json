@@ -44,6 +44,11 @@
   "meaning": "Utilization category for inching, plugging and reversing motors. It is the most severe duty and gives the lowest rated current and life.",
   "lesson": 25
  },
+ "acb": {
+  "term": "ACB",
+  "meaning": "Air Circuit Breaker, a large breaker for main incomers, often drawout type with electronic trip unit.",
+  "lesson": 23
+ },
  "active harmonic filter": {
   "term": "active harmonic filter",
   "meaning": "A power electronic device that injects opposite currents to cancel harmonics measured on the bus.",
@@ -89,6 +94,11 @@
   "meaning": "The total power the supply must deliver, in kVA, combining active and reactive power. Transformers and generators are rated in kVA.",
   "lesson": 5
  },
+ "ar": {
+  "term": "aR",
+  "meaning": "Partial-range semiconductor fuse class for protecting power electronics against short circuit.",
+  "lesson": 23
+ },
  "arbitration": {
   "term": "arbitration",
   "meaning": "How nodes decide who transmits when several start together. In CAN it is bit-wise and non-destructive.",
@@ -109,10 +119,15 @@
   "meaning": "A rule that chemical ageing rate roughly doubles per 10 °C rise. It is used to estimate electrolytic capacitor life.",
   "lesson": 9
  },
+ "as-built": {
+  "term": "as-built",
+  "meaning": "The drawing revision that matches what was actually installed after commissioning.",
+  "lesson": 21
+ },
  "autocad electrical": {
   "term": "AutoCAD Electrical",
-  "meaning": "Autodesk's electrical design software with symbol libraries, wire numbering and reports.",
-  "lesson": 19
+  "meaning": "Autodesk software for drawing electrical schematics with smart symbols, wire numbers and reports.",
+  "lesson": 22
  },
  "backfeeds": {
   "term": "backfeeds",
@@ -170,9 +185,9 @@
   "lesson": 11
  },
  "breaking capacity": {
-  "term": "Breaking capacity",
-  "meaning": "The highest fault current a protective device can safely interrupt. Exceeding it can make the device fail violently.",
-  "lesson": 7
+  "term": "breaking capacity",
+  "meaning": "The largest fault current a device can interrupt safely, given in kA.",
+  "lesson": 23
  },
  "bridge rectifier": {
   "term": "bridge rectifier",
@@ -214,6 +229,11 @@
   "meaning": "An MCB characteristic that trips magnetically at 5–10 times rated current, used for motors and inductive loads.",
   "lesson": 6
  },
+ "cable schedule": {
+  "term": "cable schedule",
+  "meaning": "A table of every cable in a project with its tag, type, size, length and both ends.",
+  "lesson": 21
+ },
  "can": {
   "term": "CAN",
   "meaning": "Controller Area Network, a robust differential bus used in vehicles, robots and industrial devices.",
@@ -253,6 +273,11 @@
   "term": "cathode",
   "meaning": "The side of a diode marked with a stripe, where current leaves when it conducts.",
   "lesson": 10
+ },
+ "ce marking": {
+  "term": "CE marking",
+  "meaning": "European conformity mark; machine electrics normally use IEC 60204-1 to show compliance.",
+  "lesson": 22
  },
  "character times": {
   "term": "character times",
@@ -316,8 +341,8 @@
  },
  "contactor": {
   "term": "contactor",
-  "meaning": "A large relay made for switching motors, heaters and other high-current loads. It is the main switching device in motor starters.",
-  "lesson": 25
+  "meaning": "An electrically operated switch that turns the motor on and off.",
+  "lesson": 24
  },
  "continuity": {
   "term": "continuity",
@@ -333,6 +358,11 @@
   "term": "control transformer",
   "meaning": "A transformer that provides isolated, lower voltage for control circuits, e.g. 415 V to 230 V or 110 V.",
   "lesson": 20
+ },
+ "coordination study": {
+  "term": "coordination study",
+  "meaning": "An engineering study of fault levels and device curves to set all protection correctly.",
+  "lesson": 23
  },
  "coupling paths": {
   "term": "Coupling paths",
@@ -353,6 +383,16 @@
   "term": "cross-reference",
   "meaning": "A page and column pointer that links a coil to its contacts on other pages.",
   "lesson": 19
+ },
+ "cross-referencing": {
+  "term": "cross-referencing",
+  "meaning": "Automatic notes showing where a coil's contacts appear on other pages, and the reverse.",
+  "lesson": 22
+ },
+ "csa": {
+  "term": "CSA",
+  "meaning": "Cross-sectional area of a conductor in mm², deciding current capacity and voltage drop.",
+  "lesson": 21
  },
  "current": {
   "term": "Current",
@@ -453,6 +493,11 @@
   "term": "diode",
   "meaning": "A semiconductor that lets current flow one way only. It is used for rectifying, protection and steering signals.",
   "lesson": 10
+ },
+ "disconnecting device": {
+  "term": "disconnecting device",
+  "meaning": "The main switch that cuts all power to the machine. It must be lockable in OFF.",
+  "lesson": 22
  },
  "discrimination": {
   "term": "discrimination",
@@ -564,6 +609,11 @@
   "meaning": "Siemens' compact distributed I/O system, usually on PROFINET. It offers both sinking and sourcing digital input modules.",
   "lesson": 36
  },
+ "excepted circuits": {
+  "term": "excepted circuits",
+  "meaning": "Circuits allowed to stay live after the main disconnect, such as lighting; they must be marked.",
+  "lesson": 22
+ },
  "excitation": {
   "term": "excitation",
   "meaning": "The supply voltage applied to a bridge sensor such as a load cell. Its output scales with it.",
@@ -588,6 +638,11 @@
   "term": "fast-recovery",
   "meaning": "Diodes made to switch off quickly with small reverse recovery charge, for converters and drives.",
   "lesson": 10
+ },
+ "fat": {
+  "term": "FAT",
+  "meaning": "Factory Acceptance Test: testing the machine at the builder's site before shipment.",
+  "lesson": 22
  },
  "fault levels": {
   "term": "fault levels",
@@ -619,6 +674,11 @@
   "meaning": "Magnetic cores clamped on cables to suppress high-frequency common-mode noise.",
   "lesson": 17
  },
+ "ferrules": {
+  "term": "ferrules",
+  "meaning": "Small printed sleeves or crimped tubes on wire ends. Printed ones carry the wire number.",
+  "lesson": 21
+ },
  "flyback": {
   "term": "flyback",
   "meaning": "The reverse voltage an inductor produces when its current is interrupted. Suppression parts control this energy.",
@@ -633,6 +693,11 @@
   "term": "Frequency",
   "meaning": "How many full AC cycles happen each second, measured in hertz (Hz). Motor speed depends directly on it.",
   "lesson": 3
+ },
+ "full-load current": {
+  "term": "full-load current",
+  "meaning": "The current the motor draws at rated power, printed on the nameplate.",
+  "lesson": 24
  },
  "fuse": {
   "term": "fuse",
@@ -658,6 +723,11 @@
   "term": "gate driver",
   "meaning": "An IC that delivers high peak current to charge and discharge a power transistor's gate quickly.",
   "lesson": 11
+ },
+ "gg": {
+  "term": "gG",
+  "meaning": "A general-purpose fuse type that protects cables against overload and short circuit.",
+  "lesson": 23
  },
  "h-bridge": {
   "term": "H-bridge",
@@ -709,6 +779,11 @@
   "meaning": "Inter-Integrated Circuit, a two-wire bus connecting many addressed chips such as sensors and displays.",
   "lesson": 15
  },
+ "ics": {
+  "term": "Ics",
+  "meaning": "Service short-circuit breaking capacity; after breaking it, the breaker stays usable.",
+  "lesson": 23
+ },
  "icu": {
   "term": "Icu",
   "meaning": "Ultimate short-circuit breaking capacity of a circuit breaker per IEC 60947-2.",
@@ -716,8 +791,8 @@
  },
  "iec 60204-1": {
   "term": "IEC 60204-1",
-  "meaning": "The standard for the electrical equipment of machines. It sets supply tolerances, wiring colours, protection and control circuit rules.",
-  "lesson": 3
+  "meaning": "International standard for the electrical equipment of machines. Most machine builders follow it.",
+  "lesson": 22
  },
  "iec 60364": {
   "term": "IEC 60364",
@@ -736,8 +811,8 @@
  },
  "iec 60947-4-1": {
   "term": "IEC 60947-4-1",
-  "meaning": "The international standard for contactors and motor starters. It defines utilization categories, ratings and mirror contacts.",
-  "lesson": 25
+  "meaning": "Standard for contactors and motor starters, defining trip classes and coordination types.",
+  "lesson": 24
  },
  "iec 61000-4-5": {
   "term": "IEC 61000-4-5",
@@ -758,6 +833,11 @@
   "term": "IEC 61131-2",
   "meaning": "The PLC hardware standard that defines 24 V DC tolerance and digital input thresholds.",
   "lesson": 2
+ },
+ "iec 61439": {
+  "term": "IEC 61439",
+  "meaning": "Standard for low-voltage switchgear and controlgear assemblies, including temperature rise verification.",
+  "lesson": 21
  },
  "iec 81346": {
   "term": "IEC 81346",
@@ -814,6 +894,11 @@
   "meaning": "A precision differential amplifier with high input impedance and CMRR, set by one gain resistor. Used for bridges and thermocouples.",
   "lesson": 12
  },
+ "insulation monitoring": {
+  "term": "insulation monitoring",
+  "meaning": "A device that watches insulation resistance of an unearthed supply and alarms on a first fault.",
+  "lesson": 22
+ },
  "interposing relay": {
   "term": "interposing relay",
   "meaning": "A small relay placed between a field device and the PLC to change voltage levels or signal polarity. It also isolates the PLC from field faults.",
@@ -838,6 +923,11 @@
   "term": "IPC-2221",
   "meaning": "A generic PCB design standard including track width, spacing and via guidance.",
   "lesson": 18
+ },
+ "ir": {
+  "term": "Ir",
+  "meaning": "Overload current setting of the relay or MPCB, normally the motor full-load current.",
+  "lesson": 24
  },
  "isolation": {
   "term": "Isolation",
@@ -899,6 +989,11 @@
   "meaning": "A weighing sensor that gives a very small voltage, a few millivolts, proportional to force.",
   "lesson": 12
  },
+ "locked-rotor time": {
+  "term": "locked-rotor time",
+  "meaning": "Time a stalled motor can carry starting current before winding damage.",
+  "lesson": 24
+ },
  "lockout/tagout": {
   "term": "Lockout/tagout",
   "meaning": "A safety procedure for isolating energy sources and securing them with locks and tags during maintenance.",
@@ -929,6 +1024,11 @@
   "meaning": "A circuit that passes slow signals and reduces fast noise above its cut-off frequency.",
   "lesson": 9
  },
+ "lsig": {
+  "term": "LSIG",
+  "meaning": "Trip unit functions: Long-time, Short-time, Instantaneous and Ground fault protection.",
+  "lesson": 23
+ },
  "magnetic trip": {
   "term": "magnetic trip",
   "meaning": "An electromagnet inside a breaker that pulls the trip lever instantly when current is very high.",
@@ -956,8 +1056,8 @@
  },
  "mccb": {
   "term": "MCCB",
-  "meaning": "Moulded Case Circuit Breaker, rated about 16–1600 A, often with adjustable trip settings.",
-  "lesson": 7
+  "meaning": "Moulded Case Circuit Breaker, a larger breaker with higher ratings and often adjustable trip settings.",
+  "lesson": 23
  },
  "microcontroller": {
   "term": "microcontroller",
@@ -993,6 +1093,11 @@
   "term": "NC",
   "meaning": "Normally closed: a contact that is closed at rest and opens when the device operates.",
   "lesson": 19
+ },
+ "nc contact": {
+  "term": "NC contact",
+  "meaning": "Normally closed contact that opens when the device trips, used in the control circuit.",
+  "lesson": 24
  },
  "near-field probe": {
   "term": "near-field probe",
@@ -1074,6 +1179,11 @@
   "meaning": "Current moderately above rating for a long time. It overheats cables and motors gradually.",
   "lesson": 7
  },
+ "panel layout": {
+  "term": "panel layout",
+  "meaning": "A scaled drawing of the panel showing where each component and trunking is mounted.",
+  "lesson": 21
+ },
  "parity": {
   "term": "parity",
   "meaning": "An extra check bit in each character (even, odd or none). If one device is set to even and another to none, they cannot understand each other.",
@@ -1124,6 +1234,11 @@
   "meaning": "A sensor output type that switches the positive supply (+24 V) to the load. It is the most common type on European and Indian machines.",
   "lesson": 36
  },
+ "potential-based": {
+  "term": "potential-based",
+  "meaning": "Wire numbering where every wire on the same electrical node gets the same number.",
+  "lesson": 21
+ },
  "power": {
   "term": "Power",
   "meaning": "The rate of doing work or making heat, measured in watts (W). For DC it is volts × amps.",
@@ -1159,6 +1274,11 @@
   "meaning": "The current that would flow in a bolted fault at a point if no protective device limited it.",
   "lesson": 7
  },
+ "protective bonding": {
+  "term": "protective bonding",
+  "meaning": "Connecting all exposed metal parts to PE so a fault trips protection instead of making parts live.",
+  "lesson": 22
+ },
  "protective bonding circuit": {
   "term": "protective bonding circuit",
   "meaning": "All PE conductors and bonding connections of a machine. Its continuity must be verified before handover.",
@@ -1173,6 +1293,11 @@
   "term": "proximity sensor",
   "meaning": "A sensor that detects an object without touching it, such as an inductive sensor that detects metal. They are used for position checks on almost every machine.",
   "lesson": 36
+ },
+ "ptc": {
+  "term": "PTC",
+  "meaning": "Thermistor embedded in the winding whose resistance jumps at a set temperature, used for direct winding protection.",
+  "lesson": 24
  },
  "pull-down resistor": {
   "term": "pull-down resistor",
@@ -1349,6 +1474,11 @@
   "meaning": "A diode with low forward drop and almost no reverse recovery. Used in fast switching power supplies.",
   "lesson": 10
  },
+ "segregation class": {
+  "term": "segregation class",
+  "meaning": "Grouping cables by signal type (power, control, instrument) to limit interference.",
+  "lesson": 21
+ },
  "selectivity": {
   "term": "Selectivity",
   "meaning": "Coordination so that only the protective device nearest to the fault trips, keeping the rest of the system running.",
@@ -1484,6 +1614,11 @@
   "meaning": "A family of 32-bit ARM microcontrollers from STMicroelectronics, used in professional products and motor controllers.",
   "lesson": 14
  },
+ "stop categories": {
+  "term": "stop categories",
+  "meaning": "IEC 60204-1 classes 0, 1 and 2 describing how power is removed when stopping.",
+  "lesson": 22
+ },
  "stopping time": {
   "term": "stopping time",
   "meaning": "Time from a stop command until hazardous motion stops. It is used to calculate the safety distance of guards.",
@@ -1504,10 +1639,25 @@
   "meaning": "Energy lost each time a transistor turns on or off, while voltage and current overlap. It grows with frequency.",
   "lesson": 11
  },
+ "symbol libraries": {
+  "term": "symbol libraries",
+  "meaning": "Ready-made sets of standard drawing symbols such as contacts, coils and motors.",
+  "lesson": 22
+ },
+ "terminal diagram": {
+  "term": "terminal diagram",
+  "meaning": "A drawing that shows each terminal strip and which wires land on it. Used to connect field cables to the panel.",
+  "lesson": 21
+ },
  "terminal plans": {
   "term": "terminal plans",
   "meaning": "Reports listing each terminal with its internal and external connections.",
   "lesson": 19
+ },
+ "terminal strip": {
+  "term": "terminal strip",
+  "meaning": "A row of terminal blocks on a DIN rail. Field wires and panel wires meet here.",
+  "lesson": 21
  },
  "terminator": {
   "term": "terminator",
@@ -1578,6 +1728,16 @@
   "term": "transistor",
   "meaning": "A semiconductor device that amplifies or switches current. It is the basic building block of all electronics.",
   "lesson": 11
+ },
+ "trip classes": {
+  "term": "trip classes",
+  "meaning": "Classes 10, 20, 30 giving maximum trip time at 7.2 × set current, matched to motor start duty.",
+  "lesson": 24
+ },
+ "trip curve": {
+  "term": "trip curve",
+  "meaning": "A graph of how fast a breaker trips at different overload currents; B, C and D are common types.",
+  "lesson": 23
  },
  "triplen harmonics": {
   "term": "Triplen harmonics",

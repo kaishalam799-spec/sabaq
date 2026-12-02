@@ -1,0 +1,105 @@
+{
+ "title": "Terminals, wire numbers, cable schedules and BOM",
+ "summary": "Terminal diagrams, wire numbers, cable schedules, panel layouts and the BOM tell you exactly where every wire goes and what every part is.",
+ "why_it_matters": "With these documents a technician can trace any wire in minutes instead of guessing for hours.",
+ "key_points": [
+  "A terminal diagram shows each terminal strip, its terminal numbers, and which wire lands on each side.",
+  "Wire numbers are printed on ferrules at both ends, so the same number appears on the drawing and the wire.",
+  "A cable schedule lists each field cable: tag, type, cores, size, length, from and to.",
+  "The panel layout shows where parts sit in the panel; the BOM lists every part with make, code and quantity."
+ ],
+ "field_example": {
+  "scenario": "A sensor on a conveyor stops working and you must find its wires in the panel.",
+  "steps": [
+   "Find the sensor tag in the cable schedule to get the cable number.",
+   "Use the terminal diagram to find which terminals that cable lands on.",
+   "Check the wire numbers on the ferrules and test voltage at those terminals."
+  ]
+ },
+ "numbers": {
+  "title": "Counting terminals for a small panel",
+  "working": [
+   "10 sensors × 3 wires (+24 V, 0 V, signal) = 30 terminals",
+   "6 outputs × 2 wires = 12 terminals; add 20% spare: (30 + 12) × 1.2 ≈ 51"
+  ],
+  "result": "Order about 51 terminals so there is room for future changes."
+ },
+ "mistakes": [
+  {
+   "mistake": "Wires without ferrule numbers",
+   "fix": "Mark every wire at both ends with the drawing number."
+  },
+  {
+   "mistake": "Not updating drawings after a change",
+   "fix": "Mark changes in red on the panel copy, then update the master."
+  }
+ ],
+ "pro_tip": "Keep a printed copy of the terminal diagram in the panel door pocket; it saves time at every breakdown.",
+ "quiz": [
+  {
+   "q": "Which document lists cable sizes and lengths?",
+   "options": [
+    "BOM",
+    "Cable schedule",
+    "Panel layout",
+    "SLD"
+   ],
+   "answer": 1,
+   "why": "The cable schedule records each cable's type, size, length and route."
+  },
+  {
+   "q": "Where is the wire number printed?",
+   "options": [
+    "On the ferrule",
+    "On the BOM",
+    "On the DIN rail",
+    "Nowhere"
+   ],
+   "answer": 0,
+   "why": "Ferrules or markers at both ends of the wire carry its number."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "terminal diagram",
+   "meaning": "A drawing that shows each terminal strip and which wires land on it. Used to connect field cables to the panel."
+  },
+  {
+   "term": "terminal strip",
+   "meaning": "A row of terminal blocks on a DIN rail. Field wires and panel wires meet here."
+  },
+  {
+   "term": "ferrules",
+   "meaning": "Small printed sleeves or crimped tubes on wire ends. Printed ones carry the wire number."
+  },
+  {
+   "term": "cable schedule",
+   "meaning": "A table of every cable in a project with its tag, type, size, length and both ends."
+  },
+  {
+   "term": "panel layout",
+   "meaning": "A scaled drawing of the panel showing where each component and trunking is mounted."
+  },
+  {
+   "term": "BOM",
+   "meaning": "Bill of Materials: the list of all parts with maker, part number and quantity. Used for purchase and spares."
+  }
+ ],
+ "try_today": "Open any control panel drawing set and find one wire number on both the drawing and the real wire.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 21,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "Terminal diagrams, wire numbering, cable schedules, panel layout and BOM"
+}

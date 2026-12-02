@@ -1,0 +1,105 @@
+{
+ "title": "IEC 60204-1 basics and AutoCAD Electrical",
+ "summary": "IEC 60204-1 sets the safety rules for machine wiring, and AutoCAD Electrical helps you draw those circuits quickly and consistently.",
+ "why_it_matters": "Machines built to IEC 60204-1 are safer, pass customer audits, and are easier for anyone to maintain.",
+ "key_points": [
+  "IEC 60204-1 covers machine electrics: main disconnect, protection, control voltage, wire colours, earthing and emergency stop.",
+  "Every machine needs a lockable supply disconnecting device, so it can be isolated before work.",
+  "Common wire colours: green-yellow for PE, light blue for neutral, dark blue for DC control, red for AC control.",
+  "AutoCAD Electrical uses symbol libraries, wire numbers and tags, and makes terminal and BOM reports automatically."
+ ],
+ "field_example": {
+  "scenario": "A customer audit asks if a new packing machine follows IEC 60204-1.",
+  "steps": [
+   "Check that the main switch is lockable and clearly marked.",
+   "Check that PE wires are green-yellow and every metal part is earthed.",
+   "Test that the emergency stop stops all hazardous motion."
+  ]
+ },
+ "numbers": {
+  "title": "Control voltage from a transformer",
+  "working": [
+   "IEC 60204-1 limits AC control circuits to 230 V; many machines use 24 V DC",
+   "Control load 3 A at 24 V DC → power = 24 × 3 = 72 W → choose a 120 W SMPS"
+  ],
+  "result": "A 120 W supply gives margin for coil inrush and future additions."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using green-yellow wire for signals",
+   "fix": "Green-yellow is only for protective earth, never anything else."
+  },
+  {
+   "mistake": "Drawing lines without real symbols in CAD",
+   "fix": "Use library symbols so wire numbers and reports work."
+  }
+ ],
+ "pro_tip": "Before drawing, set up the project's wire number format and tag style; changing them later is painful.",
+ "quiz": [
+  {
+   "q": "What colour is used for protective earth?",
+   "options": [
+    "Black",
+    "Light blue",
+    "Green-yellow",
+    "Red"
+   ],
+   "answer": 2,
+   "why": "IEC 60204-1 reserves green-yellow for PE only."
+  },
+  {
+   "q": "What must the main supply disconnect allow?",
+   "options": [
+    "Remote start",
+    "Locking in OFF",
+    "Speed control",
+    "Data logging"
+   ],
+   "answer": 1,
+   "why": "Locking it off lets people work safely on the machine."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60204-1",
+   "meaning": "International standard for the electrical equipment of machines. Most machine builders follow it."
+  },
+  {
+   "term": "disconnecting device",
+   "meaning": "The main switch that cuts all power to the machine. It must be lockable in OFF."
+  },
+  {
+   "term": "PE",
+   "meaning": "Protective Earth, the green-yellow conductor that keeps metal parts at earth potential for safety."
+  },
+  {
+   "term": "AutoCAD Electrical",
+   "meaning": "Autodesk software for drawing electrical schematics with smart symbols, wire numbers and reports."
+  },
+  {
+   "term": "SMPS",
+   "meaning": "Switched-mode power supply. It turns mains AC into steady 24 V DC for control circuits."
+  },
+  {
+   "term": "symbol libraries",
+   "meaning": "Ready-made sets of standard drawing symbols such as contacts, coils and motors."
+  }
+ ],
+ "try_today": "Look inside a machine panel and identify the PE, neutral and 24 V DC wires by their colours.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 22,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "IEC 60204-1 essentials and the AutoCAD Electrical workflow"
+}

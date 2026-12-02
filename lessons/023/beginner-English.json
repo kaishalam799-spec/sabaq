@@ -1,0 +1,105 @@
+{
+ "title": "MCB, MCCB, ACB and fuses",
+ "summary": "MCBs, MCCBs, ACBs and fuses all cut off fault current, but they differ in current rating, adjustability and how much fault current they can safely break.",
+ "why_it_matters": "The right protective device stops fires and damage; the wrong one may fail to trip or explode during a short circuit.",
+ "key_points": [
+  "MCB: small breaker up to about 125 A, fixed trip, used for lighting, sockets and control circuits.",
+  "MCCB: moulded case breaker up to about 1600 A, often with adjustable overload and short-circuit settings.",
+  "ACB: air circuit breaker from about 800 A to 6300 A, used as the main incomer of big switchboards.",
+  "Fuses melt on fault; they are cheap, very fast and break very high fault currents, but must be replaced."
+ ],
+ "field_example": {
+  "scenario": "A 63 A feeder for a small machine panel keeps tripping when the machine starts.",
+  "steps": [
+   "Check the breaker's trip curve; a B curve trips too easily on motor inrush.",
+   "Measure the actual running current with a clamp meter.",
+   "Replace with a correctly rated C or D curve MCB if the current is normal."
+  ]
+ },
+ "numbers": {
+  "title": "Choosing an MCB for a heater",
+  "working": [
+   "3 kW single-phase heater at 230 V: I = 3000 ÷ 230 ≈ 13 A",
+   "Next standard rating above 13 A = 16 A MCB, B curve (no inrush)"
+  ],
+  "result": "A 16 A B-curve MCB protects the cable and does not trip in normal use."
+ },
+ "mistakes": [
+  {
+   "mistake": "Fitting a bigger breaker because it keeps tripping",
+   "fix": "Find the cause first; the cable may then overheat."
+  },
+  {
+   "mistake": "Replacing a fuse with any fuse that fits",
+   "fix": "Use the same rating and type (gG, aM or semiconductor)."
+  }
+ ],
+ "pro_tip": "Read the breaking capacity on the breaker (for example 10 kA); it must be higher than the fault current at that point.",
+ "quiz": [
+  {
+   "q": "Which device is usually the main incomer of a large switchboard?",
+   "options": [
+    "MCB",
+    "Fuse",
+    "ACB",
+    "Relay"
+   ],
+   "answer": 2,
+   "why": "ACBs handle thousands of amps and are used as incomers."
+  },
+  {
+   "q": "Which MCB curve suits motor loads with high inrush?",
+   "options": [
+    "B",
+    "C or D",
+    "Any",
+    "None"
+   ],
+   "answer": 1,
+   "why": "C and D curves allow higher inrush before magnetic tripping."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "MCB",
+   "meaning": "Miniature Circuit Breaker, a small breaker for final circuits up to about 125 A."
+  },
+  {
+   "term": "MCCB",
+   "meaning": "Moulded Case Circuit Breaker, a larger breaker with higher ratings and often adjustable trip settings."
+  },
+  {
+   "term": "ACB",
+   "meaning": "Air Circuit Breaker, a large breaker for main incomers, often drawout type with electronic trip unit."
+  },
+  {
+   "term": "trip curve",
+   "meaning": "A graph of how fast a breaker trips at different overload currents; B, C and D are common types."
+  },
+  {
+   "term": "breaking capacity",
+   "meaning": "The largest fault current a device can interrupt safely, given in kA."
+  },
+  {
+   "term": "gG",
+   "meaning": "A general-purpose fuse type that protects cables against overload and short circuit."
+  }
+ ],
+ "try_today": "Read the label of an MCB at home or work and note its rating, curve and breaking capacity.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 23,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "MCB, MCCB, ACB and fuses: choosing circuit protection"
+}

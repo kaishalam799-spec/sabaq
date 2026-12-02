@@ -1,0 +1,109 @@
+{
+ "title": "Wiring documentation that survives commissioning",
+ "summary": "Consistent device tags, wire numbering and generated terminal, cable and BOM reports turn a drawing set into a maintainable database.",
+ "why_it_matters": "Bad wiring documentation multiplies fault-finding time for the whole life of the machine.",
+ "key_points": [
+  "Use IEC 81346 reference designations (=plant +location -device), e.g. =CONV1+CP1-K3, consistently across drawings, labels and PLC tags.",
+  "Wire numbering: potential-based (same number per node) or page/column-based (e.g. 12.4); pick one and document it.",
+  "Cable schedules carry cable type, cores, CSA, OD, length, gland size and segregation class for tray fill and voltage drop.",
+  "Panel layout must check heat dissipation, 30–50 mm wiring duct clearance, 20% spare space and IEC 61439 requirements."
+ ],
+ "field_example": {
+  "scenario": "A retrofit adds 40 I/O to an existing panel with half-legible hand-marked drawings.",
+  "steps": [
+   "Audit the panel: record actual terminals and wire numbers against drawings.",
+   "Rebuild the project in EPLAN or AutoCAD Electrical with tags.",
+   "Generate terminal, cable and BOM reports; issue as-built revision."
+  ]
+ },
+ "numbers": {
+  "title": "Cable voltage drop for a 24 V DC field device",
+  "working": [
+   "Load 0.5 A, length 80 m one way, 0.75 mm² copper: R = 0.0175 × 160 ÷ 0.75 ≈ 3.7 Ω",
+   "Drop = 0.5 × 3.7 ≈ 1.9 V → 24 − 1.9 = 22.1 V at the device"
+  ],
+  "result": "Acceptable for most sensors (min ~18 V), but solenoids with 10% tolerance need 1.5 mm²."
+ },
+ "mistakes": [
+  {
+   "mistake": "Tag names differ between drawings, PLC and labels",
+   "fix": "Generate labels and PLC symbol table from one tag database."
+  },
+  {
+   "mistake": "No spare cores or terminals planned",
+   "fix": "Specify 10–20% spare cores and terminals in the schedule."
+  }
+ ],
+ "pro_tip": "Export the PLC I/O list from the electrical CAD rather than typing it; one source of truth prevents swapped addresses.",
+ "quiz": [
+  {
+   "q": "In IEC 81346, what does the '-' prefix identify?",
+   "options": [
+    "Location",
+    "Plant function",
+    "Product/device",
+    "Wire"
+   ],
+   "answer": 2,
+   "why": "'-' marks the product aspect, '=' function and '+' location."
+  },
+  {
+   "q": "Why include cable OD in the schedule?",
+   "options": [
+    "For labels",
+    "For gland and tray fill sizing",
+    "For PLC tags",
+    "For BOM price"
+   ],
+   "answer": 1,
+   "why": "Outer diameter decides gland size and how many cables fit a tray."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 81346",
+   "meaning": "Standard for reference designations of plant objects using =, + and - prefixes."
+  },
+  {
+   "term": "potential-based",
+   "meaning": "Wire numbering where every wire on the same electrical node gets the same number."
+  },
+  {
+   "term": "CSA",
+   "meaning": "Cross-sectional area of a conductor in mm², deciding current capacity and voltage drop."
+  },
+  {
+   "term": "segregation class",
+   "meaning": "Grouping cables by signal type (power, control, instrument) to limit interference."
+  },
+  {
+   "term": "IEC 61439",
+   "meaning": "Standard for low-voltage switchgear and controlgear assemblies, including temperature rise verification."
+  },
+  {
+   "term": "EPLAN",
+   "meaning": "Electrical CAD software that generates terminal, cable and BOM reports from a tagged project."
+  },
+  {
+   "term": "as-built",
+   "meaning": "The drawing revision that matches what was actually installed after commissioning."
+  }
+ ],
+ "try_today": "Calculate voltage drop for your longest 24 V DC field cable and check it against the device's minimum voltage.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 21,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Drawings",
+ "topic": "Terminal diagrams, wire numbering, cable schedules, panel layout and BOM"
+}

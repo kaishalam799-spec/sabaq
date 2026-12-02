@@ -1,0 +1,105 @@
+{
+ "title": "Applying proximity sensors and limit switches reliably",
+ "summary": "Reliable discrete sensing comes from correct target material, mounting zones, switching frequency, output type and diagnostics such as IO-Link.",
+ "why_it_matters": "Sensor misapplication is a leading cause of intermittent stops that are hard to reproduce.",
+ "key_points": [
+  "IEC 60947-5-2 defines Sn, Sr and assured operating distance Sa ≤ 0.81 × Sn; design for Sa, not Sn.",
+  "Switching frequency (e.g. 500 Hz–3 kHz) and target size (≥ face diameter or 3 × Sn) limit high-speed counting.",
+  "Safety limit switches need positive (direct) opening operation per IEC 60947-5-1 Annex K for guard and overtravel duty.",
+  "IO-Link sensors report switching margin, temperature and counters, allowing predictive alerts before failure."
+ ],
+ "field_example": {
+  "scenario": "A gear-tooth speed sensor misses pulses at full speed, causing false underspeed trips.",
+  "steps": [
+   "Calculate tooth pass frequency and compare with sensor switching frequency.",
+   "Check tooth width versus sensor face and gap at runout.",
+   "Choose a higher-frequency sensor or a dedicated speed sensor."
+  ]
+ },
+ "numbers": {
+  "title": "Tooth pass frequency check",
+  "working": [
+   "Gear 60 teeth at 1500 rpm → 60 × 1500 ÷ 60 = 1500 Hz",
+   "Sensor rated 800 Hz → insufficient; need ≥ 2 kHz with margin"
+  ],
+  "result": "The sensor cannot follow the teeth; choose one rated well above 1.5 kHz."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using standard limit switches on safety guards",
+   "fix": "Use positive-opening safety switches with coded actuators."
+  },
+  {
+   "mistake": "Mounting sensors side by side without spacing",
+   "fix": "Keep 2–3 × face diameter apart or use alternating frequency types."
+  }
+ ],
+ "pro_tip": "Use IO-Link's 'switching margin' to set sensors during commissioning; a target at 50% margin will cause trouble after wear.",
+ "quiz": [
+  {
+   "q": "Assured operating distance Sa is at most:",
+   "options": [
+    "Sn",
+    "0.81 × Sn",
+    "1.2 × Sn",
+    "2 × Sn"
+   ],
+   "answer": 1,
+   "why": "IEC 60947-5-2 defines Sa as up to 81% of rated distance."
+  },
+  {
+   "q": "What feature is required for a safety limit switch?",
+   "options": [
+    "LED",
+    "Positive opening",
+    "Analog output",
+    "Flush mount"
+   ],
+   "answer": 1,
+   "why": "Positive opening guarantees contacts separate even if welded."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60947-5-2",
+   "meaning": "Standard for proximity switches, defining sensing distances and tests."
+  },
+  {
+   "term": "assured operating distance",
+   "meaning": "Distance where the sensor is guaranteed to switch across tolerances and temperature."
+  },
+  {
+   "term": "Switching frequency",
+   "meaning": "Maximum on/off changes per second the sensor can follow."
+  },
+  {
+   "term": "positive (direct) opening",
+   "meaning": "Mechanism that forces NC contacts apart directly, required for safety switches."
+  },
+  {
+   "term": "IO-Link",
+   "meaning": "Point-to-point digital link (IEC 61131-9) giving sensor data, parameters and diagnostics."
+  },
+  {
+   "term": "switching margin",
+   "meaning": "How far the signal is beyond the switching threshold; low margin means unreliable switching."
+  }
+ ],
+ "try_today": "Check the switching frequency of a sensor used for counting and compare it with the actual pulse rate.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 34,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Inductive and capacitive proximity sensors and limit switches"
+}

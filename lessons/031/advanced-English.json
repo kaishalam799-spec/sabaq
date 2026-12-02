@@ -1,0 +1,109 @@
+{
+ "title": "Choosing servo or stepper for an axis",
+ "summary": "Size the axis from load inertia, peak torque, RMS torque and speed, then pick stepper or servo based on dynamics, accuracy and the cost of lost position.",
+ "why_it_matters": "Undersized or mismatched axes cause overshoot, lost steps, overheating and unstable tuning.",
+ "key_points": [
+  "Stepper torque falls steeply above ~300–600 rpm; use at most 50–60% of pull-out torque at operating speed.",
+  "Servo sizing: peak torque ≤ motor peak, RMS torque over the cycle ≤ continuous rating, speed ≤ rated with margin.",
+  "Keep load-to-rotor inertia ratio under ~10:1 (≤ 3:1 for high dynamics) or use a gearbox to reflect inertia by 1/i².",
+  "Closed-loop steppers and absolute multi-turn encoders bridge the gap; servos also give torque monitoring for crash detection."
+ ],
+ "field_example": {
+  "scenario": "A pick-and-place servo axis oscillates after a heavier gripper is fitted.",
+  "steps": [
+   "Measure or estimate the new load inertia and ratio to rotor inertia.",
+   "Run the drive's auto-tuning or increase inertia ratio setting, then retune gains.",
+   "If ratio exceeds ~10:1, add a gearbox or larger-inertia motor."
+  ]
+ },
+ "numbers": {
+  "title": "RMS torque for a servo move cycle",
+  "working": [
+   "Accel 2.0 Nm for 0.1 s, run 0.5 Nm for 0.3 s, decel 1.5 Nm for 0.1 s, dwell 0 Nm for 0.5 s",
+   "Trms = √((4×0.1 + 0.25×0.3 + 2.25×0.1) ÷ 1.0) = √0.70 ≈ 0.84 Nm"
+  ],
+  "result": "A motor with ≥1.0 Nm continuous and ≥2.5 Nm peak handles this cycle with margin."
+ },
+ "mistakes": [
+  {
+   "mistake": "Sizing only by peak torque",
+   "fix": "Check RMS torque, which decides motor heating."
+  },
+  {
+   "mistake": "Ignoring inertia mismatch",
+   "fix": "Calculate reflected inertia and keep the ratio within the maker's guidance."
+  }
+ ],
+ "pro_tip": "Use the vendor sizing tools (Mitsubishi Motor Sizing, Siemens TIA Selection Tool) and save the report with the machine design file.",
+ "quiz": [
+  {
+   "q": "A 10:1 gearbox reflects load inertia to the motor by:",
+   "options": [
+    "×10",
+    "÷10",
+    "÷100",
+    "×100"
+   ],
+   "answer": 2,
+   "why": "Reflected inertia scales with 1/i², so 1/100."
+  },
+  {
+   "q": "Which quantity decides servo motor heating?",
+   "options": [
+    "Peak torque",
+    "RMS torque",
+    "Max speed",
+    "Encoder resolution"
+   ],
+   "answer": 1,
+   "why": "Heating depends on average I²R losses, represented by RMS torque."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "pull-out torque",
+   "meaning": "The maximum torque a stepper can give at a speed before losing steps."
+  },
+  {
+   "term": "RMS torque",
+   "meaning": "Root-mean-square torque over a duty cycle; compared with continuous rating for heating."
+  },
+  {
+   "term": "inertia ratio",
+   "meaning": "Load inertia divided by motor rotor inertia; affects tuning stability."
+  },
+  {
+   "term": "Closed-loop steppers",
+   "meaning": "Stepper systems with encoder feedback that correct lost steps."
+  },
+  {
+   "term": "absolute multi-turn encoders",
+   "meaning": "Encoders that know position over many turns even after power loss, so no homing is needed."
+  },
+  {
+   "term": "auto-tuning",
+   "meaning": "A drive function that estimates inertia and sets control gains automatically."
+  },
+  {
+   "term": "reflected inertia",
+   "meaning": "Load inertia as seen by the motor through a gearbox or screw."
+  }
+ ],
+ "try_today": "Write the move profile of one axis (times and torques) and calculate its RMS torque.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 31,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Servo motors vs stepper motors"
+}

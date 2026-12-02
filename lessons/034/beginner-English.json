@@ -1,0 +1,105 @@
+{
+ "title": "Proximity sensors and limit switches",
+ "summary": "Inductive sensors detect metal, capacitive sensors detect almost anything, and limit switches detect objects by being physically pushed.",
+ "why_it_matters": "These sensors tell the PLC where parts and machine moves are, so wrong choice or setup stops the line.",
+ "key_points": [
+  "Inductive proximity sensors detect metal without touching, usually at 1–15 mm range.",
+  "Capacitive sensors detect plastic, wood, liquids and powders, and often have a sensitivity screw.",
+  "Limit switches have a lever or plunger; a machine part presses it to open or close a contact.",
+  "Flush sensors can sit level in metal; non-flush ones sense farther but need free space around the face."
+ ],
+ "field_example": {
+  "scenario": "An inductive sensor fails to detect aluminium parts that steel parts trigger easily.",
+  "steps": [
+   "Check the datasheet: aluminium has a correction factor around 0.3–0.5.",
+   "Move the sensor closer, within the reduced range.",
+   "Or use a sensor rated 'factor 1' for all metals."
+  ]
+ },
+ "numbers": {
+  "title": "Usable sensing distance",
+  "working": [
+   "Rated range Sn = 8 mm; aluminium factor 0.4 → 8 × 0.4 = 3.2 mm",
+   "Safe working distance ≈ 0.8 × 3.2 ≈ 2.5 mm"
+  ],
+  "result": "Mount the sensor within about 2.5 mm of aluminium targets."
+ },
+ "mistakes": [
+  {
+   "mistake": "Mounting a non-flush sensor buried in metal",
+   "fix": "Use a flush type or leave free zone around the face."
+  },
+  {
+   "mistake": "Using a limit switch as a hard stop",
+   "fix": "Let the cam press it within its travel; add a mechanical stop."
+  }
+ ],
+ "pro_tip": "Most sensors have an LED; check it first when a PLC input does not change; it tells you if the fault is the sensor or the wiring.",
+ "quiz": [
+  {
+   "q": "Which sensor detects a plastic bottle?",
+   "options": [
+    "Inductive",
+    "Capacitive",
+    "Reed switch",
+    "Thermocouple"
+   ],
+   "answer": 1,
+   "why": "Capacitive sensors detect non-metal materials."
+  },
+  {
+   "q": "An inductive sensor detects:",
+   "options": [
+    "Metal only",
+    "Any material",
+    "Light",
+    "Sound"
+   ],
+   "answer": 0,
+   "why": "It works with eddy currents in metal targets."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Inductive proximity sensors",
+   "meaning": "Sensors that detect metal using a magnetic field, with no contact."
+  },
+  {
+   "term": "Capacitive sensors",
+   "meaning": "Sensors that detect changes in capacitance from almost any material."
+  },
+  {
+   "term": "Limit switches",
+   "meaning": "Mechanical switches operated by a lever or plunger at end of travel."
+  },
+  {
+   "term": "Flush",
+   "meaning": "A sensor that can be mounted level with surrounding metal."
+  },
+  {
+   "term": "correction factor",
+   "meaning": "Multiplier for sensing range on metals other than steel."
+  },
+  {
+   "term": "PLC input",
+   "meaning": "A terminal on the PLC that reads an on/off signal from a sensor."
+  }
+ ],
+ "try_today": "Hold different objects near an inductive sensor and see which ones switch its LED.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 34,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Inductive and capacitive proximity sensors and limit switches"
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Mechanical transmission and conveyor drive sizing",
+ "summary": "Size conveyor and axis drives from force, inertia and duty, applying transmission efficiency, service factor and reflected inertia for each stage.",
+ "why_it_matters": "Most motor and gearbox failures on conveyors come from ignoring start torque, shock loading and efficiency.",
+ "key_points": [
+  "Conveyor pull F = μ × m × g (+ m × g × sin α on inclines); add acceleration force m × a and drum losses.",
+  "Worm gearboxes may be only 50–80% efficient at high ratios; helical-bevel units are 94–96% and run cooler.",
+  "Apply AGMA or maker service factor (1.0–2.0) for shock, hours/day and starts/hour; check overhung load on output shaft.",
+  "Ball screws: check critical speed, buckling load and DN value; preload removes backlash but adds friction torque."
+ ],
+ "field_example": {
+  "scenario": "An incline conveyor's worm gearbox overheats and the motor trips when restarting fully loaded.",
+  "steps": [
+   "Recalculate pull including incline and full-load breakaway friction.",
+   "Check gearbox thermal rating and efficiency at that ratio.",
+   "Swap to helical-bevel, add VFD soft start, and fit a backstop."
+  ]
+ },
+ "numbers": {
+  "title": "Incline conveyor power",
+  "working": [
+   "Load 600 kg, μ = 0.3, incline 10°, speed 0.4 m/s: F = 600 × 9.81 × (0.3 × cos10° + sin10°) ≈ 2760 N",
+   "P = F × v ÷ η = 2760 × 0.4 ÷ 0.85 ≈ 1.3 kW → with 1.3 service factor ≈ 1.7 kW → select 2.2 kW"
+  ],
+  "result": "A 2.2 kW geared motor with a backstop covers loaded restarts and drive losses."
+ },
+ "mistakes": [
+  {
+   "mistake": "Ignoring gearbox efficiency in power sizing",
+   "fix": "Use the ratio-specific efficiency from the catalogue."
+  },
+  {
+   "mistake": "No backstop on incline conveyors",
+   "fix": "Fit a backstop or brake to stop rollback on power loss."
+  }
+ ],
+ "pro_tip": "On worm gearboxes, efficiency is lower during the first 50–100 running hours until the gears bed in; don't size at the limit.",
+ "quiz": [
+  {
+   "q": "Which gearbox type is usually most efficient?",
+   "options": [
+    "Worm 60:1",
+    "Helical-bevel",
+    "Single worm 100:1",
+    "Friction drive"
+   ],
+   "answer": 1,
+   "why": "Helical and bevel gears roll rather than slide, giving ~95% efficiency."
+  },
+  {
+   "q": "What limits ball screw maximum speed?",
+   "options": [
+    "Colour",
+    "Critical speed and DN value",
+    "Nut weight only",
+    "Belt length"
+   ],
+   "answer": 1,
+   "why": "Long thin screws whip at critical speed, and balls limit DN."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Worm gearboxes",
+   "meaning": "Right-angle gearboxes with a worm screw; compact high ratios but lower efficiency."
+  },
+  {
+   "term": "helical-bevel",
+   "meaning": "Right-angle gearbox with helical and bevel gears, high efficiency and long life."
+  },
+  {
+   "term": "AGMA",
+   "meaning": "American Gear Manufacturers Association, which publishes gear rating and service factor standards."
+  },
+  {
+   "term": "overhung load",
+   "meaning": "Radial force on a shaft from a pulley or sprocket, limited by bearings."
+  },
+  {
+   "term": "critical speed",
+   "meaning": "Speed at which a long screw starts to vibrate violently, depending on length and supports."
+  },
+  {
+   "term": "backstop",
+   "meaning": "A one-way device that stops an incline conveyor running backwards."
+  },
+  {
+   "term": "DN value",
+   "meaning": "Ball screw diameter (mm) times speed (rpm), limited to protect the ball recirculation."
+  }
+ ],
+ "try_today": "Recalculate the motor power of one conveyor in your plant using actual load and gearbox efficiency.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 33,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Gearboxes, belts, ball screws and conveyor motor selection"
+}

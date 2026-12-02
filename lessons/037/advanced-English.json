@@ -1,0 +1,105 @@
+{
+ "title": "Analog loop design: 4-20 mA, RTDs, thermocouples",
+ "summary": "Design analog loops for loop voltage budget, fault signalling (NAMUR NE43), lead-wire compensation and cold-junction errors, with correct shielding and isolation.",
+ "why_it_matters": "Small loop errors become large process errors, and undetected sensor faults cause unsafe control actions.",
+ "key_points": [
+  "Loop budget: supply ≥ transmitter minimum + I × (receiver burden + cable R + barrier); check at 20–22 mA.",
+  "NAMUR NE43: valid 3.8–20.5 mA; ≤ 3.6 or ≥ 21 mA signals sensor failure; configure PLC alarms accordingly.",
+  "RTDs: 3-wire compensates lead resistance if leads are equal; 4-wire eliminates it; Class A ±(0.15 + 0.002|t|) °C.",
+  "Thermocouples need cold-junction compensation at the terminal; use isolated inputs and avoid ground loops on grounded tips."
+ ],
+ "field_example": {
+  "scenario": "A 2-wire pressure transmitter reads correctly at low pressure but flatlines near 18 mA.",
+  "steps": [
+   "Measure voltage at transmitter terminals at high output.",
+   "Calculate loop budget: barrier and long cable are dropping too much voltage.",
+   "Raise supply, reduce burden, or use a lower-resistance barrier."
+  ]
+ },
+ "numbers": {
+  "title": "Loop voltage budget",
+  "working": [
+   "Transmitter min 12 V; receiver 250 Ω; cable 2 × 30 Ω; barrier 280 Ω → total 590 Ω",
+   "At 22 mA drop = 0.022 × 590 = 13 V → required supply ≥ 12 + 13 = 25 V"
+  ],
+  "result": "A 24 V supply is marginal; the loop saturates at high output, so reduce burden or raise voltage."
+ },
+ "mistakes": [
+  {
+   "mistake": "Treating 0 mA and 4 mA the same in PLC logic",
+   "fix": "Implement NE43 range checks and bad-quality flags."
+  },
+  {
+   "mistake": "2-wire RTD over long cable",
+   "fix": "Use 3- or 4-wire or a head-mounted transmitter."
+  }
+ ],
+ "pro_tip": "Mount temperature transmitters in the sensor head; converting to 4-20 mA at the source avoids most lead and noise errors.",
+ "quiz": [
+  {
+   "q": "Under NAMUR NE43, a current of 3.5 mA indicates:",
+   "options": [
+    "Valid 0%",
+    "Sensor failure",
+    "Over-range",
+    "Calibration mode"
+   ],
+   "answer": 1,
+   "why": "Below 3.6 mA is the failure signalling band."
+  },
+  {
+   "q": "What does 3-wire RTD connection compensate?",
+   "options": [
+    "Self-heating",
+    "Lead resistance",
+    "Cold junction",
+    "Noise"
+   ],
+   "answer": 1,
+   "why": "The third lead measures and cancels lead resistance if leads match."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "NAMUR NE43",
+   "meaning": "Recommendation defining 4-20 mA ranges for valid signal and failure alarm levels."
+  },
+  {
+   "term": "burden",
+   "meaning": "Resistance of the receiving input in a current loop, such as 250 Ω."
+  },
+  {
+   "term": "cold-junction compensation",
+   "meaning": "Correction for the temperature at the thermocouple's terminal connection."
+  },
+  {
+   "term": "ground loops",
+   "meaning": "Unwanted current paths from multiple earth points that add errors to signals."
+  },
+  {
+   "term": "barrier",
+   "meaning": "Intrinsic safety device limiting energy into hazardous areas; adds loop resistance."
+  },
+  {
+   "term": "Class A",
+   "meaning": "IEC 60751 RTD accuracy class with ±(0.15 + 0.002|t|) °C tolerance."
+  }
+ ],
+ "try_today": "Do a loop voltage budget for one 2-wire transmitter loop in your plant at 22 mA.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 37,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Analog sensors: 4-20 mA transmitters, RTDs and thermocouples"
+}

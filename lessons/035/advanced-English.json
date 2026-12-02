@@ -1,0 +1,109 @@
+{
+ "title": "Selecting optical, ultrasonic and magnetic sensing",
+ "summary": "Match sensing principle to target optics, environment and response time, using background suppression, polarisation, teach-in and blind zones correctly.",
+ "why_it_matters": "Most photo-sensor nuisance faults come from glare, background objects, contamination and wrong excess gain.",
+ "key_points": [
+  "Excess gain = received signal ÷ threshold; dusty plants need ≥ 10× for through-beam and ≥ 5× for retro.",
+  "Background suppression (BGS) uses triangulation to ignore objects beyond a set distance regardless of colour.",
+  "Polarised retro sensors with corner-cube reflectors reject shiny targets; clear-object models use low hysteresis.",
+  "Ultrasonic: blind zone near the face, beam angle widening with range, and temperature drift of ~0.17%/K."
+ ],
+ "field_example": {
+  "scenario": "A diffuse sensor detecting black cartons triggers on a shiny guard rail behind.",
+  "steps": [
+   "Replace with a background-suppression sensor set just behind the carton.",
+   "Teach on the darkest carton with the rail present.",
+   "Verify switching with white and black cartons at line speed."
+  ]
+ },
+ "numbers": {
+  "title": "Response time and detection at speed",
+  "working": [
+   "Product 20 mm long at 2 m/s → presence time = 0.02 ÷ 2 = 10 ms",
+   "Sensor response 0.5 ms + PLC scan 8 ms + input filter 3 ms = 11.5 ms > 10 ms"
+  ],
+  "result": "The PLC may miss products; use a high-speed input, pulse stretch or interrupt."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using standard diffuse sensors near reflective backgrounds",
+   "fix": "Use background suppression with distance teach."
+  },
+  {
+   "mistake": "Mounting ultrasonic sensors facing each other",
+   "fix": "Synchronise or space them to avoid cross-talk."
+  }
+ ],
+ "pro_tip": "Specify sensors with IO-Link signal quality data; plotting excess gain weekly predicts lens contamination before a stop.",
+ "quiz": [
+  {
+   "q": "Background suppression works by:",
+   "options": [
+    "Colour filtering",
+    "Triangulation of distance",
+    "Sound echo",
+    "Magnetic field"
+   ],
+   "answer": 1,
+   "why": "It ignores objects beyond a set distance using the angle of returned light."
+  },
+  {
+   "q": "Why do clear-bottle sensors use low hysteresis?",
+   "options": [
+    "Save power",
+    "Detect small signal drops through clear objects",
+    "Increase range",
+    "Reduce cost"
+   ],
+   "answer": 1,
+   "why": "Clear objects only weaken the beam slightly, so the threshold must be tight."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Excess gain",
+   "meaning": "Ratio of received light to the switching threshold; higher means more tolerance to dirt."
+  },
+  {
+   "term": "Background suppression",
+   "meaning": "Photoelectric method using triangulation to ignore objects beyond a set distance."
+  },
+  {
+   "term": "corner-cube reflectors",
+   "meaning": "Reflectors that return light and rotate its polarisation, used with polarised retro sensors."
+  },
+  {
+   "term": "hysteresis",
+   "meaning": "Difference between switch-on and switch-off levels, preventing chatter."
+  },
+  {
+   "term": "blind zone",
+   "meaning": "The region close to an ultrasonic sensor face where it cannot measure."
+  },
+  {
+   "term": "teach-in",
+   "meaning": "Setting a sensor's threshold by showing it the target and background."
+  },
+  {
+   "term": "cross-talk",
+   "meaning": "One sensor receiving another's signal, causing false switching."
+  }
+ ],
+ "try_today": "Calculate presence time for your fastest product and compare it with sensor plus PLC response time.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 35,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Photoelectric, ultrasonic and magnetic sensors"
+}

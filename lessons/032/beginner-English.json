@@ -1,0 +1,105 @@
+{
+ "title": "BLDC and PMSM motors made simple",
+ "summary": "BLDC and PMSM motors have permanent magnets on the rotor and are switched electronically, giving high efficiency and precise speed control.",
+ "why_it_matters": "These motors are in fans, e-vehicles, AGVs and servo systems, so you will meet them everywhere.",
+ "key_points": [
+  "Both have magnets on the rotor and windings on the stator; there are no brushes to wear out.",
+  "BLDC is usually driven with trapezoidal (six-step) switching using Hall sensors to know rotor position.",
+  "PMSM is driven with smooth sine-wave current, usually using an encoder or resolver.",
+  "Field-oriented control (FOC) controls the current so it always pushes the rotor at the best angle for torque."
+ ],
+ "field_example": {
+  "scenario": "An AGV wheel motor jerks at very low speed.",
+  "steps": [
+   "Check whether the drive uses six-step or FOC control.",
+   "Check Hall sensor wiring and signals for missing or noisy pulses.",
+   "Switch to sinusoidal or FOC mode if the drive supports it."
+  ]
+ },
+ "numbers": {
+  "title": "Speed of a PMSM",
+  "working": [
+   "8-pole PMSM (4 pole pairs) fed at 200 Hz",
+   "Speed = 60 × f ÷ pole pairs = 60 × 200 ÷ 4 = 3000 rpm"
+  ],
+  "result": "PMSMs run exactly at synchronous speed with no slip."
+ },
+ "mistakes": [
+  {
+   "mistake": "Swapping motor phases without re-checking Hall order",
+   "fix": "Follow the drive's phasing or auto-detect procedure."
+  },
+  {
+   "mistake": "Running a PM motor without its drive",
+   "fix": "PM motors need an electronic drive; they cannot run direct online."
+  }
+ ],
+ "pro_tip": "A spinning PM motor makes voltage at its terminals even with the drive off; never touch them while the shaft turns.",
+ "quiz": [
+  {
+   "q": "What do BLDC drives often use to know rotor position?",
+   "options": [
+    "Hall sensors",
+    "Thermostat",
+    "Fuse",
+    "Pressure switch"
+   ],
+   "answer": 0,
+   "why": "Three Hall sensors give the six commutation states."
+  },
+  {
+   "q": "Do PMSMs have slip?",
+   "options": [
+    "Yes, 3%",
+    "No, they run at synchronous speed",
+    "Only at start",
+    "Only under load"
+   ],
+   "answer": 1,
+   "why": "The magnet rotor locks to the rotating field."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "BLDC",
+   "meaning": "Brushless DC motor, driven with electronic six-step switching; common in fans and small drives."
+  },
+  {
+   "term": "PMSM",
+   "meaning": "Permanent Magnet Synchronous Motor, driven with sine currents; used in servos and EVs."
+  },
+  {
+   "term": "Hall sensors",
+   "meaning": "Magnetic sensors that detect rotor magnet position for commutation."
+  },
+  {
+   "term": "Field-oriented control",
+   "meaning": "A drive method controlling current direction and size to produce torque efficiently."
+  },
+  {
+   "term": "resolver",
+   "meaning": "A rugged rotary position sensor working like a small rotating transformer."
+  },
+  {
+   "term": "pole pairs",
+   "meaning": "Number of north-south magnet pairs; speed depends on frequency divided by pole pairs."
+  }
+ ],
+ "try_today": "Look at a ceiling fan or e-bike label and find out if it uses a BLDC motor.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 32,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "BLDC and PMSM motors: field-oriented control basics"
+}

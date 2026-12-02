@@ -1,0 +1,105 @@
+{
+ "title": "Gearboxes, belts, ball screws and conveyor motors",
+ "summary": "Gearboxes, belts and ball screws change motor speed into the force and motion a machine needs, and they decide what motor size you choose.",
+ "why_it_matters": "A wrong ratio or drive part makes a conveyor too slow, too weak or wear out quickly.",
+ "key_points": [
+  "A gearbox lowers speed and raises torque by its ratio: a 20:1 gearbox gives 1/20 speed and about 20× torque.",
+  "Belts and pulleys change speed by the pulley size ratio; timing belts do not slip, V-belts can.",
+  "A ball screw turns rotation into straight-line motion; its lead is the distance moved per turn.",
+  "For a conveyor, choose motor power from belt speed, load weight, friction and an extra margin."
+ ],
+ "field_example": {
+  "scenario": "A packing conveyor must run at 0.5 m/s with a 1440 rpm motor and a 200 mm drive drum.",
+  "steps": [
+   "Find drum speed: 0.5 m/s ÷ (π × 0.2 m) ≈ 0.8 rev/s ≈ 48 rpm.",
+   "Ratio = 1440 ÷ 48 = 30, so pick a 30:1 gearbox.",
+   "Check the gearbox torque rating against the load."
+  ]
+ },
+ "numbers": {
+  "title": "Gearbox output torque",
+  "working": [
+   "1.5 kW motor at 1440 rpm: torque = 9550 × 1.5 ÷ 1440 ≈ 10 Nm",
+   "30:1 gearbox, 90% efficient: 10 × 30 × 0.9 = 270 Nm at 48 rpm"
+  ],
+  "result": "The drum gets 270 Nm, enough to pull a heavily loaded belt."
+ },
+ "mistakes": [
+  {
+   "mistake": "Choosing a gearbox by ratio only",
+   "fix": "Also check torque rating, service factor and shaft load."
+  },
+  {
+   "mistake": "Over-tightening drive belts",
+   "fix": "Set tension per the maker; too tight ruins bearings."
+  }
+ ],
+ "pro_tip": "Check gearbox oil level and colour at every PM visit; dark or milky oil warns of wear or water.",
+ "quiz": [
+  {
+   "q": "A 10:1 gearbox on a 1400 rpm motor gives:",
+   "options": [
+    "14000 rpm",
+    "140 rpm",
+    "1400 rpm",
+    "14 rpm"
+   ],
+   "answer": 1,
+   "why": "Output speed = input ÷ ratio."
+  },
+  {
+   "q": "What is a ball screw's lead?",
+   "options": [
+    "Its weight",
+    "Distance moved per turn",
+    "Its length",
+    "Its material"
+   ],
+   "answer": 1,
+   "why": "Lead is how far the nut moves per revolution."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "gearbox",
+   "meaning": "A set of gears that reduces speed and increases torque between motor and load."
+  },
+  {
+   "term": "timing belts",
+   "meaning": "Toothed belts that do not slip, used where position must stay exact."
+  },
+  {
+   "term": "V-belts",
+   "meaning": "Wedge-shaped belts that grip by friction; simple but can slip."
+  },
+  {
+   "term": "ball screw",
+   "meaning": "A screw with balls in the nut that converts rotation to precise linear motion."
+  },
+  {
+   "term": "lead",
+   "meaning": "Linear distance a screw's nut moves in one revolution."
+  },
+  {
+   "term": "service factor",
+   "meaning": "A multiplier showing how much extra load a gearbox or motor can take for the duty."
+  }
+ ],
+ "try_today": "Find a conveyor and calculate its belt speed from motor rpm, gearbox ratio and drum diameter.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 33,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Gearboxes, belts, ball screws and conveyor motor selection"
+}

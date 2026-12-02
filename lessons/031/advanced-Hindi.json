@@ -1,0 +1,109 @@
+{
+ "title": "एक्सिस के लिए servo या stepper चुनना",
+ "summary": "एक्सिस को लोड inertia, पीक टॉर्क, RMS torque और स्पीड से साइज़ करें, फिर डायनेमिक्स, सटीकता और पोज़िशन खोने की कीमत से stepper या servo चुनें।",
+ "why_it_matters": "छोटी या बेमेल एक्सिस से ओवरशूट, कदम खोना, गर्मी और अस्थिर ट्यूनिंग होती है।",
+ "key_points": [
+  "~300–600 rpm के ऊपर stepper का टॉर्क तेज़ी से गिरता है; चलने की स्पीड पर pull-out torque का अधिकतम 50–60% इस्तेमाल करें।",
+  "Servo साइज़िंग: पीक टॉर्क ≤ मोटर पीक, साइकिल का RMS torque ≤ निरंतर रेटिंग, स्पीड ≤ रेटेड मार्जिन के साथ।",
+  "लोड-से-रोटर inertia ratio ~10:1 से कम (तेज़ डायनेमिक्स के लिए ≤ 3:1) रखें, या गियरबॉक्स से inertia 1/i² घटाएँ।",
+  "Closed-loop steppers और absolute multi-turn encoders बीच का रास्ता हैं; servo क्रैश पकड़ने के लिए टॉर्क मॉनिटरिंग भी देती है।"
+ ],
+ "field_example": {
+  "scenario": "भारी ग्रिपर लगाने के बाद पिक-एंड-प्लेस servo एक्सिस काँपने लगती है।",
+  "steps": [
+   "नया लोड inertia और रोटर inertia से उसका अनुपात निकालें।",
+   "ड्राइव का auto-tuning चलाएँ या inertia ratio सेटिंग बढ़ाकर गेन दोबारा ट्यून करें।",
+   "अनुपात ~10:1 से ऊपर हो तो गियरबॉक्स या ज़्यादा inertia वाली मोटर लगाएँ।"
+  ]
+ },
+ "numbers": {
+  "title": "Servo मूव साइकिल का RMS torque",
+  "working": [
+   "एक्सेल 2.0 Nm 0.1 s, रन 0.5 Nm 0.3 s, डिसेल 1.5 Nm 0.1 s, रुकना 0 Nm 0.5 s",
+   "Trms = √((4×0.1 + 0.25×0.3 + 2.25×0.1) ÷ 1.0) = √0.70 ≈ 0.84 Nm"
+  ],
+  "result": "≥1.0 Nm निरंतर और ≥2.5 Nm पीक वाली मोटर यह साइकिल मार्जिन के साथ संभालती है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "सिर्फ़ पीक टॉर्क से साइज़ करना",
+   "fix": "RMS torque जाँचें, वही मोटर की गर्मी तय करता है।"
+  },
+  {
+   "mistake": "Inertia बेमेल नज़रअंदाज़ करना",
+   "fix": "Reflected inertia निकालें और अनुपात मेकर की सलाह में रखें।"
+  }
+ ],
+ "pro_tip": "वेंडर साइज़िंग टूल (Mitsubishi Motor Sizing, Siemens TIA Selection Tool) इस्तेमाल करें और रिपोर्ट मशीन डिज़ाइन फ़ाइल के साथ रखें।",
+ "quiz": [
+  {
+   "q": "10:1 गियरबॉक्स लोड inertia को मोटर पर कितना दिखाता है?",
+   "options": [
+    "×10",
+    "÷10",
+    "÷100",
+    "×100"
+   ],
+   "answer": 2,
+   "why": "Reflected inertia 1/i² से घटता है, यानी 1/100।"
+  },
+  {
+   "q": "Servo मोटर की गर्मी कौन तय करता है?",
+   "options": [
+    "पीक टॉर्क",
+    "RMS torque",
+    "अधिकतम स्पीड",
+    "Encoder रेज़ोल्यूशन"
+   ],
+   "answer": 1,
+   "why": "गर्मी औसत I²R लॉस पर निर्भर है, जिसे RMS torque दर्शाता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "pull-out torque",
+   "meaning": "किसी स्पीड पर कदम खोने से पहले stepper का अधिकतम टॉर्क।"
+  },
+  {
+   "term": "RMS torque",
+   "meaning": "ड्यूटी साइकिल पर root-mean-square टॉर्क; गर्मी के लिए निरंतर रेटिंग से तुलना होती है।"
+  },
+  {
+   "term": "inertia ratio",
+   "meaning": "लोड inertia ÷ मोटर रोटर inertia; ट्यूनिंग स्थिरता पर असर डालता है।"
+  },
+  {
+   "term": "Closed-loop steppers",
+   "meaning": "Encoder फ़ीडबैक वाले stepper सिस्टम जो खोए कदम सुधारते हैं।"
+  },
+  {
+   "term": "absolute multi-turn encoders",
+   "meaning": "Encoder जो पावर जाने के बाद भी कई चक्करों की पोज़िशन जानते हैं, होमिंग की ज़रूरत नहीं।"
+  },
+  {
+   "term": "auto-tuning",
+   "meaning": "ड्राइव फ़ंक्शन जो inertia का अनुमान लगाकर कंट्रोल गेन खुद सेट करता है।"
+  },
+  {
+   "term": "Reflected inertia",
+   "meaning": "गियरबॉक्स या स्क्रू के ज़रिए मोटर को दिखने वाला लोड inertia।"
+  }
+ ],
+ "try_today": "किसी एक्सिस की मूव प्रोफ़ाइल (समय और टॉर्क) लिखें और उसका RMS torque निकालें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 31,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Motor Control",
+ "topic": "Servo motors vs stepper motors"
+}

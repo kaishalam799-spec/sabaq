@@ -1,0 +1,109 @@
+{
+ "title": "4-20 mA transmitters, RTDs and thermocouples",
+ "summary": "Analog sensors give a value, not just on/off: 4-20 mA transmitters send it as current, RTDs change resistance and thermocouples make a small voltage with temperature.",
+ "why_it_matters": "Temperature, pressure and level control all depend on reading analog sensors correctly.",
+ "key_points": [
+  "4-20 mA: 4 mA means 0% of range and 20 mA means 100%; 0 mA tells you the wire is broken.",
+  "Current signals are not affected by long cable resistance, so they suit long runs in noisy plants.",
+  "A PT100 RTD is 100 Ω at 0 °C and rises about 0.385 Ω per °C; it is accurate up to about 600 °C.",
+  "Thermocouples (types K, J) make millivolts from heat, work to over 1000 °C, and need matching extension cable."
+ ],
+ "field_example": {
+  "scenario": "A tank level reading on the HMI shows −25% and the alarm is on.",
+  "steps": [
+   "Measure loop current with a multimeter in series or a clamp mA meter.",
+   "If it is 0 mA, check the transmitter supply and cable for a break.",
+   "Repair the wire and confirm the reading is back between 4 and 20 mA."
+  ]
+ },
+ "numbers": {
+  "title": "Converting 4-20 mA to level",
+  "working": [
+   "Range 0–5 m; measured current 12 mA",
+   "Level = (12 − 4) ÷ 16 × 5 = 2.5 m"
+  ],
+  "result": "12 mA is exactly half of the range, so the tank is half full."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using copper wire to extend a thermocouple",
+   "fix": "Use the matching thermocouple extension cable type."
+  },
+  {
+   "mistake": "Wiring a 2-wire transmitter without loop power",
+   "fix": "Supply 24 V in series with the loop, as the datasheet shows."
+  }
+ ],
+ "pro_tip": "Carry a loop calibrator; it can both measure and simulate 4-20 mA, so you can test the PLC side without the sensor.",
+ "quiz": [
+  {
+   "q": "What does 4 mA mean on a 0–100 °C transmitter?",
+   "options": [
+    "Broken wire",
+    "0 °C",
+    "50 °C",
+    "100 °C"
+   ],
+   "answer": 1,
+   "why": "4 mA is the bottom of the range."
+  },
+  {
+   "q": "Which sensor is best for 1000 °C furnace temperature?",
+   "options": [
+    "PT100",
+    "Thermocouple type K",
+    "Thermistor",
+    "Photo sensor"
+   ],
+   "answer": 1,
+   "why": "Type K thermocouples work above 1000 °C."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "4-20 mA",
+   "meaning": "Standard analog current signal where 4 mA is minimum and 20 mA is maximum of a range."
+  },
+  {
+   "term": "transmitter",
+   "meaning": "A device that converts a measurement such as pressure into a standard signal like 4-20 mA."
+  },
+  {
+   "term": "RTD",
+   "meaning": "Resistance Temperature Detector, a sensor whose resistance rises with temperature."
+  },
+  {
+   "term": "PT100",
+   "meaning": "A platinum RTD with 100 Ω at 0 °C, the most common industrial RTD."
+  },
+  {
+   "term": "Thermocouples",
+   "meaning": "Two different metals joined together that produce a small voltage with temperature."
+  },
+  {
+   "term": "extension cable",
+   "meaning": "Cable made of thermocouple-matched alloy used to carry the signal to the instrument."
+  },
+  {
+   "term": "loop calibrator",
+   "meaning": "A handheld tool that measures or generates 4-20 mA signals for testing."
+  }
+ ],
+ "try_today": "Find a 4-20 mA instrument and calculate what current it should show for today's reading.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 37,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Analog sensors: 4-20 mA transmitters, RTDs and thermocouples"
+}

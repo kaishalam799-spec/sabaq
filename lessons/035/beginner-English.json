@@ -1,0 +1,105 @@
+{
+ "title": "Photoelectric, ultrasonic and magnetic sensors",
+ "summary": "Photoelectric sensors use light, ultrasonic sensors use sound echoes, and magnetic sensors detect magnets, each suiting different targets and environments.",
+ "why_it_matters": "Choosing the right sensing principle avoids false triggers from dust, shiny surfaces or clear bottles.",
+ "key_points": [
+  "Through-beam: emitter and receiver face each other; longest range and most reliable.",
+  "Retro-reflective: sensor and reflector; diffuse: light bounces back from the object itself.",
+  "Ultrasonic sensors measure distance by sound echo and work on clear, shiny or dark targets.",
+  "Magnetic (reed or Hall) sensors detect magnets, such as the piston magnet in a pneumatic cylinder."
+ ],
+ "field_example": {
+  "scenario": "A diffuse sensor cannot detect clear plastic bottles on a conveyor.",
+  "steps": [
+   "Recognise clear objects reflect too little light for diffuse sensing.",
+   "Try a retro-reflective sensor made for clear objects.",
+   "Or use an ultrasonic sensor that sees any solid surface."
+  ]
+ },
+ "numbers": {
+  "title": "Ultrasonic distance",
+  "working": [
+   "Sound speed ≈ 343 m/s; echo time 3 ms",
+   "Distance = 343 × 0.003 ÷ 2 ≈ 0.51 m"
+  ],
+  "result": "The object is about half a metre away; divide by 2 because sound goes there and back."
+ },
+ "mistakes": [
+  {
+   "mistake": "Pointing a photo sensor at shiny metal",
+   "fix": "Use a polarised retro sensor or angle the sensor slightly."
+  },
+  {
+   "mistake": "Dirty lenses left uncleaned",
+   "fix": "Clean lenses during PM; dust reduces range."
+  }
+ ],
+ "pro_tip": "Use Light-ON or Dark-ON setting carefully; it decides whether the output is on when the beam is received or blocked.",
+ "quiz": [
+  {
+   "q": "Which type has emitter and receiver in separate housings?",
+   "options": [
+    "Diffuse",
+    "Through-beam",
+    "Ultrasonic",
+    "Reed"
+   ],
+   "answer": 1,
+   "why": "Through-beam uses two units facing each other."
+  },
+  {
+   "q": "What detects a cylinder's piston position?",
+   "options": [
+    "Thermocouple",
+    "Magnetic sensor",
+    "Load cell",
+    "Encoder"
+   ],
+   "answer": 1,
+   "why": "A magnet on the piston triggers a reed or Hall sensor on the cylinder."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Through-beam",
+   "meaning": "Photoelectric setup with separate emitter and receiver; object breaks the beam."
+  },
+  {
+   "term": "Retro-reflective",
+   "meaning": "Photoelectric sensor that sends light to a reflector and detects when it is blocked."
+  },
+  {
+   "term": "diffuse",
+   "meaning": "Photoelectric sensor that detects light reflected directly from the object."
+  },
+  {
+   "term": "Ultrasonic sensors",
+   "meaning": "Sensors that measure distance using high-frequency sound echoes."
+  },
+  {
+   "term": "reed",
+   "meaning": "A glass switch with two metal reeds that close near a magnet."
+  },
+  {
+   "term": "Light-ON",
+   "meaning": "Output switches on when the receiver sees light; Dark-ON is the opposite."
+  }
+ ],
+ "try_today": "Find a photoelectric sensor and identify whether it is through-beam, retro-reflective or diffuse.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 35,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "Photoelectric, ultrasonic and magnetic sensors"
+}

@@ -1,0 +1,105 @@
+{
+ "title": "Servo motors vs stepper motors",
+ "summary": "Stepper motors move in fixed steps without feedback, while servo motors use an encoder to correct their position all the time.",
+ "why_it_matters": "Picking the right motor decides whether a machine positions accurately and reliably or loses steps and crashes.",
+ "key_points": [
+  "A stepper moves a fixed angle per pulse, often 1.8° (200 steps per turn); it is cheap and simple.",
+  "Steppers usually run open loop: if overloaded they lose steps and the controller does not know.",
+  "A servo motor has an encoder and a servo drive that keeps correcting position, speed and torque.",
+  "Servos give high speed and torque with feedback; steppers give strong holding torque at low speed."
+ ],
+ "field_example": {
+  "scenario": "A label printer's stepper-driven feed sometimes prints labels in the wrong place.",
+  "steps": [
+   "Check if the motor stalls at high speed or heavy load (lost steps).",
+   "Reduce acceleration or increase drive current within the motor's rating.",
+   "If it still slips, use a closed-loop stepper or a small servo."
+  ]
+ },
+ "numbers": {
+  "title": "Stepper resolution on a lead screw",
+  "working": [
+   "1.8° stepper = 200 steps/rev; with 1/10 microstepping = 2000 steps/rev",
+   "Lead screw 5 mm/rev → 5 ÷ 2000 = 0.0025 mm per step"
+  ],
+  "result": "Each pulse moves the table 2.5 micrometres (theoretically)."
+ },
+ "mistakes": [
+  {
+   "mistake": "Running a stepper too fast",
+   "fix": "Stepper torque falls at high speed; check the torque-speed curve."
+  },
+  {
+   "mistake": "Assuming a stepper knows its position after a jam",
+   "fix": "Re-home the axis after any stall or power loss."
+  }
+ ],
+ "pro_tip": "Steppers get hot even when standing still; that is normal, but check the drive's idle current reduction setting.",
+ "quiz": [
+  {
+   "q": "How many full steps per turn does a 1.8° stepper have?",
+   "options": [
+    "100",
+    "200",
+    "360",
+    "400"
+   ],
+   "answer": 1,
+   "why": "360 ÷ 1.8 = 200 steps."
+  },
+  {
+   "q": "What does a servo use to know its position?",
+   "options": [
+    "Timer",
+    "Encoder",
+    "Fuse",
+    "Limit switch only"
+   ],
+   "answer": 1,
+   "why": "The encoder feeds actual position back to the servo drive."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Stepper motors",
+   "meaning": "Motors that rotate a fixed angle for each pulse; used in printers, small CNC and feeders."
+  },
+  {
+   "term": "servo motor",
+   "meaning": "A motor with position feedback controlled by a servo drive for accurate, fast motion."
+  },
+  {
+   "term": "encoder",
+   "meaning": "A sensor on the motor shaft that reports its position or speed."
+  },
+  {
+   "term": "open loop",
+   "meaning": "Control without feedback; the controller assumes the motor followed the command."
+  },
+  {
+   "term": "servo drive",
+   "meaning": "The amplifier that powers a servo motor and closes the position and speed loops."
+  },
+  {
+   "term": "microstepping",
+   "meaning": "Dividing each full step into smaller steps for smoother, finer motion."
+  }
+ ],
+ "try_today": "Find a stepper or servo motor on a machine and read its nameplate: steps, rated current or encoder type.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 31,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Motor Control",
+ "topic": "Servo motors vs stepper motors"
+}

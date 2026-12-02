@@ -19,6 +19,11 @@
   "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults.",
   "lesson": 1
  },
+ "absolute maximum ratings": {
+  "term": "Absolute Maximum Ratings",
+  "meaning": "Limits of voltage, current and temperature that must never be exceeded, even briefly.",
+  "lesson": 18
+ },
  "ac": {
   "term": "AC",
   "meaning": "Alternating current, which reverses direction many times a second. Mains power from the grid is AC.",
@@ -104,6 +109,11 @@
   "meaning": "Power arriving from an unexpected direction, such as from a generator, UPS or solar inverter, into an isolated circuit.",
   "lesson": 8
  },
+ "backplate": {
+  "term": "backplate",
+  "meaning": "The metal mounting plate inside a panel. Bonded well, it acts as the EMC reference plane.",
+  "lesson": 17
+ },
  "baud rate": {
   "term": "baud rate",
   "meaning": "The speed of the line in bits per second, such as 9600 or 19200. Every device on the line must use the same value.",
@@ -133,6 +143,11 @@
   "term": "bleed resistor",
   "meaning": "A resistor added across an input to carry leakage current and pull the voltage down. It ensures the input reads OFF when the sensor is OFF.",
   "lesson": 36
+ },
+ "bom": {
+  "term": "BOM",
+  "meaning": "Bill of Materials, the list of all parts with values, ratings and manufacturer numbers.",
+  "lesson": 18
  },
  "bonding": {
   "term": "Bonding",
@@ -244,10 +259,20 @@
   "meaning": "A meter that measures current by clamping around one conductor without disconnecting it.",
   "lesson": 7
  },
+ "clearance": {
+  "term": "clearance",
+  "meaning": "The shortest distance between conductors through air, preventing flashover.",
+  "lesson": 18
+ },
  "cmrr": {
   "term": "CMRR",
   "meaning": "Common-Mode Rejection Ratio, how well an amplifier ignores voltage present on both inputs. Given in dB.",
   "lesson": 12
+ },
+ "cmti": {
+  "term": "CMTI",
+  "meaning": "Common-Mode Transient Immunity, the rate of common-mode voltage change an isolator tolerates.",
+  "lesson": 17
  },
  "codesys": {
   "term": "CODESYS",
@@ -258,6 +283,11 @@
   "term": "coil voltage",
   "meaning": "The voltage needed to operate a relay or contactor coil, such as 24 V DC or 230 V AC. It must match the control circuit.",
   "lesson": 25
+ },
+ "common-mode": {
+  "term": "common-mode",
+  "meaning": "Noise present equally on all conductors of a cable relative to earth.",
+  "lesson": 17
  },
  "comparator": {
   "term": "Comparator",
@@ -274,10 +304,20 @@
   "meaning": "A complete, low-resistance path between two points. A multimeter beeps when it finds continuity.",
   "lesson": 6
  },
+ "coupling paths": {
+  "term": "Coupling paths",
+  "meaning": "The ways noise travels from source to victim: conductive, capacitive, inductive or radiated.",
+  "lesson": 17
+ },
  "crc": {
   "term": "CRC",
   "meaning": "Cyclic Redundancy Check, the 16-bit checksum at the end of every Modbus RTU frame. A CRC error means bits were corrupted on the wire, usually by noise, reflections or wrong timing.",
   "lesson": 1
+ },
+ "creepage": {
+  "term": "Creepage",
+  "meaning": "The shortest distance between conductors along a surface. Needed to prevent tracking on dirty or humid boards.",
+  "lesson": 18
  },
  "current": {
   "term": "Current",
@@ -304,6 +344,11 @@
   "meaning": "A label fixed with the lock that shows who isolated the equipment, when and why.",
   "lesson": 8
  },
+ "datasheet": {
+  "term": "datasheet",
+  "meaning": "The manufacturer's document listing a part's ratings, characteristics, pinout and package.",
+  "lesson": 18
+ },
  "dc": {
   "term": "DC",
   "meaning": "Direct current, which flows in one direction with fixed polarity. Batteries and 24 V control supplies give DC.",
@@ -329,6 +374,11 @@
   "meaning": "A short delay between turning one switch off and the other on, preventing shoot-through.",
   "lesson": 16
  },
+ "decoupling": {
+  "term": "decoupling",
+  "meaning": "Small capacitors placed at IC supply pins to provide fast local current and reduce noise.",
+  "lesson": 18
+ },
  "delta": {
   "term": "Delta",
   "meaning": "A connection where the three windings form a triangle. Each winding then gets the full line-to-line voltage.",
@@ -348,6 +398,11 @@
   "term": "detuned reactors",
   "meaning": "Inductors in series with capacitors that shift resonance below the dominant harmonics, protecting the capacitors.",
   "lesson": 5
+ },
+ "digital isolators": {
+  "term": "Digital isolators",
+  "meaning": "Chips that pass digital signals across an isolation barrier using capacitive or magnetic coupling.",
+  "lesson": 17
  },
  "diode": {
   "term": "diode",
@@ -398,6 +453,16 @@
   "term": "Electrolytic capacitors",
   "meaning": "High-value polarized capacitors used in power supplies and drives. They age with heat and are a common failure point.",
   "lesson": 9
+ },
+ "emc filter": {
+  "term": "EMC filter",
+  "meaning": "A filter, often built into VFDs, that reduces noise sent back into the supply network.",
+  "lesson": 17
+ },
+ "emi": {
+  "term": "EMI",
+  "meaning": "Electromagnetic interference, unwanted electrical noise that disturbs electronic equipment.",
+  "lesson": 17
  },
  "energy meter": {
   "term": "energy meter",
@@ -479,6 +544,11 @@
   "meaning": "Feeding part of the output back to the input. Negative feedback sets a stable, predictable gain.",
   "lesson": 12
  },
+ "ferrites": {
+  "term": "Ferrites",
+  "meaning": "Magnetic cores clamped on cables to suppress high-frequency common-mode noise.",
+  "lesson": 17
+ },
  "flyback": {
   "term": "flyback",
   "meaning": "The reverse voltage an inductor produces when its current is interrupted. Suppression parts control this energy.",
@@ -543,6 +613,11 @@
   "term": "high-speed counter",
   "meaning": "A special PLC input that counts pulses in hardware, independent of the scan. It is used for encoders and fast sensors that normal inputs would miss.",
   "lesson": 48
+ },
+ "hmi": {
+  "term": "HMI",
+  "meaning": "Human Machine Interface, the touch screen operators use to control and monitor a machine.",
+  "lesson": 17
  },
  "holding register": {
   "term": "holding register",
@@ -659,6 +734,16 @@
   "meaning": "Immediate Output instruction in Rockwell Logix that sends an output value to the module straight away, without waiting for the normal update.",
   "lesson": 48
  },
+ "ipc-2221": {
+  "term": "IPC-2221",
+  "meaning": "A generic PCB design standard including track width, spacing and via guidance.",
+  "lesson": 18
+ },
+ "isolation": {
+  "term": "Isolation",
+  "meaning": "Keeping two circuits electrically separate so faults, ground differences and spikes on one side cannot reach the other.",
+  "lesson": 17
+ },
  "isolator": {
   "term": "isolator",
   "meaning": "A switch that disconnects a circuit completely and can be locked in the OFF position. It is the correct point for LOTO.",
@@ -724,6 +809,11 @@
   "meaning": "A MOSFET that turns fully on with 3.3 V or 5 V at its gate, suitable for direct microcontroller drive.",
   "lesson": 11
  },
+ "loop area": {
+  "term": "loop area",
+  "meaning": "The area enclosed by a current path and its return. Larger loops radiate and pick up more noise.",
+  "lesson": 18
+ },
  "loto": {
   "term": "LOTO",
   "meaning": "Lockout/tagout, the procedure of isolating, locking and tagging energy sources before work, so no one can switch them on.",
@@ -784,10 +874,20 @@
   "meaning": "The metal label on a motor with its voltage, current, power, speed and connection. Always read it before wiring.",
   "lesson": 4
  },
+ "near-field probe": {
+  "term": "near-field probe",
+  "meaning": "A small loop or tip antenna used with an oscilloscope or analyser to locate noise sources on boards and cables.",
+  "lesson": 17
+ },
  "nema mg1": {
   "term": "NEMA MG1",
   "meaning": "The US standard for motors and generators. It gives a derating curve for motors on unbalanced supplies.",
   "lesson": 3
+ },
+ "net labels": {
+  "term": "Net labels",
+  "meaning": "Names on schematic wires that connect points with the same name, avoiding long wires across the drawing.",
+  "lesson": 18
  },
  "neutral": {
   "term": "neutral",
@@ -853,6 +953,11 @@
   "term": "parity",
   "meaning": "An extra check bit in each character (even, odd or none). If one device is set to even and another to none, they cannot understand each other.",
   "lesson": 1
+ },
+ "pcb": {
+  "term": "PCB",
+  "meaning": "Printed Circuit Board, the board with copper tracks that holds and connects electronic parts.",
+  "lesson": 18
  },
  "pe": {
   "term": "PE",
@@ -989,6 +1094,11 @@
   "meaning": "Power that builds and releases magnetic or electric fields without doing useful work, measured in kVAR. Motors and transformers need it to operate.",
   "lesson": 5
  },
+ "reference designators": {
+  "term": "reference designators",
+  "meaning": "Labels like R5 or U2 that uniquely identify each part on a schematic and PCB.",
+  "lesson": 18
+ },
  "reference drift": {
   "term": "reference drift",
   "meaning": "Change in the ADC's voltage reference with temperature, causing gain error over time.",
@@ -1094,6 +1204,11 @@
   "meaning": "The time a PLC takes to complete one loop of input read, logic solve and output write. It is shown in the PLC's diagnostics and is usually a few milliseconds.",
   "lesson": 48
  },
+ "schematic": {
+  "term": "Schematic",
+  "meaning": "A drawing that shows how electronic parts are connected using symbols, not their physical positions.",
+  "lesson": 18
+ },
  "schottky": {
   "term": "Schottky",
   "meaning": "A diode with low forward drop and almost no reverse recovery. Used in fast switching power supplies.",
@@ -1104,10 +1219,20 @@
   "meaning": "Coordination so that only the protective device nearest to the fault trips, keeping the rest of the system running.",
   "lesson": 7
  },
+ "selv": {
+  "term": "SELV",
+  "meaning": "Safety Extra-Low Voltage, a circuit kept safe to touch by isolation from mains.",
+  "lesson": 18
+ },
  "series": {
   "term": "series",
   "meaning": "Connected one after another in the same path, so the same current flows through all parts. An ammeter must be in series with the load.",
   "lesson": 2
+ },
+ "shielded cable": {
+  "term": "shielded cable",
+  "meaning": "Cable with a foil or braid screen around the conductors to block electrical noise.",
+  "lesson": 17
  },
  "shielded twisted pair": {
   "term": "shielded twisted pair",
@@ -1128,6 +1253,11 @@
   "term": "sigma-delta",
   "meaning": "An oversampling ADC type giving high resolution and strong noise rejection at lower speed.",
   "lesson": 13
+ },
+ "silkscreen": {
+  "term": "silkscreen",
+  "meaning": "The printed text and outlines on a PCB showing part positions and designators.",
+  "lesson": 18
  },
  "sinad": {
   "term": "SINAD",
@@ -1244,6 +1374,11 @@
   "meaning": "The rule of proving a circuit is dead with a working tester before touching any conductor.",
   "lesson": 8
  },
+ "test conditions": {
+  "term": "test conditions",
+  "meaning": "The temperature, voltage and load under which a datasheet value was measured. Real conditions may differ.",
+  "lesson": 18
+ },
  "thdi": {
   "term": "THDi",
   "meaning": "Total harmonic distortion of current, the harmonic current as a percentage of the fundamental. VFDs and SMPS create it.",
@@ -1258,6 +1393,11 @@
   "term": "thermal overload relay",
   "meaning": "A relay fitted under a motor contactor that trips when motor current stays above its setting. It protects motors from overheating.",
   "lesson": 7
+ },
+ "thermal pads": {
+  "term": "thermal pads",
+  "meaning": "Exposed metal pads under ICs that conduct heat into the PCB copper.",
+  "lesson": 18
  },
  "three-phase": {
   "term": "three-phase",
@@ -1303,6 +1443,11 @@
   "term": "true PF",
   "meaning": "Real power divided by total apparent power including harmonics. It is what the supply actually experiences.",
   "lesson": 5
+ },
+ "trunking": {
+  "term": "trunking",
+  "meaning": "Plastic or metal ducts in which cables are routed inside panels and along machines.",
+  "lesson": 17
  },
  "turnaround": {
   "term": "turnaround",

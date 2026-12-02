@@ -1,0 +1,114 @@
+{
+ "title": "मज़बूत हार्डवेयर के लिए datasheet और PCB डिज़ाइन",
+ "summary": "मज़बूत डिज़ाइन datasheet को शर्तों और derating के साथ पढ़ने से, और करंट पाथ, return पाथ, clearance व thermal relief के PCB लेआउट फ़ैसलों से बनते हैं।",
+ "why_it_matters": "कस्टम बोर्ड के ज़्यादातर फ़ील्ड फ़ेलियर लेआउट से जुड़े होते हैं: loop area, creepage, thermal hotspot और नज़रअंदाज़ की गई datasheet test conditions।",
+ "key_points": [
+  "हर spec की test conditions देखें: 25 °C और VGS 10 V पर RDS(on) आपकी 85 °C, 4.5 V वाली असलियत नहीं है।",
+  "ऊँचे di/dt वाले लूप (स्विच, diode, इनपुट कैपेसिटर) बहुत छोटे रखें; loop area radiated EMI और वोल्टेज स्पाइक तय करता है।",
+  "IPC-2221/2152 से ट्रैक चौड़ाई: 35 µm (1 oz) बाहरी तांबे पर ~3 A, 10 °C बढ़त के लिए लगभग 1 mm।",
+  "IEC 62368-1/60664-1 के अनुसार creepage और clearance: मेन से SELV तक अक्सर 6–8 mm reinforced दूरी या स्लॉट चाहिए।"
+ ],
+ "field_example": {
+  "scenario": "नया 24 V I/O बोर्ड 1 kV पर सर्ज टेस्ट में फ़ेल होता है।",
+  "steps": [
+   "इनपुट सुरक्षा लेआउट देखें: TVS कनेक्टर के ठीक पास और chassis तक छोटे return के साथ हो।",
+   "Series रेज़िस्टर और फ़िल्टरिंग TVS और IC के बीच रखें, TVS से पहले नहीं।",
+   "Chassis ग्राउंड प्लेन जोड़ें और IEC 61000-4-5 के अनुसार दोबारा टेस्ट करें।"
+  ]
+ },
+ "numbers": {
+  "title": "लेआउट inductance से वोल्टेज स्पाइक",
+  "working": [
+   "लूप inductance ≈ 20 nH (लगभग 2 cm ट्रैक); स्विचिंग di/dt = 20 ns में 10 A = 0.5 A/ns",
+   "V = L × di/dt = 20 nH × 0.5 × 10⁹ A/s = 10 V",
+   "लूप आधा (~10 nH) करने से स्पाइक आधा, 5 V"
+  ],
+  "result": "छोटे पावर लूप सीधे MOSFET पर overshoot और पूरे बोर्ड पर नॉइज़ घटाते हैं।"
+ },
+ "mistakes": [
+  {
+   "mistake": "Datasheet का application सर्किट लेआउट गाइडेंस के बिना कॉपी करना",
+   "fix": "Recommended layout वाला हिस्सा मानें; वह डिज़ाइन का हिस्सा है।"
+  },
+  {
+   "mistake": "Thermal pads को छोटे तांबे के हिस्से पर सोल्डर करना",
+   "fix": "Datasheet के thermal resistance आँकड़ों के अनुसार via और तांबे का क्षेत्र दें।"
+  }
+ ],
+ "pro_tip": "छपी चेकलिस्ट से डिज़ाइन रिव्यू करें: हर IC पर decoupling, हर कनेक्टर पर सुरक्षा, हर रेल पर टेस्ट पॉइंट।",
+ "quiz": [
+  {
+   "q": "TVS diode कनेक्टर के पास क्यों होना चाहिए?",
+   "options": [
+    "सुंदर दिखता है",
+    "सर्ज को बोर्ड पर फैलने से पहले मोड़ने के लिए",
+    "लागत घटाने",
+    "ठंडा रखने"
+   ],
+   "answer": 1,
+   "why": "सर्ज करंट को संवेदनशील सर्किट तक पहुँचने से पहले सबसे छोटे रास्ते से chassis पर लौटना चाहिए।"
+  },
+  {
+   "q": "10 nH लूप और 1 A/ns di/dt से स्पाइक कितना?",
+   "options": [
+    "1 V",
+    "10 V",
+    "100 V",
+    "0.1 V"
+   ],
+   "answer": 1,
+   "why": "V = L × di/dt = 10 nH × 10⁹ A/s = 10 V।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "test conditions",
+   "meaning": "वह तापमान, वोल्टेज और लोड जिस पर datasheet की वैल्यू नापी गई। असली हालात अलग हो सकते हैं।"
+  },
+  {
+   "term": "loop area",
+   "meaning": "करंट पाथ और उसके return से घिरा क्षेत्र। बड़ा लूप ज़्यादा नॉइज़ फैलाता और पकड़ता है।"
+  },
+  {
+   "term": "IPC-2221",
+   "meaning": "सामान्य PCB डिज़ाइन स्टैंडर्ड, जिसमें ट्रैक चौड़ाई, दूरी और via की गाइडेंस है।"
+  },
+  {
+   "term": "creepage",
+   "meaning": "सतह के साथ-साथ तारों के बीच सबसे छोटी दूरी। गंदे या नम बोर्ड पर tracking रोकने के लिए ज़रूरी।"
+  },
+  {
+   "term": "clearance",
+   "meaning": "हवा के रास्ते तारों के बीच सबसे छोटी दूरी, flashover रोकने के लिए।"
+  },
+  {
+   "term": "SELV",
+   "meaning": "Safety Extra-Low Voltage, मेन से isolation के कारण छूने में सुरक्षित सर्किट।"
+  },
+  {
+   "term": "decoupling",
+   "meaning": "IC के सप्लाई पिन पर लगे छोटे कैपेसिटर, जो तेज़ लोकल करंट देकर नॉइज़ घटाते हैं।"
+  },
+  {
+   "term": "Thermal pads",
+   "meaning": "IC के नीचे खुले धातु पैड जो गर्मी को PCB के तांबे में ले जाते हैं।"
+  }
+ ],
+ "try_today": "अपनी अक्सर इस्तेमाल होने वाली एक datasheet लें और तीन ऐसे spec लिखें जिनकी test conditions आपके असली इस्तेमाल से अलग हैं।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 18,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Reading electronic schematics, datasheets and PCB basics"
+}

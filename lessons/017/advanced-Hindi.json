@@ -1,0 +1,114 @@
+{
+ "title": "EMC डिज़ाइन: coupling path, isolation और स्टैंडर्ड",
+ "summary": "नॉइज़ को स्रोत, coupling path और शिकार चाहिए; अच्छा EMC डिज़ाइन zoning, 360° शील्डिंग, फ़िल्टरिंग, isolation और कम impedance bonding से रास्ता तोड़ता है।",
+ "why_it_matters": "मशीनों को IEC 61000-6-2/6-4 पास करना है और वेल्डर व ड्राइव के पास भी चलना है; बनने के बाद EMC ठीक करना धीमा और महँगा है।",
+ "key_points": [
+  "Coupling paths: conductive (साझा impedance), capacitive (dv/dt), inductive (di/dt) और radiated; ठीक करने से पहले पहचानें कौन सा है।",
+  "पैनल को zone करें: गंदा (ड्राइव, contactor), साफ़ (PLC, नेटवर्क) और अलग entry पॉइंट; bonded धातु backplate को रेफ़रेंस बनाएँ।",
+  "Digital isolators (capacitive या magnetic) स्पीड और ageing में optocoupler से बेहतर हैं; ड्राइव के लिए CMTI (जैसे >50 kV/µs) देखें।",
+  "Ferrites हाई-फ़्रीक्वेंसी common-mode नॉइज़ पर काम करते हैं; 50 Hz ground-loop समस्याओं पर इनका असर कम है।"
+ ],
+ "field_example": {
+  "scenario": "पास का spot welder चलते ही सर्वो axis पर encoder पोज़िशन उछलती है।",
+  "steps": [
+   "Coupling स्रोत पक्का करने के लिए पोज़िशन उछाल को वेल्डर ट्रिगर के साथ लॉग करें।",
+   "ड्राइव और मोटर पर encoder केबल शील्ड का 360° क्लैम्प और ड्राइव का backplate bonding जाँचें।",
+   "Common-mode ferrite लगाएँ और वेल्डर की return केबल को मशीन संरचना से अलग करें।"
+  ]
+ },
+ "numbers": {
+  "title": "सिग्नल तार में capacitive coupling",
+  "working": [
+   "10 m पर समानांतर केबलों के बीच coupling capacitance ≈ 50 pF/m × 10 m = 500 pF",
+   "VFD आउटपुट dv/dt = 5 kV/µs → डाला गया करंट i = C × dv/dt = 500 pF × 5 × 10⁹ V/s = 2.5 A peak",
+   "इतने बड़े नैनोसेकंड पल्स भी 4–20 mA इनपुट को परेशान करते हैं"
+  ],
+  "result": "केबल अलग करना और यह करंट अर्थ तक ले जाने वाली शील्ड ज़रूरी है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "Backplate को पेंट की सतह से bond करना",
+   "fix": "खुली धातु का संपर्क, star वॉशर और छोटे चौड़े bonding स्ट्रैप लगाएँ।"
+  },
+  {
+   "mistake": "तेज़ common-mode ट्रांज़िएंट वाली जगह सिर्फ़ optocoupler लगाना",
+   "fix": "ड्राइव वातावरण के लिए सही CMTI रेटिंग वाले isolator चुनें।"
+  }
+ ],
+ "pro_tip": "Near-field probe और सस्ता spectrum analyser मिनटों में नॉइज़ स्रोत ढूँढ लेते हैं; अंदाज़े से ferrite लगाने में दिन लग सकते हैं।",
+ "quiz": [
+  {
+   "q": "CMTI क्या बताता है?",
+   "options": [
+    "करंट रेटिंग",
+    "तेज़ common-mode वोल्टेज बदलाव झेलने की क्षमता",
+    "इंसुलेशन का रंग",
+    "केबल की लंबाई"
+   ],
+   "answer": 1,
+   "why": "Common-Mode Transient Immunity वह dv/dt है जिसे isolator आउटपुट गलती के बिना झेल सकता है।"
+  },
+  {
+   "q": "पास के तारों के बीच ऊँचे dv/dt से कौन सा coupling path बनता है?",
+   "options": [
+    "Inductive",
+    "Capacitive",
+    "Conductive",
+    "Thermal"
+   ],
+   "answer": 1,
+   "why": "तेज़ वोल्टेज बदलाव stray capacitance से करंट धकेलता है: i = C × dv/dt।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 61000-6-2",
+   "meaning": "इंडस्ट्रियल वातावरण का EMC immunity स्टैंडर्ड, जो सर्ज, burst और RF फ़ील्ड तय करता है जिन्हें उपकरण झेले।"
+  },
+  {
+   "term": "Coupling paths",
+   "meaning": "नॉइज़ के स्रोत से शिकार तक जाने के रास्ते: conductive, capacitive, inductive या radiated।"
+  },
+  {
+   "term": "Digital isolators",
+   "meaning": "ऐसी चिप जो capacitive या magnetic coupling से isolation बैरियर के पार डिजिटल सिग्नल भेजती हैं।"
+  },
+  {
+   "term": "CMTI",
+   "meaning": "Common-Mode Transient Immunity, common-mode वोल्टेज बदलाव की वह दर जिसे isolator सह सकता है।"
+  },
+  {
+   "term": "Ferrites",
+   "meaning": "केबल पर क्लैम्प किए चुंबकीय कोर, जो हाई-फ़्रीक्वेंसी common-mode नॉइज़ दबाते हैं।"
+  },
+  {
+   "term": "common-mode",
+   "meaning": "अर्थ के मुक़ाबले केबल के सभी तारों पर बराबर मौजूद नॉइज़।"
+  },
+  {
+   "term": "backplate",
+   "meaning": "पैनल के अंदर की धातु माउंटिंग प्लेट। अच्छी तरह bond हो तो यह EMC रेफ़रेंस प्लेन का काम करती है।"
+  },
+  {
+   "term": "Near-field probe",
+   "meaning": "ऑसिलोस्कोप या analyser के साथ इस्तेमाल होने वाला छोटा लूप या टिप एंटीना, बोर्ड और केबल पर नॉइज़ स्रोत ढूँढने के लिए।"
+  }
+ ],
+ "try_today": "अपने पैनल का लेआउट बनाएँ और गंदे व साफ़ zone चिह्नित करें; एक केबल लिखें जो उनके बीच गलत तरीके से जाती है।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 17,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Optocouplers, isolation and EMI/EMC in control panels"
+}

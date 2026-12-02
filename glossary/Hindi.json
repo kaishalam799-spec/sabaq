@@ -19,6 +19,11 @@
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
   "lesson": 1
  },
+ "absolute maximum ratings": {
+  "term": "Absolute Maximum Ratings",
+  "meaning": "वोल्टेज, करंट और तापमान की वे सीमाएँ जिन्हें थोड़ी देर भी पार नहीं करना चाहिए।",
+  "lesson": 18
+ },
  "ac": {
   "term": "AC",
   "meaning": "Alternating current, जो हर सेकंड कई बार दिशा बदलता है। ग्रिड से आने वाली मेन बिजली AC है।",
@@ -104,6 +109,11 @@
   "meaning": "आइसोलेट सर्किट में अनपेक्षित दिशा से आने वाली पावर, जैसे जनरेटर, UPS या सोलर इन्वर्टर से।",
   "lesson": 8
  },
+ "backplate": {
+  "term": "backplate",
+  "meaning": "पैनल के अंदर की धातु माउंटिंग प्लेट। अच्छी तरह bond हो तो यह EMC रेफ़रेंस प्लेन का काम करती है।",
+  "lesson": 17
+ },
  "baud rate": {
   "term": "baud rate",
   "meaning": "लाइन की स्पीड, बिट प्रति सेकंड में, जैसे 9600 या 19200। लाइन पर हर डिवाइस का baud rate एक जैसा होना चाहिए।",
@@ -133,6 +143,11 @@
   "term": "bleed resistor",
   "meaning": "इनपुट के आर-पार लगाया गया रेज़िस्टर जो leakage current को रास्ता देकर वोल्टेज नीचे रखता है। इससे सेंसर OFF होने पर इनपुट पक्का OFF पढ़ता है।",
   "lesson": 36
+ },
+ "bom": {
+  "term": "BOM",
+  "meaning": "Bill of Materials, सभी पार्ट की सूची, वैल्यू, रेटिंग और निर्माता नंबर के साथ।",
+  "lesson": 18
  },
  "bonding": {
   "term": "Bonding",
@@ -244,10 +259,20 @@
   "meaning": "ऐसा मीटर जो तार काटे बिना उसके चारों ओर क्लैम्प लगाकर करंट नापता है।",
   "lesson": 7
  },
+ "clearance": {
+  "term": "clearance",
+  "meaning": "हवा के रास्ते तारों के बीच सबसे छोटी दूरी, flashover रोकने के लिए।",
+  "lesson": 18
+ },
  "cmrr": {
   "term": "CMRR",
   "meaning": "Common-Mode Rejection Ratio, एम्पलीफ़ायर दोनों इनपुट पर मौजूद वोल्टेज को कितना नज़रअंदाज़ करता है। dB में।",
   "lesson": 12
+ },
+ "cmti": {
+  "term": "CMTI",
+  "meaning": "Common-Mode Transient Immunity, common-mode वोल्टेज बदलाव की वह दर जिसे isolator सह सकता है।",
+  "lesson": 17
  },
  "codesys": {
   "term": "CODESYS",
@@ -258,6 +283,11 @@
   "term": "coil voltage",
   "meaning": "Relay या contactor की कॉइल चलाने के लिए ज़रूरी वोल्टेज, जैसे 24 V DC या 230 V AC। यह कंट्रोल सर्किट से मेल खाना चाहिए।",
   "lesson": 25
+ },
+ "common-mode": {
+  "term": "common-mode",
+  "meaning": "अर्थ के मुक़ाबले केबल के सभी तारों पर बराबर मौजूद नॉइज़।",
+  "lesson": 17
  },
  "comparator": {
   "term": "Comparator",
@@ -274,10 +304,20 @@
   "meaning": "दो पॉइंट के बीच पूरा, कम रेज़िस्टेंस वाला रास्ता। Continuity मिलने पर मल्टीमीटर बीप करता है।",
   "lesson": 6
  },
+ "coupling paths": {
+  "term": "Coupling paths",
+  "meaning": "नॉइज़ के स्रोत से शिकार तक जाने के रास्ते: conductive, capacitive, inductive या radiated।",
+  "lesson": 17
+ },
  "crc": {
   "term": "CRC",
   "meaning": "Cyclic Redundancy Check, हर Modbus RTU फ़्रेम के आख़िर का 16-bit चेकसम। CRC एरर का मतलब है तार पर बिट खराब हुए, आमतौर पर नॉइज़, रिफ़्लेक्शन या गलत टाइमिंग से।",
   "lesson": 1
+ },
+ "creepage": {
+  "term": "creepage",
+  "meaning": "सतह के साथ-साथ तारों के बीच सबसे छोटी दूरी। गंदे या नम बोर्ड पर tracking रोकने के लिए ज़रूरी।",
+  "lesson": 18
  },
  "current": {
   "term": "Current",
@@ -304,6 +344,11 @@
   "meaning": "ताले के साथ लगा लेबल, जो बताता है कि किसने, कब और क्यों उपकरण आइसोलेट किया।",
   "lesson": 8
  },
+ "datasheet": {
+  "term": "Datasheet",
+  "meaning": "निर्माता का दस्तावेज़ जिसमें पार्ट की रेटिंग, विशेषताएँ, पिनआउट और पैकेज होता है।",
+  "lesson": 18
+ },
  "dc": {
   "term": "DC",
   "meaning": "Direct current, जो तय polarity के साथ एक ही दिशा में बहता है। बैटरी और 24 V कंट्रोल सप्लाई DC देती हैं।",
@@ -329,6 +374,11 @@
   "meaning": "एक स्विच बंद करने और दूसरा चालू करने के बीच छोटी देरी, जो shoot-through रोकती है।",
   "lesson": 16
  },
+ "decoupling": {
+  "term": "decoupling",
+  "meaning": "IC के सप्लाई पिन पर लगे छोटे कैपेसिटर, जो तेज़ लोकल करंट देकर नॉइज़ घटाते हैं।",
+  "lesson": 18
+ },
  "delta": {
   "term": "Delta",
   "meaning": "ऐसा कनेक्शन जिसमें तीनों windings त्रिकोण बनाती हैं। हर winding को पूरा line-to-line वोल्टेज मिलता है।",
@@ -348,6 +398,11 @@
   "term": "detuned reactors",
   "meaning": "कैपेसिटर के साथ series में लगे inductor, जो resonance को मुख्य harmonics से नीचे खिसकाकर कैपेसिटर बचाते हैं।",
   "lesson": 5
+ },
+ "digital isolators": {
+  "term": "Digital isolators",
+  "meaning": "ऐसी चिप जो capacitive या magnetic coupling से isolation बैरियर के पार डिजिटल सिग्नल भेजती हैं।",
+  "lesson": 17
  },
  "diode": {
   "term": "diode",
@@ -398,6 +453,16 @@
   "term": "Electrolytic capacitors",
   "meaning": "पावर सप्लाई और ड्राइव में लगने वाले ऊँची वैल्यू के polarized capacitor। गर्मी से पुराने होते हैं और अक्सर ख़राब होते हैं।",
   "lesson": 9
+ },
+ "emc filter": {
+  "term": "EMC filter",
+  "meaning": "अक्सर VFD में लगा फ़िल्टर, जो सप्लाई नेटवर्क में वापस जाने वाला नॉइज़ घटाता है।",
+  "lesson": 17
+ },
+ "emi": {
+  "term": "EMI",
+  "meaning": "Electromagnetic interference, अनचाहा बिजली का नॉइज़ जो इलेक्ट्रॉनिक उपकरण को परेशान करता है।",
+  "lesson": 17
  },
  "energy meter": {
   "term": "energy meter",
@@ -479,6 +544,11 @@
   "meaning": "आउटपुट का कुछ हिस्सा वापस इनपुट पर देना। Negative feedback स्थिर और तय gain देता है।",
   "lesson": 12
  },
+ "ferrites": {
+  "term": "Ferrites",
+  "meaning": "केबल पर क्लैम्प किए चुंबकीय कोर, जो हाई-फ़्रीक्वेंसी common-mode नॉइज़ दबाते हैं।",
+  "lesson": 17
+ },
  "flyback": {
   "term": "flyback",
   "meaning": "करंट रुकने पर inductor का बनाया उल्टा वोल्टेज। Suppression पार्ट इस ऊर्जा को कंट्रोल करते हैं।",
@@ -543,6 +613,11 @@
   "term": "high-speed counter",
   "meaning": "PLC का ख़ास इनपुट जो scan से अलग, हार्डवेयर में पल्स गिनता है। यह encoder और तेज़ सेंसर के लिए इस्तेमाल होता है।",
   "lesson": 48
+ },
+ "hmi": {
+  "term": "HMI",
+  "meaning": "Human Machine Interface, वह टच स्क्रीन जिससे ऑपरेटर मशीन कंट्रोल और मॉनिटर करते हैं।",
+  "lesson": 17
  },
  "holding register": {
   "term": "holding register",
@@ -659,6 +734,16 @@
   "meaning": "Rockwell Logix का Immediate Output निर्देश, जो आउटपुट वैल्यू सामान्य अपडेट का इंतज़ार किए बिना तुरंत मॉड्यूल को भेजता है।",
   "lesson": 48
  },
+ "ipc-2221": {
+  "term": "IPC-2221",
+  "meaning": "सामान्य PCB डिज़ाइन स्टैंडर्ड, जिसमें ट्रैक चौड़ाई, दूरी और via की गाइडेंस है।",
+  "lesson": 18
+ },
+ "isolation": {
+  "term": "Isolation",
+  "meaning": "दो सर्किट को बिजली से अलग रखना, ताकि एक तरफ़ के फ़ॉल्ट, ग्राउंड अंतर और स्पाइक दूसरी तरफ़ न पहुँचें।",
+  "lesson": 17
+ },
  "isolator": {
   "term": "isolator",
   "meaning": "ऐसा स्विच जो सर्किट को पूरी तरह काटता है और OFF पोज़िशन में ताला लग सकता है। LOTO की सही जगह यही है।",
@@ -724,6 +809,11 @@
   "meaning": "ऐसा MOSFET जो gate पर 3.3 V या 5 V से पूरी तरह ON हो जाए, सीधे माइक्रोकंट्रोलर से चलाने लायक।",
   "lesson": 11
  },
+ "loop area": {
+  "term": "loop area",
+  "meaning": "करंट पाथ और उसके return से घिरा क्षेत्र। बड़ा लूप ज़्यादा नॉइज़ फैलाता और पकड़ता है।",
+  "lesson": 18
+ },
  "loto": {
   "term": "LOTO",
   "meaning": "Lockout/tagout, काम से पहले ऊर्जा स्रोतों को आइसोलेट करके ताला और टैग लगाने का तरीका, ताकि कोई उन्हें चालू न कर सके।",
@@ -784,10 +874,20 @@
   "meaning": "मोटर पर लगा धातु का लेबल जिसमें वोल्टेज, करंट, पावर, स्पीड और कनेक्शन लिखा होता है। वायरिंग से पहले इसे ज़रूर पढ़ें।",
   "lesson": 4
  },
+ "near-field probe": {
+  "term": "Near-field probe",
+  "meaning": "ऑसिलोस्कोप या analyser के साथ इस्तेमाल होने वाला छोटा लूप या टिप एंटीना, बोर्ड और केबल पर नॉइज़ स्रोत ढूँढने के लिए।",
+  "lesson": 17
+ },
  "nema mg1": {
   "term": "NEMA MG1",
   "meaning": "मोटर और जनरेटर का अमेरिकी स्टैंडर्ड। इसमें unbalanced सप्लाई पर मोटर derating का कर्व दिया है।",
   "lesson": 3
+ },
+ "net labels": {
+  "term": "Net labels",
+  "meaning": "Schematic के तारों पर नाम, जो एक ही नाम वाले पॉइंट को जोड़ते हैं, ताकि ड्रॉइंग में लंबे तार न खींचने पड़ें।",
+  "lesson": 18
  },
  "neutral": {
   "term": "neutral",
@@ -853,6 +953,11 @@
   "term": "parity",
   "meaning": "हर अक्षर के साथ जाने वाला एक जाँच बिट (even, odd या none)। अगर एक डिवाइस even पर और दूसरा none पर है, तो वे एक-दूसरे को नहीं समझ पाएँगे।",
   "lesson": 1
+ },
+ "pcb": {
+  "term": "PCB",
+  "meaning": "Printed Circuit Board, तांबे की लाइनों वाला बोर्ड जो इलेक्ट्रॉनिक पार्ट को पकड़ता और जोड़ता है।",
+  "lesson": 18
  },
  "pe": {
   "term": "PE",
@@ -989,6 +1094,11 @@
   "meaning": "वह पावर जो उपयोगी काम किए बिना चुंबकीय या विद्युत क्षेत्र बनाती और छोड़ती है, kVAR में। मोटर और ट्रांसफ़ॉर्मर को चलने के लिए इसकी ज़रूरत होती है।",
   "lesson": 5
  },
+ "reference designators": {
+  "term": "reference designators",
+  "meaning": "R5 या U2 जैसे लेबल जो schematic और PCB पर हर पार्ट को अलग पहचान देते हैं।",
+  "lesson": 18
+ },
  "reference drift": {
   "term": "reference drift",
   "meaning": "तापमान से ADC के वोल्टेज reference में बदलाव, जिससे समय के साथ gain गलती आती है।",
@@ -1094,6 +1204,11 @@
   "meaning": "PLC को input read, logic solve और output write का एक पूरा लूप करने में लगने वाला समय। यह डायग्नॉस्टिक्स में दिखता है और आमतौर पर कुछ मिलीसेकंड होता है।",
   "lesson": 48
  },
+ "schematic": {
+  "term": "Schematic",
+  "meaning": "ऐसी ड्रॉइंग जो चिह्नों से दिखाती है कि इलेक्ट्रॉनिक पार्ट कैसे जुड़े हैं, उनकी असली जगह नहीं।",
+  "lesson": 18
+ },
  "schottky": {
   "term": "Schottky",
   "meaning": "कम forward drop और लगभग शून्य reverse recovery वाला diode। तेज़ स्विचिंग पावर सप्लाई में लगता है।",
@@ -1104,10 +1219,20 @@
   "meaning": "ऐसा तालमेल कि सिर्फ़ फ़ॉल्ट के सबसे पास का सुरक्षा उपकरण ट्रिप हो और बाकी सिस्टम चलता रहे।",
   "lesson": 7
  },
+ "selv": {
+  "term": "SELV",
+  "meaning": "Safety Extra-Low Voltage, मेन से isolation के कारण छूने में सुरक्षित सर्किट।",
+  "lesson": 18
+ },
  "series": {
   "term": "series",
   "meaning": "एक के बाद एक एक ही रास्ते में जुड़ा होना, ताकि सब में एक जैसा करंट बहे। एमीटर हमेशा लोड के series में लगता है।",
   "lesson": 2
+ },
+ "shielded cable": {
+  "term": "shielded cable",
+  "meaning": "तारों के चारों ओर फ़ॉइल या ब्रेड स्क्रीन वाली केबल, जो बिजली का नॉइज़ रोकती है।",
+  "lesson": 17
  },
  "shielded twisted pair": {
   "term": "shielded twisted pair",
@@ -1128,6 +1253,11 @@
   "term": "sigma-delta",
   "meaning": "Oversampling ADC टाइप जो कम स्पीड पर ऊँचा resolution और मज़बूत नॉइज़ rejection देता है।",
   "lesson": 13
+ },
+ "silkscreen": {
+  "term": "silkscreen",
+  "meaning": "PCB पर छपा टेक्स्ट और आकार जो पार्ट की जगह और designator दिखाता है।",
+  "lesson": 18
  },
  "sinad": {
   "term": "SINAD",
@@ -1244,6 +1374,11 @@
   "meaning": "किसी भी तार को छूने से पहले चालू टेस्टर से साबित करने का नियम कि सर्किट में बिजली नहीं है।",
   "lesson": 8
  },
+ "test conditions": {
+  "term": "test conditions",
+  "meaning": "वह तापमान, वोल्टेज और लोड जिस पर datasheet की वैल्यू नापी गई। असली हालात अलग हो सकते हैं।",
+  "lesson": 18
+ },
  "thdi": {
   "term": "THDi",
   "meaning": "करंट का total harmonic distortion, मूल करंट के प्रतिशत में। VFD और SMPS इसे बनाते हैं।",
@@ -1258,6 +1393,11 @@
   "term": "thermal overload relay",
   "meaning": "मोटर contactor के नीचे लगा relay, जो मोटर करंट सेटिंग से ज़्यादा रहने पर ट्रिप होता है। मोटर को गरम होने से बचाता है।",
   "lesson": 7
+ },
+ "thermal pads": {
+  "term": "Thermal pads",
+  "meaning": "IC के नीचे खुले धातु पैड जो गर्मी को PCB के तांबे में ले जाते हैं।",
+  "lesson": 18
  },
  "three-phase": {
   "term": "three-phase",
@@ -1303,6 +1443,11 @@
   "term": "True PF",
   "meaning": "असली पावर को harmonics समेत कुल apparent पावर से भाग देने पर मिलने वाला PF। सप्लाई असल में यही महसूस करती है।",
   "lesson": 5
+ },
+ "trunking": {
+  "term": "trunking",
+  "meaning": "प्लास्टिक या धातु की डक्ट जिनमें पैनल के अंदर और मशीन के साथ केबल चलती हैं।",
+  "lesson": 17
  },
  "turnaround": {
   "term": "turnaround",

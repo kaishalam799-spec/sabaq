@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:11+05:30",
+ "updated": "2026-12-02T10:13+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -881,6 +881,70 @@
      "lang": "Hindi",
      "title": "Power electronics: IGBT, H-bridge और PWM",
      "file": "lessons/016/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Optocouplers, isolation and EMI/EMC in control panels",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "EMC design: coupling paths, isolation and standards",
+     "file": "lessons/017/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "EMC डिज़ाइन: coupling path, isolation और स्टैंडर्ड",
+     "file": "lessons/017/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Isolation and electrical noise in panels",
+     "file": "lessons/017/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "पैनल में isolation और बिजली का नॉइज़",
+     "file": "lessons/017/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Reading electronic schematics, datasheets and PCB basics",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Datasheets and PCB design for robust hardware",
+     "file": "lessons/018/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "मज़बूत हार्डवेयर के लिए datasheet और PCB डिज़ाइन",
+     "file": "lessons/018/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Reading schematics, datasheets and PCBs",
+     "file": "lessons/018/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Schematic, datasheet और PCB पढ़ना",
+     "file": "lessons/018/beginner-Hindi.json"
     }
    ]
   },

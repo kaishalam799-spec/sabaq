@@ -1,0 +1,114 @@
+{
+ "title": "Datasheets and PCB design for robust hardware",
+ "summary": "Robust designs come from reading datasheets for conditions and derating, and from PCB layout choices on current paths, return paths, clearance and thermal relief.",
+ "why_it_matters": "Most field failures of custom boards trace back to layout: loop areas, creepage, thermal hotspots and ignored datasheet test conditions.",
+ "key_points": [
+  "Check test conditions for every spec: RDS(on) at 25 °C and VGS 10 V is not your 85 °C, 4.5 V reality.",
+  "Keep high di/dt loops (switch, diode, input capacitor) tiny; loop area drives radiated EMI and voltage spikes.",
+  "Track width from IPC-2221/2152: about 1 mm on 35 µm (1 oz) outer copper for ~3 A at 10 °C rise.",
+  "Creepage and clearance per IEC 62368-1/60664-1: mains to SELV often needs 6–8 mm reinforced spacing or slots."
+ ],
+ "field_example": {
+  "scenario": "A new 24 V I/O board fails surge tests at 1 kV.",
+  "steps": [
+   "Review the input protection layout: TVS must sit right at the connector with short return to chassis.",
+   "Move series resistors and filtering between TVS and the IC, not before the TVS.",
+   "Add a chassis ground plane and re-test per IEC 61000-4-5."
+  ]
+ },
+ "numbers": {
+  "title": "Voltage spike from layout inductance",
+  "working": [
+   "Loop inductance ≈ 20 nH (about 2 cm of track); switching di/dt = 10 A in 20 ns = 0.5 A/ns",
+   "V = L × di/dt = 20 nH × 0.5 × 10⁹ A/s = 10 V",
+   "Halving the loop to ~10 nH halves the spike to 5 V"
+  ],
+  "result": "Compact power loops directly cut overshoot on MOSFETs and noise on the whole board."
+ },
+ "mistakes": [
+  {
+   "mistake": "Copying the datasheet application circuit without the layout guidance",
+   "fix": "Follow the recommended layout section; it is part of the design."
+  },
+  {
+   "mistake": "Thermal pads soldered to small copper areas",
+   "fix": "Use vias and copper area per the datasheet thermal resistance figures."
+  }
+ ],
+ "pro_tip": "Run a design review using a printed checklist: decoupling at every IC, protection at every connector, test points on every rail.",
+ "quiz": [
+  {
+   "q": "Why must the TVS diode sit close to the connector?",
+   "options": [
+    "Looks neat",
+    "To divert surge before it travels across the board",
+    "To reduce cost",
+    "To cool it"
+   ],
+   "answer": 1,
+   "why": "Surge current should return to chassis by the shortest path before reaching sensitive circuits."
+  },
+  {
+   "q": "A 10 nH loop with di/dt of 1 A/ns gives a spike of...",
+   "options": [
+    "1 V",
+    "10 V",
+    "100 V",
+    "0.1 V"
+   ],
+   "answer": 1,
+   "why": "V = L × di/dt = 10 nH × 10⁹ A/s = 10 V."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "test conditions",
+   "meaning": "The temperature, voltage and load under which a datasheet value was measured. Real conditions may differ."
+  },
+  {
+   "term": "loop area",
+   "meaning": "The area enclosed by a current path and its return. Larger loops radiate and pick up more noise."
+  },
+  {
+   "term": "IPC-2221",
+   "meaning": "A generic PCB design standard including track width, spacing and via guidance."
+  },
+  {
+   "term": "Creepage",
+   "meaning": "The shortest distance between conductors along a surface. Needed to prevent tracking on dirty or humid boards."
+  },
+  {
+   "term": "clearance",
+   "meaning": "The shortest distance between conductors through air, preventing flashover."
+  },
+  {
+   "term": "SELV",
+   "meaning": "Safety Extra-Low Voltage, a circuit kept safe to touch by isolation from mains."
+  },
+  {
+   "term": "decoupling",
+   "meaning": "Small capacitors placed at IC supply pins to provide fast local current and reduce noise."
+  },
+  {
+   "term": "thermal pads",
+   "meaning": "Exposed metal pads under ICs that conduct heat into the PCB copper."
+  }
+ ],
+ "try_today": "Take one datasheet you use often and list three specs whose test conditions differ from your real application.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 18,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Reading electronic schematics, datasheets and PCB basics"
+}

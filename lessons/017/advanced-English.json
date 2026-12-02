@@ -1,0 +1,114 @@
+{
+ "title": "EMC design: coupling paths, isolation and standards",
+ "summary": "Noise needs a source, a coupling path and a victim; good EMC design breaks the path using zoning, 360° shielding, filtering, isolation and low-impedance bonding.",
+ "why_it_matters": "Machines must pass IEC 61000-6-2/6-4 and still work beside welders and drives; fixing EMC after build is slow and expensive.",
+ "key_points": [
+  "Coupling paths: conductive (shared impedance), capacitive (dv/dt), inductive (di/dt) and radiated; identify which one before fixing.",
+  "Zone the panel: dirty (drives, contactors), clean (PLC, network) and separate entry points; use a bonded metal backplate as reference.",
+  "Digital isolators (capacitive or magnetic) beat optocouplers in speed and ageing; check CMTI (e.g. >50 kV/µs) for drive applications.",
+  "Ferrites work on high-frequency common-mode noise; they do little for low-frequency 50 Hz ground-loop problems."
+ ],
+ "field_example": {
+  "scenario": "Encoder position jumps on a servo axis only when a spot welder fires nearby.",
+  "steps": [
+   "Log jumps against welder triggers to confirm the coupling source.",
+   "Check encoder cable shield clamp 360° at drive and motor, and the drive's backplate bonding.",
+   "Add common-mode ferrites and separate welder return cables from machine structure."
+  ]
+ },
+ "numbers": {
+  "title": "Capacitive coupling into a signal wire",
+  "working": [
+   "Coupling capacitance between parallel cables over 10 m ≈ 50 pF/m × 10 m = 500 pF",
+   "VFD output dv/dt = 5 kV/µs → injected current i = C × dv/dt = 500 pF × 5 × 10⁹ V/s = 2.5 A peak",
+   "Even nanosecond pulses of this size disturb a 4–20 mA input"
+  ],
+  "result": "Separating cables and using shields that drain this current to earth is essential."
+ },
+ "mistakes": [
+  {
+   "mistake": "Bonding the backplate through painted surfaces",
+   "fix": "Use bare metal contact, star washers and short wide bonding straps."
+  },
+  {
+   "mistake": "Using only optocouplers where fast common-mode transients occur",
+   "fix": "Select isolators with adequate CMTI rating for drive environments."
+  }
+ ],
+ "pro_tip": "A near-field probe and a cheap spectrum analyser find noise sources in minutes; guessing and adding ferrites can take days.",
+ "quiz": [
+  {
+   "q": "What does CMTI describe?",
+   "options": [
+    "Current rating",
+    "Ability to reject fast common-mode voltage changes",
+    "Insulation colour",
+    "Cable length"
+   ],
+   "answer": 1,
+   "why": "Common-Mode Transient Immunity is the dv/dt an isolator can withstand without output errors."
+  },
+  {
+   "q": "Which coupling path is caused by high dv/dt between nearby conductors?",
+   "options": [
+    "Inductive",
+    "Capacitive",
+    "Conductive",
+    "Thermal"
+   ],
+   "answer": 1,
+   "why": "Fast voltage changes push current through stray capacitance: i = C × dv/dt."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 61000-6-2",
+   "meaning": "EMC immunity standard for industrial environments, defining surges, bursts and RF fields equipment must withstand."
+  },
+  {
+   "term": "Coupling paths",
+   "meaning": "The ways noise travels from source to victim: conductive, capacitive, inductive or radiated."
+  },
+  {
+   "term": "Digital isolators",
+   "meaning": "Chips that pass digital signals across an isolation barrier using capacitive or magnetic coupling."
+  },
+  {
+   "term": "CMTI",
+   "meaning": "Common-Mode Transient Immunity, the rate of common-mode voltage change an isolator tolerates."
+  },
+  {
+   "term": "Ferrites",
+   "meaning": "Magnetic cores clamped on cables to suppress high-frequency common-mode noise."
+  },
+  {
+   "term": "common-mode",
+   "meaning": "Noise present equally on all conductors of a cable relative to earth."
+  },
+  {
+   "term": "backplate",
+   "meaning": "The metal mounting plate inside a panel. Bonded well, it acts as the EMC reference plane."
+  },
+  {
+   "term": "near-field probe",
+   "meaning": "A small loop or tip antenna used with an oscilloscope or analyser to locate noise sources on boards and cables."
+  }
+ ],
+ "try_today": "Sketch your panel layout and mark dirty and clean zones; note one cable that crosses between them incorrectly.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 17,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Optocouplers, isolation and EMI/EMC in control panels"
+}

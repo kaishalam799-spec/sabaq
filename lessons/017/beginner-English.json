@@ -1,0 +1,113 @@
+{
+ "title": "Isolation and electrical noise in panels",
+ "summary": "Optocouplers and isolators pass signals without a wire connection, and good cable routing, shielding and filtering keep electrical noise (EMI) from upsetting PLCs, sensors and networks.",
+ "why_it_matters": "Random resets, jumping analog values and network drop-outs are often caused by noise, not by broken parts.",
+ "key_points": [
+  "An optocoupler sends a signal across a gap using an LED and a light sensor, so the two sides share no electrical connection.",
+  "Isolation protects a PLC or microcontroller from high voltages, ground differences and spikes on field wiring.",
+  "Keep power cables (motor, VFD) and signal cables (sensors, analog, network) apart, at least 20–30 cm, crossing at 90°.",
+  "Use shielded cable for analog and encoder signals, and connect the shield properly to earth at the panel."
+ ],
+ "field_example": {
+  "scenario": "An HMI shows communication errors whenever a large VFD-driven fan starts.",
+  "steps": [
+   "Check whether the network cable runs in the same tray as the VFD motor cable.",
+   "Re-route it away, or use shielded industrial Ethernet cable with proper connectors.",
+   "Check the VFD has its EMC filter fitted and the motor cable shield is earthed."
+  ]
+ },
+ "numbers": {
+  "title": "Optocoupler input resistor for 24 V",
+  "working": [
+   "Opto LED needs about 5 mA at 1.2 V",
+   "R = (24 − 1.2) ÷ 0.005 ≈ 4560 Ω → use 4.7 kΩ; power = 22.8 × 0.005 ≈ 0.11 W"
+  ],
+  "result": "A 4.7 kΩ, 0.25 W resistor lets a 24 V signal safely drive the optocoupler."
+ },
+ "mistakes": [
+  {
+   "mistake": "Running sensor cables in the same trunking as motor cables",
+   "fix": "Separate them, or use metal dividers in the trunking."
+  },
+  {
+   "mistake": "Connecting both sides of an isolator to the same ground",
+   "fix": "That defeats isolation; keep each side's supply and ground separate."
+  }
+ ],
+ "pro_tip": "When noise problems appear, first ask 'what started just before it?'; the answer usually points to the noisy device.",
+ "quiz": [
+  {
+   "q": "How does an optocoupler pass a signal?",
+   "options": [
+    "Through a wire",
+    "Using light",
+    "By magnetism only",
+    "By sound"
+   ],
+   "answer": 1,
+   "why": "An LED shines on a phototransistor, so no electrical connection is needed."
+  },
+  {
+   "q": "How should signal and power cables cross?",
+   "options": [
+    "Parallel and touching",
+    "At 90°",
+    "Twisted together",
+    "Inside one sleeve"
+   ],
+   "answer": 1,
+   "why": "Crossing at right angles minimises coupling between them."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "optocoupler",
+   "meaning": "A part with an LED and a light sensor in one package that passes signals while keeping circuits electrically isolated."
+  },
+  {
+   "term": "Isolation",
+   "meaning": "Keeping two circuits electrically separate so faults, ground differences and spikes on one side cannot reach the other."
+  },
+  {
+   "term": "EMI",
+   "meaning": "Electromagnetic interference, unwanted electrical noise that disturbs electronic equipment."
+  },
+  {
+   "term": "shielded cable",
+   "meaning": "Cable with a foil or braid screen around the conductors to block electrical noise."
+  },
+  {
+   "term": "EMC filter",
+   "meaning": "A filter, often built into VFDs, that reduces noise sent back into the supply network."
+  },
+  {
+   "term": "trunking",
+   "meaning": "Plastic or metal ducts in which cables are routed inside panels and along machines."
+  },
+  {
+   "term": "VFD",
+   "meaning": "Variable Frequency Drive. Its fast switching makes it a major source of electrical noise in factories."
+  },
+  {
+   "term": "HMI",
+   "meaning": "Human Machine Interface, the touch screen operators use to control and monitor a machine."
+  }
+ ],
+ "try_today": "Open a panel (safely) and check whether analog or network cables run next to motor or VFD cables.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 17,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Optocouplers, isolation and EMI/EMC in control panels"
+}

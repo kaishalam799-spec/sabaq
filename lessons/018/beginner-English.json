@@ -1,0 +1,113 @@
+{
+ "title": "Reading schematics, datasheets and PCBs",
+ "summary": "A schematic shows how parts connect, a datasheet tells you each part's limits, and the PCB is where it all physically sits; reading all three lets you repair and design electronics.",
+ "why_it_matters": "Board-level repair and interfacing sensors or drives both start with finding the right pin, rating and signal on paper.",
+ "key_points": [
+  "Schematics use reference designators: R for resistors, C capacitors, D diodes, Q transistors, U chips, J connectors, F fuses.",
+  "Net labels and power symbols (GND, +24V, +3V3) show connections without drawing every wire.",
+  "In a datasheet, read 'Absolute Maximum Ratings' first: exceeding them destroys the part, even briefly.",
+  "On the PCB, the silkscreen prints the same designators (R12, U3), so you can match the schematic to the real board."
+ ],
+ "field_example": {
+  "scenario": "A sensor interface board has a burnt component marked 'F2' and the machine is down.",
+  "steps": [
+   "Find F2 on the schematic to see which circuit it protects.",
+   "Read its value and type from the BOM or schematic, such as 500 mA fast fuse.",
+   "Check the protected circuit for a short before fitting the same type of fuse."
+  ]
+ },
+ "numbers": {
+  "title": "Reading a resistor's colour code",
+  "working": [
+   "Bands: yellow (4), violet (7), red (×100), gold (±5%)",
+   "Value = 47 × 100 = 4700 Ω = 4.7 kΩ ± 5%"
+  ],
+  "result": "The resistor is 4.7 kΩ, which may read anywhere from about 4.47 to 4.94 kΩ on a meter."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using 'typical' datasheet values as guaranteed limits",
+   "fix": "Design with the min and max columns, not typical."
+  },
+  {
+   "mistake": "Counting IC pins the wrong way",
+   "fix": "Pin 1 is next to the dot or notch; count anticlockwise from the top view."
+  }
+ ],
+ "pro_tip": "Before any board repair, photograph both sides of the PCB; it becomes your map when parts or wires come off.",
+ "quiz": [
+  {
+   "q": "On a schematic, what does 'U' usually stand for?",
+   "options": [
+    "Resistor",
+    "Integrated circuit",
+    "Fuse",
+    "Capacitor"
+   ],
+   "answer": 1,
+   "why": "U is the usual designator for ICs (chips)."
+  },
+  {
+   "q": "Which datasheet section shows limits you must never exceed?",
+   "options": [
+    "Typical characteristics",
+    "Absolute Maximum Ratings",
+    "Ordering information",
+    "Package outline"
+   ],
+   "answer": 1,
+   "why": "Absolute maximum ratings are stress limits beyond which damage can occur."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Schematic",
+   "meaning": "A drawing that shows how electronic parts are connected using symbols, not their physical positions."
+  },
+  {
+   "term": "reference designators",
+   "meaning": "Labels like R5 or U2 that uniquely identify each part on a schematic and PCB."
+  },
+  {
+   "term": "Net labels",
+   "meaning": "Names on schematic wires that connect points with the same name, avoiding long wires across the drawing."
+  },
+  {
+   "term": "datasheet",
+   "meaning": "The manufacturer's document listing a part's ratings, characteristics, pinout and package."
+  },
+  {
+   "term": "Absolute Maximum Ratings",
+   "meaning": "Limits of voltage, current and temperature that must never be exceeded, even briefly."
+  },
+  {
+   "term": "PCB",
+   "meaning": "Printed Circuit Board, the board with copper tracks that holds and connects electronic parts."
+  },
+  {
+   "term": "silkscreen",
+   "meaning": "The printed text and outlines on a PCB showing part positions and designators."
+  },
+  {
+   "term": "BOM",
+   "meaning": "Bill of Materials, the list of all parts with values, ratings and manufacturer numbers."
+  }
+ ],
+ "try_today": "Download the datasheet for a common chip like LM358 and find its pinout, supply range and absolute maximum ratings.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 18,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Reading electronic schematics, datasheets and PCB basics"
+}

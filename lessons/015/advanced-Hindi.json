@@ -1,0 +1,114 @@
+{
+ "title": "बोर्ड बस और CAN: signal integrity और प्रोटोकॉल सीमाएँ",
+ "summary": "हर लिंक की स्पीड, capacitance, दूरी और error handling की पक्की सीमाएँ हैं; CAN में arbitration और fault confinement हैं जो इसे मशीनों और रोबोट के लायक बनाते हैं।",
+ "why_it_matters": "Bus capacitance, टाइमिंग या termination के नियम तोड़ने से रुक-रुक कर errors आते हैं जो firmware बग जैसे दिखते हैं।",
+ "key_points": [
+  "I2C की bus capacitance सीमा 400 pF है; rise time से pull-up तय होता है: R ≤ tr ÷ (0.8473 × Cb)।",
+  "केबल पर SPI के लिए series termination और कम क्लॉक चाहिए; लगभग 1 m से आगे differential (RS-422/LVDS) लें।",
+  "CAN arbitration: कम ID बिना टकराव के जीतती है, इसलिए प्राथमिकता identifier में ही है।",
+  "CAN 2.0 ~40 m पर 1 Mbit/s तक; CAN FD डेटा हिस्से को 2–8 Mbit/s तक ले जाता है; CANopen और J1939 डिवाइस प्रोफ़ाइल जोड़ते हैं।"
+ ],
+ "field_example": {
+  "scenario": "Gripper मोटर चलते ही रोबोट आर्म के CANopen जोड़ बस से हट जाते हैं।",
+  "steps": [
+   "CAN-H और CAN-L के बीच रेज़िस्टेंस नापें: लगभग 60 Ω होना चाहिए।",
+   "Reflection और common-mode नॉइज़ के लिए differential सिग्नल स्कोप पर देखें।",
+   "Error counter पढ़ें; शील्डिंग, stub और नोड के बीच ग्राउंड अंतर जाँचें।"
+  ]
+ },
+ "numbers": {
+  "title": "400 kHz Fast mode के लिए I2C pull-up",
+  "working": [
+   "Fast mode tr max = 300 ns; bus capacitance Cb = 200 pF",
+   "R max = 300 ns ÷ (0.8473 × 200 pF) ≈ 1.77 kΩ",
+   "R min (3.3 V, 3 mA sink) = (3.3 − 0.4) ÷ 0.003 ≈ 0.97 kΩ"
+  ],
+  "result": "लगभग 1.2–1.5 kΩ pull-up लें; इस capacitance और स्पीड पर स्टैंडर्ड 4.7 kΩ बहुत कमज़ोर है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "मशीन में बोर्ड के बीच लंबे I2C तार",
+   "fix": "Differential I2C extender लगाएँ या CAN या RS-485 पर जाएँ।"
+  },
+  {
+   "mistake": "हर नोड पर CAN termination लगाना",
+   "fix": "सिर्फ़ दोनों सिरों पर 120 Ω; कुल रीडिंग 60 Ω आनी चाहिए।"
+  }
+ ],
+ "pro_tip": "Firmware में CAN transmit और receive error counter लॉग करें; धीरे बढ़ती गिनती नोड के bus-off होने से पहले केबल ख़राबी की चेतावनी देती है।",
+ "quiz": [
+  {
+   "q": "CAN arbitration में कौन सा फ़्रेम जीतता है?",
+   "options": [
+    "सबसे ऊँची ID",
+    "सबसे कम ID",
+    "सबसे लंबा डेटा",
+    "कोई भी"
+   ],
+   "answer": 1,
+   "why": "Dominant 0 bits recessive 1 पर भारी पड़ते हैं, इसलिए सबसे कम identifier जीतता है।"
+  },
+  {
+   "q": "सही बस पर (पावर बंद) CAN-H और CAN-L के बीच रेज़िस्टेंस?",
+   "options": [
+    "120 Ω",
+    "60 Ω",
+    "240 Ω",
+    "0 Ω"
+   ],
+   "answer": 1,
+   "why": "दो 120 Ω terminator parallel में 60 Ω देते हैं।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "bus capacitance",
+   "meaning": "बस पर तारों और इनपुट की कुल capacitance। यह edge धीमे करती है और I2C की स्पीड व लंबाई सीमित करती है।"
+  },
+  {
+   "term": "arbitration",
+   "meaning": "कई नोड एक साथ शुरू करें तो कौन भेजेगा, यह तय करने का तरीका। CAN में यह bit-wise और बिना डेटा नष्ट किए होता है।"
+  },
+  {
+   "term": "CAN FD",
+   "meaning": "Flexible Data rate वाला CAN, 64 डेटा बाइट तक और तेज़ डेटा हिस्सा।"
+  },
+  {
+   "term": "CANopen",
+   "meaning": "CAN पर ऊँची परत का प्रोटोकॉल, स्टैंडर्ड डिवाइस प्रोफ़ाइल के साथ, सर्वो ड्राइव और रोबोट जोड़ों में।"
+  },
+  {
+   "term": "J1939",
+   "meaning": "ट्रक, ट्रैक्टर और भारी उपकरण के लिए CAN आधारित प्रोटोकॉल।"
+  },
+  {
+   "term": "bus-off",
+   "meaning": "CAN की error स्थिति जिसमें बहुत errors वाला नोड बस बचाने के लिए ख़ुद को अलग कर लेता है।"
+  },
+  {
+   "term": "RS-422",
+   "meaning": "Differential सीरियल स्टैंडर्ड, जो single-ended लॉजिक से लंबी केबल पर सिग्नल ले जाता है।"
+  },
+  {
+   "term": "Fast mode",
+   "meaning": "400 kHz पर I2C। Fast mode plus मज़बूत ड्राइवर से 1 MHz तक जाता है।"
+  }
+ ],
+ "try_today": "अपने जाने-पहचाने किसी I2C या CAN नेटवर्क की bus capacitance नापें या निकालें और उसके pull-up या terminator जाँचें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 15,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Board-level communication: UART, SPI, I2C and CAN"
+}

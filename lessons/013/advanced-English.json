@@ -1,0 +1,114 @@
+{
+ "title": "Converter performance: ENOB, aliasing and timing",
+ "summary": "Real ADC accuracy depends on effective bits, reference stability, sampling architecture and anti-alias filtering, not just the bits on the datasheet front page.",
+ "why_it_matters": "Aliasing and reference drift create believable but wrong readings that corrupt control loops, energy data and quality records.",
+ "key_points": [
+  "ENOB = (SINAD − 1.76) ÷ 6.02; a '16-bit' ADC with 80 dB SINAD gives about 13 effective bits.",
+  "Sample above twice the highest signal frequency and filter everything above Nyquist; 50 Hz hum can alias into slow drift.",
+  "SAR ADCs suit multiplexed fast inputs; sigma-delta ADCs give high resolution with built-in 50/60 Hz rejection at low speed.",
+  "Accuracy chain: sensor + wiring + ADC gain/offset + reference drift (ppm/°C) + scaling; total error, not resolution, sets usefulness."
+ ],
+ "field_example": {
+  "scenario": "A slow temperature signal shows a regular 0.3 Hz oscillation that does not exist in the process.",
+  "steps": [
+   "Compare the PLC sampling period with mains and VFD frequencies to find an alias.",
+   "Change the card to sigma-delta mode with 50 Hz rejection or add an RC filter.",
+   "Confirm with a handheld calibrator injecting a steady signal."
+  ]
+ },
+ "numbers": {
+  "title": "Alias frequency example",
+  "working": [
+   "Signal: 50 Hz hum; sampling rate fs = 49.7 Hz",
+   "Alias = |50 − 49.7| = 0.3 Hz",
+   "That appears as a slow 3.3 s wave in the data"
+  ],
+  "result": "The 'process oscillation' is mains noise aliased by sampling; filtering or integrating over 20 ms removes it."
+ },
+ "mistakes": [
+  {
+   "mistake": "Quoting ADC bits as system accuracy",
+   "fix": "Build an error budget including sensor, reference and temperature drift."
+  },
+  {
+   "mistake": "Sampling analog inputs with no anti-alias filter",
+   "fix": "Add hardware filtering below fs ÷ 2."
+  }
+ ],
+ "pro_tip": "Set sigma-delta analog cards to an integration time of 20 ms (or multiples) in 50 Hz countries; mains hum then averages out completely.",
+ "quiz": [
+  {
+   "q": "SINAD of 74 dB corresponds to an ENOB of about...",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "answer": 1,
+   "why": "(74 − 1.76) ÷ 6.02 ≈ 12 bits."
+  },
+  {
+   "q": "Which ADC type usually gives built-in 50 Hz rejection?",
+   "options": [
+    "Flash",
+    "SAR",
+    "Sigma-delta",
+    "Pipeline"
+   ],
+   "answer": 2,
+   "why": "Sigma-delta ADCs use digital filters that can place notches at 50/60 Hz."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ENOB",
+   "meaning": "Effective Number Of Bits, the real resolution after noise and distortion are counted."
+  },
+  {
+   "term": "SINAD",
+   "meaning": "Signal-to-noise-and-distortion ratio in dB, measured on an ADC with a sine input."
+  },
+  {
+   "term": "Nyquist",
+   "meaning": "Half the sampling frequency. Content above it folds back as false lower-frequency signals."
+  },
+  {
+   "term": "SAR ADCs",
+   "meaning": "Successive-approximation ADCs, fast and common in microcontrollers and multi-channel PLC cards."
+  },
+  {
+   "term": "sigma-delta",
+   "meaning": "An oversampling ADC type giving high resolution and strong noise rejection at lower speed."
+  },
+  {
+   "term": "reference drift",
+   "meaning": "Change in the ADC's voltage reference with temperature, causing gain error over time."
+  },
+  {
+   "term": "alias",
+   "meaning": "A false low-frequency signal created when a higher frequency is sampled too slowly."
+  },
+  {
+   "term": "error budget",
+   "meaning": "A table adding all error sources to estimate total measurement accuracy."
+  }
+ ],
+ "try_today": "Write an error budget for one analog measurement in your plant: sensor, transmitter, ADC and scaling errors.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 13,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "ADC and DAC: resolution, sampling rate and aliasing"
+}

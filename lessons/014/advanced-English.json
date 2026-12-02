@@ -1,0 +1,114 @@
+{
+ "title": "Embedded controllers in industry: when and how",
+ "summary": "Custom microcontroller designs make sense at volume or for special functions, but need industrial-grade I/O, EMC design, watchdogs, certification and lifecycle planning.",
+ "why_it_matters": "Many in-house embedded controllers fail EMC tests, lack diagnostics, or become unmaintainable when the one engineer who wrote them leaves.",
+ "key_points": [
+  "Use PLCs for one-off machines; custom MCU boards pay off at volume (hundreds+) or for tight cost, size or special sensors.",
+  "Industrial inputs need IEC 61131-2 thresholds, TVS surge protection and isolation; outputs need short-circuit protected high-side switches.",
+  "Firmware needs a hardware watchdog, brown-out reset, safe output states at boot, and signed OTA updates for connected devices.",
+  "Options in between: industrial Arduino-compatible PLCs (Controllino, Opta), Raspberry Pi based CODESYS controllers, and ESP32 gateways."
+ ],
+ "field_example": {
+  "scenario": "A company wants 500 low-cost controllers for a standard heating skid.",
+  "steps": [
+   "Compare PLC unit cost × 500 with board design, certification and support cost.",
+   "Design STM32 hardware with isolated I/O, TVS protection and Modbus RTU for integration.",
+   "Plan EMC testing to IEC 61000-6-2/6-4 before tooling and production."
+  ]
+ },
+ "numbers": {
+  "title": "Break-even volume for a custom board",
+  "working": [
+   "PLC solution = ₹25 000 per unit; custom board = ₹6 000 per unit",
+   "One-time cost (design, EMC, certification) = ₹40 lakh",
+   "Break-even = 40 00 000 ÷ (25 000 − 6 000) ≈ 210 units"
+  ],
+  "result": "Above about 210 units the custom board saves money, if support and lifecycle are also planned."
+ },
+ "mistakes": [
+  {
+   "mistake": "Skipping EMC design until the end",
+   "fix": "Plan grounding, filtering and isolation from the first schematic."
+  },
+  {
+   "mistake": "No watchdog or defined output state at reset",
+   "fix": "Enable a hardware watchdog and default outputs to OFF."
+  }
+ ],
+ "pro_tip": "If you build an embedded controller, give it Modbus or OPC UA from day one so it fits into plant SCADA like any other device.",
+ "quiz": [
+  {
+   "q": "Which standard defines industrial digital input thresholds?",
+   "options": [
+    "IEC 61131-2",
+    "ISO 9001",
+    "IEC 60617",
+    "IEEE 802.11"
+   ],
+   "answer": 0,
+   "why": "IEC 61131-2 sets PLC I/O characteristics such as Type 1/2/3 inputs."
+  },
+  {
+   "q": "What does a hardware watchdog do?",
+   "options": [
+    "Measures temperature",
+    "Resets the MCU if firmware stops responding",
+    "Encrypts data",
+    "Counts pulses"
+   ],
+   "answer": 1,
+   "why": "If the code stops refreshing it, the watchdog resets the processor to recover."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 61131-2",
+   "meaning": "The standard for PLC hardware, including input and output electrical characteristics."
+  },
+  {
+   "term": "TVS",
+   "meaning": "Transient Voltage Suppressor diode that clamps surges on inputs and supply lines."
+  },
+  {
+   "term": "watchdog",
+   "meaning": "A timer that resets the processor if software stops refreshing it, recovering from hangs."
+  },
+  {
+   "term": "brown-out reset",
+   "meaning": "A circuit that resets the MCU cleanly when supply voltage dips, avoiding random behaviour."
+  },
+  {
+   "term": "OTA",
+   "meaning": "Over-The-Air firmware update via network. It must be signed and fail-safe in industrial devices."
+  },
+  {
+   "term": "CODESYS",
+   "meaning": "An IEC 61131-3 PLC programming environment that runs on many hardware platforms, including Raspberry Pi."
+  },
+  {
+   "term": "IEC 61000-6-2",
+   "meaning": "The EMC immunity standard for industrial environments."
+  },
+  {
+   "term": "Modbus RTU",
+   "meaning": "A simple serial protocol over RS-485, easy to add to embedded devices for integration."
+  }
+ ],
+ "try_today": "Pick one embedded board you know and list what it would need (I/O protection, enclosure, watchdog) to survive in a factory.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 14,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Microcontrollers vs PLCs: Arduino, ESP32 and STM32 in industry"
+}

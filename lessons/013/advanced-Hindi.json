@@ -1,0 +1,114 @@
+{
+ "title": "कन्वर्टर प्रदर्शन: ENOB, aliasing और टाइमिंग",
+ "summary": "असली ADC सटीकता effective bits, reference की स्थिरता, sampling बनावट और anti-alias फ़िल्टरिंग पर निर्भर है, datasheet के पहले पन्ने के bits पर नहीं।",
+ "why_it_matters": "Aliasing और reference drift भरोसेमंद दिखने वाली पर गलत रीडिंग बनाते हैं, जो कंट्रोल लूप, ऊर्जा डेटा और क्वालिटी रिकॉर्ड बिगाड़ते हैं।",
+ "key_points": [
+  "ENOB = (SINAD − 1.76) ÷ 6.02; 80 dB SINAD वाला '16-bit' ADC लगभग 13 effective bits देता है।",
+  "सबसे ऊँची सिग्नल फ़्रीक्वेंसी के दोगुने से ज़्यादा पर sample करें और Nyquist से ऊपर सब फ़िल्टर करें; 50 Hz hum धीमे ड्रिफ़्ट में alias हो सकता है।",
+  "SAR ADCs multiplexed तेज़ इनपुट के लिए; sigma-delta ADC कम स्पीड पर built-in 50/60 Hz rejection के साथ ऊँचा resolution देते हैं।",
+  "सटीकता की चेन: सेंसर + वायरिंग + ADC gain/offset + reference drift (ppm/°C) + scaling; resolution नहीं, कुल गलती उपयोगिता तय करती है।"
+ ],
+ "field_example": {
+  "scenario": "धीमे तापमान सिग्नल में नियमित 0.3 Hz का उतार-चढ़ाव दिखता है जो प्रोसेस में है ही नहीं।",
+  "steps": [
+   "Alias ढूँढने के लिए PLC sampling period को मेन और VFD फ़्रीक्वेंसी से मिलाएँ।",
+   "कार्ड को 50 Hz rejection वाले sigma-delta मोड पर करें या RC फ़िल्टर जोड़ें।",
+   "हैंडहेल्ड कैलिब्रेटर से स्थिर सिग्नल डालकर पक्का करें।"
+  ]
+ },
+ "numbers": {
+  "title": "Alias फ़्रीक्वेंसी का उदाहरण",
+  "working": [
+   "सिग्नल: 50 Hz hum; sampling rate fs = 49.7 Hz",
+   "Alias = |50 − 49.7| = 0.3 Hz",
+   "डेटा में यह 3.3 s की धीमी लहर की तरह दिखता है"
+  ],
+  "result": "'प्रोसेस का उतार-चढ़ाव' असल में sampling से alias हुआ मेन नॉइज़ है; फ़िल्टर या 20 ms पर integration इसे हटा देता है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "ADC bits को सिस्टम सटीकता बताना",
+   "fix": "सेंसर, reference और तापमान ड्रिफ़्ट समेत error budget बनाएँ।"
+  },
+  {
+   "mistake": "बिना anti-alias फ़िल्टर के एनालॉग इनपुट sample करना",
+   "fix": "fs ÷ 2 से नीचे हार्डवेयर फ़िल्टर लगाएँ।"
+  }
+ ],
+ "pro_tip": "50 Hz वाले देशों में sigma-delta एनालॉग कार्ड का integration time 20 ms (या उसके गुणक) रखें; मेन hum पूरी तरह औसत होकर ग़ायब हो जाता है।",
+ "quiz": [
+  {
+   "q": "74 dB SINAD का ENOB लगभग कितना है?",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "answer": 1,
+   "why": "(74 − 1.76) ÷ 6.02 ≈ 12 bits।"
+  },
+  {
+   "q": "कौन सा ADC टाइप आमतौर पर built-in 50 Hz rejection देता है?",
+   "options": [
+    "Flash",
+    "SAR",
+    "Sigma-delta",
+    "Pipeline"
+   ],
+   "answer": 2,
+   "why": "Sigma-delta ADC डिजिटल फ़िल्टर से 50/60 Hz पर notch लगा सकते हैं।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ENOB",
+   "meaning": "Effective Number Of Bits, नॉइज़ और distortion गिनने के बाद असली resolution।"
+  },
+  {
+   "term": "SINAD",
+   "meaning": "Signal-to-noise-and-distortion अनुपात dB में, sine इनपुट से ADC पर नापा जाता है।"
+  },
+  {
+   "term": "Nyquist",
+   "meaning": "Sampling फ़्रीक्वेंसी का आधा। इससे ऊपर का हिस्सा नकली धीमे सिग्नल की तरह लौट आता है।"
+  },
+  {
+   "term": "SAR ADCs",
+   "meaning": "Successive-approximation ADC, तेज़ और माइक्रोकंट्रोलर व मल्टी-चैनल PLC कार्ड में आम।"
+  },
+  {
+   "term": "sigma-delta",
+   "meaning": "Oversampling ADC टाइप जो कम स्पीड पर ऊँचा resolution और मज़बूत नॉइज़ rejection देता है।"
+  },
+  {
+   "term": "reference drift",
+   "meaning": "तापमान से ADC के वोल्टेज reference में बदलाव, जिससे समय के साथ gain गलती आती है।"
+  },
+  {
+   "term": "Alias",
+   "meaning": "बहुत धीमे sample करने पर ऊँची फ़्रीक्वेंसी से बना नकली धीमा सिग्नल।"
+  },
+  {
+   "term": "error budget",
+   "meaning": "कुल माप सटीकता का अनुमान लगाने के लिए सारे गलती स्रोतों को जोड़ने वाली टेबल।"
+  }
+ ],
+ "try_today": "अपने प्लांट के एक एनालॉग माप का error budget लिखें: सेंसर, ट्रांसमीटर, ADC और scaling की गलतियाँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 13,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "ADC and DAC: resolution, sampling rate and aliasing"
+}

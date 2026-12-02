@@ -1,0 +1,113 @@
+{
+ "title": "Power electronics: IGBTs, H-bridges and PWM",
+ "summary": "Power electronics switches big currents on and off thousands of times a second; with PWM and an H-bridge it controls DC motor speed and direction, and with IGBTs it builds VFDs and servo drives.",
+ "why_it_matters": "Every drive, robot joint, e-bike controller and UPS uses these ideas, so understanding them makes drive faults much easier to diagnose.",
+ "key_points": [
+  "PWM (pulse width modulation) switches the supply ON and OFF very fast; the duty cycle sets the average voltage to the motor.",
+  "An H-bridge has four switches; turning on opposite pairs makes current flow one way or the other, reversing a DC motor.",
+  "MOSFETs suit lower voltages (under about 200 V) such as 24–48 V robot motors; IGBTs suit high voltages like 415 V VFDs.",
+  "Never turn on both switches in one leg at once (shoot-through); drivers add a small dead time to prevent it."
+ ],
+ "field_example": {
+  "scenario": "A 24 V DC conveyor motor driven by an H-bridge board runs only in one direction.",
+  "steps": [
+   "Check the direction input signal from the PLC or microcontroller changes state.",
+   "Measure the voltage on both motor terminals in each direction command.",
+   "If one side never switches, replace the damaged MOSFET or driver board."
+  ]
+ },
+ "numbers": {
+  "title": "Average motor voltage from PWM",
+  "working": [
+   "Supply = 24 V, duty cycle = 60%",
+   "Average voltage ≈ 24 × 0.6 = 14.4 V"
+  ],
+  "result": "The motor runs at roughly 60% of its full speed."
+ },
+ "mistakes": [
+  {
+   "mistake": "Changing motor direction instantly at full speed",
+   "fix": "Ramp down first; instant reversal causes huge current and can damage the bridge."
+  },
+  {
+   "mistake": "Undersizing the driver for motor stall current",
+   "fix": "Size for stall or peak current, not only running current."
+  }
+ ],
+ "pro_tip": "If a drive board smells burnt, check the motor for shorted windings before fitting a new board, or it will fail again.",
+ "quiz": [
+  {
+   "q": "With 48 V supply and 25% duty cycle, the average voltage is...",
+   "options": [
+    "12 V",
+    "24 V",
+    "36 V",
+    "48 V"
+   ],
+   "answer": 0,
+   "why": "48 × 0.25 = 12 V."
+  },
+  {
+   "q": "What is shoot-through?",
+   "options": [
+    "Motor overspeed",
+    "Both switches in one leg on together, shorting the supply",
+    "A loose wire",
+    "A PWM setting"
+   ],
+   "answer": 1,
+   "why": "If high and low switches of one leg conduct together, the supply is short-circuited through them."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Power electronics",
+   "meaning": "Electronics that converts and controls large electrical power using fast semiconductor switches."
+  },
+  {
+   "term": "PWM",
+   "meaning": "Pulse Width Modulation: switching on and off rapidly, with the ON-time ratio setting the average power."
+  },
+  {
+   "term": "duty cycle",
+   "meaning": "The percentage of time a PWM signal is ON in each cycle."
+  },
+  {
+   "term": "H-bridge",
+   "meaning": "Four switches arranged around a load so current can flow through it in either direction. Used for DC motor control."
+  },
+  {
+   "term": "IGBTs",
+   "meaning": "Insulated-Gate Bipolar Transistors, high-voltage power switches used in VFDs, servo drives and inverters."
+  },
+  {
+   "term": "shoot-through",
+   "meaning": "A fault where both switches of one bridge leg conduct at the same time, causing a short circuit."
+  },
+  {
+   "term": "dead time",
+   "meaning": "A short delay between turning one switch off and the other on, preventing shoot-through."
+  },
+  {
+   "term": "stall current",
+   "meaning": "The current a motor draws when it is powered but not turning. It is the highest current the driver must handle."
+  }
+ ],
+ "try_today": "Look up a low-cost H-bridge module like BTS7960 or L298N and note its maximum voltage and current.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 16,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Power electronics: IGBTs, H-bridges and PWM motor drivers"
+}

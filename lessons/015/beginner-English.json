@@ -1,0 +1,113 @@
+{
+ "title": "UART, SPI, I2C and CAN made simple",
+ "summary": "Chips and boards talk using a few standard serial links: UART for simple point-to-point, SPI for fast short links, I2C for many slow chips on two wires, and CAN for robust networks in vehicles and machines.",
+ "why_it_matters": "Sensors, displays, motor drivers and robot joints all use these links, and most 'it does not respond' problems are wiring or settings on them.",
+ "key_points": [
+  "UART uses TX and RX lines crossed between devices (TX to RX); both sides must use the same baud rate, like 9600 or 115200.",
+  "SPI uses clock, MOSI, MISO and a chip-select per device; it is fast (MHz) but only for short distances on a board.",
+  "I2C uses just two wires, SDA and SCL, with pull-up resistors; each chip has an address like 0x3C or 0x68.",
+  "CAN uses two twisted wires (CAN-H and CAN-L) with 120 Ω at each end; it is very noise-resistant and used in cars, robots and machines."
+ ],
+ "field_example": {
+  "scenario": "An ESP32 cannot find an I2C temperature sensor on a new board.",
+  "steps": [
+   "Run an I2C scanner sketch to list addresses that answer.",
+   "Check SDA and SCL are not swapped and pull-up resistors (4.7 kΩ) are fitted.",
+   "Confirm the sensor gets 3.3 V and shares ground with the ESP32."
+  ]
+ },
+ "numbers": {
+  "title": "Time to send one byte over UART",
+  "working": [
+   "Frame = 1 start + 8 data + 1 stop = 10 bits",
+   "At 115200 baud: 10 ÷ 115 200 ≈ 0.087 ms per byte → about 11 500 bytes per second"
+  ],
+  "result": "A 100-byte message takes about 8.7 ms at 115200 baud."
+ },
+ "mistakes": [
+  {
+   "mistake": "Connecting TX to TX and RX to RX",
+   "fix": "Cross them: TX of one goes to RX of the other."
+  },
+  {
+   "mistake": "Forgetting a common ground between boards",
+   "fix": "Always connect GND; signals need a shared reference."
+  }
+ ],
+ "pro_tip": "Keep a cheap USB logic analyser in your kit; seeing the actual bits on UART, SPI or I2C ends hours of guessing.",
+ "quiz": [
+  {
+   "q": "How many signal wires does I2C use?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "why": "I2C uses SDA (data) and SCL (clock), plus ground."
+  },
+  {
+   "q": "Which link is best for a noisy machine network over several metres?",
+   "options": [
+    "SPI",
+    "I2C",
+    "CAN",
+    "None"
+   ],
+   "answer": 2,
+   "why": "CAN uses differential signalling and error checking, designed for noisy environments."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "UART",
+   "meaning": "Universal Asynchronous Receiver-Transmitter, a simple serial link using TX and RX with a set baud rate."
+  },
+  {
+   "term": "SPI",
+   "meaning": "Serial Peripheral Interface, a fast clocked link between a master chip and devices like displays, ADCs and memory."
+  },
+  {
+   "term": "I2C",
+   "meaning": "Inter-Integrated Circuit, a two-wire bus connecting many addressed chips such as sensors and displays."
+  },
+  {
+   "term": "CAN",
+   "meaning": "Controller Area Network, a robust differential bus used in vehicles, robots and industrial devices."
+  },
+  {
+   "term": "baud rate",
+   "meaning": "Bits per second on a serial line. Both sides must match."
+  },
+  {
+   "term": "chip-select",
+   "meaning": "An SPI line that tells one specific device that the master is talking to it."
+  },
+  {
+   "term": "pull-up resistors",
+   "meaning": "Resistors that hold I2C lines high when no device pulls them low. Without them I2C does not work."
+  },
+  {
+   "term": "logic analyser",
+   "meaning": "A tool that records digital signals and decodes protocols like UART, SPI and I2C."
+  }
+ ],
+ "try_today": "Look at one sensor module you own or know (like a BME280 or MPU6050) and find which interface and address it uses.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 15,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Board-level communication: UART, SPI, I2C and CAN"
+}

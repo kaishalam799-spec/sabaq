@@ -1,0 +1,113 @@
+{
+ "title": "ADC and DAC: between analog and digital",
+ "summary": "An ADC turns a real-world voltage into a number the PLC or microcontroller can use, and a DAC turns a number back into a voltage; resolution and sampling speed decide how accurate they are.",
+ "why_it_matters": "Every analog input card, temperature reading and speed reference to a VFD passes through an ADC or DAC.",
+ "key_points": [
+  "An ADC (analog-to-digital converter) measures a voltage and gives a number, like 0 to 4095 for 12 bits.",
+  "Resolution is the smallest step: a 12-bit ADC on 0–10 V has 4096 steps of about 2.4 mV each.",
+  "Sampling rate is how many readings per second; fast signals need fast sampling, slow temperatures do not.",
+  "A DAC (digital-to-analog converter) does the reverse, for example a PLC analog output sending 0–10 V to a VFD."
+ ],
+ "field_example": {
+  "scenario": "A tank level reading on the HMI jumps up and down by small amounts even when the level is steady.",
+  "steps": [
+   "Check the raw ADC counts in the PLC to see how much they change.",
+   "Check the signal cable shield and routing near motor cables.",
+   "Enable the analog card's input filter or average several readings in the PLC."
+  ]
+ },
+ "numbers": {
+  "title": "Resolution of a 0–10 V, 12-bit input",
+  "working": [
+   "Steps = 2¹² = 4096",
+   "Step size = 10 V ÷ 4096 ≈ 0.0024 V = 2.4 mV"
+  ],
+  "result": "If 10 V means a 5 m tank, each count is about 1.2 mm of level."
+ },
+ "mistakes": [
+  {
+   "mistake": "Assuming more bits always means more accuracy",
+   "fix": "Noise and sensor error often matter more than ADC bits."
+  },
+  {
+   "mistake": "Reading 4–20 mA signals on a 0–10 V input",
+   "fix": "Set the card to current mode or use the correct input type."
+  }
+ ],
+ "pro_tip": "Always look at the raw counts first when an analog value looks wrong; it tells you whether the problem is wiring or scaling.",
+ "quiz": [
+  {
+   "q": "How many steps does a 10-bit ADC have?",
+   "options": [
+    "100",
+    "1024",
+    "4096",
+    "65 536"
+   ],
+   "answer": 1,
+   "why": "2¹⁰ = 1024 steps."
+  },
+  {
+   "q": "Which device sends a 0–10 V speed reference from the PLC to a VFD?",
+   "options": [
+    "ADC",
+    "DAC",
+    "Fuse",
+    "Relay"
+   ],
+   "answer": 1,
+   "why": "A DAC turns the PLC's number into a voltage."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ADC",
+   "meaning": "Analog-to-Digital Converter, which turns a voltage or current into a number. Found in every PLC analog input and microcontroller."
+  },
+  {
+   "term": "DAC",
+   "meaning": "Digital-to-Analog Converter, which turns a number into a voltage or current. Used in PLC analog outputs."
+  },
+  {
+   "term": "Resolution",
+   "meaning": "The smallest change a converter can show, set by its number of bits and range."
+  },
+  {
+   "term": "Sampling rate",
+   "meaning": "How many conversions per second an ADC makes, in samples per second or Hz."
+  },
+  {
+   "term": "bits",
+   "meaning": "Binary digits. An n-bit converter has 2ⁿ possible values."
+  },
+  {
+   "term": "raw ADC counts",
+   "meaning": "The unscaled number from an analog card before it is converted to engineering units like °C or bar."
+  },
+  {
+   "term": "input filter",
+   "meaning": "A setting on analog cards that smooths readings by averaging, reducing noise but adding delay."
+  },
+  {
+   "term": "VFD",
+   "meaning": "Variable Frequency Drive, which can take a 0–10 V or 4–20 mA signal to set motor speed."
+  }
+ ],
+ "try_today": "Calculate the step size in mm for a 0–10 m level sensor on a 16-bit analog input.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 13,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "ADC and DAC: resolution, sampling rate and aliasing"
+}

@@ -1,0 +1,114 @@
+{
+ "title": "Inverter stages: switching, losses and protection",
+ "summary": "Drive power stages trade switching frequency against losses and EMC, and rely on gate drive, desaturation protection, dead-time compensation and thermal design for reliability.",
+ "why_it_matters": "IGBT failures, bearing currents and motor insulation stress all trace back to power-stage switching choices.",
+ "key_points": [
+  "IGBT loss = conduction (VCE(sat) × I) + switching (Eon + Eoff) × fsw; doubling carrier frequency roughly doubles switching loss.",
+  "Fast dv/dt (5–10 kV/µs) causes reflected-wave overvoltage on long motor cables and bearing currents; use dV/dt or sine filters.",
+  "Desaturation detection turns an IGBT off within a few µs when VCE rises during short circuit, typical SCWT 10 µs.",
+  "Dead time distorts output voltage at low speed; drives compensate it, which matters for smooth low-speed torque."
+ ],
+ "field_example": {
+  "scenario": "A 75 kW drive with a 120 m motor cable damages motor insulation within a year.",
+  "steps": [
+   "Measure peak voltage at the motor terminals with a high-voltage differential probe.",
+   "Compare against the motor insulation rating (e.g. IEC 60034-25 limit curves).",
+   "Add a dV/dt filter or sine filter and reduce carrier frequency if acceptable."
+  ]
+ },
+ "numbers": {
+  "title": "IGBT module losses in a 30 kW drive",
+  "working": [
+   "Conduction per switch: VCE(sat) 1.7 V × average 25 A × 0.5 duty ≈ 21 W",
+   "Switching: (Eon + Eoff) 3 mJ × 4 kHz × 0.5 ≈ 6 W per switch",
+   "Six switches ≈ 6 × 27 = 162 W, plus diode losses ≈ 220 W total"
+  ],
+  "result": "About 220 W of heat must leave the module; at 8 kHz switching loss doubles and heatsink margin shrinks."
+ },
+ "mistakes": [
+  {
+   "mistake": "Raising carrier frequency to reduce motor noise without derating",
+   "fix": "Check drive derating curves for higher carrier frequencies."
+  },
+  {
+   "mistake": "Ignoring cable length limits for drives",
+   "fix": "Follow vendor maximum cable length or add output filters."
+  }
+ ],
+ "pro_tip": "When a drive's IGBT module fails, also megger the motor and cable and check the brake resistor; the root cause is often outside the drive.",
+ "quiz": [
+  {
+   "q": "What typically happens to switching losses if carrier frequency rises from 4 to 8 kHz?",
+   "options": [
+    "Halve",
+    "Stay the same",
+    "Double",
+    "Disappear"
+   ],
+   "answer": 2,
+   "why": "Switching energy per event is similar, and there are twice as many events per second."
+  },
+  {
+   "q": "What does desaturation protection detect?",
+   "options": [
+    "Low DC bus",
+    "IGBT collector-emitter voltage rising during overcurrent",
+    "Fan failure",
+    "Encoder loss"
+   ],
+   "answer": 1,
+   "why": "In a short circuit the IGBT leaves saturation and VCE rises; the driver senses this and turns it off quickly."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IGBT",
+   "meaning": "Insulated-Gate Bipolar Transistor, the main power switch in industrial drives from about 400 V upward."
+  },
+  {
+   "term": "VCE(sat)",
+   "meaning": "The voltage across an IGBT when fully on. It sets conduction losses."
+  },
+  {
+   "term": "carrier frequency",
+   "meaning": "The PWM switching frequency of a drive, typically 2–16 kHz."
+  },
+  {
+   "term": "dv/dt",
+   "meaning": "Rate of voltage change at the drive output. High dv/dt stresses motor insulation and causes EMI."
+  },
+  {
+   "term": "reflected-wave",
+   "meaning": "Voltage doubling at motor terminals due to cable impedance mismatch with fast-switching drives."
+  },
+  {
+   "term": "Desaturation detection",
+   "meaning": "Gate driver protection that turns off an IGBT when its voltage rises abnormally during a short circuit."
+  },
+  {
+   "term": "sine filter",
+   "meaning": "An LC output filter that converts drive PWM into a nearly sinusoidal voltage for long cables or sensitive motors."
+  },
+  {
+   "term": "bearing currents",
+   "meaning": "Currents through motor bearings caused by common-mode voltage from drives, leading to fluting damage."
+  }
+ ],
+ "try_today": "Look up your drive's manual for maximum motor cable length and carrier frequency derating, and check one installation against it.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 16,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Power electronics: IGBTs, H-bridges and PWM motor drivers"
+}

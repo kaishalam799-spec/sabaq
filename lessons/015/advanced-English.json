@@ -1,0 +1,114 @@
+{
+ "title": "Board buses and CAN: signal integrity and protocol limits",
+ "summary": "Each link has hard limits in speed, capacitance, distance and error handling; CAN adds arbitration and fault confinement that make it suitable for machines and robots.",
+ "why_it_matters": "Exceeding bus capacitance, timing or termination rules causes intermittent errors that look like firmware bugs.",
+ "key_points": [
+  "I2C bus capacitance limit is 400 pF; rise time sets pull-up size: R ≤ tr ÷ (0.8473 × Cb).",
+  "SPI over cables needs series termination and lower clock; use differential (RS-422/LVDS) beyond about 1 m.",
+  "CAN arbitration: lower ID wins without collision, so priority is built into the identifier.",
+  "CAN 2.0 runs up to 1 Mbit/s at ~40 m; CAN FD raises data phase to 2–8 Mbit/s; CANopen and J1939 add device profiles."
+ ],
+ "field_example": {
+  "scenario": "A robot arm's CANopen joints drop off the bus when the gripper motor runs.",
+  "steps": [
+   "Measure resistance between CAN-H and CAN-L: it should be about 60 Ω.",
+   "Scope the differential signal for reflections and common-mode noise.",
+   "Read error counters; check shielding, stubs and ground offset between nodes."
+  ]
+ },
+ "numbers": {
+  "title": "I2C pull-up for 400 kHz Fast mode",
+  "working": [
+   "Fast mode tr max = 300 ns; bus capacitance Cb = 200 pF",
+   "R max = 300 ns ÷ (0.8473 × 200 pF) ≈ 1.77 kΩ",
+   "R min (3.3 V, 3 mA sink) = (3.3 − 0.4) ÷ 0.003 ≈ 0.97 kΩ"
+  ],
+  "result": "Use about 1.2–1.5 kΩ pull-ups; standard 4.7 kΩ is too weak at this capacitance and speed."
+ },
+ "mistakes": [
+  {
+   "mistake": "Long I2C wires between boards in a machine",
+   "fix": "Use differential I2C extenders or switch to CAN or RS-485."
+  },
+  {
+   "mistake": "Terminating CAN at every node",
+   "fix": "Only the two ends get 120 Ω; total should read 60 Ω."
+  }
+ ],
+ "pro_tip": "Log CAN transmit and receive error counters in your firmware; a slowly rising count warns of cable damage before the node goes bus-off.",
+ "quiz": [
+  {
+   "q": "In CAN arbitration, which frame wins?",
+   "options": [
+    "Highest ID",
+    "Lowest ID",
+    "Longest data",
+    "Random"
+   ],
+   "answer": 1,
+   "why": "Dominant 0 bits override recessive 1s, so the lowest identifier wins."
+  },
+  {
+   "q": "Resistance measured between CAN-H and CAN-L on a correct bus (power off)?",
+   "options": [
+    "120 Ω",
+    "60 Ω",
+    "240 Ω",
+    "0 Ω"
+   ],
+   "answer": 1,
+   "why": "Two 120 Ω terminators in parallel give 60 Ω."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "bus capacitance",
+   "meaning": "Total capacitance of wires and inputs on a bus. It slows edges and limits I2C speed and length."
+  },
+  {
+   "term": "arbitration",
+   "meaning": "How nodes decide who transmits when several start together. In CAN it is bit-wise and non-destructive."
+  },
+  {
+   "term": "CAN FD",
+   "meaning": "CAN with Flexible Data rate, allowing up to 64 data bytes and faster data phase."
+  },
+  {
+   "term": "CANopen",
+   "meaning": "A higher-layer protocol on CAN with standard device profiles, used in servo drives and robot joints."
+  },
+  {
+   "term": "J1939",
+   "meaning": "A CAN-based protocol for trucks, tractors and heavy equipment."
+  },
+  {
+   "term": "bus-off",
+   "meaning": "A CAN error state where a node with too many errors disconnects itself to protect the bus."
+  },
+  {
+   "term": "RS-422",
+   "meaning": "A differential serial standard that extends signals over longer cables than single-ended logic."
+  },
+  {
+   "term": "Fast mode",
+   "meaning": "I2C at 400 kHz. Fast mode plus reaches 1 MHz with stronger drivers."
+  }
+ ],
+ "try_today": "Measure or calculate the bus capacitance of one I2C or CAN network you know and check its pull-ups or terminators.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 15,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Board-level communication: UART, SPI, I2C and CAN"
+}

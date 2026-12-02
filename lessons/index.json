@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:44+05:30",
+ "updated": "2026-12-02T10:11+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -753,6 +753,134 @@
      "lang": "Hindi",
      "title": "Op-amp: PLC के लिए सिग्नल तैयार करना",
      "file": "lessons/012/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "ADC and DAC: resolution, sampling rate and aliasing",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Converter performance: ENOB, aliasing and timing",
+     "file": "lessons/013/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "कन्वर्टर प्रदर्शन: ENOB, aliasing और टाइमिंग",
+     "file": "lessons/013/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "ADC and DAC: between analog and digital",
+     "file": "lessons/013/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "ADC और DAC: एनालॉग और डिजिटल के बीच",
+     "file": "lessons/013/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Microcontrollers vs PLCs: Arduino, ESP32 and STM32 in industry",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Embedded controllers in industry: when and how",
+     "file": "lessons/014/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "इंडस्ट्री में embedded कंट्रोलर: कब और कैसे",
+     "file": "lessons/014/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Arduino, ESP32, STM32 or a PLC?",
+     "file": "lessons/014/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Arduino, ESP32, STM32 या PLC?",
+     "file": "lessons/014/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Board-level communication: UART, SPI, I2C and CAN",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Board buses and CAN: signal integrity and protocol limits",
+     "file": "lessons/015/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "बोर्ड बस और CAN: signal integrity और प्रोटोकॉल सीमाएँ",
+     "file": "lessons/015/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "UART, SPI, I2C and CAN made simple",
+     "file": "lessons/015/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "UART, SPI, I2C और CAN आसान भाषा में",
+     "file": "lessons/015/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "of": 90,
+   "track": "Advanced Electronics",
+   "topic": "Power electronics: IGBTs, H-bridges and PWM motor drivers",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Inverter stages: switching, losses and protection",
+     "file": "lessons/016/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Inverter स्टेज: स्विचिंग, लॉस और सुरक्षा",
+     "file": "lessons/016/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Power electronics: IGBTs, H-bridges and PWM",
+     "file": "lessons/016/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Power electronics: IGBT, H-bridge और PWM",
+     "file": "lessons/016/beginner-Hindi.json"
     }
    ]
   },

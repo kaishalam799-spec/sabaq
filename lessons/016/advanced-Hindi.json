@@ -1,0 +1,114 @@
+{
+ "title": "Inverter स्टेज: स्विचिंग, लॉस और सुरक्षा",
+ "summary": "ड्राइव के पावर स्टेज स्विचिंग फ़्रीक्वेंसी को लॉस और EMC के बदले तौलते हैं, और भरोसे के लिए gate ड्राइव, desaturation सुरक्षा, dead-time compensation और thermal डिज़ाइन पर निर्भर हैं।",
+ "why_it_matters": "IGBT फ़ेलियर, bearing करंट और मोटर इंसुलेशन का तनाव सब पावर स्टेज के स्विचिंग फ़ैसलों से जुड़े हैं।",
+ "key_points": [
+  "IGBT लॉस = conduction (VCE(sat) × I) + switching (Eon + Eoff) × fsw; carrier frequency दोगुनी करने से switching लॉस लगभग दोगुना।",
+  "तेज़ dv/dt (5–10 kV/µs) लंबी मोटर केबल पर reflected-wave ओवरवोल्टेज और bearing currents बनाता है; dV/dt या sine filter लगाएँ।",
+  "Desaturation detection शॉर्ट सर्किट में VCE बढ़ने पर कुछ µs में IGBT बंद करता है, आम SCWT 10 µs।",
+  "Dead time कम स्पीड पर आउटपुट वोल्टेज बिगाड़ता है; ड्राइव इसे compensate करते हैं, जो कम स्पीड पर स्मूद टॉर्क के लिए ज़रूरी है।"
+ ],
+ "field_example": {
+  "scenario": "120 m मोटर केबल वाला 75 kW ड्राइव एक साल के अंदर मोटर इंसुलेशन ख़राब कर देता है।",
+  "steps": [
+   "हाई-वोल्टेज differential प्रोब से मोटर टर्मिनल पर peak वोल्टेज नापें।",
+   "इसे मोटर इंसुलेशन रेटिंग (जैसे IEC 60034-25 लिमिट कर्व) से मिलाएँ।",
+   "dV/dt या sine filter लगाएँ और ठीक हो तो carrier frequency घटाएँ।"
+  ]
+ },
+ "numbers": {
+  "title": "30 kW ड्राइव में IGBT मॉड्यूल लॉस",
+  "working": [
+   "हर स्विच का conduction: VCE(sat) 1.7 V × औसत 25 A × 0.5 duty ≈ 21 W",
+   "Switching: (Eon + Eoff) 3 mJ × 4 kHz × 0.5 ≈ 6 W प्रति स्विच",
+   "छह स्विच ≈ 6 × 27 = 162 W, diode लॉस जोड़कर ≈ 220 W कुल"
+  ],
+  "result": "मॉड्यूल से लगभग 220 W गर्मी निकालनी है; 8 kHz पर switching लॉस दोगुना होकर heatsink मार्जिन घटाता है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "मोटर की आवाज़ घटाने के लिए बिना derating के carrier frequency बढ़ाना",
+   "fix": "ऊँची carrier frequency के लिए ड्राइव के derating कर्व देखें।"
+  },
+  {
+   "mistake": "ड्राइव की केबल लंबाई सीमा नज़रअंदाज़ करना",
+   "fix": "वेंडर की अधिकतम केबल लंबाई मानें या आउटपुट फ़िल्टर लगाएँ।"
+  }
+ ],
+ "pro_tip": "ड्राइव का IGBT मॉड्यूल ख़राब हो तो मोटर और केबल का megger टेस्ट करें और brake resistor भी जाँचें; असली कारण अक्सर ड्राइव के बाहर होता है।",
+ "quiz": [
+  {
+   "q": "Carrier frequency 4 से 8 kHz होने पर switching लॉस आमतौर पर क्या होता है?",
+   "options": [
+    "आधा",
+    "वही",
+    "दोगुना",
+    "ख़त्म"
+   ],
+   "answer": 2,
+   "why": "हर स्विचिंग की ऊर्जा लगभग वही रहती है, और हर सेकंड घटनाएँ दोगुनी हो जाती हैं।"
+  },
+  {
+   "q": "Desaturation सुरक्षा क्या पकड़ती है?",
+   "options": [
+    "कम DC bus",
+    "ओवरकरंट में IGBT का collector-emitter वोल्टेज बढ़ना",
+    "पंखा ख़राब",
+    "Encoder लॉस"
+   ],
+   "answer": 1,
+   "why": "शॉर्ट सर्किट में IGBT saturation से बाहर आता है और VCE बढ़ता है; ड्राइवर इसे पकड़कर तुरंत बंद करता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IGBT",
+   "meaning": "Insulated-Gate Bipolar Transistor, लगभग 400 V से ऊपर के इंडस्ट्रियल ड्राइव का मुख्य पावर स्विच।"
+  },
+  {
+   "term": "VCE(sat)",
+   "meaning": "पूरा ON होने पर IGBT के आर-पार वोल्टेज। यही conduction लॉस तय करता है।"
+  },
+  {
+   "term": "carrier frequency",
+   "meaning": "ड्राइव की PWM स्विचिंग फ़्रीक्वेंसी, आमतौर पर 2–16 kHz।"
+  },
+  {
+   "term": "dv/dt",
+   "meaning": "ड्राइव आउटपुट पर वोल्टेज बदलने की दर। ऊँचा dv/dt मोटर इंसुलेशन पर तनाव और EMI बनाता है।"
+  },
+  {
+   "term": "reflected-wave",
+   "meaning": "तेज़ स्विचिंग ड्राइव के साथ केबल impedance मेल न खाने से मोटर टर्मिनल पर वोल्टेज का दोगुना होना।"
+  },
+  {
+   "term": "Desaturation detection",
+   "meaning": "Gate ड्राइवर की सुरक्षा जो शॉर्ट सर्किट में असामान्य वोल्टेज बढ़ने पर IGBT बंद करती है।"
+  },
+  {
+   "term": "sine filter",
+   "meaning": "LC आउटपुट फ़िल्टर जो ड्राइव के PWM को लगभग sine वोल्टेज में बदलता है, लंबी केबल या संवेदनशील मोटर के लिए।"
+  },
+  {
+   "term": "bearing currents",
+   "meaning": "ड्राइव के common-mode वोल्टेज से मोटर बेयरिंग में बहने वाला करंट, जो fluting नुकसान करता है।"
+  }
+ ],
+ "try_today": "अपने ड्राइव के मैनुअल में अधिकतम मोटर केबल लंबाई और carrier frequency derating देखें, और एक इंस्टॉलेशन से मिलाएँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 16,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Advanced Electronics",
+ "topic": "Power electronics: IGBTs, H-bridges and PWM motor drivers"
+}

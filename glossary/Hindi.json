@@ -44,6 +44,16 @@
   "meaning": "असली पावर जो उपयोगी काम करती है, kW में। मोटर इसे यांत्रिक काम में और हीटर गर्मी में बदलते हैं।",
   "lesson": 5
  },
+ "adc": {
+  "term": "ADC",
+  "meaning": "Analog-to-Digital Converter, जो वोल्टेज या करंट को संख्या में बदलता है। हर PLC एनालॉग इनपुट और माइक्रोकंट्रोलर में होता है।",
+  "lesson": 13
+ },
+ "alias": {
+  "term": "Alias",
+  "meaning": "बहुत धीमे sample करने पर ऊँची फ़्रीक्वेंसी से बना नकली धीमा सिग्नल।",
+  "lesson": 13
+ },
  "aliasing": {
   "term": "aliasing",
   "meaning": "Sampling rate के आधे से ऊपर के सिग्नल sampling के बाद नकली धीमे सिग्नल की तरह दिखना।",
@@ -69,10 +79,20 @@
   "meaning": "सप्लाई को देनी पड़ने वाली कुल पावर, kVA में, जिसमें active और reactive दोनों शामिल हैं। ट्रांसफ़ॉर्मर और जनरेटर की रेटिंग kVA में होती है।",
   "lesson": 5
  },
+ "arbitration": {
+  "term": "arbitration",
+  "meaning": "कई नोड एक साथ शुरू करें तो कौन भेजेगा, यह तय करने का तरीका। CAN में यह bit-wise और बिना डेटा नष्ट किए होता है।",
+  "lesson": 15
+ },
  "arc-flash": {
   "term": "Arc-flash",
   "meaning": "फ़ॉल्ट के दौरान बिजली के arc से गर्मी और रोशनी का विस्फोट। बिना छुए भी गंभीर जलन होती है।",
   "lesson": 8
+ },
+ "arduino": {
+  "term": "Arduino",
+  "meaning": "लोकप्रिय ओपन-सोर्स माइक्रोकंट्रोलर बोर्ड परिवार, प्रोग्राम करना आसान, सीखने और प्रोटोटाइप में खूब इस्तेमाल।",
+  "lesson": 14
  },
  "arrhenius rule": {
   "term": "Arrhenius rule",
@@ -89,10 +109,20 @@
   "meaning": "लाइन की स्पीड, बिट प्रति सेकंड में, जैसे 9600 या 19200। लाइन पर हर डिवाइस का baud rate एक जैसा होना चाहिए।",
   "lesson": 1
  },
+ "bearing currents": {
+  "term": "bearing currents",
+  "meaning": "ड्राइव के common-mode वोल्टेज से मोटर बेयरिंग में बहने वाला करंट, जो fluting नुकसान करता है।",
+  "lesson": 16
+ },
  "bimetal": {
   "term": "bimetal",
   "meaning": "दो धातुएँ जुड़ी हुई जो गरम होने पर मुड़ती हैं। ब्रेकर और overload relay में लगातार ज़्यादा करंट पर ये कॉन्टैक्ट ट्रिप करती हैं।",
   "lesson": 7
+ },
+ "bits": {
+  "term": "bits",
+  "meaning": "बाइनरी अंक। n-bit कन्वर्टर की 2ⁿ संभव वैल्यू होती हैं।",
+  "lesson": 13
  },
  "bjt": {
   "term": "BJT",
@@ -124,6 +154,11 @@
   "meaning": "चार diode का ऐसा जोड़ जो AC की दोनों आधी लहरों से DC बनाता है। लगभग हर पावर सप्लाई और ड्राइव के इनपुट में होता है।",
   "lesson": 10
  },
+ "brown-out reset": {
+  "term": "brown-out reset",
+  "meaning": "सप्लाई वोल्टेज गिरने पर MCU को साफ़ तरीके से रीसेट करने वाला सर्किट, ताकि बेतरतीब व्यवहार न हो।",
+  "lesson": 14
+ },
  "brownout": {
   "term": "brownout",
   "meaning": "सप्लाई वोल्टेज में छोटी गिरावट, जो PLC, HMI या सेंसर को पूरी तरह बंद किए बिना रीसेट कर देती है।",
@@ -134,10 +169,35 @@
   "meaning": "Gain 1 वाला सर्किट जो सिग्नल की कॉपी करता है और स्रोत को आगे के लोड से अलग रखता है।",
   "lesson": 12
  },
+ "bus capacitance": {
+  "term": "bus capacitance",
+  "meaning": "बस पर तारों और इनपुट की कुल capacitance। यह edge धीमे करती है और I2C की स्पीड व लंबाई सीमित करती है।",
+  "lesson": 15
+ },
+ "bus-off": {
+  "term": "bus-off",
+  "meaning": "CAN की error स्थिति जिसमें बहुत errors वाला नोड बस बचाने के लिए ख़ुद को अलग कर लेता है।",
+  "lesson": 15
+ },
  "c-curve": {
   "term": "C-curve",
   "meaning": "MCB की ऐसी विशेषता जो रेटेड करंट के 5–10 गुना पर मैग्नेटिक ट्रिप करती है, मोटर और inductive लोड के लिए।",
   "lesson": 6
+ },
+ "can": {
+  "term": "CAN",
+  "meaning": "Controller Area Network, गाड़ियों, रोबोट और इंडस्ट्रियल डिवाइस में लगने वाली मज़बूत differential बस।",
+  "lesson": 15
+ },
+ "can fd": {
+  "term": "CAN FD",
+  "meaning": "Flexible Data rate वाला CAN, 64 डेटा बाइट तक और तेज़ डेटा हिस्सा।",
+  "lesson": 15
+ },
+ "canopen": {
+  "term": "CANopen",
+  "meaning": "CAN पर ऊँची परत का प्रोटोकॉल, स्टैंडर्ड डिवाइस प्रोफ़ाइल के साथ, सर्वो ड्राइव और रोबोट जोड़ों में।",
+  "lesson": 15
  },
  "capacitor": {
   "term": "Capacitor",
@@ -148,6 +208,11 @@
   "term": "capacitor bank",
   "meaning": "कैपेसिटर का समूह जो reactive power वहीं पर देता है, ताकि उसे ग्रिड से न लेना पड़े।",
   "lesson": 5
+ },
+ "carrier frequency": {
+  "term": "carrier frequency",
+  "meaning": "ड्राइव की PWM स्विचिंग फ़्रीक्वेंसी, आमतौर पर 2–16 kHz।",
+  "lesson": 16
  },
  "cat iii": {
   "term": "CAT III",
@@ -164,6 +229,11 @@
   "meaning": "एक बाइट भेजने का समय, start, parity और stop बिट मिलाकर, Modbus RTU में 11 बिट। 3.5 अक्षर की खामोशी जैसे टाइमिंग नियम इसी इकाई में गिने जाते हैं।",
   "lesson": 1
  },
+ "chip-select": {
+  "term": "chip-select",
+  "meaning": "SPI लाइन जो किसी ख़ास डिवाइस को बताती है कि मास्टर उससे बात कर रहा है।",
+  "lesson": 15
+ },
  "chokes": {
   "term": "chokes",
   "meaning": "हाई-फ़्रीक्वेंसी नॉइज़ रोकने या करंट बदलाव सीमित करने वाले inductor, जैसे VFD की इनपुट या आउटपुट लाइन में।",
@@ -178,6 +248,11 @@
   "term": "CMRR",
   "meaning": "Common-Mode Rejection Ratio, एम्पलीफ़ायर दोनों इनपुट पर मौजूद वोल्टेज को कितना नज़रअंदाज़ करता है। dB में।",
   "lesson": 12
+ },
+ "codesys": {
+  "term": "CODESYS",
+  "meaning": "IEC 61131-3 PLC प्रोग्रामिंग वातावरण, जो Raspberry Pi समेत कई हार्डवेयर पर चलता है।",
+  "lesson": 14
  },
  "coil voltage": {
   "term": "coil voltage",
@@ -214,6 +289,11 @@
   "meaning": "Siemens का OB30–OB38 जैसा block जो तय अंतराल पर, जैसे हर 5 ms, चलता है। PID और समय-संवेदनशील लॉजिक के लिए इस्तेमाल होता है।",
   "lesson": 48
  },
+ "dac": {
+  "term": "DAC",
+  "meaning": "Digital-to-Analog Converter, जो संख्या को वोल्टेज या करंट में बदलता है। PLC एनालॉग आउटपुट में लगता है।",
+  "lesson": 13
+ },
  "daisy chain": {
   "term": "daisy chain",
   "meaning": "वायरिंग जिसमें केबल पहले डिवाइस से दूसरे, फिर तीसरे तक एक लाइन में जाती है। RS-485 में सिग्नल साफ़ रखने के लिए यही तरीका ज़रूरी है।",
@@ -244,6 +324,11 @@
   "meaning": "Rectification के बाद DC सप्लाई पर बचा छोटा AC उतार-चढ़ाव। ज़्यादा ripple एनालॉग सिग्नल और इलेक्ट्रॉनिक्स को परेशान करता है।",
   "lesson": 3
  },
+ "dead time": {
+  "term": "dead time",
+  "meaning": "एक स्विच बंद करने और दूसरा चालू करने के बीच छोटी देरी, जो shoot-through रोकती है।",
+  "lesson": 16
+ },
  "delta": {
   "term": "Delta",
   "meaning": "ऐसा कनेक्शन जिसमें तीनों windings त्रिकोण बनाती हैं। हर winding को पूरा line-to-line वोल्टेज मिलता है।",
@@ -253,6 +338,11 @@
   "term": "derating",
   "meaning": "ज़्यादा तापमान, ऊँचाई या दूसरी परिस्थितियों के कारण किसी पार्ट की उपयोगी रेटिंग घटाना। वेंडर datasheet में derating कर्व देते हैं।",
   "lesson": 25
+ },
+ "desaturation detection": {
+  "term": "Desaturation detection",
+  "meaning": "Gate ड्राइवर की सुरक्षा जो शॉर्ट सर्किट में असामान्य वोल्टेज बढ़ने पर IGBT बंद करती है।",
+  "lesson": 16
  },
  "detuned reactors": {
   "term": "detuned reactors",
@@ -268,6 +358,16 @@
   "term": "Displacement PF",
   "meaning": "सिर्फ़ मूल वोल्टेज और करंट के phase shift से आने वाला power factor, cos φ। कैपेसिटर यही हिस्सा ठीक करते हैं।",
   "lesson": 5
+ },
+ "duty cycle": {
+  "term": "duty cycle",
+  "meaning": "हर cycle में PWM सिग्नल कितने प्रतिशत समय ON रहता है।",
+  "lesson": 16
+ },
+ "dv/dt": {
+  "term": "dv/dt",
+  "meaning": "ड्राइव आउटपुट पर वोल्टेज बदलने की दर। ऊँचा dv/dt मोटर इंसुलेशन पर तनाव और EMI बनाता है।",
+  "lesson": 16
  },
  "dyn11": {
   "term": "Dyn11",
@@ -304,15 +404,30 @@
   "meaning": "पैनल में वोल्टेज, करंट और kWh नापने वाला मीटर। कई energy meter में Modbus RTU पोर्ट होता है ताकि PLC या SCADA उनकी रीडिंग पढ़ सके।",
   "lesson": 1
  },
+ "enob": {
+  "term": "ENOB",
+  "meaning": "Effective Number Of Bits, नॉइज़ और distortion गिनने के बाद असली resolution।",
+  "lesson": 13
+ },
  "equipotential bonding": {
   "term": "equipotential bonding",
   "meaning": "धातु संरचनाओं को आपस में जोड़ना ताकि उनका पोटेंशियल एक रहे, जिससे करंट का ख़तरा और नॉइज़ करंट घटते हैं।",
   "lesson": 6
  },
+ "error budget": {
+  "term": "error budget",
+  "meaning": "कुल माप सटीकता का अनुमान लगाने के लिए सारे गलती स्रोतों को जोड़ने वाली टेबल।",
+  "lesson": 13
+ },
  "esl": {
   "term": "ESL",
   "meaning": "किसी पार्ट के पैरों और बनावट का Equivalent Series Inductance। हाई फ़्रीक्वेंसी पर प्रदर्शन सीमित करता है।",
   "lesson": 9
+ },
+ "esp32": {
+  "term": "ESP32",
+  "meaning": "Built-in Wi-Fi और Bluetooth वाला सस्ता माइक्रोकंट्रोलर, IoT और डेटा लॉगिंग में लोकप्रिय।",
+  "lesson": 14
  },
  "esr": {
   "term": "ESR",
@@ -338,6 +453,11 @@
   "term": "farads",
   "meaning": "Capacitance की यूनिट। असली capacitor आमतौर पर µF (माइक्रोफ़ैराड) या nF में होते हैं।",
   "lesson": 9
+ },
+ "fast mode": {
+  "term": "Fast mode",
+  "meaning": "400 kHz पर I2C। Fast mode plus मज़बूत ड्राइवर से 1 MHz तक जाता है।",
+  "lesson": 15
  },
  "fast-recovery": {
   "term": "fast-recovery",
@@ -399,6 +519,11 @@
   "meaning": "ऐसा IC जो पावर transistor के gate को जल्दी चार्ज और डिस्चार्ज करने के लिए ऊँचा peak करंट देता है।",
   "lesson": 11
  },
+ "h-bridge": {
+  "term": "H-bridge",
+  "meaning": "लोड के चारों ओर लगे चार स्विच, जिससे करंट किसी भी दिशा में बह सके। DC मोटर कंट्रोल में लगता है।",
+  "lesson": 16
+ },
  "hasp": {
   "term": "hasp",
   "meaning": "कई छेद वाला धातु क्लिप, ताकि कई कर्मचारी एक ही isolator पर अपना-अपना ताला लगा सकें।",
@@ -423,6 +548,11 @@
   "term": "holding register",
   "meaning": "पढ़ने-लिखने वाला 16-bit Modbus डेटा मान, मैनुअल में अक्सर 4xxxx लिखा होता है। सेटपॉइंट, स्पीड रेफ़रेंस और पैरामीटर आमतौर पर holding register में होते हैं।",
   "lesson": 1
+ },
+ "i2c": {
+  "term": "I2C",
+  "meaning": "Inter-Integrated Circuit, दो तारों की बस जो सेंसर और डिस्प्ले जैसी कई address वाली चिप जोड़ती है।",
+  "lesson": 15
  },
  "icu": {
   "term": "Icu",
@@ -454,10 +584,25 @@
   "meaning": "सर्ज इम्युनिटी का EMC टेस्ट स्टैंडर्ड, जो उपकरण के सहने लायक सर्ज पल्स तय करता है।",
   "lesson": 10
  },
+ "iec 61000-6-2": {
+  "term": "IEC 61000-6-2",
+  "meaning": "इंडस्ट्रियल वातावरण के लिए EMC immunity स्टैंडर्ड।",
+  "lesson": 14
+ },
  "iec 61131-2": {
   "term": "IEC 61131-2",
   "meaning": "PLC हार्डवेयर स्टैंडर्ड, जो 24 V DC टॉलरेंस और डिजिटल इनपुट थ्रेशोल्ड तय करता है।",
   "lesson": 2
+ },
+ "igbt": {
+  "term": "IGBT",
+  "meaning": "Insulated-Gate Bipolar Transistor, लगभग 400 V से ऊपर के इंडस्ट्रियल ड्राइव का मुख्य पावर स्विच।",
+  "lesson": 16
+ },
+ "igbts": {
+  "term": "IGBTs",
+  "meaning": "Insulated-Gate Bipolar Transistor, VFD, सर्वो ड्राइव और इन्वर्टर में लगने वाले हाई-वोल्टेज पावर स्विच।",
+  "lesson": 16
  },
  "incident energy": {
   "term": "incident energy",
@@ -473,6 +618,11 @@
   "term": "input card",
   "meaning": "PLC का वह मॉड्यूल जिससे फ़ील्ड के तार जुड़ते हैं। इसका common टर्मिनल तय करता है कि यह sinking है या sourcing।",
   "lesson": 36
+ },
+ "input filter": {
+  "term": "input filter",
+  "meaning": "एनालॉग कार्ड की सेटिंग जो औसत लेकर रीडिंग स्मूद करती है, नॉइज़ घटाती है पर देरी जोड़ती है।",
+  "lesson": 13
  },
  "input image": {
   "term": "input image",
@@ -524,6 +674,11 @@
   "meaning": "फ़ॉल्ट के दौरान सुरक्षा उपकरण से गुज़रने वाली ऊर्जा। यह केबल की सहनशक्ति से कम रहनी चाहिए।",
   "lesson": 7
  },
+ "j1939": {
+  "term": "J1939",
+  "meaning": "ट्रक, ट्रैक्टर और भारी उपकरण के लिए CAN आधारित प्रोटोकॉल।",
+  "lesson": 15
+ },
  "jitter": {
   "term": "jitter",
   "meaning": "एक cycle से दूसरे cycle तक समय में होने वाला बदलाव। Scan jitter एक तय reaction time को एक रेंज बना देता है, जो तेज़ reject और cut-off सिस्टम में मायने रखता है।",
@@ -558,6 +713,11 @@
   "term": "Lockout/tagout",
   "meaning": "मेंटेनेंस के समय ऊर्जा स्रोतों को आइसोलेट करके ताले और टैग से सुरक्षित करने की प्रक्रिया।",
   "lesson": 8
+ },
+ "logic analyser": {
+  "term": "logic analyser",
+  "meaning": "डिजिटल सिग्नल रिकॉर्ड करके UART, SPI और I2C जैसे प्रोटोकॉल डिकोड करने वाला टूल।",
+  "lesson": 15
  },
  "logic-level": {
   "term": "logic-level",
@@ -598,6 +758,11 @@
   "term": "MCCB",
   "meaning": "Moulded Case Circuit Breaker, लगभग 16–1600 A रेटिंग, अक्सर एडजस्ट होने वाली ट्रिप सेटिंग के साथ।",
   "lesson": 7
+ },
+ "microcontroller": {
+  "term": "Microcontroller",
+  "meaning": "एक चिप पर छोटा कंप्यूटर, जिसमें CPU, मेमोरी और I/O पिन होते हैं, उपकरणों और बोर्ड के अंदर लगता है।",
+  "lesson": 14
  },
  "mirror contacts": {
   "term": "mirror contacts",
@@ -664,6 +829,16 @@
   "meaning": "Operational amplifier, बहुत ऊँचे gain वाली चिप, जिससे रेज़िस्टर और कैपेसिटर के साथ एम्पलीफ़ायर, फ़िल्टर और comparator बनते हैं।",
   "lesson": 12
  },
+ "optocoupler": {
+  "term": "optocoupler",
+  "meaning": "ऐसा पार्ट जो रोशनी से सिग्नल भेजकर दो सर्किट को बिजली से अलग रखता है।",
+  "lesson": 14
+ },
+ "ota": {
+  "term": "OTA",
+  "meaning": "नेटवर्क से Over-The-Air firmware अपडेट। इंडस्ट्रियल डिवाइस में यह signed और fail-safe होना चाहिए।",
+  "lesson": 14
+ },
  "output coil": {
   "term": "output coil",
   "meaning": "Rung के दाएँ सिरे का निर्देश जो आउटपुट को ON या OFF करता है। यह आमतौर पर रिले, कॉन्टैक्टर, वाल्व या लैंप चलाता है।",
@@ -711,8 +886,8 @@
  },
  "plc": {
   "term": "PLC",
-  "meaning": "Programmable Logic Controller, एक इंडस्ट्रियल कंप्यूटर जो सेंसर पढ़ता है और मोटर, वाल्व व लैंप चलाता है। ज़्यादातर मशीनों का दिमाग यही होता है।",
-  "lesson": 48
+  "meaning": "Programmable Logic Controller, मशीन चलाने के लिए मज़बूत 24 V I/O वाला इंडस्ट्रियल कंट्रोलर।",
+  "lesson": 14
  },
  "pnp": {
   "term": "PNP",
@@ -723,6 +898,11 @@
   "term": "Power",
   "meaning": "काम करने या गर्मी बनाने की दर, वॉट (W) में नापी जाती है। DC में यह वोल्ट × एम्पियर है।",
   "lesson": 2
+ },
+ "power electronics": {
+  "term": "Power electronics",
+  "meaning": "तेज़ सेमीकंडक्टर स्विच से बड़ी बिजली को बदलने और कंट्रोल करने वाली इलेक्ट्रॉनिक्स।",
+  "lesson": 16
  },
  "power factor": {
   "term": "Power factor",
@@ -764,10 +944,15 @@
   "meaning": "सिग्नल से 0 V तक लगा रेज़िस्टर, जो कुछ न चलाने पर सिग्नल को LOW रखता है।",
   "lesson": 11
  },
+ "pull-up resistors": {
+  "term": "pull-up resistors",
+  "meaning": "रेज़िस्टर जो कोई डिवाइस नीचे न खींचे तो I2C लाइनों को हाई रखते हैं। इनके बिना I2C नहीं चलता।",
+  "lesson": 15
+ },
  "pwm": {
   "term": "PWM",
-  "meaning": "Pulse Width Modulation, हीटर, मोटर या LED की औसत पावर कंट्रोल करने के लिए तेज़ी से ON-OFF करना।",
-  "lesson": 11
+  "meaning": "Pulse Width Modulation: तेज़ी से ON-OFF करना, जिसमें ON-टाइम का अनुपात औसत पावर तय करता है।",
+  "lesson": 16
  },
  "rail-to-rail": {
   "term": "rail-to-rail",
@@ -778,6 +963,11 @@
   "term": "ratiometric",
   "meaning": "सेंसर आउटपुट को उसके excitation वोल्टेज के अनुपात में नापना, ताकि सप्लाई ड्रिफ़्ट कट जाए।",
   "lesson": 12
+ },
+ "raw adc counts": {
+  "term": "raw ADC counts",
+  "meaning": "°C या bar जैसी इकाई में बदलने से पहले एनालॉग कार्ड की बिना scaling वाली संख्या।",
+  "lesson": 13
  },
  "rc snubbers": {
   "term": "RC snubbers",
@@ -799,10 +989,25 @@
   "meaning": "वह पावर जो उपयोगी काम किए बिना चुंबकीय या विद्युत क्षेत्र बनाती और छोड़ती है, kVAR में। मोटर और ट्रांसफ़ॉर्मर को चलने के लिए इसकी ज़रूरत होती है।",
   "lesson": 5
  },
+ "reference drift": {
+  "term": "reference drift",
+  "meaning": "तापमान से ADC के वोल्टेज reference में बदलाव, जिससे समय के साथ gain गलती आती है।",
+  "lesson": 13
+ },
+ "reflected-wave": {
+  "term": "reflected-wave",
+  "meaning": "तेज़ स्विचिंग ड्राइव के साथ केबल impedance मेल न खाने से मोटर टर्मिनल पर वोल्टेज का दोगुना होना।",
+  "lesson": 16
+ },
  "relay": {
   "term": "relay",
   "meaning": "बिजली से चलने वाला स्विच: कॉइल का छोटा करंट कॉन्टैक्ट हिलाकर दूसरा सर्किट चालू-बंद करता है। कंट्रोल सिग्नल और छोटे लोड के लिए इस्तेमाल होता है।",
   "lesson": 25
+ },
+ "relay module": {
+  "term": "relay module",
+  "meaning": "रिले और ड्राइवर वाला छोटा बोर्ड, जिससे microcontroller बड़े लोड स्विच कर सके।",
+  "lesson": 14
  },
  "residual voltage": {
   "term": "residual voltage",
@@ -818,6 +1023,11 @@
   "term": "Resistor",
   "meaning": "करंट सीमित करने और वोल्टेज गिराने वाला पार्ट, जो ऊर्जा को गर्मी में बदलता है। LED, सेंसर और सिग्नल सर्किट में लगता है।",
   "lesson": 9
+ },
+ "resolution": {
+  "term": "Resolution",
+  "meaning": "कन्वर्टर जो सबसे छोटा बदलाव दिखा सकता है, उसके bits और रेंज से तय होता है।",
+  "lesson": 13
  },
  "resonance": {
   "term": "resonance",
@@ -839,6 +1049,11 @@
   "meaning": "Rockwell सिस्टम में Requested Packet Interval, यानी I/O मॉड्यूल या डिवाइस किस दर से डेटा बदलता है। यह task scan से अलग चलता है।",
   "lesson": 48
  },
+ "rs-422": {
+  "term": "RS-422",
+  "meaning": "Differential सीरियल स्टैंडर्ड, जो single-ended लॉजिक से लंबी केबल पर सिग्नल ले जाता है।",
+  "lesson": 15
+ },
  "rs-485": {
   "term": "RS-485",
   "meaning": "दो तारों पर उलटे सिग्नल भेजकर डेटा भेजने का इलेक्ट्रिकल स्टैंडर्ड। यह शोर वाली फ़ैक्टरी में लंबी केबल पर भी चलता है, इसलिए Modbus RTU अक्सर इसी पर चलता है।",
@@ -853,6 +1068,16 @@
   "term": "Sallen-Key",
   "meaning": "एक op-amp, दो रेज़िस्टर और दो कैपेसिटर वाली आसान active फ़िल्टर बनावट, 2nd-order फ़िल्टरिंग के लिए।",
   "lesson": 12
+ },
+ "sampling rate": {
+  "term": "Sampling rate",
+  "meaning": "ADC हर सेकंड कितने conversion करता है, samples per second या Hz में।",
+  "lesson": 13
+ },
+ "sar adcs": {
+  "term": "SAR ADCs",
+  "meaning": "Successive-approximation ADC, तेज़ और माइक्रोकंट्रोलर व मल्टी-चैनल PLC कार्ड में आम।",
+  "lesson": 13
  },
  "saturate": {
   "term": "saturate",
@@ -889,10 +1114,30 @@
   "meaning": "twisted pair केबल जिसके चारों ओर फ़ॉइल या ब्रेड की शील्ड होती है। RS-485 में शील्ड आमतौर पर एक ही जगह PE से जोड़ी जाती है ताकि पास की मोटर केबल का नॉइज़ निकल जाए।",
   "lesson": 1
  },
+ "shoot-through": {
+  "term": "shoot-through",
+  "meaning": "ऐसा फ़ॉल्ट जिसमें एक ब्रिज leg के दोनों स्विच एक साथ चलकर शॉर्ट सर्किट करते हैं।",
+  "lesson": 16
+ },
  "short circuit": {
   "term": "Short circuit",
   "meaning": "तारों के बीच अनचाहा कम रेज़िस्टेंस वाला रास्ता, जिससे बहुत बड़ा करंट बहता है। इसे मिलीसेकंड में काटना ज़रूरी है।",
   "lesson": 7
+ },
+ "sigma-delta": {
+  "term": "sigma-delta",
+  "meaning": "Oversampling ADC टाइप जो कम स्पीड पर ऊँचा resolution और मज़बूत नॉइज़ rejection देता है।",
+  "lesson": 13
+ },
+ "sinad": {
+  "term": "SINAD",
+  "meaning": "Signal-to-noise-and-distortion अनुपात dB में, sine इनपुट से ADC पर नापा जाता है।",
+  "lesson": 13
+ },
+ "sine filter": {
+  "term": "sine filter",
+  "meaning": "LC आउटपुट फ़िल्टर जो ड्राइव के PWM को लगभग sine वोल्टेज में बदलता है, लंबी केबल या संवेदनशील मोटर के लिए।",
+  "lesson": 16
  },
  "single-phase": {
   "term": "Single-phase",
@@ -934,10 +1179,20 @@
   "meaning": "ऐसा इनपुट या आउटपुट जो +24 V से करंट देता है। NPN सेंसर के साथ sourcing PLC इनपुट लगता है।",
   "lesson": 36
  },
+ "spi": {
+  "term": "SPI",
+  "meaning": "Serial Peripheral Interface, मास्टर चिप और डिस्प्ले, ADC व मेमोरी जैसे डिवाइस के बीच तेज़ क्लॉक वाला लिंक।",
+  "lesson": 15
+ },
  "ssr": {
   "term": "SSR",
   "meaning": "Solid-state relay का छोटा नाम। प्लास्टिक मशीन, ओवन और पैकेजिंग सीलर में हीटर कंट्रोल के लिए खूब लगता है।",
   "lesson": 25
+ },
+ "stall current": {
+  "term": "stall current",
+  "meaning": "पावर मिलने पर भी न घूमती मोटर का करंट। ड्राइवर को संभालना पड़ने वाला सबसे बड़ा करंट यही है।",
+  "lesson": 16
  },
  "star": {
   "term": "Star",
@@ -953,6 +1208,11 @@
   "term": "state machine",
   "meaning": "क्रमांकित स्टेप में बना कोड, जिसमें हर scan सिर्फ़ मौजूदा स्टेप की शर्तें देखता है। इससे लंबे sequence scan को ब्लॉक किए बिना चलते हैं।",
   "lesson": 48
+ },
+ "stm32": {
+  "term": "STM32",
+  "meaning": "STMicroelectronics का 32-bit ARM माइक्रोकंट्रोलर परिवार, प्रोफ़ेशनल प्रोडक्ट और मोटर कंट्रोलर में।",
+  "lesson": 14
  },
  "stopping time": {
   "term": "stopping time",
@@ -1064,6 +1324,11 @@
   "meaning": "मोटर स्टार्टर का short-circuit टेस्ट परिणाम जिसमें अलग हो सकने वाले कॉन्टैक्ट चिपकने के अलावा कोई नुकसान नहीं होता।",
   "lesson": 7
  },
+ "uart": {
+  "term": "UART",
+  "meaning": "Universal Asynchronous Receiver-Transmitter, TX और RX और तय baud rate वाला आसान सीरियल लिंक।",
+  "lesson": 15
+ },
  "unit load": {
   "term": "unit load",
   "meaning": "एक RS-485 रिसीवर का मानक इनपुट लोड। एक सेगमेंट 32 unit load चला सकता है, इसलिए कम लोड वाले ट्रांसीवर से ज़्यादा डिवाइस लगते हैं।",
@@ -1084,6 +1349,11 @@
   "meaning": "ऐसे पार्ट जिनका रेज़िस्टेंस तय वोल्टेज से ऊपर तेज़ी से गिरता है, जिससे सर्ज रुकते हैं। AC कॉइल और सप्लाई इनपुट पर लगते हैं।",
   "lesson": 10
  },
+ "vce(sat)": {
+  "term": "VCE(sat)",
+  "meaning": "पूरा ON होने पर IGBT के आर-पार वोल्टेज। यही conduction लॉस तय करता है।",
+  "lesson": 16
+ },
  "vfd": {
   "term": "VFD",
   "meaning": "Variable Frequency Drive, जो मोटर की स्पीड कंट्रोल करता है। बंद करने के बाद भी अंदर हाई वोल्टेज रखता है।",
@@ -1093,6 +1363,11 @@
   "term": "Voltage",
   "meaning": "बिजली का दबाव जो करंट को धकेलता है, वोल्ट (V) में नापा जाता है। पैनल में 415 V, 230 V AC और 24 V DC मिलते हैं।",
   "lesson": 2
+ },
+ "voltage divider": {
+  "term": "Voltage divider",
+  "meaning": "सीरीज़ में दो रेज़िस्टर, जिनके बीच के पॉइंट पर इनपुट वोल्टेज का तय हिस्सा मिलता है।",
+  "lesson": 14
  },
  "voltage drop": {
   "term": "Voltage drop",
@@ -1106,8 +1381,8 @@
  },
  "watchdog": {
   "term": "watchdog",
-  "meaning": "एक टाइमर जो scan बहुत लंबा होने पर CPU को fault में डाल देता है। यह मशीन को लूप में फँसे PLC से बचाता है।",
-  "lesson": 48
+  "meaning": "ऐसा टाइमर जो सॉफ़्टवेयर के रीफ़्रेश बंद करने पर प्रोसेसर रीसेट करता है, हैंग से उबारता है।",
+  "lesson": 14
  },
  "x7r": {
   "term": "X7R",

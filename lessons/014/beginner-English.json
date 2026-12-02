@@ -1,0 +1,113 @@
+{
+ "title": "Arduino, ESP32, STM32 or a PLC?",
+ "summary": "Microcontroller boards are cheap and flexible for learning, prototypes and products, while PLCs are built for factory noise, 24 V I/O, safety and easy maintenance.",
+ "why_it_matters": "Choosing the wrong controller leads to machines that work on the bench but fail in the factory, or projects that cost far too much.",
+ "key_points": [
+  "Arduino (ATmega) is simple and great for learning; ESP32 adds Wi-Fi and Bluetooth; STM32 is a fast, professional ARM family.",
+  "Microcontroller pins work at 3.3 V or 5 V and a few mA; they need relays, transistors or optocouplers to touch 24 V machine signals.",
+  "PLCs have 24 V industrial I/O, noise immunity, certified hardware, diagnostics and spare parts for 10+ years.",
+  "Good pairing: a PLC runs the machine, an ESP32 collects extra data or sends it to the cloud by Wi-Fi."
+ ],
+ "field_example": {
+  "scenario": "A student wants to control a small conveyor in a college lab and later in a real factory.",
+  "steps": [
+   "Build the lab version with an Arduino, relay module and 24 V power supply.",
+   "Learn the same logic in a PLC simulator or a low-cost PLC such as Mitsubishi FX.",
+   "Use the PLC for the factory version, where maintenance staff can support it."
+  ]
+ },
+ "numbers": {
+  "title": "Level shifting a 24 V sensor into a 3.3 V ESP32 pin",
+  "working": [
+   "Voltage divider: R1 = 27 kΩ (top), R2 = 4.7 kΩ (bottom)",
+   "Vout = 24 × 4.7 ÷ (27 + 4.7) ≈ 3.56 V, too high; use R2 = 3.9 kΩ → 24 × 3.9 ÷ 30.9 ≈ 3.03 V"
+  ],
+  "result": "27 kΩ and 3.9 kΩ give about 3.0 V, safe for the pin; an optocoupler is even better in noisy places."
+ },
+ "mistakes": [
+  {
+   "mistake": "Connecting a 24 V sensor straight to an Arduino pin",
+   "fix": "Use a divider, optocoupler or input module; 24 V destroys the pin."
+  },
+  {
+   "mistake": "Using a breadboard prototype as the final machine controller",
+   "fix": "Use industrial hardware with proper terminals, enclosure and protection."
+  }
+ ],
+ "pro_tip": "Learn on Arduino or ESP32 to understand logic and electronics, but practise on a PLC too; factories hire for PLC skills.",
+ "quiz": [
+  {
+   "q": "Which board has built-in Wi-Fi?",
+   "options": [
+    "Arduino Uno",
+    "ESP32",
+    "STM32F103 'Blue Pill'",
+    "Basic relay"
+   ],
+   "answer": 1,
+   "why": "The ESP32 chip includes Wi-Fi and Bluetooth radios."
+  },
+  {
+   "q": "What does a microcontroller need to read a 24 V sensor safely?",
+   "options": [
+    "Nothing",
+    "Level shifting or isolation",
+    "A bigger battery",
+    "A longer cable"
+   ],
+   "answer": 1,
+   "why": "Its pins accept only 3.3 V or 5 V, so the 24 V signal must be reduced or isolated."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Arduino",
+   "meaning": "A popular open-source microcontroller board family, easy to program, widely used for learning and prototypes."
+  },
+  {
+   "term": "ESP32",
+   "meaning": "A low-cost microcontroller with built-in Wi-Fi and Bluetooth, popular for IoT and data logging."
+  },
+  {
+   "term": "STM32",
+   "meaning": "A family of 32-bit ARM microcontrollers from STMicroelectronics, used in professional products and motor controllers."
+  },
+  {
+   "term": "microcontroller",
+   "meaning": "A small computer on one chip with CPU, memory and I/O pins, used inside devices and boards."
+  },
+  {
+   "term": "optocoupler",
+   "meaning": "A component that passes a signal using light, electrically isolating two circuits."
+  },
+  {
+   "term": "Voltage divider",
+   "meaning": "Two resistors in series that give a fixed fraction of the input voltage at their middle point."
+  },
+  {
+   "term": "PLC",
+   "meaning": "Programmable Logic Controller, an industrial controller with rugged 24 V I/O for running machines."
+  },
+  {
+   "term": "relay module",
+   "meaning": "A small board with relays and drivers that lets a microcontroller switch higher-power loads."
+  }
+ ],
+ "try_today": "Write down one task where you would choose an ESP32 and one where you would choose a PLC, and explain why.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 14,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Advanced Electronics",
+ "topic": "Microcontrollers vs PLCs: Arduino, ESP32 and STM32 in industry"
+}

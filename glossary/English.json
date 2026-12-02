@@ -44,6 +44,16 @@
   "meaning": "The real power that does useful work, measured in kW. Motors convert it into mechanical output and heaters into heat.",
   "lesson": 5
  },
+ "adc": {
+  "term": "ADC",
+  "meaning": "Analog-to-Digital Converter, which turns a voltage or current into a number. Found in every PLC analog input and microcontroller.",
+  "lesson": 13
+ },
+ "alias": {
+  "term": "alias",
+  "meaning": "A false low-frequency signal created when a higher frequency is sampled too slowly.",
+  "lesson": 13
+ },
  "aliasing": {
   "term": "aliasing",
   "meaning": "When signals above half the sampling rate appear as false low-frequency signals after sampling.",
@@ -69,10 +79,20 @@
   "meaning": "The total power the supply must deliver, in kVA, combining active and reactive power. Transformers and generators are rated in kVA.",
   "lesson": 5
  },
+ "arbitration": {
+  "term": "arbitration",
+  "meaning": "How nodes decide who transmits when several start together. In CAN it is bit-wise and non-destructive.",
+  "lesson": 15
+ },
  "arc-flash": {
   "term": "Arc-flash",
   "meaning": "An explosive release of heat and light from an electric arc during a fault. It causes severe burns even without contact.",
   "lesson": 8
+ },
+ "arduino": {
+  "term": "Arduino",
+  "meaning": "A popular open-source microcontroller board family, easy to program, widely used for learning and prototypes.",
+  "lesson": 14
  },
  "arrhenius rule": {
   "term": "Arrhenius rule",
@@ -89,10 +109,20 @@
   "meaning": "The speed of the line in bits per second, such as 9600 or 19200. Every device on the line must use the same value.",
   "lesson": 1
  },
+ "bearing currents": {
+  "term": "bearing currents",
+  "meaning": "Currents through motor bearings caused by common-mode voltage from drives, leading to fluting damage.",
+  "lesson": 16
+ },
  "bimetal": {
   "term": "bimetal",
   "meaning": "Two metals bonded together that bend when heated. In breakers and overload relays they trip the contacts on sustained overcurrent.",
   "lesson": 7
+ },
+ "bits": {
+  "term": "bits",
+  "meaning": "Binary digits. An n-bit converter has 2ⁿ possible values.",
+  "lesson": 13
  },
  "bjt": {
   "term": "BJT",
@@ -124,6 +154,11 @@
   "meaning": "Four diodes arranged to turn AC into DC using both halves of the AC wave. It is at the input of almost every power supply and drive.",
   "lesson": 10
  },
+ "brown-out reset": {
+  "term": "brown-out reset",
+  "meaning": "A circuit that resets the MCU cleanly when supply voltage dips, avoiding random behaviour.",
+  "lesson": 14
+ },
  "brownout": {
   "term": "brownout",
   "meaning": "A short dip in supply voltage that can reset PLCs, HMIs or sensors without fully switching them off.",
@@ -134,10 +169,35 @@
   "meaning": "A circuit with gain 1 that copies a signal and isolates the source from what it drives.",
   "lesson": 12
  },
+ "bus capacitance": {
+  "term": "bus capacitance",
+  "meaning": "Total capacitance of wires and inputs on a bus. It slows edges and limits I2C speed and length.",
+  "lesson": 15
+ },
+ "bus-off": {
+  "term": "bus-off",
+  "meaning": "A CAN error state where a node with too many errors disconnects itself to protect the bus.",
+  "lesson": 15
+ },
  "c-curve": {
   "term": "C-curve",
   "meaning": "An MCB characteristic that trips magnetically at 5–10 times rated current, used for motors and inductive loads.",
   "lesson": 6
+ },
+ "can": {
+  "term": "CAN",
+  "meaning": "Controller Area Network, a robust differential bus used in vehicles, robots and industrial devices.",
+  "lesson": 15
+ },
+ "can fd": {
+  "term": "CAN FD",
+  "meaning": "CAN with Flexible Data rate, allowing up to 64 data bytes and faster data phase.",
+  "lesson": 15
+ },
+ "canopen": {
+  "term": "CANopen",
+  "meaning": "A higher-layer protocol on CAN with standard device profiles, used in servo drives and robot joints.",
+  "lesson": 15
  },
  "capacitor": {
   "term": "capacitor",
@@ -148,6 +208,11 @@
   "term": "capacitor bank",
   "meaning": "A group of capacitors that supply reactive power locally, so it does not have to come from the grid.",
   "lesson": 5
+ },
+ "carrier frequency": {
+  "term": "carrier frequency",
+  "meaning": "The PWM switching frequency of a drive, typically 2–16 kHz.",
+  "lesson": 16
  },
  "cat iii": {
   "term": "CAT III",
@@ -164,6 +229,11 @@
   "meaning": "The time to send one byte including start, parity and stop bits, 11 bits in Modbus RTU. Frame timing rules such as 3.5 characters of silence are counted in these units.",
   "lesson": 1
  },
+ "chip-select": {
+  "term": "chip-select",
+  "meaning": "An SPI line that tells one specific device that the master is talking to it.",
+  "lesson": 15
+ },
  "chokes": {
   "term": "chokes",
   "meaning": "Inductors used to block high-frequency noise or limit current changes, such as in VFD input or output lines.",
@@ -178,6 +248,11 @@
   "term": "CMRR",
   "meaning": "Common-Mode Rejection Ratio, how well an amplifier ignores voltage present on both inputs. Given in dB.",
   "lesson": 12
+ },
+ "codesys": {
+  "term": "CODESYS",
+  "meaning": "An IEC 61131-3 PLC programming environment that runs on many hardware platforms, including Raspberry Pi.",
+  "lesson": 14
  },
  "coil voltage": {
   "term": "coil voltage",
@@ -214,6 +289,11 @@
   "meaning": "A Siemens organization block such as OB30–OB38 that runs at a fixed period, for example every 5 ms. It is used for PID and time-critical logic.",
   "lesson": 48
  },
+ "dac": {
+  "term": "DAC",
+  "meaning": "Digital-to-Analog Converter, which turns a number into a voltage or current. Used in PLC analog outputs.",
+  "lesson": 13
+ },
  "daisy chain": {
   "term": "daisy chain",
   "meaning": "Wiring where the cable goes from the first device to the second, then to the third, in one line. RS-485 needs this layout to keep signals clean.",
@@ -244,6 +324,11 @@
   "meaning": "The small AC variation left on a DC supply after rectification. Too much ripple disturbs analog signals and electronics.",
   "lesson": 3
  },
+ "dead time": {
+  "term": "dead time",
+  "meaning": "A short delay between turning one switch off and the other on, preventing shoot-through.",
+  "lesson": 16
+ },
  "delta": {
   "term": "Delta",
   "meaning": "A connection where the three windings form a triangle. Each winding then gets the full line-to-line voltage.",
@@ -253,6 +338,11 @@
   "term": "derating",
   "meaning": "Reducing a component's usable rating because of high temperature, altitude or other conditions. Vendors publish derating curves in datasheets.",
   "lesson": 25
+ },
+ "desaturation detection": {
+  "term": "Desaturation detection",
+  "meaning": "Gate driver protection that turns off an IGBT when its voltage rises abnormally during a short circuit.",
+  "lesson": 16
  },
  "detuned reactors": {
   "term": "detuned reactors",
@@ -268,6 +358,16 @@
   "term": "Displacement PF",
   "meaning": "Power factor due only to the phase shift between fundamental voltage and current, written cos φ. Capacitors correct this part.",
   "lesson": 5
+ },
+ "duty cycle": {
+  "term": "duty cycle",
+  "meaning": "The percentage of time a PWM signal is ON in each cycle.",
+  "lesson": 16
+ },
+ "dv/dt": {
+  "term": "dv/dt",
+  "meaning": "Rate of voltage change at the drive output. High dv/dt stresses motor insulation and causes EMI.",
+  "lesson": 16
  },
  "dyn11": {
   "term": "Dyn11",
@@ -304,15 +404,30 @@
   "meaning": "A meter that measures voltage, current and kWh in a panel. Many have a Modbus RTU port so a PLC or SCADA can read the values.",
   "lesson": 1
  },
+ "enob": {
+  "term": "ENOB",
+  "meaning": "Effective Number Of Bits, the real resolution after noise and distortion are counted.",
+  "lesson": 13
+ },
  "equipotential bonding": {
   "term": "equipotential bonding",
   "meaning": "Connecting metal structures together so they share the same potential, preventing shock and reducing noise currents.",
   "lesson": 6
  },
+ "error budget": {
+  "term": "error budget",
+  "meaning": "A table adding all error sources to estimate total measurement accuracy.",
+  "lesson": 13
+ },
  "esl": {
   "term": "ESL",
   "meaning": "Equivalent Series Inductance of a component's leads and structure. It limits performance at high frequencies.",
   "lesson": 9
+ },
+ "esp32": {
+  "term": "ESP32",
+  "meaning": "A low-cost microcontroller with built-in Wi-Fi and Bluetooth, popular for IoT and data logging.",
+  "lesson": 14
  },
  "esr": {
   "term": "ESR",
@@ -338,6 +453,11 @@
   "term": "farads",
   "meaning": "The unit of capacitance. Real capacitors are usually in µF (microfarads) or nF.",
   "lesson": 9
+ },
+ "fast mode": {
+  "term": "Fast mode",
+  "meaning": "I2C at 400 kHz. Fast mode plus reaches 1 MHz with stronger drivers.",
+  "lesson": 15
  },
  "fast-recovery": {
   "term": "fast-recovery",
@@ -399,6 +519,11 @@
   "meaning": "An IC that delivers high peak current to charge and discharge a power transistor's gate quickly.",
   "lesson": 11
  },
+ "h-bridge": {
+  "term": "H-bridge",
+  "meaning": "Four switches arranged around a load so current can flow through it in either direction. Used for DC motor control.",
+  "lesson": 16
+ },
  "hasp": {
   "term": "hasp",
   "meaning": "A metal clip with many holes so several workers can each fit their own lock on one isolator.",
@@ -423,6 +548,11 @@
   "term": "holding register",
   "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers.",
   "lesson": 1
+ },
+ "i2c": {
+  "term": "I2C",
+  "meaning": "Inter-Integrated Circuit, a two-wire bus connecting many addressed chips such as sensors and displays.",
+  "lesson": 15
  },
  "icu": {
   "term": "Icu",
@@ -454,10 +584,25 @@
   "meaning": "The EMC test standard for surge immunity, defining surge pulses that equipment must withstand.",
   "lesson": 10
  },
+ "iec 61000-6-2": {
+  "term": "IEC 61000-6-2",
+  "meaning": "The EMC immunity standard for industrial environments.",
+  "lesson": 14
+ },
  "iec 61131-2": {
   "term": "IEC 61131-2",
   "meaning": "The PLC hardware standard that defines 24 V DC tolerance and digital input thresholds.",
   "lesson": 2
+ },
+ "igbt": {
+  "term": "IGBT",
+  "meaning": "Insulated-Gate Bipolar Transistor, the main power switch in industrial drives from about 400 V upward.",
+  "lesson": 16
+ },
+ "igbts": {
+  "term": "IGBTs",
+  "meaning": "Insulated-Gate Bipolar Transistors, high-voltage power switches used in VFDs, servo drives and inverters.",
+  "lesson": 16
  },
  "incident energy": {
   "term": "incident energy",
@@ -473,6 +618,11 @@
   "term": "input card",
   "meaning": "The PLC module that the field wires connect to. Its common terminal decides whether it works as sinking or sourcing.",
   "lesson": 36
+ },
+ "input filter": {
+  "term": "input filter",
+  "meaning": "A setting on analog cards that smooths readings by averaging, reducing noise but adding delay.",
+  "lesson": 13
  },
  "input image": {
   "term": "input image",
@@ -524,6 +674,11 @@
   "meaning": "Let-through energy of a protective device during a fault. It must stay below what the cable can withstand.",
   "lesson": 7
  },
+ "j1939": {
+  "term": "J1939",
+  "meaning": "A CAN-based protocol for trucks, tractors and heavy equipment.",
+  "lesson": 15
+ },
  "jitter": {
   "term": "jitter",
   "meaning": "Variation in timing from one cycle to the next. Scan jitter turns a fixed reaction time into a range, which matters for fast reject and cut-off systems.",
@@ -558,6 +713,11 @@
   "term": "Lockout/tagout",
   "meaning": "A safety procedure for isolating energy sources and securing them with locks and tags during maintenance.",
   "lesson": 8
+ },
+ "logic analyser": {
+  "term": "logic analyser",
+  "meaning": "A tool that records digital signals and decodes protocols like UART, SPI and I2C.",
+  "lesson": 15
  },
  "logic-level": {
   "term": "logic-level",
@@ -598,6 +758,11 @@
   "term": "MCCB",
   "meaning": "Moulded Case Circuit Breaker, rated about 16–1600 A, often with adjustable trip settings.",
   "lesson": 7
+ },
+ "microcontroller": {
+  "term": "microcontroller",
+  "meaning": "A small computer on one chip with CPU, memory and I/O pins, used inside devices and boards.",
+  "lesson": 14
  },
  "mirror contacts": {
   "term": "mirror contacts",
@@ -664,6 +829,16 @@
   "meaning": "Operational amplifier, a chip with very high gain used with resistors and capacitors to build amplifiers, filters and comparators.",
   "lesson": 12
  },
+ "optocoupler": {
+  "term": "optocoupler",
+  "meaning": "A component that passes a signal using light, electrically isolating two circuits.",
+  "lesson": 14
+ },
+ "ota": {
+  "term": "OTA",
+  "meaning": "Over-The-Air firmware update via network. It must be signed and fail-safe in industrial devices.",
+  "lesson": 14
+ },
  "output coil": {
   "term": "output coil",
   "meaning": "The instruction at the right end of a rung that turns an output ON or OFF. It usually drives a relay, contactor, valve or lamp.",
@@ -711,8 +886,8 @@
  },
  "plc": {
   "term": "PLC",
-  "meaning": "Programmable Logic Controller, an industrial computer that reads sensors and switches motors, valves and lamps. It is the brain of most machines and process lines.",
-  "lesson": 48
+  "meaning": "Programmable Logic Controller, an industrial controller with rugged 24 V I/O for running machines.",
+  "lesson": 14
  },
  "pnp": {
   "term": "PNP",
@@ -723,6 +898,11 @@
   "term": "Power",
   "meaning": "The rate of doing work or making heat, measured in watts (W). For DC it is volts × amps.",
   "lesson": 2
+ },
+ "power electronics": {
+  "term": "Power electronics",
+  "meaning": "Electronics that converts and controls large electrical power using fast semiconductor switches.",
+  "lesson": 16
  },
  "power factor": {
   "term": "Power factor",
@@ -764,10 +944,15 @@
   "meaning": "A resistor from a signal to 0 V that holds it low when nothing drives it.",
   "lesson": 11
  },
+ "pull-up resistors": {
+  "term": "pull-up resistors",
+  "meaning": "Resistors that hold I2C lines high when no device pulls them low. Without them I2C does not work.",
+  "lesson": 15
+ },
  "pwm": {
   "term": "PWM",
-  "meaning": "Pulse Width Modulation, switching on and off rapidly to control average power to heaters, motors or LEDs.",
-  "lesson": 11
+  "meaning": "Pulse Width Modulation: switching on and off rapidly, with the ON-time ratio setting the average power.",
+  "lesson": 16
  },
  "rail-to-rail": {
   "term": "rail-to-rail",
@@ -778,6 +963,11 @@
   "term": "ratiometric",
   "meaning": "Measuring a sensor output relative to its excitation voltage so supply drift cancels out.",
   "lesson": 12
+ },
+ "raw adc counts": {
+  "term": "raw ADC counts",
+  "meaning": "The unscaled number from an analog card before it is converted to engineering units like °C or bar.",
+  "lesson": 13
  },
  "rc snubbers": {
   "term": "RC snubbers",
@@ -799,10 +989,25 @@
   "meaning": "Power that builds and releases magnetic or electric fields without doing useful work, measured in kVAR. Motors and transformers need it to operate.",
   "lesson": 5
  },
+ "reference drift": {
+  "term": "reference drift",
+  "meaning": "Change in the ADC's voltage reference with temperature, causing gain error over time.",
+  "lesson": 13
+ },
+ "reflected-wave": {
+  "term": "reflected-wave",
+  "meaning": "Voltage doubling at motor terminals due to cable impedance mismatch with fast-switching drives.",
+  "lesson": 16
+ },
  "relay": {
   "term": "relay",
   "meaning": "An electrically operated switch: a small coil current moves contacts that switch another circuit. Used for control signals and small loads.",
   "lesson": 25
+ },
+ "relay module": {
+  "term": "relay module",
+  "meaning": "A small board with relays and drivers that lets a microcontroller switch higher-power loads.",
+  "lesson": 14
  },
  "residual voltage": {
   "term": "residual voltage",
@@ -818,6 +1023,11 @@
   "term": "resistor",
   "meaning": "A component that limits current and drops voltage, turning energy into heat. Used in LEDs, sensors and signal circuits.",
   "lesson": 9
+ },
+ "resolution": {
+  "term": "Resolution",
+  "meaning": "The smallest change a converter can show, set by its number of bits and range.",
+  "lesson": 13
  },
  "resonance": {
   "term": "resonance",
@@ -839,6 +1049,11 @@
   "meaning": "Requested Packet Interval in Rockwell systems, the rate at which an I/O module or device exchanges data. It runs independently of the task scan.",
   "lesson": 48
  },
+ "rs-422": {
+  "term": "RS-422",
+  "meaning": "A differential serial standard that extends signals over longer cables than single-ended logic.",
+  "lesson": 15
+ },
  "rs-485": {
   "term": "RS-485",
   "meaning": "An electrical standard for sending data over two wires using opposite signals. It works over long cables in noisy factories, which is why Modbus RTU usually runs on it.",
@@ -853,6 +1068,16 @@
   "term": "Sallen-Key",
   "meaning": "A simple active filter topology using one op-amp, two resistors and two capacitors for 2nd-order filtering.",
   "lesson": 12
+ },
+ "sampling rate": {
+  "term": "Sampling rate",
+  "meaning": "How many conversions per second an ADC makes, in samples per second or Hz.",
+  "lesson": 13
+ },
+ "sar adcs": {
+  "term": "SAR ADCs",
+  "meaning": "Successive-approximation ADCs, fast and common in microcontrollers and multi-channel PLC cards.",
+  "lesson": 13
  },
  "saturate": {
   "term": "saturate",
@@ -889,10 +1114,30 @@
   "meaning": "A twisted pair cable with a foil or braid screen around it. On RS-485 the shield is usually bonded to PE at one point to drain noise from nearby motor cables.",
   "lesson": 1
  },
+ "shoot-through": {
+  "term": "shoot-through",
+  "meaning": "A fault where both switches of one bridge leg conduct at the same time, causing a short circuit.",
+  "lesson": 16
+ },
  "short circuit": {
   "term": "Short circuit",
   "meaning": "An unintended low-resistance path between conductors, causing very high current. It must be cleared within milliseconds.",
   "lesson": 7
+ },
+ "sigma-delta": {
+  "term": "sigma-delta",
+  "meaning": "An oversampling ADC type giving high resolution and strong noise rejection at lower speed.",
+  "lesson": 13
+ },
+ "sinad": {
+  "term": "SINAD",
+  "meaning": "Signal-to-noise-and-distortion ratio in dB, measured on an ADC with a sine input.",
+  "lesson": 13
+ },
+ "sine filter": {
+  "term": "sine filter",
+  "meaning": "An LC output filter that converts drive PWM into a nearly sinusoidal voltage for long cables or sensitive motors.",
+  "lesson": 16
  },
  "single-phase": {
   "term": "Single-phase",
@@ -934,10 +1179,20 @@
   "meaning": "An input or output that supplies current from +24 V. A sourcing PLC input is used with NPN sensors.",
   "lesson": 36
  },
+ "spi": {
+  "term": "SPI",
+  "meaning": "Serial Peripheral Interface, a fast clocked link between a master chip and devices like displays, ADCs and memory.",
+  "lesson": 15
+ },
  "ssr": {
   "term": "SSR",
   "meaning": "Short for solid-state relay. Widely used for heater control in plastic machines, ovens and packaging sealers.",
   "lesson": 25
+ },
+ "stall current": {
+  "term": "stall current",
+  "meaning": "The current a motor draws when it is powered but not turning. It is the highest current the driver must handle.",
+  "lesson": 16
  },
  "star": {
   "term": "Star",
@@ -953,6 +1208,11 @@
   "term": "state machine",
   "meaning": "Code organized as numbered steps, where each scan checks only the current step's conditions. It lets long sequences run without blocking the scan.",
   "lesson": 48
+ },
+ "stm32": {
+  "term": "STM32",
+  "meaning": "A family of 32-bit ARM microcontrollers from STMicroelectronics, used in professional products and motor controllers.",
+  "lesson": 14
  },
  "stopping time": {
   "term": "stopping time",
@@ -1064,6 +1324,11 @@
   "meaning": "A short-circuit test result for motor starters where no damage occurs except separable contact welding.",
   "lesson": 7
  },
+ "uart": {
+  "term": "UART",
+  "meaning": "Universal Asynchronous Receiver-Transmitter, a simple serial link using TX and RX with a set baud rate.",
+  "lesson": 15
+ },
  "unit load": {
   "term": "unit load",
   "meaning": "The standard input load of one RS-485 receiver. A segment can drive 32 unit loads, so lower-load transceivers allow more devices on one segment.",
@@ -1084,6 +1349,11 @@
   "meaning": "Components whose resistance drops sharply above a set voltage, clamping surges. Used across AC coils and on supply inputs.",
   "lesson": 10
  },
+ "vce(sat)": {
+  "term": "VCE(sat)",
+  "meaning": "The voltage across an IGBT when fully on. It sets conduction losses.",
+  "lesson": 16
+ },
  "vfd": {
   "term": "VFD",
   "meaning": "Variable Frequency Drive that controls motor speed. It stores high voltage internally even after switch-off.",
@@ -1093,6 +1363,11 @@
   "term": "Voltage",
   "meaning": "The electrical pressure that pushes current, measured in volts (V). In panels you will meet 415 V, 230 V AC and 24 V DC.",
   "lesson": 2
+ },
+ "voltage divider": {
+  "term": "Voltage divider",
+  "meaning": "Two resistors in series that give a fixed fraction of the input voltage at their middle point.",
+  "lesson": 14
  },
  "voltage drop": {
   "term": "voltage drop",
@@ -1106,8 +1381,8 @@
  },
  "watchdog": {
   "term": "watchdog",
-  "meaning": "A timer that faults the CPU if a scan takes too long. It protects the machine from a PLC stuck in a loop.",
-  "lesson": 48
+  "meaning": "A timer that resets the processor if software stops refreshing it, recovering from hangs.",
+  "lesson": 14
  },
  "x7r": {
   "term": "X7R",

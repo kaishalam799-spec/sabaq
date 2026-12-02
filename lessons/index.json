@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:20+05:30",
+ "updated": "2026-12-02T09:27+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -43,24 +43,56 @@
    "topic": "Lockout/tagout (LOTO) and electrical safety"
   },
   {
+   "track": "Advanced Electronics",
+   "topic": "Resistors, capacitors and inductors in real circuits"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Diodes, rectifiers, Zener diodes and flyback diodes"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Transistors and MOSFETs as switches: driving loads from logic"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Op-amps in signal conditioning: buffers, amplifiers and filters"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "ADC and DAC: resolution, sampling rate and aliasing"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Microcontrollers vs PLCs: Arduino, ESP32 and STM32 in industry"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Board-level communication: UART, SPI, I2C and CAN"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Power electronics: IGBTs, H-bridges and PWM motor drivers"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Optocouplers, isolation and EMI/EMC in control panels"
+  },
+  {
+   "track": "Advanced Electronics",
+   "topic": "Reading electronic schematics, datasheets and PCB basics"
+  },
+  {
    "track": "Electrical Drawings",
    "topic": "Electrical symbols and how to read a drawing set"
   },
   {
    "track": "Electrical Drawings",
-   "topic": "Single line diagram (SLD) and power circuit diagrams"
+   "topic": "Single line diagram (SLD), power circuit and control circuit diagrams"
   },
   {
    "track": "Electrical Drawings",
-   "topic": "Control circuit and ladder electrical diagrams"
-  },
-  {
-   "track": "Electrical Drawings",
-   "topic": "Terminal connection diagrams, wire numbering and cable schedules"
-  },
-  {
-   "track": "Electrical Drawings",
-   "topic": "Panel layout drawing and electrical BOM"
+   "topic": "Terminal diagrams, wire numbering, cable schedules, panel layout and BOM"
   },
   {
    "track": "Electrical Drawings",
@@ -80,43 +112,23 @@
   },
   {
    "track": "Industrial Components",
-   "topic": "Safety relays: how they monitor E-stops and guards"
-  },
-  {
-   "track": "Industrial Components",
-   "topic": "SMPS 24 V DC power supplies and control transformers"
-  },
-  {
-   "track": "Industrial Components",
-   "topic": "Terminal blocks and building an electrical control panel"
+   "topic": "SMPS 24 V DC supplies, control transformers, terminal blocks and panel building"
   },
   {
    "track": "Motor Control",
-   "topic": "Three-phase induction motor: construction, stator and rotor"
+   "topic": "Three-phase induction motor: construction, synchronous speed, slip and nameplate"
   },
   {
    "track": "Motor Control",
-   "topic": "Synchronous speed, slip and reading the motor nameplate"
+   "topic": "DOL and star-delta starters with auxiliary contacts"
   },
   {
    "track": "Motor Control",
-   "topic": "DOL starter: power circuit, control circuit and auxiliary contacts"
+   "topic": "Forward and reverse control with interlocking, and motor braking"
   },
   {
    "track": "Motor Control",
-   "topic": "Star-delta starter: wiring, timing and when to use it"
-  },
-  {
-   "track": "Motor Control",
-   "topic": "Forward and reverse motor control with interlocking"
-  },
-  {
-   "track": "Motor Control",
-   "topic": "Motor braking methods and motor protection"
-  },
-  {
-   "track": "Motor Control",
-   "topic": "Motor insulation testing with a megger"
+   "topic": "Motor protection and insulation testing with a megger"
   },
   {
    "track": "Motor Control",
@@ -124,19 +136,19 @@
   },
   {
    "track": "Motor Control",
-   "topic": "Gearboxes and conveyor motor selection"
+   "topic": "BLDC and PMSM motors: field-oriented control basics"
+  },
+  {
+   "track": "Motor Control",
+   "topic": "Gearboxes, belts, ball screws and conveyor motor selection"
   },
   {
    "track": "Sensors & Instrumentation",
-   "topic": "Inductive and capacitive proximity sensors"
+   "topic": "Inductive and capacitive proximity sensors and limit switches"
   },
   {
    "track": "Sensors & Instrumentation",
-   "topic": "Photoelectric sensors: through-beam, retro-reflective and diffuse"
-  },
-  {
-   "track": "Sensors & Instrumentation",
-   "topic": "Ultrasonic sensors, magnetic sensors and limit switches"
+   "topic": "Photoelectric, ultrasonic and magnetic sensors"
   },
   {
    "track": "Sensors & Instrumentation",
@@ -144,15 +156,15 @@
   },
   {
    "track": "Sensors & Instrumentation",
-   "topic": "Analog sensors: 4-20 mA pressure and temperature transmitters"
+   "topic": "Analog sensors: 4-20 mA transmitters, RTDs and thermocouples"
   },
   {
    "track": "Sensors & Instrumentation",
-   "topic": "Encoders: incremental vs absolute, A, B and Z signals"
+   "topic": "Encoders (incremental, absolute, A/B/Z) and high-speed counters"
   },
   {
    "track": "Sensors & Instrumentation",
-   "topic": "High-speed counters for encoders and fast pulses"
+   "topic": "Load cells, pressure, flow and level measurement"
   },
   {
    "track": "Sensors & Instrumentation",
@@ -164,27 +176,15 @@
   },
   {
    "track": "VFD",
-   "topic": "VFD power terminals and control terminals"
+   "topic": "VFD terminals and parameter setup: acceleration, deceleration, forward and reverse"
   },
   {
    "track": "VFD",
-   "topic": "VFD parameter setup: acceleration, deceleration, forward and reverse"
+   "topic": "VFD speed references: digital multi-speed, 0-10 V and 4-20 mA"
   },
   {
    "track": "VFD",
-   "topic": "VFD digital inputs and multi-speed selection"
-  },
-  {
-   "track": "VFD",
-   "topic": "VFD analog speed reference: 0-10 V and 4-20 mA"
-  },
-  {
-   "track": "VFD",
-   "topic": "PLC-to-VFD interfacing: hardwired signals and Modbus"
-  },
-  {
-   "track": "VFD",
-   "topic": "VFD fault codes and motor protection settings"
+   "topic": "PLC-to-VFD interfacing, fault codes and motor protection"
   },
   {
    "track": "VFD",
@@ -196,7 +196,7 @@
   },
   {
    "track": "PLC",
-   "topic": "PLC architecture: CPU, memory and I/O modules"
+   "topic": "PLC architecture: CPU, memory, I/O modules, relay vs transistor outputs"
   },
   {
    "track": "PLC",
@@ -204,43 +204,19 @@
   },
   {
    "track": "PLC",
-   "topic": "Digital and analog I/O modules, relay vs transistor outputs"
+   "topic": "PLC addressing, Boolean logic and ladder basics: contacts, coils, SET/RESET"
   },
   {
    "track": "PLC",
-   "topic": "PLC addressing and wiring PNP/NPN devices to PLC inputs"
+   "topic": "Timers and counters"
   },
   {
    "track": "PLC",
-   "topic": "Boolean algebra and logic gates in ladder logic"
+   "topic": "Data movement, comparison, math instructions and analog scaling"
   },
   {
    "track": "PLC",
-   "topic": "Ladder logic basics: contacts, coils, SET/RESET and latching"
-  },
-  {
-   "track": "PLC",
-   "topic": "Timers: on-delay, off-delay and retentive timers"
-  },
-  {
-   "track": "PLC",
-   "topic": "Counters: up, down and reset"
-  },
-  {
-   "track": "PLC",
-   "topic": "Data movement, comparison and math instructions"
-  },
-  {
-   "track": "PLC",
-   "topic": "Analog scaling: raw counts to engineering units"
-  },
-  {
-   "track": "PLC",
-   "topic": "Interlocking logic for safe machine control"
-  },
-  {
-   "track": "PLC",
-   "topic": "Sequence programming with step logic"
+   "topic": "Interlocking logic and sequence programming with state machines"
   },
   {
    "track": "PLC",
@@ -255,36 +231,28 @@
    "topic": "Structured Text, Function Block Diagram and Sequential Function Chart"
   },
   {
-   "track": "Mitsubishi PLC",
-   "topic": "Mitsubishi PLC families: FX, FX5, Q and iQ-R"
+   "track": "PLC",
+   "topic": "Function blocks and reusable PLC code structure"
   },
   {
    "track": "Mitsubishi PLC",
-   "topic": "GX Works2 and GX Works3: hardware configuration and I/O allocation"
+   "topic": "Mitsubishi FX, FX5, Q and iQ-R with GX Works2/GX Works3 setup"
   },
   {
    "track": "Mitsubishi PLC",
-   "topic": "Mitsubishi devices: X, Y, M, D, T and C"
+   "topic": "Mitsubishi devices X, Y, M, D, T, C and data conversion"
   },
   {
    "track": "Mitsubishi PLC",
-   "topic": "Mitsubishi analog modules, high-speed counters and data conversion"
+   "topic": "Mitsubishi analog and high-speed counter setup, HMI and VFD links"
   },
   {
    "track": "Mitsubishi PLC",
-   "topic": "Mitsubishi PLC to HMI and VFD communication"
-  },
-  {
-   "track": "Mitsubishi PLC",
-   "topic": "Mitsubishi error diagnostics, upload/download, backup and restore"
+   "topic": "Mitsubishi diagnostics, upload/download, backup and restore"
   },
   {
    "track": "Industrial Communication",
-   "topic": "Serial communication: RS232 vs RS485"
-  },
-  {
-   "track": "Industrial Communication",
-   "topic": "Ethernet basics: IP address and subnet mask"
+   "topic": "RS232 vs RS485 serial, and Ethernet IP address and subnet mask"
   },
   {
    "track": "Industrial Communication",
@@ -296,63 +264,95 @@
   },
   {
    "track": "Industrial Communication",
-   "topic": "PROFINET, PROFIBUS and EtherNet/IP"
+   "topic": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT"
   },
   {
    "track": "Industrial Communication",
-   "topic": "OPC UA: what it is and why it is used"
+   "topic": "OPC UA, MQTT and network troubleshooting with Wireshark"
   },
   {
-   "track": "Industrial Communication",
-   "topic": "Network topology, troubleshooting and Wireshark"
+   "track": "HMI & SCADA",
+   "topic": "HMI architecture, Mitsubishi GOT and GT Designer3 screens and tags"
   },
   {
-   "track": "HMI",
-   "topic": "HMI architecture, HMI-to-PLC communication, GOT and GT Designer3"
+   "track": "HMI & SCADA",
+   "topic": "HMI alarms, data logging, trends, recipes, user levels and backup"
   },
   {
-   "track": "HMI",
-   "topic": "HMI screens: buttons, lamps, numeric display and input, tags, auto/manual"
-  },
-  {
-   "track": "HMI",
-   "topic": "HMI alarms, alarm history, data logging and trend graphs"
-  },
-  {
-   "track": "HMI",
-   "topic": "HMI recipes, user levels, diagnostics and backup"
+   "track": "HMI & SCADA",
+   "topic": "SCADA architecture, historians and OEE"
   },
   {
    "track": "Conveyor Automation",
-   "topic": "Conveyor types and conveyor speed calculation"
+   "topic": "Conveyor types, speed calculation, product detection, tracking and sync"
   },
   {
    "track": "Conveyor Automation",
-   "topic": "Product detection, product tracking and conveyor synchronization"
+   "topic": "Conveyor zone control, accumulation, jam detection, interlocks and modes"
   },
   {
-   "track": "Conveyor Automation",
-   "topic": "Zone-based control, accumulation logic and jam detection"
+   "track": "Control & Motion",
+   "topic": "Open-loop vs closed-loop control, PID and PID tuning"
   },
   {
-   "track": "Conveyor Automation",
-   "topic": "Conveyor sequence control, interlocks, auto/manual modes and E-stop"
+   "track": "Control & Motion",
+   "topic": "Servo positioning, homing, electronic gearing and camming"
   },
   {
-   "track": "Advanced Control",
-   "topic": "Open-loop vs closed-loop control and PID"
+   "track": "Control & Motion",
+   "topic": "Machine vision basics: lighting, lenses, inspection and barcode reading"
   },
   {
-   "track": "Advanced Control",
-   "topic": "PID tuning for temperature and pressure control"
+   "track": "Robotics",
+   "topic": "Industrial robot types: articulated, SCARA, delta, Cartesian and cobots"
   },
   {
-   "track": "Advanced Control",
-   "topic": "Motion control: servo positioning, encoder feedback and electronic gearing"
+   "track": "Robotics",
+   "topic": "Robot coordinate frames: world, base, tool (TCP) and user frames"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot kinematics: forward vs inverse kinematics"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot programming: teach pendant, motion types and offline simulation"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot end-effectors: vacuum, pneumatic and electric grippers"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Robot to PLC handshaking and robot cell integration"
+  },
+  {
+   "track": "Robotics",
+   "topic": "Collaborative robots and robot safety: ISO 10218 and ISO/TS 15066"
+  },
+  {
+   "track": "Autonomous Systems",
+   "topic": "AGVs vs AMRs: how mobile robots move material"
+  },
+  {
+   "track": "Autonomous Systems",
+   "topic": "Robot perception: LiDAR, cameras, IMU and sensor fusion"
+  },
+  {
+   "track": "Autonomous Systems",
+   "topic": "SLAM and localization: how a robot knows where it is"
+  },
+  {
+   "track": "Autonomous Systems",
+   "topic": "Path planning and obstacle avoidance"
+  },
+  {
+   "track": "Autonomous Systems",
+   "topic": "ROS 2 basics for autonomous robots"
   },
   {
    "track": "Safety & Standards",
-   "topic": "Emergency stop circuits, guard interlocking and safety PLCs"
+   "topic": "Emergency stop circuits, safety relays, guard interlocking and safety PLCs"
   },
   {
    "track": "Safety & Standards",
@@ -360,11 +360,11 @@
   },
   {
    "track": "Commissioning",
-   "topic": "Panel commissioning tests: continuity, insulation, earthing, phase sequence, I/O and rotation"
+   "topic": "Panel commissioning tests, FAT and SAT"
   },
   {
    "track": "Commissioning",
-   "topic": "Fault finding, alarm analysis, FAT/SAT, documentation and maintenance"
+   "topic": "Fault finding, alarm analysis, preventive and predictive maintenance"
   },
   {
    "track": "Power Monitoring",
@@ -437,7 +437,7 @@
    ]
   },
   {
-   "n": 17,
+   "n": 25,
    "of": 90,
    "track": "Industrial Components",
    "topic": "Contactors, intermediate relays and SSRs: choosing the right switch",
@@ -446,30 +446,30 @@
      "level": "advanced",
      "lang": "English",
      "title": "Switching device selection: duty, life and failure",
-     "file": "lessons/017/advanced-English.json"
+     "file": "lessons/025/advanced-English.json"
     },
     {
      "level": "advanced",
      "lang": "Hindi",
      "title": "स्विचिंग डिवाइस का चुनाव: ड्यूटी, लाइफ़ और फ़ेलियर",
-     "file": "lessons/017/advanced-Hindi.json"
+     "file": "lessons/025/advanced-Hindi.json"
     },
     {
      "level": "beginner",
      "lang": "English",
      "title": "Relay, contactor or solid-state relay?",
-     "file": "lessons/017/beginner-English.json"
+     "file": "lessons/025/beginner-English.json"
     },
     {
      "level": "beginner",
      "lang": "Hindi",
      "title": "Relay, contactor या solid-state relay?",
-     "file": "lessons/017/beginner-Hindi.json"
+     "file": "lessons/025/beginner-Hindi.json"
     }
    ]
   },
   {
-   "n": 33,
+   "n": 36,
    "of": 90,
    "track": "Sensors & Instrumentation",
    "topic": "PNP vs NPN sensors, sinking vs sourcing, NO vs NC outputs",
@@ -478,25 +478,25 @@
      "level": "advanced",
      "lang": "English",
      "title": "Sinking, sourcing and mixed I/O in practice",
-     "file": "lessons/033/advanced-English.json"
+     "file": "lessons/036/advanced-English.json"
     },
     {
      "level": "advanced",
      "lang": "Hindi",
      "title": "Sinking, sourcing और मिली-जुली I/O प्रैक्टिस में",
-     "file": "lessons/033/advanced-Hindi.json"
+     "file": "lessons/036/advanced-Hindi.json"
     },
     {
      "level": "beginner",
      "lang": "English",
      "title": "NPN vs PNP sensors, made simple",
-     "file": "lessons/033/beginner-English.json"
+     "file": "lessons/036/beginner-English.json"
     },
     {
      "level": "beginner",
      "lang": "Hindi",
      "title": "NPN और PNP सेंसर, आसान भाषा में",
-     "file": "lessons/033/beginner-Hindi.json"
+     "file": "lessons/036/beginner-Hindi.json"
     }
    ]
   },

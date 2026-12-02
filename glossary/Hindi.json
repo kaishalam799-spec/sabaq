@@ -2,12 +2,12 @@
  "2-wire dc sensors": {
   "term": "2-wire DC sensors",
   "meaning": "ऐसे सेंसर जो सिग्नल वाले उन्हीं दो तारों से पावर लेते हैं, इसलिए हमेशा थोड़ा leakage current बहाते हैं। वायरिंग बचती है, पर संवेदनशील इनपुट के साथ दिक्कत होती है।",
-  "lesson": 33
+  "lesson": 36
  },
  "3-wire sensors": {
   "term": "3-wire sensors",
   "meaning": "ऐसे सेंसर जिनमें सप्लाई, 0 V और सिग्नल के लिए अलग तार होते हैं। फ़ैक्टरी के ज़्यादातर proximity और photoelectric सेंसर 3-wire DC होते हैं।",
-  "lesson": 33
+  "lesson": 36
  },
  "8e1": {
   "term": "8E1",
@@ -17,12 +17,12 @@
  "ac-3": {
   "term": "AC-3",
   "meaning": "Squirrel-cage मोटर को स्टार्ट और स्टॉप करने की utilization category। Contactor का साइज़ इसी AC-3 करंट या kW रेटिंग से चुना जाता है।",
-  "lesson": 17
+  "lesson": 25
  },
  "ac-4": {
   "term": "AC-4",
   "meaning": "मोटर की inching, plugging और reversing की utilization category। यह सबसे कठिन ड्यूटी है और इसमें रेटेड करंट और लाइफ़ सबसे कम होती है।",
-  "lesson": 17
+  "lesson": 25
  },
  "baud rate": {
   "term": "baud rate",
@@ -32,7 +32,7 @@
  "bleed resistor": {
   "term": "bleed resistor",
   "meaning": "इनपुट के आर-पार लगाया गया रेज़िस्टर जो leakage current को रास्ता देकर वोल्टेज नीचे रखता है। इससे सेंसर OFF होने पर इनपुट पक्का OFF पढ़ता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "brownout": {
   "term": "brownout",
@@ -47,12 +47,12 @@
  "coil voltage": {
   "term": "coil voltage",
   "meaning": "Relay या contactor की कॉइल चलाने के लिए ज़रूरी वोल्टेज, जैसे 24 V DC या 230 V AC। यह कंट्रोल सर्किट से मेल खाना चाहिए।",
-  "lesson": 17
+  "lesson": 25
  },
  "contactor": {
   "term": "contactor",
   "meaning": "मोटर, हीटर और बड़े करंट वाले लोड के लिए बना बड़ा relay। मोटर स्टार्टर का मुख्य स्विच यही होता है।",
-  "lesson": 17
+  "lesson": 25
  },
  "crc": {
   "term": "CRC",
@@ -77,17 +77,17 @@
  "derating": {
   "term": "derating",
   "meaning": "ज़्यादा तापमान, ऊँचाई या दूसरी परिस्थितियों के कारण किसी पार्ट की उपयोगी रेटिंग घटाना। वेंडर datasheet में derating कर्व देते हैं।",
-  "lesson": 17
+  "lesson": 25
  },
  "earth fault": {
   "term": "earth fault",
   "meaning": "किसी लाइव तार और earth के बीच अनचाहा कनेक्शन। कंट्रोल सर्किट में यह वायरिंग के हिसाब से सिग्नल को गलत ON या OFF दिखा सकता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "electrical life": {
   "term": "electrical life",
   "meaning": "लोड पर contactor कितनी बार स्विच कर सकता है, इससे पहले कि कॉन्टैक्ट घिस जाएँ। ज़्यादा करंट पर यह तेज़ी से घटती है।",
-  "lesson": 17
+  "lesson": 25
  },
  "energy meter": {
   "term": "energy meter",
@@ -97,7 +97,7 @@
  "et 200sp": {
   "term": "ET 200SP",
   "meaning": "Siemens का कॉम्पैक्ट distributed I/O सिस्टम, आमतौर पर PROFINET पर। इसमें sinking और sourcing दोनों तरह के डिजिटल इनपुट मॉड्यूल मिलते हैं।",
-  "lesson": 33
+  "lesson": 36
  },
  "fail-safe bias": {
   "term": "fail-safe bias",
@@ -112,7 +112,7 @@
  "heatsink": {
   "term": "heatsink",
   "meaning": "फ़िन वाला धातु का ब्लॉक जो इलेक्ट्रॉनिक पार्ट की गर्मी बाहर निकालता है। SSR को इसकी ज़रूरत होती है क्योंकि करंट चलते समय वह गरम होता है।",
-  "lesson": 17
+  "lesson": 25
  },
  "high-speed counter": {
   "term": "high-speed counter",
@@ -127,7 +127,7 @@
  "iec 60947-4-1": {
   "term": "IEC 60947-4-1",
   "meaning": "Contactor और मोटर स्टार्टर का अंतरराष्ट्रीय स्टैंडर्ड। इसमें utilization category, रेटिंग और mirror contacts परिभाषित हैं।",
-  "lesson": 17
+  "lesson": 25
  },
  "iec 61131-2": {
   "term": "IEC 61131-2",
@@ -137,7 +137,7 @@
  "input card": {
   "term": "input card",
   "meaning": "PLC का वह मॉड्यूल जिससे फ़ील्ड के तार जुड़ते हैं। इसका common टर्मिनल तय करता है कि यह sinking है या sourcing।",
-  "lesson": 33
+  "lesson": 36
  },
  "input image": {
   "term": "input image",
@@ -152,7 +152,7 @@
  "interposing relay": {
   "term": "interposing relay",
   "meaning": "फ़ील्ड डिवाइस और PLC के बीच लगा छोटा रिले, जो वोल्टेज लेवल या सिग्नल polarity बदलता है। यह PLC को फ़ील्ड की गड़बड़ियों से भी अलग रखता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "interrupt input": {
   "term": "interrupt input",
@@ -162,7 +162,7 @@
  "io-link": {
   "term": "IO-Link",
   "meaning": "सामान्य 3-wire सेंसर केबल पर चलने वाला point-to-point डिजिटल प्रोटोकॉल। यह ON/OFF के साथ डायग्नॉस्टिक्स और पैरामीटर भी भेजता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "iot": {
   "term": "IOT",
@@ -187,7 +187,7 @@
  "mirror contacts": {
   "term": "mirror contacts",
   "meaning": "Normally closed auxiliary कॉन्टैक्ट, जो मेन कॉन्टैक्ट बंद या चिपके होने पर पक्का खुले रहते हैं। सेफ़्टी फ़ीडबैक के लिए इस्तेमाल होते हैं।",
-  "lesson": 17
+  "lesson": 25
  },
  "modbus rtu": {
   "term": "Modbus RTU",
@@ -197,12 +197,12 @@
  "no/nc": {
   "term": "NO/NC",
   "meaning": "Normally Open या Normally Closed: कुछ डिटेक्ट न होने पर आउटपुट OFF रहता है या ON। बदले जाने वाले सेंसर का फ़ंक्शन भी यही होना चाहिए।",
-  "lesson": 33
+  "lesson": 36
  },
  "npn": {
   "term": "NPN",
   "meaning": "सेंसर आउटपुट का प्रकार जो लोड को 0 V से जोड़ता है। जापानी और पुरानी मशीनों पर यह आम है।",
-  "lesson": 33
+  "lesson": 36
  },
  "ob1": {
   "term": "OB1",
@@ -232,7 +232,7 @@
  "pnp": {
   "term": "PNP",
   "meaning": "सेंसर आउटपुट का प्रकार जो लोड को पॉज़िटिव सप्लाई (+24 V) देता है। भारत और यूरोप की मशीनों पर यही सबसे आम है।",
-  "lesson": 33
+  "lesson": 36
  },
  "power": {
   "term": "Power",
@@ -247,22 +247,22 @@
  "proximity sensor": {
   "term": "proximity sensor",
   "meaning": "बिना छुए वस्तु पहचानने वाला सेंसर, जैसे मेटल पहचानने वाला inductive सेंसर। लगभग हर मशीन पर पोज़िशन जाँचने में लगता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "rc snubbers": {
   "term": "RC snubbers",
   "meaning": "सीरीज़ में रेज़िस्टर और कैपेसिटर, जो कॉइल या कॉन्टैक्ट के आर-पार वोल्टेज स्पाइक सोखने के लिए लगते हैं। ये कॉन्टैक्ट बचाते हैं और नॉइज़ घटाते हैं।",
-  "lesson": 17
+  "lesson": 25
  },
  "relay": {
   "term": "relay",
   "meaning": "बिजली से चलने वाला स्विच: कॉइल का छोटा करंट कॉन्टैक्ट हिलाकर दूसरा सर्किट चालू-बंद करता है। कंट्रोल सिग्नल और छोटे लोड के लिए इस्तेमाल होता है।",
-  "lesson": 17
+  "lesson": 25
  },
  "residual voltage": {
   "term": "residual voltage",
   "meaning": "ON होने पर सेंसर के आउटपुट ट्रांज़िस्टर में गिरने वाला वोल्टेज, आमतौर पर 1–2.5 V। इससे PLC इनपुट तक पहुँचने वाला वोल्टेज कम हो जाता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "resistance": {
   "term": "Resistance",
@@ -302,7 +302,7 @@
  "sinking": {
   "term": "sinking",
   "meaning": "ऐसा इनपुट या आउटपुट जिसमें करंट अंदर की ओर 0 V तक बहता है। PNP सेंसर के साथ sinking PLC इनपुट लगता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "slave": {
   "term": "slave",
@@ -322,17 +322,17 @@
  "solid-state relay": {
   "term": "solid-state relay",
   "meaning": "ऐसा relay जो हिलते कॉन्टैक्ट की जगह thyristor जैसे सेमीकंडक्टर से स्विच करता है। यह शांत, तेज़ और लंबा चलने वाला होता है।",
-  "lesson": 17
+  "lesson": 25
  },
  "sourcing": {
   "term": "sourcing",
   "meaning": "ऐसा इनपुट या आउटपुट जो +24 V से करंट देता है। NPN सेंसर के साथ sourcing PLC इनपुट लगता है।",
-  "lesson": 33
+  "lesson": 36
  },
  "ssr": {
   "term": "SSR",
   "meaning": "Solid-state relay का छोटा नाम। प्लास्टिक मशीन, ओवन और पैकेजिंग सीलर में हीटर कंट्रोल के लिए खूब लगता है।",
-  "lesson": 17
+  "lesson": 25
  },
  "state machine": {
   "term": "state machine",
@@ -352,7 +352,7 @@
  "tj": {
   "term": "Tj",
   "meaning": "Junction temperature, यानी सेमीकंडक्टर के अंदर का तापमान। Maximum Tj पार होने पर SSR नष्ट हो जाता है।",
-  "lesson": 17
+  "lesson": 25
  },
  "turnaround": {
   "term": "turnaround",
@@ -397,6 +397,6 @@
  "zero-cross": {
   "term": "zero-cross",
   "meaning": "ऐसा SSR जो तभी ON होता है जब AC वोल्टेज शून्य से गुज़रता है। हीटर स्विच करते समय इससे बिजली का नॉइज़ कम होता है।",
-  "lesson": 17
+  "lesson": 25
  }
 }

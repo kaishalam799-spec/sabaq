@@ -2,12 +2,12 @@
  "2-wire dc sensors": {
   "term": "2-wire DC sensors",
   "meaning": "Sensors powered through the same two wires as the signal, so they always pass a small leakage current. They save wiring but cause problems with sensitive inputs.",
-  "lesson": 33
+  "lesson": 36
  },
  "3-wire sensors": {
   "term": "3-wire sensors",
   "meaning": "Sensors with separate wires for supply, 0 V and signal. Most proximity and photoelectric sensors in factories are 3-wire DC types.",
-  "lesson": 33
+  "lesson": 36
  },
  "8e1": {
   "term": "8E1",
@@ -17,12 +17,12 @@
  "ac-3": {
   "term": "AC-3",
   "meaning": "The utilization category for starting and stopping squirrel-cage motors. Contactor sizes are chosen by their AC-3 current or kW rating.",
-  "lesson": 17
+  "lesson": 25
  },
  "ac-4": {
   "term": "AC-4",
   "meaning": "Utilization category for inching, plugging and reversing motors. It is the most severe duty and gives the lowest rated current and life.",
-  "lesson": 17
+  "lesson": 25
  },
  "baud rate": {
   "term": "baud rate",
@@ -32,7 +32,7 @@
  "bleed resistor": {
   "term": "bleed resistor",
   "meaning": "A resistor added across an input to carry leakage current and pull the voltage down. It ensures the input reads OFF when the sensor is OFF.",
-  "lesson": 33
+  "lesson": 36
  },
  "brownout": {
   "term": "brownout",
@@ -47,12 +47,12 @@
  "coil voltage": {
   "term": "coil voltage",
   "meaning": "The voltage needed to operate a relay or contactor coil, such as 24 V DC or 230 V AC. It must match the control circuit.",
-  "lesson": 17
+  "lesson": 25
  },
  "contactor": {
   "term": "contactor",
   "meaning": "A large relay made for switching motors, heaters and other high-current loads. It is the main switching device in motor starters.",
-  "lesson": 17
+  "lesson": 25
  },
  "crc": {
   "term": "CRC",
@@ -77,17 +77,17 @@
  "derating": {
   "term": "derating",
   "meaning": "Reducing a component's usable rating because of high temperature, altitude or other conditions. Vendors publish derating curves in datasheets.",
-  "lesson": 17
+  "lesson": 25
  },
  "earth fault": {
   "term": "earth fault",
   "meaning": "An unintended connection between a live conductor and earth. In control circuits it can make signals read falsely ON or OFF depending on the wiring.",
-  "lesson": 33
+  "lesson": 36
  },
  "electrical life": {
   "term": "electrical life",
   "meaning": "The number of switching operations a contactor can make under load before its contacts wear out. It falls sharply at higher currents.",
-  "lesson": 17
+  "lesson": 25
  },
  "energy meter": {
   "term": "energy meter",
@@ -97,7 +97,7 @@
  "et 200sp": {
   "term": "ET 200SP",
   "meaning": "Siemens' compact distributed I/O system, usually on PROFINET. It offers both sinking and sourcing digital input modules.",
-  "lesson": 33
+  "lesson": 36
  },
  "fail-safe bias": {
   "term": "fail-safe bias",
@@ -112,7 +112,7 @@
  "heatsink": {
   "term": "heatsink",
   "meaning": "A metal block with fins that carries heat away from electronic parts. SSRs need one because they get hot while conducting current.",
-  "lesson": 17
+  "lesson": 25
  },
  "high-speed counter": {
   "term": "high-speed counter",
@@ -127,7 +127,7 @@
  "iec 60947-4-1": {
   "term": "IEC 60947-4-1",
   "meaning": "The international standard for contactors and motor starters. It defines utilization categories, ratings and mirror contacts.",
-  "lesson": 17
+  "lesson": 25
  },
  "iec 61131-2": {
   "term": "IEC 61131-2",
@@ -137,7 +137,7 @@
  "input card": {
   "term": "input card",
   "meaning": "The PLC module that the field wires connect to. Its common terminal decides whether it works as sinking or sourcing.",
-  "lesson": 33
+  "lesson": 36
  },
  "input image": {
   "term": "input image",
@@ -152,7 +152,7 @@
  "interposing relay": {
   "term": "interposing relay",
   "meaning": "A small relay placed between a field device and the PLC to change voltage levels or signal polarity. It also isolates the PLC from field faults.",
-  "lesson": 33
+  "lesson": 36
  },
  "interrupt input": {
   "term": "interrupt input",
@@ -162,7 +162,7 @@
  "io-link": {
   "term": "IO-Link",
   "meaning": "A point-to-point digital protocol over standard 3-wire sensor cables. It sends diagnostics and parameters as well as switching state.",
-  "lesson": 33
+  "lesson": 36
  },
  "iot": {
   "term": "IOT",
@@ -187,7 +187,7 @@
  "mirror contacts": {
   "term": "mirror contacts",
   "meaning": "Normally closed auxiliary contacts that are guaranteed open whenever a main contact is closed or welded. They are used for safety feedback.",
-  "lesson": 17
+  "lesson": 25
  },
  "modbus rtu": {
   "term": "Modbus RTU",
@@ -197,12 +197,12 @@
  "no/nc": {
   "term": "NO/NC",
   "meaning": "Normally Open or Normally Closed: whether the output is OFF or ON when nothing is detected. A replacement sensor must have the same function.",
-  "lesson": 33
+  "lesson": 36
  },
  "npn": {
   "term": "NPN",
   "meaning": "A sensor output type that switches the load to 0 V. It is common on Japanese machines and older equipment.",
-  "lesson": 33
+  "lesson": 36
  },
  "ob1": {
   "term": "OB1",
@@ -232,7 +232,7 @@
  "pnp": {
   "term": "PNP",
   "meaning": "A sensor output type that switches the positive supply (+24 V) to the load. It is the most common type on European and Indian machines.",
-  "lesson": 33
+  "lesson": 36
  },
  "power": {
   "term": "Power",
@@ -247,22 +247,22 @@
  "proximity sensor": {
   "term": "proximity sensor",
   "meaning": "A sensor that detects an object without touching it, such as an inductive sensor that detects metal. They are used for position checks on almost every machine.",
-  "lesson": 33
+  "lesson": 36
  },
  "rc snubbers": {
   "term": "RC snubbers",
   "meaning": "A resistor and capacitor in series placed across a coil or contact to absorb voltage spikes. They protect contacts and reduce electrical noise.",
-  "lesson": 17
+  "lesson": 25
  },
  "relay": {
   "term": "relay",
   "meaning": "An electrically operated switch: a small coil current moves contacts that switch another circuit. Used for control signals and small loads.",
-  "lesson": 17
+  "lesson": 25
  },
  "residual voltage": {
   "term": "residual voltage",
   "meaning": "The voltage lost inside a sensor's output transistor when it is ON, typically 1–2.5 V. It lowers the voltage seen by the PLC input.",
-  "lesson": 33
+  "lesson": 36
  },
  "resistance": {
   "term": "Resistance",
@@ -302,7 +302,7 @@
  "sinking": {
   "term": "sinking",
   "meaning": "An input or output that lets current flow into it towards 0 V. A sinking PLC input is used with PNP sensors.",
-  "lesson": 33
+  "lesson": 36
  },
  "slave": {
   "term": "slave",
@@ -322,17 +322,17 @@
  "solid-state relay": {
   "term": "solid-state relay",
   "meaning": "A relay that switches using semiconductors such as thyristors instead of moving contacts. It is silent, fast and long-lasting.",
-  "lesson": 17
+  "lesson": 25
  },
  "sourcing": {
   "term": "sourcing",
   "meaning": "An input or output that supplies current from +24 V. A sourcing PLC input is used with NPN sensors.",
-  "lesson": 33
+  "lesson": 36
  },
  "ssr": {
   "term": "SSR",
   "meaning": "Short for solid-state relay. Widely used for heater control in plastic machines, ovens and packaging sealers.",
-  "lesson": 17
+  "lesson": 25
  },
  "state machine": {
   "term": "state machine",
@@ -352,7 +352,7 @@
  "tj": {
   "term": "Tj",
   "meaning": "Junction temperature, the temperature inside the semiconductor. Exceeding the maximum Tj destroys the SSR.",
-  "lesson": 17
+  "lesson": 25
  },
  "turnaround": {
   "term": "turnaround",
@@ -397,6 +397,6 @@
  "zero-cross": {
   "term": "zero-cross",
   "meaning": "An SSR type that turns on only when the AC voltage passes through zero. It reduces electrical noise when switching heaters.",
-  "lesson": 17
+  "lesson": 25
  }
 }

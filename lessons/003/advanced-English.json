@@ -1,0 +1,110 @@
+{
+ "title": "Supply characteristics engineers must check",
+ "summary": "Voltage tolerance, frequency, phase sequence, unbalance and DC ripple define whether equipment runs reliably, and each needs checking at commissioning.",
+ "why_it_matters": "Unbalanced or reversed supplies overheat motors, and 50/60 Hz mismatch changes speeds and trips imported equipment.",
+ "key_points": [
+  "IEC 60204-1 expects equipment to work at 0.9–1.1 × nominal voltage and 0.99–1.01 × frequency continuously.",
+  "A 60 Hz motor on 50 Hz runs about 17% slower; keep V/f constant or the motor saturates and overheats.",
+  "Voltage unbalance of 2% can raise motor losses by about 8%; NEMA MG1 derates motors above 1% unbalance.",
+  "Phase-loss and phase-sequence relays protect pumps, compressors and hoists where reverse rotation causes damage."
+ ],
+ "field_example": {
+  "scenario": "An imported 60 Hz, 460 V machine is installed on a 50 Hz, 415 V Indian supply.",
+  "steps": [
+   "Compare nameplate V/f: 460/60 = 7.67 and 415/50 = 8.3 V/Hz; flux rises about 8%.",
+   "Recalculate fan, pump and conveyor speeds at 50 Hz and check throughput.",
+   "Verify transformers, SMPS and motors are rated for 50 Hz operation."
+  ]
+ },
+ "numbers": {
+  "title": "Voltage unbalance from measured line voltages",
+  "working": [
+   "Measured: 415 V, 405 V, 422 V → average = 414 V",
+   "Maximum deviation = 422 − 414 = 8 V",
+   "Unbalance = 8 ÷ 414 × 100 ≈ 1.9%"
+  ],
+  "result": "Close to 2%, so motor derating applies; investigate single-phase loads distribution on the transformer."
+ },
+ "mistakes": [
+  {
+   "mistake": "Ignoring 50/60 Hz difference on imported machines",
+   "fix": "Check V/f ratio, speeds and transformer ratings for the local frequency."
+  },
+  {
+   "mistake": "Measuring DC ripple with a meter on the DC range",
+   "fix": "Use AC coupling or an oscilloscope to see ripple on DC supplies."
+  }
+ ],
+ "pro_tip": "Fit a phase-monitoring relay on every critical pump panel; it costs little and prevents dry runs, reverse rotation and single-phasing burnout.",
+ "quiz": [
+  {
+   "q": "A 4-pole motor designed for 60 Hz is run at 50 Hz. Approximate synchronous speed?",
+   "options": [
+    "1800 rpm",
+    "1500 rpm",
+    "3000 rpm",
+    "1200 rpm"
+   ],
+   "answer": 1,
+   "why": "Ns = 120 × f ÷ poles = 120 × 50 ÷ 4 = 1500 rpm."
+  },
+  {
+   "q": "Line voltages are 400, 410 and 420 V. Unbalance?",
+   "options": [
+    "0.5%",
+    "1.2%",
+    "2.4%",
+    "5%"
+   ],
+   "answer": 2,
+   "why": "Average 410 V, maximum deviation 10 V, so 10 ÷ 410 ≈ 2.4%."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60204-1",
+   "meaning": "The standard for the electrical equipment of machines. It sets supply tolerances, wiring colours, protection and control circuit rules."
+  },
+  {
+   "term": "V/f",
+   "meaning": "Volts per hertz, the ratio that sets magnetic flux in an induction motor. Keeping it constant prevents saturation and overheating."
+  },
+  {
+   "term": "Voltage unbalance",
+   "meaning": "Difference between the three line voltages, given as a percentage. Small unbalance causes large extra motor heating."
+  },
+  {
+   "term": "NEMA MG1",
+   "meaning": "The US standard for motors and generators. It gives a derating curve for motors on unbalanced supplies."
+  },
+  {
+   "term": "Phase-loss",
+   "meaning": "Loss of one supply phase, also called single-phasing. A running motor then draws high current and can burn out."
+  },
+  {
+   "term": "DC ripple",
+   "meaning": "The small AC variation left on a DC supply after rectification. Too much ripple disturbs analog signals and electronics."
+  },
+  {
+   "term": "saturates",
+   "meaning": "When a motor's iron cannot carry more magnetic flux, current rises sharply and heat increases."
+  }
+ ],
+ "try_today": "Measure the three line voltages on one panel, calculate the unbalance percentage, and check it is below 1%.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 3,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "AC and DC supply, electrical frequency and phase sequence"
+}

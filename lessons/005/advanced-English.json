@@ -1,0 +1,114 @@
+{
+ "title": "Power factor: displacement, distortion and correction",
+ "summary": "True power factor combines displacement (phase angle) and distortion (harmonics); capacitor correction fixes the first and can make the second worse.",
+ "why_it_matters": "Indian tariffs bill on kVAh in many states, so both reactive and harmonic currents cost money directly.",
+ "key_points": [
+  "Displacement PF = cos φ between fundamental V and I; true PF = P ÷ S also includes harmonic currents.",
+  "True PF ≈ cos φ ÷ √(1 + THDi²); a six-pulse VFD may have cos φ 0.97 but true PF near 0.7 without chokes.",
+  "Capacitor kVAR needed = P × (tan φ1 − tan φ2); size the APFC in 5–8 steps for smooth control.",
+  "Capacitors plus transformer form a resonance; with high harmonics use detuned reactors, typically 7% (189 Hz tuning)."
+ ],
+ "field_example": {
+  "scenario": "After adding many VFDs, APFC capacitors start failing and fuses blow often.",
+  "steps": [
+   "Log THDv, THDi and capacitor current with a power quality analyser.",
+   "Check for resonance near the 5th or 7th harmonic with the transformer.",
+   "Replace plain capacitors with 7% detuned steps or add an active harmonic filter."
+  ]
+ },
+ "numbers": {
+  "title": "Capacitor kVAR to raise PF from 0.80 to 0.98",
+  "working": [
+   "P = 400 kW; tan(acos 0.80) = 0.75; tan(acos 0.98) = 0.203",
+   "Qc = 400 × (0.75 − 0.203) = 219 kVAR",
+   "Choose about 225–250 kVAR in steps such as 25 + 50 × 4"
+  ],
+  "result": "Around 220 kVAR of switched capacitors brings the plant close to unity PF without overcorrection."
+ },
+ "mistakes": [
+  {
+   "mistake": "Adding plain capacitors on a VFD-heavy bus",
+   "fix": "Measure harmonics first; use detuned reactors or active filters."
+  },
+  {
+   "mistake": "Fixed capacitors on lightly loaded transformers",
+   "fix": "Leading PF raises voltage; use automatically switched steps instead."
+  }
+ ],
+ "pro_tip": "Compare the bill's kVAh with kWh each month; a rising ratio is an early warning that the APFC or its contactors are failing.",
+ "quiz": [
+  {
+   "q": "Displacement PF is 0.95 and THDi is 100%. True PF is about...",
+   "options": [
+    "0.95",
+    "0.67",
+    "0.48",
+    "1.0"
+   ],
+   "answer": 1,
+   "why": "True PF ≈ 0.95 ÷ √(1 + 1²) = 0.95 ÷ 1.414 ≈ 0.67."
+  },
+  {
+   "q": "Why are 7% detuned reactors used with capacitors?",
+   "options": [
+    "To increase kVAR",
+    "To tune resonance below the 5th harmonic",
+    "To reduce cost",
+    "To raise voltage"
+   ],
+   "answer": 1,
+   "why": "7% reactors tune the circuit near 189 Hz, below 250 Hz, so capacitors cannot resonate with 5th harmonic currents."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Displacement PF",
+   "meaning": "Power factor due only to the phase shift between fundamental voltage and current, written cos φ. Capacitors correct this part."
+  },
+  {
+   "term": "true PF",
+   "meaning": "Real power divided by total apparent power including harmonics. It is what the supply actually experiences."
+  },
+  {
+   "term": "THDi",
+   "meaning": "Total harmonic distortion of current, the harmonic current as a percentage of the fundamental. VFDs and SMPS create it."
+  },
+  {
+   "term": "THDv",
+   "meaning": "Total harmonic distortion of voltage. High THDv disturbs other equipment on the same bus."
+  },
+  {
+   "term": "kVAh",
+   "meaning": "Apparent energy. Billing on kVAh charges for poor power factor automatically, since kVAh exceeds kWh when PF is low."
+  },
+  {
+   "term": "detuned reactors",
+   "meaning": "Inductors in series with capacitors that shift resonance below the dominant harmonics, protecting the capacitors."
+  },
+  {
+   "term": "resonance",
+   "meaning": "A condition where capacitor and system inductance amplify a harmonic, causing overvoltage and capacitor failure."
+  },
+  {
+   "term": "active harmonic filter",
+   "meaning": "A power electronic device that injects opposite currents to cancel harmonics measured on the bus."
+  }
+ ],
+ "try_today": "Use a recent bill to compute kWh ÷ kVAh, then estimate the kVAR needed to bring your plant's PF to 0.98.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 5,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Active, reactive and apparent power, and power factor"
+}

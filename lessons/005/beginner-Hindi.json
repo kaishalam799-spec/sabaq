@@ -1,0 +1,109 @@
+{
+ "title": "Active, reactive और apparent पावर",
+ "summary": "Active power (kW) असली काम करती है, reactive power (kVAR) सिर्फ़ चुंबकीय क्षेत्र बनाती है, और दोनों मिलकर apparent power (kVA) बनती हैं; power factor बताता है कि इसमें कितना काम का है।",
+ "why_it_matters": "कम power factor का मतलब है उसी काम के लिए बड़े केबल, ट्रांसफ़ॉर्मर और ज़्यादा बिजली बिल।",
+ "key_points": [
+  "Active power, kW में, गति, गर्मी या रोशनी में बदलती है; energy meter मुख्य रूप से इसी का बिल बनाता है।",
+  "Reactive power, kVAR में, मोटर और ट्रांसफ़ॉर्मर में चुंबकीय क्षेत्र बनाने के लिए आगे-पीछे बहती है।",
+  "Apparent power, kVA में, वह है जो सप्लाई को सच में ले जानी पड़ती है: kVA² = kW² + kVAR²।",
+  "Power factor = kW ÷ kVA; 1.0 सबसे अच्छा है, हल्के लोड पर चलती मोटर 0.5 से नीचे जा सकती है।"
+ ],
+ "field_example": {
+  "scenario": "फ़ैक्टरी के बिजली बिल में 0.82 के कम power factor पर पेनल्टी लगी है।",
+  "steps": [
+   "मेन इनकमर के energy meter पर power factor की रीडिंग देखें।",
+   "लंबे समय तक हल्के लोड पर चल रही बड़ी मोटरें ढूँढें।",
+   "Automatic capacitor bank (APFC panel) लगाएँ या उसकी मरम्मत करें।"
+  ]
+ },
+ "numbers": {
+  "title": "किसी लोड के लिए ज़रूरी kVA",
+  "working": [
+   "लोड = 80 kW, power factor 0.8 पर",
+   "kVA = kW ÷ PF = 80 ÷ 0.8 = 100 kVA"
+  ],
+  "result": "PF 1.0 पर वही 80 kW सिर्फ़ 80 kVA लेगा, यानी छोटा ट्रांसफ़ॉर्मर और केबल काफ़ी होंगे।"
+ },
+ "mistakes": [
+  {
+   "mistake": "ट्रांसफ़ॉर्मर या जनरेटर को सिर्फ़ kW से चुनना",
+   "fix": "इनकी रेटिंग kVA में होती है; पहले kW को power factor से भाग दें।"
+  },
+  {
+   "mistake": "बड़ी मोटरों को घंटों ख़ाली चलाना",
+   "fix": "उन्हें बंद करें या VFD लगाएँ; ख़ाली चलती मोटर का power factor बहुत ख़राब होता है।"
+  }
+ ],
+ "pro_tip": "हर कुछ महीनों में APFC panel के कैपेसिटर स्टेप जाँचें; जले हुए कैपेसिटर फ़्यूज़ चुपचाप power factor पेनल्टी वापस ले आते हैं।",
+ "quiz": [
+  {
+   "q": "Reactive power किस यूनिट में नापी जाती है?",
+   "options": [
+    "kW",
+    "kVA",
+    "kVAR",
+    "kWh"
+   ],
+   "answer": 2,
+   "why": "Reactive power kilovolt-ampere reactive, यानी kVAR में नापी जाती है।"
+  },
+  {
+   "q": "एक लोड 60 kW और 75 kVA लेता है। उसका power factor क्या है?",
+   "options": [
+    "0.6",
+    "0.8",
+    "1.25",
+    "0.75"
+   ],
+   "answer": 1,
+   "why": "PF = kW ÷ kVA = 60 ÷ 75 = 0.8।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Active power",
+   "meaning": "असली पावर जो उपयोगी काम करती है, kW में। मोटर इसे यांत्रिक काम में और हीटर गर्मी में बदलते हैं।"
+  },
+  {
+   "term": "Reactive power",
+   "meaning": "वह पावर जो उपयोगी काम किए बिना चुंबकीय या विद्युत क्षेत्र बनाती और छोड़ती है, kVAR में। मोटर और ट्रांसफ़ॉर्मर को चलने के लिए इसकी ज़रूरत होती है।"
+  },
+  {
+   "term": "Apparent power",
+   "meaning": "सप्लाई को देनी पड़ने वाली कुल पावर, kVA में, जिसमें active और reactive दोनों शामिल हैं। ट्रांसफ़ॉर्मर और जनरेटर की रेटिंग kVA में होती है।"
+  },
+  {
+   "term": "Power factor",
+   "meaning": "Active और apparent पावर का अनुपात, 0 से 1 के बीच। कम वैल्यू का मतलब उसी काम के लिए ज़्यादा करंट।"
+  },
+  {
+   "term": "APFC panel",
+   "meaning": "Automatic Power Factor Correction पैनल, जो power factor को 1 के पास रखने के लिए कैपेसिटर स्टेप चालू-बंद करता है।"
+  },
+  {
+   "term": "energy meter",
+   "meaning": "बिजली की खपत kWh में, और अक्सर kVAh व power factor भी, रिकॉर्ड करने वाला मीटर। बिल इसी पर बनता है।"
+  },
+  {
+   "term": "capacitor bank",
+   "meaning": "कैपेसिटर का समूह जो reactive power वहीं पर देता है, ताकि उसे ग्रिड से न लेना पड़े।"
+  }
+ ],
+ "try_today": "कोई बिजली बिल या मीटर डिस्प्ले देखें और power factor की वैल्यू और उससे जुड़ी पेनल्टी या इंसेंटिव ढूँढें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 5,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Electrical Fundamentals",
+ "topic": "Active, reactive and apparent power, and power factor"
+}

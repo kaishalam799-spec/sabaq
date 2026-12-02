@@ -1,0 +1,113 @@
+{
+ "title": "Earthing: the wire that saves lives",
+ "summary": "Earthing connects metal parts to the ground so that if a live wire touches them, a large fault current flows and trips the protection before anyone gets a shock.",
+ "why_it_matters": "A missing or loose earth wire turns a machine's metal body into a hidden shock hazard.",
+ "key_points": [
+  "The protective earth (PE) wire is green-yellow; it connects every metal enclosure, door and motor body to the earth bar.",
+  "If a live wire touches an earthed body, current rushes to earth and the MCB, fuse or RCD trips quickly.",
+  "Bonding joins all metal parts together so they stay at the same voltage and no one can touch two different voltages.",
+  "Earth pits must be tested regularly; low earth resistance, usually below 1 to 5 Ω, keeps protection working."
+ ],
+ "field_example": {
+  "scenario": "An operator feels a tingle when touching a machine's metal door.",
+  "steps": [
+   "Stop the machine and isolate the supply immediately.",
+   "Check the green-yellow earth wire from door and body to the panel earth bar.",
+   "Measure continuity to earth and look for damaged cable insulation touching metal."
+  ]
+ },
+ "numbers": {
+  "title": "Why low earth resistance matters",
+  "working": [
+   "Fault on 230 V with earth loop 1 Ω → current = 230 ÷ 1 = 230 A, a 16 A MCB trips instantly",
+   "Same fault with 50 Ω earth → current = 230 ÷ 50 = 4.6 A, the MCB never trips"
+  ],
+  "result": "With poor earthing the metal body stays live and dangerous, which is why RCDs are also used."
+ },
+ "mistakes": [
+  {
+   "mistake": "Leaving the earth wire off a panel door",
+   "fix": "Bond every door and removable panel with a flexible earth strap."
+  },
+  {
+   "mistake": "Painting over the earth connection point",
+   "fix": "Scrape paint and use toothed washers so metal touches metal."
+  }
+ ],
+ "pro_tip": "When you open any machine for repair, check the earth wire is tight before you close it; it takes ten seconds.",
+ "quiz": [
+  {
+   "q": "What colour is the protective earth wire?",
+   "options": [
+    "Red",
+    "Black",
+    "Green-yellow",
+    "Blue"
+   ],
+   "answer": 2,
+   "why": "IEC wiring uses green-yellow only for protective earth."
+  },
+  {
+   "q": "What does good earthing do when a live wire touches a metal body?",
+   "options": [
+    "Nothing",
+    "Causes a large current that trips protection",
+    "Increases voltage",
+    "Turns the motor faster"
+   ],
+   "answer": 1,
+   "why": "Low earth resistance lets high fault current flow, so the MCB, fuse or RCD disconnects quickly."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "protective earth",
+   "meaning": "The conductor that connects exposed metal parts to earth for safety. In drawings it is marked PE."
+  },
+  {
+   "term": "PE",
+   "meaning": "Short for protective earth. Every panel has a PE terminal or bar where all earth wires meet."
+  },
+  {
+   "term": "Bonding",
+   "meaning": "Connecting metal parts together with conductors so they are at the same voltage. It prevents shock between two touchable parts."
+  },
+  {
+   "term": "RCD",
+   "meaning": "Residual Current Device that trips when current leaking to earth exceeds about 30 mA. It protects people from electric shock."
+  },
+  {
+   "term": "MCB",
+   "meaning": "Miniature Circuit Breaker that trips on overload or short circuit. It needs a high fault current to trip quickly."
+  },
+  {
+   "term": "Earth pits",
+   "meaning": "Electrodes buried in the ground, often with salt and charcoal or chemical compound, that connect the earthing system to the soil."
+  },
+  {
+   "term": "earth resistance",
+   "meaning": "The resistance between the earthing system and the soil, measured with an earth tester. Lower is better."
+  },
+  {
+   "term": "continuity",
+   "meaning": "A complete, low-resistance path between two points. A multimeter beeps when it finds continuity."
+  }
+ ],
+ "try_today": "Open a switched-off appliance or panel and trace its green-yellow earth wire from the metal body to the plug or earth bar.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 6,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Earthing and grounding: PE, bonding and why it saves lives"
+}

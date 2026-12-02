@@ -1,0 +1,109 @@
+{
+ "title": "Active, reactive and apparent power",
+ "summary": "Active power (kW) does real work, reactive power (kVAR) only builds magnetic fields, and together they form apparent power (kVA); power factor tells how much of it is useful.",
+ "why_it_matters": "Low power factor means bigger cables, transformers and electricity bills for the same useful work.",
+ "key_points": [
+  "Active power, in kW, turns into motion, heat or light; it is what the energy meter mainly bills.",
+  "Reactive power, in kVAR, flows back and forth to build magnetic fields in motors and transformers.",
+  "Apparent power, in kVA, is what the supply must actually carry: kVA² = kW² + kVAR².",
+  "Power factor = kW ÷ kVA; 1.0 is perfect, lightly loaded motors can drop below 0.5."
+ ],
+ "field_example": {
+  "scenario": "A factory's electricity bill shows a penalty for low power factor of 0.82.",
+  "steps": [
+   "Check the power factor reading on the main incomer energy meter.",
+   "Find large motors running lightly loaded for long hours.",
+   "Install or repair the automatic capacitor bank (APFC panel)."
+  ]
+ },
+ "numbers": {
+  "title": "kVA needed for a load",
+  "working": [
+   "Load = 80 kW at power factor 0.8",
+   "kVA = kW ÷ PF = 80 ÷ 0.8 = 100 kVA"
+  ],
+  "result": "At PF 1.0 the same 80 kW needs only 80 kVA, so a smaller transformer and cables would do."
+ },
+ "mistakes": [
+  {
+   "mistake": "Sizing a transformer or generator in kW only",
+   "fix": "They are rated in kVA; divide kW by the power factor first."
+  },
+  {
+   "mistake": "Running big motors idle for hours",
+   "fix": "Switch them off or use VFDs; idle motors have very poor power factor."
+  }
+ ],
+ "pro_tip": "Check the APFC panel's capacitor steps every few months; blown capacitor fuses silently bring back the power factor penalty.",
+ "quiz": [
+  {
+   "q": "Which unit measures reactive power?",
+   "options": [
+    "kW",
+    "kVA",
+    "kVAR",
+    "kWh"
+   ],
+   "answer": 2,
+   "why": "Reactive power is measured in kilovolt-ampere reactive, kVAR."
+  },
+  {
+   "q": "A load takes 60 kW and 75 kVA. What is its power factor?",
+   "options": [
+    "0.6",
+    "0.8",
+    "1.25",
+    "0.75"
+   ],
+   "answer": 1,
+   "why": "PF = kW ÷ kVA = 60 ÷ 75 = 0.8."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Active power",
+   "meaning": "The real power that does useful work, measured in kW. Motors convert it into mechanical output and heaters into heat."
+  },
+  {
+   "term": "Reactive power",
+   "meaning": "Power that builds and releases magnetic or electric fields without doing useful work, measured in kVAR. Motors and transformers need it to operate."
+  },
+  {
+   "term": "Apparent power",
+   "meaning": "The total power the supply must deliver, in kVA, combining active and reactive power. Transformers and generators are rated in kVA."
+  },
+  {
+   "term": "Power factor",
+   "meaning": "The ratio of active to apparent power, between 0 and 1. A low value means extra current flows for the same work."
+  },
+  {
+   "term": "APFC panel",
+   "meaning": "Automatic Power Factor Correction panel that switches capacitor steps on and off to keep power factor near 1."
+  },
+  {
+   "term": "energy meter",
+   "meaning": "The meter that records electricity use in kWh and often kVAh and power factor. Utility bills are based on it."
+  },
+  {
+   "term": "capacitor bank",
+   "meaning": "A group of capacitors that supply reactive power locally, so it does not have to come from the grid."
+  }
+ ],
+ "try_today": "Look at an electricity bill or meter display and find the power factor value and any penalty or incentive linked to it.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 5,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Active, reactive and apparent power, and power factor"
+}

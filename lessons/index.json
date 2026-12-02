@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:27+05:30",
+ "updated": "2026-12-02T09:35+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -433,6 +433,134 @@
      "lang": "Hindi",
      "title": "वोल्टेज, करंट, रेज़िस्टेंस और पावर",
      "file": "lessons/002/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "of": 90,
+   "track": "Electrical Fundamentals",
+   "topic": "AC and DC supply, electrical frequency and phase sequence",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Supply characteristics engineers must check",
+     "file": "lessons/003/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "सप्लाई की वे बातें जो इंजीनियर को जाँचनी चाहिए",
+     "file": "lessons/003/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "AC vs DC, frequency and phase sequence",
+     "file": "lessons/003/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "AC बनाम DC, फ़्रीक्वेंसी और phase sequence",
+     "file": "lessons/003/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "of": 90,
+   "track": "Electrical Fundamentals",
+   "topic": "Single-phase vs three-phase systems, star and delta connections",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Star and delta: currents, power and system earthing",
+     "file": "lessons/004/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Star और delta: करंट, पावर और सिस्टम अर्थिंग",
+     "file": "lessons/004/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Single-phase, three-phase, star and delta",
+     "file": "lessons/004/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "सिंगल-फ़ेज़, थ्री-फ़ेज़, स्टार और डेल्टा",
+     "file": "lessons/004/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "of": 90,
+   "track": "Electrical Fundamentals",
+   "topic": "Active, reactive and apparent power, and power factor",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Power factor: displacement, distortion and correction",
+     "file": "lessons/005/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Power factor: displacement, distortion और correction",
+     "file": "lessons/005/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Active, reactive and apparent power",
+     "file": "lessons/005/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Active, reactive और apparent पावर",
+     "file": "lessons/005/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "of": 90,
+   "track": "Electrical Fundamentals",
+   "topic": "Earthing and grounding: PE, bonding and why it saves lives",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Earthing systems, bonding and EMC grounding",
+     "file": "lessons/006/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "अर्थिंग सिस्टम, bonding और EMC ग्राउंडिंग",
+     "file": "lessons/006/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Earthing: the wire that saves lives",
+     "file": "lessons/006/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "अर्थिंग: जान बचाने वाला तार",
+     "file": "lessons/006/beginner-Hindi.json"
     }
    ]
   },

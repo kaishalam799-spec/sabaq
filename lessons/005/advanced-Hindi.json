@@ -1,0 +1,114 @@
+{
+ "title": "Power factor: displacement, distortion और correction",
+ "summary": "True PF में displacement (phase angle) और distortion (harmonics) दोनों आते हैं; कैपेसिटर correction पहले को ठीक करता है और दूसरे को बिगाड़ भी सकता है।",
+ "why_it_matters": "भारत के कई राज्यों में बिल kVAh पर बनता है, इसलिए reactive और harmonic करंट दोनों सीधे पैसा ख़र्च करवाते हैं।",
+ "key_points": [
+  "Displacement PF = मूल V और I के बीच cos φ; true PF = P ÷ S, जिसमें harmonic करंट भी शामिल हैं।",
+  "True PF ≈ cos φ ÷ √(1 + THDi²); बिना choke वाले six-pulse VFD का cos φ 0.97 पर true PF लगभग 0.7 हो सकता है।",
+  "ज़रूरी कैपेसिटर kVAR = P × (tan φ1 − tan φ2); APFC को स्मूद कंट्रोल के लिए 5–8 स्टेप में बाँटें।",
+  "कैपेसिटर और ट्रांसफ़ॉर्मर मिलकर resonance बनाते हैं; ज़्यादा harmonics पर detuned reactors लगाएँ, आमतौर पर 7% (189 Hz ट्यूनिंग)।"
+ ],
+ "field_example": {
+  "scenario": "कई VFD जोड़ने के बाद APFC के कैपेसिटर ख़राब होने लगे और फ़्यूज़ बार-बार उड़ते हैं।",
+  "steps": [
+   "Power quality analyser से THDv, THDi और कैपेसिटर करंट लॉग करें।",
+   "ट्रांसफ़ॉर्मर के साथ 5th या 7th harmonic के पास resonance जाँचें।",
+   "साधारण कैपेसिटर की जगह 7% detuned स्टेप लगाएँ या active harmonic filter जोड़ें।"
+  ]
+ },
+ "numbers": {
+  "title": "PF 0.80 से 0.98 करने के लिए कैपेसिटर kVAR",
+  "working": [
+   "P = 400 kW; tan(acos 0.80) = 0.75; tan(acos 0.98) = 0.203",
+   "Qc = 400 × (0.75 − 0.203) = 219 kVAR",
+   "लगभग 225–250 kVAR चुनें, स्टेप जैसे 25 + 50 × 4"
+  ],
+  "result": "लगभग 220 kVAR के स्विच होने वाले कैपेसिटर प्लांट को overcorrection के बिना unity PF के पास ले आते हैं।"
+ },
+ "mistakes": [
+  {
+   "mistake": "VFD वाले बस पर साधारण कैपेसिटर जोड़ना",
+   "fix": "पहले harmonics नापें; detuned reactors या active filter लगाएँ।"
+  },
+  {
+   "mistake": "हल्के लोड वाले ट्रांसफ़ॉर्मर पर fixed कैपेसिटर",
+   "fix": "Leading PF वोल्टेज बढ़ाता है; automatic स्विच होने वाले स्टेप लगाएँ।"
+  }
+ ],
+ "pro_tip": "हर महीने बिल का kVAh और kWh मिलाएँ; बढ़ता अनुपात शुरुआती चेतावनी है कि APFC या उसके contactor फ़ेल हो रहे हैं।",
+ "quiz": [
+  {
+   "q": "Displacement PF 0.95 और THDi 100% है। True PF लगभग कितना?",
+   "options": [
+    "0.95",
+    "0.67",
+    "0.48",
+    "1.0"
+   ],
+   "answer": 1,
+   "why": "True PF ≈ 0.95 ÷ √(1 + 1²) = 0.95 ÷ 1.414 ≈ 0.67।"
+  },
+  {
+   "q": "कैपेसिटर के साथ 7% detuned reactors क्यों लगाते हैं?",
+   "options": [
+    "kVAR बढ़ाने",
+    "Resonance को 5th harmonic से नीचे ट्यून करने",
+    "लागत घटाने",
+    "वोल्टेज बढ़ाने"
+   ],
+   "answer": 1,
+   "why": "7% reactor सर्किट को लगभग 189 Hz पर ट्यून करते हैं, 250 Hz से नीचे, ताकि कैपेसिटर 5th harmonic के साथ resonance न करें।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Displacement PF",
+   "meaning": "सिर्फ़ मूल वोल्टेज और करंट के phase shift से आने वाला power factor, cos φ। कैपेसिटर यही हिस्सा ठीक करते हैं।"
+  },
+  {
+   "term": "True PF",
+   "meaning": "असली पावर को harmonics समेत कुल apparent पावर से भाग देने पर मिलने वाला PF। सप्लाई असल में यही महसूस करती है।"
+  },
+  {
+   "term": "THDi",
+   "meaning": "करंट का total harmonic distortion, मूल करंट के प्रतिशत में। VFD और SMPS इसे बनाते हैं।"
+  },
+  {
+   "term": "THDv",
+   "meaning": "वोल्टेज का total harmonic distortion। ज़्यादा THDv उसी बस के दूसरे उपकरणों को परेशान करता है।"
+  },
+  {
+   "term": "kVAh",
+   "meaning": "Apparent ऊर्जा। kVAh पर बिलिंग कम power factor की क़ीमत अपने आप वसूलती है, क्योंकि तब kVAh, kWh से ज़्यादा होता है।"
+  },
+  {
+   "term": "detuned reactors",
+   "meaning": "कैपेसिटर के साथ series में लगे inductor, जो resonance को मुख्य harmonics से नीचे खिसकाकर कैपेसिटर बचाते हैं।"
+  },
+  {
+   "term": "resonance",
+   "meaning": "ऐसी स्थिति जिसमें कैपेसिटर और सिस्टम का inductance किसी harmonic को बढ़ा देते हैं, जिससे ओवरवोल्टेज और कैपेसिटर फ़ेलियर होता है।"
+  },
+  {
+   "term": "active harmonic filter",
+   "meaning": "पावर इलेक्ट्रॉनिक डिवाइस जो बस पर नापे गए harmonics को काटने के लिए उल्टा करंट डालता है।"
+  }
+ ],
+ "try_today": "हाल के बिल से kWh ÷ kVAh निकालें, फिर अपने प्लांट का PF 0.98 करने के लिए ज़रूरी kVAR का अनुमान लगाएँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 5,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Electrical Fundamentals",
+ "topic": "Active, reactive and apparent power, and power factor"
+}

@@ -1,0 +1,114 @@
+{
+ "title": "Earthing systems, bonding and EMC grounding",
+ "summary": "Safety earthing ensures disconnection within required times, while functional and EMC grounding keep signals clean; designs must satisfy both without creating loops.",
+ "why_it_matters": "Poor earthing causes both electrocution risk and the hardest-to-find noise problems on encoders, networks and analog signals.",
+ "key_points": [
+  "TN systems rely on low fault-loop impedance: IEC 60364 requires 0.4 s disconnection for final circuits up to 32 A at 230 V.",
+  "IEC 60204-1 requires a protective bonding circuit with continuity tested; PE conductors sized from phase conductors per its tables.",
+  "VFD drives leak high-frequency currents; use 360° shield clamps at both ends and a star-point PE bar to keep noise off signal grounds.",
+  "Connect 0 V of 24 V control circuits to PE at one point (IEC 60204-1) so earth faults trip or are detected rather than causing unwanted starts."
+ ],
+ "field_example": {
+  "scenario": "Encoder counts jump whenever a nearby 37 kW VFD runs.",
+  "steps": [
+   "Verify motor cable shield is clamped 360° at both drive and motor ends.",
+   "Check equipotential bonding between motor frame, machine bed and panel PE bar.",
+   "Route encoder cable away from motor cables and terminate its shield properly."
+  ]
+ },
+ "numbers": {
+  "title": "Does a 16 A C-curve MCB trip in time?",
+  "working": [
+   "C-curve magnetic trip at 10 × In = 160 A",
+   "Needed Zs ≤ 230 ÷ 160 = 1.44 Ω",
+   "Measured Zs = 1.9 Ω → fault current ≈ 121 A, below magnetic trip"
+  ],
+  "result": "Disconnection time is not met; increase PE size, shorten the run, or add an RCD."
+ },
+ "mistakes": [
+  {
+   "mistake": "Bonding 0 V to PE at several places",
+   "fix": "Use one deliberate 0 V–PE link and document it."
+  },
+  {
+   "mistake": "Shield 'pigtails' twisted to a terminal",
+   "fix": "Use 360° clamps; pigtails act as antennas at high frequency."
+  }
+ ],
+ "pro_tip": "Measure fault loop impedance at the farthest socket of each circuit during commissioning; a datasheet calculation is not proof.",
+ "quiz": [
+  {
+   "q": "Maximum Zs for a B16 MCB (5 × In magnetic trip) at 230 V?",
+   "options": [
+    "2.87 Ω",
+    "1.44 Ω",
+    "14.4 Ω",
+    "0.5 Ω"
+   ],
+   "answer": 0,
+   "why": "Trip current 80 A, so Zs ≤ 230 ÷ 80 = 2.87 Ω."
+  },
+  {
+   "q": "Why bond 24 V control 0 V to PE?",
+   "options": [
+    "To save wire",
+    "So earth faults are detected instead of causing unintended operation",
+    "To increase voltage",
+    "Required for DC only"
+   ],
+   "answer": 1,
+   "why": "With 0 V earthed, an earth fault on the + side creates fault current and trips protection, rather than energizing a coil unexpectedly."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "fault-loop impedance",
+   "meaning": "The total impedance of the path a fault current takes, written Zs. It decides how much current flows and whether protection trips fast enough."
+  },
+  {
+   "term": "IEC 60364",
+   "meaning": "The international standard for low-voltage electrical installations, including earthing and disconnection times."
+  },
+  {
+   "term": "IEC 60204-1",
+   "meaning": "The machinery electrical standard covering protective bonding, PE sizing and control circuit earthing."
+  },
+  {
+   "term": "protective bonding circuit",
+   "meaning": "All PE conductors and bonding connections of a machine. Its continuity must be verified before handover."
+  },
+  {
+   "term": "equipotential bonding",
+   "meaning": "Connecting metal structures together so they share the same potential, preventing shock and reducing noise currents."
+  },
+  {
+   "term": "360° shield clamps",
+   "meaning": "Clamps that grip the whole cable screen circumference to a grounded plate. They give low impedance at high frequency."
+  },
+  {
+   "term": "Zs",
+   "meaning": "Earth fault loop impedance measured at a point in the circuit with a loop tester."
+  },
+  {
+   "term": "C-curve",
+   "meaning": "An MCB characteristic that trips magnetically at 5–10 times rated current, used for motors and inductive loads."
+  }
+ ],
+ "try_today": "Look at one VFD installation and check whether its motor cable shield is clamped 360° at both ends or only twisted into a pigtail.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 6,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Earthing and grounding: PE, bonding and why it saves lives"
+}

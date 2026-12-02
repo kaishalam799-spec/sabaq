@@ -9,10 +9,20 @@
   "meaning": "Sensors with separate wires for supply, 0 V and signal. Most proximity and photoelectric sensors in factories are 3-wire DC types.",
   "lesson": 36
  },
+ "360° shield clamps": {
+  "term": "360° shield clamps",
+  "meaning": "Clamps that grip the whole cable screen circumference to a grounded plate. They give low impedance at high frequency.",
+  "lesson": 6
+ },
  "8e1": {
   "term": "8E1",
   "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults.",
   "lesson": 1
+ },
+ "ac": {
+  "term": "AC",
+  "meaning": "Alternating current, which reverses direction many times a second. Mains power from the grid is AC.",
+  "lesson": 3
  },
  "ac-3": {
   "term": "AC-3",
@@ -24,6 +34,26 @@
   "meaning": "Utilization category for inching, plugging and reversing motors. It is the most severe duty and gives the lowest rated current and life.",
   "lesson": 25
  },
+ "active harmonic filter": {
+  "term": "active harmonic filter",
+  "meaning": "A power electronic device that injects opposite currents to cancel harmonics measured on the bus.",
+  "lesson": 5
+ },
+ "active power": {
+  "term": "Active power",
+  "meaning": "The real power that does useful work, measured in kW. Motors convert it into mechanical output and heaters into heat.",
+  "lesson": 5
+ },
+ "apfc panel": {
+  "term": "APFC panel",
+  "meaning": "Automatic Power Factor Correction panel that switches capacitor steps on and off to keep power factor near 1.",
+  "lesson": 5
+ },
+ "apparent power": {
+  "term": "Apparent power",
+  "meaning": "The total power the supply must deliver, in kVA, combining active and reactive power. Transformers and generators are rated in kVA.",
+  "lesson": 5
+ },
  "baud rate": {
   "term": "baud rate",
   "meaning": "The speed of the line in bits per second, such as 9600 or 19200. Every device on the line must use the same value.",
@@ -34,15 +64,35 @@
   "meaning": "A resistor added across an input to carry leakage current and pull the voltage down. It ensures the input reads OFF when the sensor is OFF.",
   "lesson": 36
  },
+ "bonding": {
+  "term": "Bonding",
+  "meaning": "Connecting metal parts together with conductors so they are at the same voltage. It prevents shock between two touchable parts.",
+  "lesson": 6
+ },
  "brownout": {
   "term": "brownout",
   "meaning": "A short dip in supply voltage that can reset PLCs, HMIs or sensors without fully switching them off.",
   "lesson": 2
  },
+ "c-curve": {
+  "term": "C-curve",
+  "meaning": "An MCB characteristic that trips magnetically at 5–10 times rated current, used for motors and inductive loads.",
+  "lesson": 6
+ },
+ "capacitor bank": {
+  "term": "capacitor bank",
+  "meaning": "A group of capacitors that supply reactive power locally, so it does not have to come from the grid.",
+  "lesson": 5
+ },
  "character times": {
   "term": "character times",
   "meaning": "The time to send one byte including start, parity and stop bits, 11 bits in Modbus RTU. Frame timing rules such as 3.5 characters of silence are counted in these units.",
   "lesson": 1
+ },
+ "clamp meter": {
+  "term": "clamp meter",
+  "meaning": "A meter that measures current by clamping around a single conductor, without breaking the circuit.",
+  "lesson": 4
  },
  "coil voltage": {
   "term": "coil voltage",
@@ -53,6 +103,11 @@
   "term": "contactor",
   "meaning": "A large relay made for switching motors, heaters and other high-current loads. It is the main switching device in motor starters.",
   "lesson": 25
+ },
+ "continuity": {
+  "term": "continuity",
+  "meaning": "A complete, low-resistance path between two points. A multimeter beeps when it finds continuity.",
+  "lesson": 6
  },
  "crc": {
   "term": "CRC",
@@ -74,15 +129,55 @@
   "meaning": "Wiring where the cable goes from the first device to the second, then to the third, in one line. RS-485 needs this layout to keep signals clean.",
   "lesson": 1
  },
+ "dc": {
+  "term": "DC",
+  "meaning": "Direct current, which flows in one direction with fixed polarity. Batteries and 24 V control supplies give DC.",
+  "lesson": 3
+ },
+ "dc ripple": {
+  "term": "DC ripple",
+  "meaning": "The small AC variation left on a DC supply after rectification. Too much ripple disturbs analog signals and electronics.",
+  "lesson": 3
+ },
+ "delta": {
+  "term": "Delta",
+  "meaning": "A connection where the three windings form a triangle. Each winding then gets the full line-to-line voltage.",
+  "lesson": 4
+ },
  "derating": {
   "term": "derating",
   "meaning": "Reducing a component's usable rating because of high temperature, altitude or other conditions. Vendors publish derating curves in datasheets.",
   "lesson": 25
  },
+ "detuned reactors": {
+  "term": "detuned reactors",
+  "meaning": "Inductors in series with capacitors that shift resonance below the dominant harmonics, protecting the capacitors.",
+  "lesson": 5
+ },
+ "displacement pf": {
+  "term": "Displacement PF",
+  "meaning": "Power factor due only to the phase shift between fundamental voltage and current, written cos φ. Capacitors correct this part.",
+  "lesson": 5
+ },
+ "dyn11": {
+  "term": "Dyn11",
+  "meaning": "A transformer vector group: delta primary, star secondary with neutral, 30° phase shift. It is standard for LV distribution.",
+  "lesson": 4
+ },
  "earth fault": {
   "term": "earth fault",
   "meaning": "An unintended connection between a live conductor and earth. In control circuits it can make signals read falsely ON or OFF depending on the wiring.",
   "lesson": 36
+ },
+ "earth pits": {
+  "term": "Earth pits",
+  "meaning": "Electrodes buried in the ground, often with salt and charcoal or chemical compound, that connect the earthing system to the soil.",
+  "lesson": 6
+ },
+ "earth resistance": {
+  "term": "earth resistance",
+  "meaning": "The resistance between the earthing system and the soil, measured with an earth tester. Lower is better.",
+  "lesson": 6
  },
  "electrical life": {
   "term": "electrical life",
@@ -94,6 +189,11 @@
   "meaning": "A meter that measures voltage, current and kWh in a panel. Many have a Modbus RTU port so a PLC or SCADA can read the values.",
   "lesson": 1
  },
+ "equipotential bonding": {
+  "term": "equipotential bonding",
+  "meaning": "Connecting metal structures together so they share the same potential, preventing shock and reducing noise currents.",
+  "lesson": 6
+ },
  "et 200sp": {
   "term": "ET 200SP",
   "meaning": "Siemens' compact distributed I/O system, usually on PROFINET. It offers both sinking and sourcing digital input modules.",
@@ -104,10 +204,20 @@
   "meaning": "A pull-up and pull-down resistor pair that holds the idle bus in a defined state. Without it, receivers can read noise as data when no device is transmitting.",
   "lesson": 1
  },
+ "fault-loop impedance": {
+  "term": "fault-loop impedance",
+  "meaning": "The total impedance of the path a fault current takes, written Zs. It decides how much current flows and whether protection trips fast enough.",
+  "lesson": 6
+ },
  "fc03": {
   "term": "FC03",
   "meaning": "Modbus function code 3, Read Holding Registers. It reads up to 125 consecutive 16-bit registers in one request.",
   "lesson": 1
+ },
+ "frequency": {
+  "term": "Frequency",
+  "meaning": "How many full AC cycles happen each second, measured in hertz (Hz). Motor speed depends directly on it.",
+  "lesson": 3
  },
  "heatsink": {
   "term": "heatsink",
@@ -123,6 +233,16 @@
   "term": "holding register",
   "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers.",
   "lesson": 1
+ },
+ "iec 60204-1": {
+  "term": "IEC 60204-1",
+  "meaning": "The standard for the electrical equipment of machines. It sets supply tolerances, wiring colours, protection and control circuit rules.",
+  "lesson": 3
+ },
+ "iec 60364": {
+  "term": "IEC 60364",
+  "meaning": "The international standard for low-voltage electrical installations, including earthing and disconnection times.",
+  "lesson": 6
  },
  "iec 60947-4-1": {
   "term": "IEC 60947-4-1",
@@ -179,10 +299,30 @@
   "meaning": "Variation in timing from one cycle to the next. Scan jitter turns a fixed reaction time into a range, which matters for fast reject and cut-off systems.",
   "lesson": 48
  },
+ "kvah": {
+  "term": "kVAh",
+  "meaning": "Apparent energy. Billing on kVAh charges for poor power factor automatically, since kVAh exceeds kWh when PF is low.",
+  "lesson": 5
+ },
+ "line voltage": {
+  "term": "line voltage",
+  "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India.",
+  "lesson": 4
+ },
+ "loto": {
+  "term": "LOTO",
+  "meaning": "Lockout/tagout, the procedure of isolating, locking and tagging energy sources before work, so no one can switch them on.",
+  "lesson": 3
+ },
  "master": {
   "term": "master",
   "meaning": "The device that starts every conversation on a Modbus network, usually a PLC, HMI or SCADA computer. Only one master is allowed on a Modbus RTU line.",
   "lesson": 1
+ },
+ "mcb": {
+  "term": "MCB",
+  "meaning": "Miniature Circuit Breaker that trips on overload or short circuit. It needs a high fault current to trip quickly.",
+  "lesson": 6
  },
  "mirror contacts": {
   "term": "mirror contacts",
@@ -193,6 +333,21 @@
   "term": "Modbus RTU",
   "meaning": "A simple, very common protocol where a master asks numbered questions and devices reply in compact binary messages. It is used on drives, energy meters, temperature controllers and PLCs.",
   "lesson": 1
+ },
+ "nameplate": {
+  "term": "nameplate",
+  "meaning": "The metal label on a motor with its voltage, current, power, speed and connection. Always read it before wiring.",
+  "lesson": 4
+ },
+ "nema mg1": {
+  "term": "NEMA MG1",
+  "meaning": "The US standard for motors and generators. It gives a derating curve for motors on unbalanced supplies.",
+  "lesson": 3
+ },
+ "neutral": {
+  "term": "neutral",
+  "meaning": "The return conductor connected to the star point of the transformer. It normally carries current, unlike earth.",
+  "lesson": 4
  },
  "no/nc": {
   "term": "NO/NC",
@@ -224,6 +379,36 @@
   "meaning": "An extra check bit in each character (even, odd or none). If one device is set to even and another to none, they cannot understand each other.",
   "lesson": 1
  },
+ "pe": {
+  "term": "PE",
+  "meaning": "Short for protective earth. Every panel has a PE terminal or bar where all earth wires meet.",
+  "lesson": 6
+ },
+ "pf": {
+  "term": "PF",
+  "meaning": "Power factor, the ratio of real power to apparent power. It appears in every three-phase power calculation.",
+  "lesson": 4
+ },
+ "phase sequence": {
+  "term": "Phase sequence",
+  "meaning": "The order in which the three phases reach their peak, such as R-Y-B. It sets the rotation direction of three-phase motors.",
+  "lesson": 3
+ },
+ "phase sequence meter": {
+  "term": "phase sequence meter",
+  "meaning": "A tester that shows whether the phase order is correct (clockwise) or reversed. It is used before connecting motors and pumps.",
+  "lesson": 3
+ },
+ "phase voltage": {
+  "term": "phase voltage",
+  "meaning": "The voltage across one winding or between a line and neutral, about 230 V in India.",
+  "lesson": 4
+ },
+ "phase-loss": {
+  "term": "Phase-loss",
+  "meaning": "Loss of one supply phase, also called single-phasing. A running motor then draws high current and can burn out.",
+  "lesson": 3
+ },
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, an industrial computer that reads sensors and switches motors, valves and lamps. It is the brain of most machines and process lines.",
@@ -239,10 +424,25 @@
   "meaning": "The rate of doing work or making heat, measured in watts (W). For DC it is volts × amps.",
   "lesson": 2
  },
+ "power factor": {
+  "term": "Power factor",
+  "meaning": "The ratio of active to apparent power, between 0 and 1. A low value means extra current flows for the same work.",
+  "lesson": 5
+ },
  "process image": {
   "term": "process image",
   "meaning": "The memory copy of inputs and outputs that a PLC updates once per cycle. Logic reads and writes the image, so data stays consistent through the scan.",
   "lesson": 48
+ },
+ "protective bonding circuit": {
+  "term": "protective bonding circuit",
+  "meaning": "All PE conductors and bonding connections of a machine. Its continuity must be verified before handover.",
+  "lesson": 6
+ },
+ "protective earth": {
+  "term": "protective earth",
+  "meaning": "The conductor that connects exposed metal parts to earth for safety. In drawings it is marked PE.",
+  "lesson": 6
  },
  "proximity sensor": {
   "term": "proximity sensor",
@@ -253,6 +453,16 @@
   "term": "RC snubbers",
   "meaning": "A resistor and capacitor in series placed across a coil or contact to absorb voltage spikes. They protect contacts and reduce electrical noise.",
   "lesson": 25
+ },
+ "rcd": {
+  "term": "RCD",
+  "meaning": "Residual Current Device that trips when current leaking to earth exceeds about 30 mA. It protects people from electric shock.",
+  "lesson": 6
+ },
+ "reactive power": {
+  "term": "Reactive power",
+  "meaning": "Power that builds and releases magnetic or electric fields without doing useful work, measured in kVAR. Motors and transformers need it to operate.",
+  "lesson": 5
  },
  "relay": {
   "term": "relay",
@@ -269,6 +479,11 @@
   "meaning": "How much a material opposes current, measured in ohms (Ω). Coils, heaters and long wires all have resistance.",
   "lesson": 2
  },
+ "resonance": {
+  "term": "resonance",
+  "meaning": "A condition where capacitor and system inductance amplify a harmonic, causing overvoltage and capacitor failure.",
+  "lesson": 5
+ },
  "rpi": {
   "term": "RPI",
   "meaning": "Requested Packet Interval in Rockwell systems, the rate at which an I/O module or device exchanges data. It runs independently of the task scan.",
@@ -284,6 +499,11 @@
   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom.",
   "lesson": 48
  },
+ "saturates": {
+  "term": "saturates",
+  "meaning": "When a motor's iron cannot carry more magnetic flux, current rises sharply and heat increases.",
+  "lesson": 3
+ },
  "scan time": {
   "term": "scan time",
   "meaning": "The time a PLC takes to complete one loop of input read, logic solve and output write. It is shown in the PLC's diagnostics and is usually a few milliseconds.",
@@ -298,6 +518,11 @@
   "term": "shielded twisted pair",
   "meaning": "A twisted pair cable with a foil or braid screen around it. On RS-485 the shield is usually bonded to PE at one point to drain noise from nearby motor cables.",
   "lesson": 1
+ },
+ "single-phase": {
+  "term": "Single-phase",
+  "meaning": "A supply with one live wire and a neutral, 230 V in India. It powers homes, offices and small equipment.",
+  "lesson": 4
  },
  "sinking": {
   "term": "sinking",
@@ -334,6 +559,16 @@
   "meaning": "Short for solid-state relay. Widely used for heater control in plastic machines, ovens and packaging sealers.",
   "lesson": 25
  },
+ "star": {
+  "term": "Star",
+  "meaning": "A connection where one end of each of the three windings joins at a common star point. Each winding then gets the phase voltage.",
+  "lesson": 4
+ },
+ "star-delta": {
+  "term": "star-delta",
+  "meaning": "A starting method that runs a delta motor in star first to cut starting current to one third, then switches to delta.",
+  "lesson": 4
+ },
  "state machine": {
   "term": "state machine",
   "meaning": "Code organized as numbered steps, where each scan checks only the current step's conditions. It lets long sequences run without blocking the scan.",
@@ -344,6 +579,21 @@
   "meaning": "A 120 Ω resistor across A and B at each end of the cable. It absorbs the signal at the end so it does not bounce back and corrupt data.",
   "lesson": 1
  },
+ "thdi": {
+  "term": "THDi",
+  "meaning": "Total harmonic distortion of current, the harmonic current as a percentage of the fundamental. VFDs and SMPS create it.",
+  "lesson": 5
+ },
+ "thdv": {
+  "term": "THDv",
+  "meaning": "Total harmonic distortion of voltage. High THDv disturbs other equipment on the same bus.",
+  "lesson": 5
+ },
+ "three-phase": {
+  "term": "three-phase",
+  "meaning": "A supply with three AC voltages shifted by 120°. Factories use it to run motors and big loads efficiently.",
+  "lesson": 3
+ },
  "tia-485": {
   "term": "TIA-485",
   "meaning": "The current name of the RS-485 electrical standard (formerly EIA-485). It defines differential signalling, driver levels and the unit load concept.",
@@ -353,6 +603,26 @@
   "term": "Tj",
   "meaning": "Junction temperature, the temperature inside the semiconductor. Exceeding the maximum Tj destroys the SSR.",
   "lesson": 25
+ },
+ "tn-c-s": {
+  "term": "TN-C-S",
+  "meaning": "An earthing system where neutral and earth share one conductor (PEN) for part of the route, then split. Common in Indian supplies.",
+  "lesson": 4
+ },
+ "tn-s": {
+  "term": "TN-S",
+  "meaning": "An earthing system where neutral and protective earth are separate conductors from the transformer onward. It gives clean earthing for electronics.",
+  "lesson": 4
+ },
+ "triplen harmonics": {
+  "term": "Triplen harmonics",
+  "meaning": "Harmonics at multiples of three times the fundamental, such as 150 Hz. They add up in the neutral instead of cancelling.",
+  "lesson": 4
+ },
+ "true pf": {
+  "term": "true PF",
+  "meaning": "Real power divided by total apparent power including harmonics. It is what the supply actually experiences.",
+  "lesson": 5
  },
  "turnaround": {
   "term": "turnaround",
@@ -368,6 +638,11 @@
   "term": "unit load",
   "meaning": "The standard input load of one RS-485 receiver. A segment can drive 32 unit loads, so lower-load transceivers allow more devices on one segment.",
   "lesson": 1
+ },
+ "v/f": {
+  "term": "V/f",
+  "meaning": "Volts per hertz, the ratio that sets magnetic flux in an induction motor. Keeping it constant prevents saturation and overheating.",
+  "lesson": 3
  },
  "valve island": {
   "term": "valve island",
@@ -389,6 +664,11 @@
   "meaning": "The voltage lost along a cable because of its resistance, equal to current × cable resistance. Too much drop makes far devices misbehave.",
   "lesson": 2
  },
+ "voltage unbalance": {
+  "term": "Voltage unbalance",
+  "meaning": "Difference between the three line voltages, given as a percentage. Small unbalance causes large extra motor heating.",
+  "lesson": 3
+ },
  "watchdog": {
   "term": "watchdog",
   "meaning": "A timer that faults the CPU if a scan takes too long. It protects the machine from a PLC stuck in a loop.",
@@ -398,5 +678,15 @@
   "term": "zero-cross",
   "meaning": "An SSR type that turns on only when the AC voltage passes through zero. It reduces electrical noise when switching heaters.",
   "lesson": 25
+ },
+ "zs": {
+  "term": "Zs",
+  "meaning": "Earth fault loop impedance measured at a point in the circuit with a loop tester.",
+  "lesson": 6
+ },
+ "√3": {
+  "term": "√3",
+  "meaning": "The square root of 3, about 1.732. It links line and phase quantities in three-phase systems because the phases are 120° apart.",
+  "lesson": 4
  }
 }

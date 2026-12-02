@@ -9,10 +9,20 @@
   "meaning": "ऐसे सेंसर जिनमें सप्लाई, 0 V और सिग्नल के लिए अलग तार होते हैं। फ़ैक्टरी के ज़्यादातर proximity और photoelectric सेंसर 3-wire DC होते हैं।",
   "lesson": 36
  },
+ "360° shield clamps": {
+  "term": "360° shield clamps",
+  "meaning": "ऐसे क्लैम्प जो केबल स्क्रीन को पूरी गोलाई में ग्राउंडेड प्लेट से पकड़ते हैं। हाई फ़्रीक्वेंसी पर कम impedance देते हैं।",
+  "lesson": 6
+ },
  "8e1": {
   "term": "8E1",
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
   "lesson": 1
+ },
+ "ac": {
+  "term": "AC",
+  "meaning": "Alternating current, जो हर सेकंड कई बार दिशा बदलता है। ग्रिड से आने वाली मेन बिजली AC है।",
+  "lesson": 3
  },
  "ac-3": {
   "term": "AC-3",
@@ -24,6 +34,26 @@
   "meaning": "मोटर की inching, plugging और reversing की utilization category। यह सबसे कठिन ड्यूटी है और इसमें रेटेड करंट और लाइफ़ सबसे कम होती है।",
   "lesson": 25
  },
+ "active harmonic filter": {
+  "term": "active harmonic filter",
+  "meaning": "पावर इलेक्ट्रॉनिक डिवाइस जो बस पर नापे गए harmonics को काटने के लिए उल्टा करंट डालता है।",
+  "lesson": 5
+ },
+ "active power": {
+  "term": "Active power",
+  "meaning": "असली पावर जो उपयोगी काम करती है, kW में। मोटर इसे यांत्रिक काम में और हीटर गर्मी में बदलते हैं।",
+  "lesson": 5
+ },
+ "apfc panel": {
+  "term": "APFC panel",
+  "meaning": "Automatic Power Factor Correction पैनल, जो power factor को 1 के पास रखने के लिए कैपेसिटर स्टेप चालू-बंद करता है।",
+  "lesson": 5
+ },
+ "apparent power": {
+  "term": "Apparent power",
+  "meaning": "सप्लाई को देनी पड़ने वाली कुल पावर, kVA में, जिसमें active और reactive दोनों शामिल हैं। ट्रांसफ़ॉर्मर और जनरेटर की रेटिंग kVA में होती है।",
+  "lesson": 5
+ },
  "baud rate": {
   "term": "baud rate",
   "meaning": "लाइन की स्पीड, बिट प्रति सेकंड में, जैसे 9600 या 19200। लाइन पर हर डिवाइस का baud rate एक जैसा होना चाहिए।",
@@ -34,15 +64,35 @@
   "meaning": "इनपुट के आर-पार लगाया गया रेज़िस्टर जो leakage current को रास्ता देकर वोल्टेज नीचे रखता है। इससे सेंसर OFF होने पर इनपुट पक्का OFF पढ़ता है।",
   "lesson": 36
  },
+ "bonding": {
+  "term": "Bonding",
+  "meaning": "धातु हिस्सों को तार से आपस में जोड़ना ताकि उनका वोल्टेज एक जैसा रहे। इससे दो छूने लायक हिस्सों के बीच करंट नहीं लगता।",
+  "lesson": 6
+ },
  "brownout": {
   "term": "brownout",
   "meaning": "सप्लाई वोल्टेज में छोटी गिरावट, जो PLC, HMI या सेंसर को पूरी तरह बंद किए बिना रीसेट कर देती है।",
   "lesson": 2
  },
+ "c-curve": {
+  "term": "C-curve",
+  "meaning": "MCB की ऐसी विशेषता जो रेटेड करंट के 5–10 गुना पर मैग्नेटिक ट्रिप करती है, मोटर और inductive लोड के लिए।",
+  "lesson": 6
+ },
+ "capacitor bank": {
+  "term": "capacitor bank",
+  "meaning": "कैपेसिटर का समूह जो reactive power वहीं पर देता है, ताकि उसे ग्रिड से न लेना पड़े।",
+  "lesson": 5
+ },
  "character times": {
   "term": "character times",
   "meaning": "एक बाइट भेजने का समय, start, parity और stop बिट मिलाकर, Modbus RTU में 11 बिट। 3.5 अक्षर की खामोशी जैसे टाइमिंग नियम इसी इकाई में गिने जाते हैं।",
   "lesson": 1
+ },
+ "clamp meter": {
+  "term": "clamp meter",
+  "meaning": "ऐसा मीटर जो सर्किट तोड़े बिना एक तार के चारों ओर क्लैम्प लगाकर करंट नापता है।",
+  "lesson": 4
  },
  "coil voltage": {
   "term": "coil voltage",
@@ -53,6 +103,11 @@
   "term": "contactor",
   "meaning": "मोटर, हीटर और बड़े करंट वाले लोड के लिए बना बड़ा relay। मोटर स्टार्टर का मुख्य स्विच यही होता है।",
   "lesson": 25
+ },
+ "continuity": {
+  "term": "continuity",
+  "meaning": "दो पॉइंट के बीच पूरा, कम रेज़िस्टेंस वाला रास्ता। Continuity मिलने पर मल्टीमीटर बीप करता है।",
+  "lesson": 6
  },
  "crc": {
   "term": "CRC",
@@ -74,15 +129,55 @@
   "meaning": "वायरिंग जिसमें केबल पहले डिवाइस से दूसरे, फिर तीसरे तक एक लाइन में जाती है। RS-485 में सिग्नल साफ़ रखने के लिए यही तरीका ज़रूरी है।",
   "lesson": 1
  },
+ "dc": {
+  "term": "DC",
+  "meaning": "Direct current, जो तय polarity के साथ एक ही दिशा में बहता है। बैटरी और 24 V कंट्रोल सप्लाई DC देती हैं।",
+  "lesson": 3
+ },
+ "dc ripple": {
+  "term": "DC ripple",
+  "meaning": "Rectification के बाद DC सप्लाई पर बचा छोटा AC उतार-चढ़ाव। ज़्यादा ripple एनालॉग सिग्नल और इलेक्ट्रॉनिक्स को परेशान करता है।",
+  "lesson": 3
+ },
+ "delta": {
+  "term": "Delta",
+  "meaning": "ऐसा कनेक्शन जिसमें तीनों windings त्रिकोण बनाती हैं। हर winding को पूरा line-to-line वोल्टेज मिलता है।",
+  "lesson": 4
+ },
  "derating": {
   "term": "derating",
   "meaning": "ज़्यादा तापमान, ऊँचाई या दूसरी परिस्थितियों के कारण किसी पार्ट की उपयोगी रेटिंग घटाना। वेंडर datasheet में derating कर्व देते हैं।",
   "lesson": 25
  },
+ "detuned reactors": {
+  "term": "detuned reactors",
+  "meaning": "कैपेसिटर के साथ series में लगे inductor, जो resonance को मुख्य harmonics से नीचे खिसकाकर कैपेसिटर बचाते हैं।",
+  "lesson": 5
+ },
+ "displacement pf": {
+  "term": "Displacement PF",
+  "meaning": "सिर्फ़ मूल वोल्टेज और करंट के phase shift से आने वाला power factor, cos φ। कैपेसिटर यही हिस्सा ठीक करते हैं।",
+  "lesson": 5
+ },
+ "dyn11": {
+  "term": "Dyn11",
+  "meaning": "ट्रांसफ़ॉर्मर vector group: delta प्राइमरी, न्यूट्रल वाला star सेकंडरी, 30° phase shift। LV डिस्ट्रीब्यूशन का स्टैंडर्ड।",
+  "lesson": 4
+ },
  "earth fault": {
   "term": "earth fault",
   "meaning": "किसी लाइव तार और earth के बीच अनचाहा कनेक्शन। कंट्रोल सर्किट में यह वायरिंग के हिसाब से सिग्नल को गलत ON या OFF दिखा सकता है।",
   "lesson": 36
+ },
+ "earth pits": {
+  "term": "Earth pits",
+  "meaning": "ज़मीन में गाड़े गए इलेक्ट्रोड, अक्सर नमक और कोयले या केमिकल कंपाउंड के साथ, जो अर्थिंग सिस्टम को मिट्टी से जोड़ते हैं।",
+  "lesson": 6
+ },
+ "earth resistance": {
+  "term": "earth resistance",
+  "meaning": "अर्थिंग सिस्टम और मिट्टी के बीच का रेज़िस्टेंस, earth tester से नापा जाता है। जितना कम, उतना अच्छा।",
+  "lesson": 6
  },
  "electrical life": {
   "term": "electrical life",
@@ -94,6 +189,11 @@
   "meaning": "पैनल में वोल्टेज, करंट और kWh नापने वाला मीटर। कई energy meter में Modbus RTU पोर्ट होता है ताकि PLC या SCADA उनकी रीडिंग पढ़ सके।",
   "lesson": 1
  },
+ "equipotential bonding": {
+  "term": "equipotential bonding",
+  "meaning": "धातु संरचनाओं को आपस में जोड़ना ताकि उनका पोटेंशियल एक रहे, जिससे करंट का ख़तरा और नॉइज़ करंट घटते हैं।",
+  "lesson": 6
+ },
  "et 200sp": {
   "term": "ET 200SP",
   "meaning": "Siemens का कॉम्पैक्ट distributed I/O सिस्टम, आमतौर पर PROFINET पर। इसमें sinking और sourcing दोनों तरह के डिजिटल इनपुट मॉड्यूल मिलते हैं।",
@@ -104,10 +204,20 @@
   "meaning": "pull-up और pull-down रेज़िस्टर की जोड़ी जो खाली बस को तय हालत में रखती है। इसके बिना, जब कोई डिवाइस नहीं भेज रहा, रिसीवर नॉइज़ को डेटा समझ सकता है।",
   "lesson": 1
  },
+ "fault-loop impedance": {
+  "term": "fault-loop impedance",
+  "meaning": "फ़ॉल्ट करंट के पूरे रास्ते का impedance, Zs। यही तय करता है कि कितना करंट बहेगा और सुरक्षा समय पर ट्रिप होगी या नहीं।",
+  "lesson": 6
+ },
  "fc03": {
   "term": "FC03",
   "meaning": "Modbus function code 3, Read Holding Registers। यह एक रिक्वेस्ट में 125 तक लगातार 16-bit रजिस्टर पढ़ता है।",
   "lesson": 1
+ },
+ "frequency": {
+  "term": "Frequency",
+  "meaning": "हर सेकंड कितने पूरे AC cycle होते हैं, हर्ट्ज़ (Hz) में। मोटर की स्पीड सीधे इस पर निर्भर करती है।",
+  "lesson": 3
  },
  "heatsink": {
   "term": "heatsink",
@@ -123,6 +233,16 @@
   "term": "holding register",
   "meaning": "पढ़ने-लिखने वाला 16-bit Modbus डेटा मान, मैनुअल में अक्सर 4xxxx लिखा होता है। सेटपॉइंट, स्पीड रेफ़रेंस और पैरामीटर आमतौर पर holding register में होते हैं।",
   "lesson": 1
+ },
+ "iec 60204-1": {
+  "term": "IEC 60204-1",
+  "meaning": "मशीनों के इलेक्ट्रिकल उपकरण का स्टैंडर्ड। इसमें सप्लाई टॉलरेंस, तार के रंग, सुरक्षा और कंट्रोल सर्किट के नियम हैं।",
+  "lesson": 3
+ },
+ "iec 60364": {
+  "term": "IEC 60364",
+  "meaning": "लो-वोल्टेज इलेक्ट्रिकल इंस्टॉलेशन का अंतरराष्ट्रीय स्टैंडर्ड, जिसमें अर्थिंग और डिस्कनेक्शन टाइम शामिल हैं।",
+  "lesson": 6
  },
  "iec 60947-4-1": {
   "term": "IEC 60947-4-1",
@@ -179,10 +299,30 @@
   "meaning": "एक cycle से दूसरे cycle तक समय में होने वाला बदलाव। Scan jitter एक तय reaction time को एक रेंज बना देता है, जो तेज़ reject और cut-off सिस्टम में मायने रखता है।",
   "lesson": 48
  },
+ "kvah": {
+  "term": "kVAh",
+  "meaning": "Apparent ऊर्जा। kVAh पर बिलिंग कम power factor की क़ीमत अपने आप वसूलती है, क्योंकि तब kVAh, kWh से ज़्यादा होता है।",
+  "lesson": 5
+ },
+ "line voltage": {
+  "term": "line voltage",
+  "meaning": "थ्री-फ़ेज़ सप्लाई की किन्हीं दो लाइनों के बीच का वोल्टेज, भारत में लगभग 415 V।",
+  "lesson": 4
+ },
+ "loto": {
+  "term": "LOTO",
+  "meaning": "Lockout/tagout, काम से पहले ऊर्जा स्रोतों को आइसोलेट करके ताला और टैग लगाने का तरीका, ताकि कोई उन्हें चालू न कर सके।",
+  "lesson": 3
+ },
  "master": {
   "term": "master",
   "meaning": "Modbus नेटवर्क पर हर बातचीत शुरू करने वाला डिवाइस, आमतौर पर PLC, HMI या SCADA कंप्यूटर। एक Modbus RTU लाइन पर सिर्फ़ एक master हो सकता है।",
   "lesson": 1
+ },
+ "mcb": {
+  "term": "MCB",
+  "meaning": "Miniature Circuit Breaker, जो ओवरलोड या शॉर्ट सर्किट पर ट्रिप होता है। जल्दी ट्रिप के लिए इसे बड़ा फ़ॉल्ट करंट चाहिए।",
+  "lesson": 6
  },
  "mirror contacts": {
   "term": "mirror contacts",
@@ -193,6 +333,21 @@
   "term": "Modbus RTU",
   "meaning": "एक आसान और बहुत आम प्रोटोकॉल, जिसमें master नंबर वाले सवाल पूछता है और डिवाइस छोटे बाइनरी संदेशों में जवाब देते हैं। ड्राइव, energy meter, टेम्परेचर कंट्रोलर और PLC में इसका खूब इस्तेमाल होता है।",
   "lesson": 1
+ },
+ "nameplate": {
+  "term": "nameplate",
+  "meaning": "मोटर पर लगा धातु का लेबल जिसमें वोल्टेज, करंट, पावर, स्पीड और कनेक्शन लिखा होता है। वायरिंग से पहले इसे ज़रूर पढ़ें।",
+  "lesson": 4
+ },
+ "nema mg1": {
+  "term": "NEMA MG1",
+  "meaning": "मोटर और जनरेटर का अमेरिकी स्टैंडर्ड। इसमें unbalanced सप्लाई पर मोटर derating का कर्व दिया है।",
+  "lesson": 3
+ },
+ "neutral": {
+  "term": "neutral",
+  "meaning": "ट्रांसफ़ॉर्मर के star पॉइंट से जुड़ा वापसी तार। यह अर्थ के उलट, सामान्य रूप से करंट ले जाता है।",
+  "lesson": 4
  },
  "no/nc": {
   "term": "NO/NC",
@@ -224,6 +379,36 @@
   "meaning": "हर अक्षर के साथ जाने वाला एक जाँच बिट (even, odd या none)। अगर एक डिवाइस even पर और दूसरा none पर है, तो वे एक-दूसरे को नहीं समझ पाएँगे।",
   "lesson": 1
  },
+ "pe": {
+  "term": "PE",
+  "meaning": "Protective earth का छोटा नाम। हर पैनल में PE टर्मिनल या बार होता है जहाँ सारे अर्थ तार मिलते हैं।",
+  "lesson": 6
+ },
+ "pf": {
+  "term": "PF",
+  "meaning": "Power factor, असली पावर और apparent पावर का अनुपात। हर थ्री-फ़ेज़ पावर गणना में आता है।",
+  "lesson": 4
+ },
+ "phase sequence": {
+  "term": "Phase sequence",
+  "meaning": "तीनों फ़ेज़ किस क्रम में peak पर पहुँचते हैं, जैसे R-Y-B। यही थ्री-फ़ेज़ मोटर की दिशा तय करता है।",
+  "lesson": 3
+ },
+ "phase sequence meter": {
+  "term": "phase sequence meter",
+  "meaning": "ऐसा टेस्टर जो बताता है कि फ़ेज़ का क्रम सही (clockwise) है या उल्टा। मोटर और पंप जोड़ने से पहले इस्तेमाल होता है।",
+  "lesson": 3
+ },
+ "phase voltage": {
+  "term": "phase voltage",
+  "meaning": "एक winding के आर-पार या लाइन और न्यूट्रल के बीच का वोल्टेज, भारत में लगभग 230 V।",
+  "lesson": 4
+ },
+ "phase-loss": {
+  "term": "Phase-loss",
+  "meaning": "सप्लाई का एक फ़ेज़ चला जाना, जिसे single-phasing भी कहते हैं। चलती मोटर तब ज़्यादा करंट लेकर जल सकती है।",
+  "lesson": 3
+ },
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, एक इंडस्ट्रियल कंप्यूटर जो सेंसर पढ़ता है और मोटर, वाल्व व लैंप चलाता है। ज़्यादातर मशीनों का दिमाग यही होता है।",
@@ -239,10 +424,25 @@
   "meaning": "काम करने या गर्मी बनाने की दर, वॉट (W) में नापी जाती है। DC में यह वोल्ट × एम्पियर है।",
   "lesson": 2
  },
+ "power factor": {
+  "term": "Power factor",
+  "meaning": "Active और apparent पावर का अनुपात, 0 से 1 के बीच। कम वैल्यू का मतलब उसी काम के लिए ज़्यादा करंट।",
+  "lesson": 5
+ },
  "process image": {
   "term": "process image",
   "meaning": "इनपुट और आउटपुट की मेमोरी कॉपी जिसे PLC हर cycle में एक बार अपडेट करता है। लॉजिक इसी image को पढ़ता-लिखता है, ताकि scan भर डेटा एक जैसा रहे।",
   "lesson": 48
+ },
+ "protective bonding circuit": {
+  "term": "protective bonding circuit",
+  "meaning": "मशीन के सारे PE तार और bonding कनेक्शन। हैंडओवर से पहले इसकी continuity जाँचनी ज़रूरी है।",
+  "lesson": 6
+ },
+ "protective earth": {
+  "term": "Protective earth",
+  "meaning": "वह तार जो छूने लायक धातु हिस्सों को सुरक्षा के लिए अर्थ से जोड़ता है। ड्रॉइंग में इसे PE लिखा जाता है।",
+  "lesson": 6
  },
  "proximity sensor": {
   "term": "proximity sensor",
@@ -253,6 +453,16 @@
   "term": "RC snubbers",
   "meaning": "सीरीज़ में रेज़िस्टर और कैपेसिटर, जो कॉइल या कॉन्टैक्ट के आर-पार वोल्टेज स्पाइक सोखने के लिए लगते हैं। ये कॉन्टैक्ट बचाते हैं और नॉइज़ घटाते हैं।",
   "lesson": 25
+ },
+ "rcd": {
+  "term": "RCD",
+  "meaning": "Residual Current Device, जो अर्थ में लीक करंट लगभग 30 mA से ज़्यादा होने पर ट्रिप होता है। यह लोगों को करंट से बचाता है।",
+  "lesson": 6
+ },
+ "reactive power": {
+  "term": "Reactive power",
+  "meaning": "वह पावर जो उपयोगी काम किए बिना चुंबकीय या विद्युत क्षेत्र बनाती और छोड़ती है, kVAR में। मोटर और ट्रांसफ़ॉर्मर को चलने के लिए इसकी ज़रूरत होती है।",
+  "lesson": 5
  },
  "relay": {
   "term": "relay",
@@ -269,6 +479,11 @@
   "meaning": "कोई पदार्थ करंट को कितना रोकता है, ओम (Ω) में नापा जाता है। कॉइल, हीटर और लंबे तार सबमें रेज़िस्टेंस होता है।",
   "lesson": 2
  },
+ "resonance": {
+  "term": "resonance",
+  "meaning": "ऐसी स्थिति जिसमें कैपेसिटर और सिस्टम का inductance किसी harmonic को बढ़ा देते हैं, जिससे ओवरवोल्टेज और कैपेसिटर फ़ेलियर होता है।",
+  "lesson": 5
+ },
  "rpi": {
   "term": "RPI",
   "meaning": "Rockwell सिस्टम में Requested Packet Interval, यानी I/O मॉड्यूल या डिवाइस किस दर से डेटा बदलता है। यह task scan से अलग चलता है।",
@@ -284,6 +499,11 @@
   "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
   "lesson": 48
  },
+ "saturates": {
+  "term": "saturates",
+  "meaning": "जब मोटर का लोहा और चुंबकीय flux नहीं ले पाता, तो करंट तेज़ी से बढ़ता है और गर्मी बढ़ती है।",
+  "lesson": 3
+ },
  "scan time": {
   "term": "scan time",
   "meaning": "PLC को input read, logic solve और output write का एक पूरा लूप करने में लगने वाला समय। यह डायग्नॉस्टिक्स में दिखता है और आमतौर पर कुछ मिलीसेकंड होता है।",
@@ -298,6 +518,11 @@
   "term": "shielded twisted pair",
   "meaning": "twisted pair केबल जिसके चारों ओर फ़ॉइल या ब्रेड की शील्ड होती है। RS-485 में शील्ड आमतौर पर एक ही जगह PE से जोड़ी जाती है ताकि पास की मोटर केबल का नॉइज़ निकल जाए।",
   "lesson": 1
+ },
+ "single-phase": {
+  "term": "Single-phase",
+  "meaning": "एक लाइव तार और न्यूट्रल वाली सप्लाई, भारत में 230 V। घर, ऑफ़िस और छोटे उपकरण इसी पर चलते हैं।",
+  "lesson": 4
  },
  "sinking": {
   "term": "sinking",
@@ -334,6 +559,16 @@
   "meaning": "Solid-state relay का छोटा नाम। प्लास्टिक मशीन, ओवन और पैकेजिंग सीलर में हीटर कंट्रोल के लिए खूब लगता है।",
   "lesson": 25
  },
+ "star": {
+  "term": "Star",
+  "meaning": "ऐसा कनेक्शन जिसमें तीनों windings का एक-एक सिरा एक कॉमन star पॉइंट पर जुड़ता है। हर winding को phase voltage मिलता है।",
+  "lesson": 4
+ },
+ "star-delta": {
+  "term": "star-delta",
+  "meaning": "स्टार्टिंग का तरीका जिसमें delta मोटर पहले star में चलती है, जिससे स्टार्टिंग करंट एक तिहाई होता है, फिर delta में बदलती है।",
+  "lesson": 4
+ },
  "state machine": {
   "term": "state machine",
   "meaning": "क्रमांकित स्टेप में बना कोड, जिसमें हर scan सिर्फ़ मौजूदा स्टेप की शर्तें देखता है। इससे लंबे sequence scan को ब्लॉक किए बिना चलते हैं।",
@@ -344,6 +579,21 @@
   "meaning": "केबल के हर सिरे पर A और B के बीच लगा 120 Ω का रेज़िस्टर। यह सिरे पर सिग्नल को सोख लेता है ताकि वह वापस लौटकर डेटा खराब न करे।",
   "lesson": 1
  },
+ "thdi": {
+  "term": "THDi",
+  "meaning": "करंट का total harmonic distortion, मूल करंट के प्रतिशत में। VFD और SMPS इसे बनाते हैं।",
+  "lesson": 5
+ },
+ "thdv": {
+  "term": "THDv",
+  "meaning": "वोल्टेज का total harmonic distortion। ज़्यादा THDv उसी बस के दूसरे उपकरणों को परेशान करता है।",
+  "lesson": 5
+ },
+ "three-phase": {
+  "term": "three-phase",
+  "meaning": "120° के अंतर वाली तीन AC वोल्टेज की सप्लाई। फ़ैक्टरियाँ मोटर और बड़े लोड कुशलता से चलाने के लिए इसे इस्तेमाल करती हैं।",
+  "lesson": 3
+ },
  "tia-485": {
   "term": "TIA-485",
   "meaning": "RS-485 इलेक्ट्रिकल स्टैंडर्ड का आज का नाम (पहले EIA-485)। यह डिफ़रेंशियल सिग्नलिंग, ड्राइवर लेवल और unit load की परिभाषा देता है।",
@@ -353,6 +603,26 @@
   "term": "Tj",
   "meaning": "Junction temperature, यानी सेमीकंडक्टर के अंदर का तापमान। Maximum Tj पार होने पर SSR नष्ट हो जाता है।",
   "lesson": 25
+ },
+ "tn-c-s": {
+  "term": "TN-C-S",
+  "meaning": "अर्थिंग सिस्टम जिसमें रास्ते के एक हिस्से में न्यूट्रल और अर्थ एक ही तार (PEN) में होते हैं, फिर अलग होते हैं। भारत की सप्लाई में आम है।",
+  "lesson": 4
+ },
+ "tn-s": {
+  "term": "TN-S",
+  "meaning": "अर्थिंग सिस्टम जिसमें ट्रांसफ़ॉर्मर से आगे न्यूट्रल और प्रोटेक्टिव अर्थ अलग तार होते हैं। इलेक्ट्रॉनिक्स के लिए साफ़ अर्थिंग देता है।",
+  "lesson": 4
+ },
+ "triplen harmonics": {
+  "term": "Triplen harmonics",
+  "meaning": "मूल फ़्रीक्वेंसी के तीन के गुणक वाले harmonics, जैसे 150 Hz। ये न्यूट्रल में कटने की बजाय जुड़ जाते हैं।",
+  "lesson": 4
+ },
+ "true pf": {
+  "term": "True PF",
+  "meaning": "असली पावर को harmonics समेत कुल apparent पावर से भाग देने पर मिलने वाला PF। सप्लाई असल में यही महसूस करती है।",
+  "lesson": 5
  },
  "turnaround": {
   "term": "turnaround",
@@ -368,6 +638,11 @@
   "term": "unit load",
   "meaning": "एक RS-485 रिसीवर का मानक इनपुट लोड। एक सेगमेंट 32 unit load चला सकता है, इसलिए कम लोड वाले ट्रांसीवर से ज़्यादा डिवाइस लगते हैं।",
   "lesson": 1
+ },
+ "v/f": {
+  "term": "V/f",
+  "meaning": "वोल्ट प्रति हर्ट्ज़, जो इंडक्शन मोटर का चुंबकीय flux तय करता है। इसे स्थिर रखने से saturation और गर्मी से बचाव होता है।",
+  "lesson": 3
  },
  "valve island": {
   "term": "valve island",
@@ -389,6 +664,11 @@
   "meaning": "केबल के रेज़िस्टेंस के कारण रास्ते में खोया वोल्टेज, करंट × केबल रेज़िस्टेंस। ज़्यादा ड्रॉप से दूर के डिवाइस गड़बड़ करते हैं।",
   "lesson": 2
  },
+ "voltage unbalance": {
+  "term": "Voltage unbalance",
+  "meaning": "तीनों लाइन वोल्टेज का अंतर, प्रतिशत में। थोड़ा सा unbalance भी मोटर को काफ़ी ज़्यादा गरम करता है।",
+  "lesson": 3
+ },
  "watchdog": {
   "term": "watchdog",
   "meaning": "एक टाइमर जो scan बहुत लंबा होने पर CPU को fault में डाल देता है। यह मशीन को लूप में फँसे PLC से बचाता है।",
@@ -398,5 +678,15 @@
   "term": "zero-cross",
   "meaning": "ऐसा SSR जो तभी ON होता है जब AC वोल्टेज शून्य से गुज़रता है। हीटर स्विच करते समय इससे बिजली का नॉइज़ कम होता है।",
   "lesson": 25
+ },
+ "zs": {
+  "term": "Zs",
+  "meaning": "सर्किट के किसी पॉइंट पर loop tester से नापा गया earth fault loop impedance।",
+  "lesson": 6
+ },
+ "√3": {
+  "term": "√3",
+  "meaning": "3 का वर्गमूल, लगभग 1.732। फ़ेज़ 120° के अंतर पर होने से यह थ्री-फ़ेज़ में लाइन और फ़ेज़ मात्राओं को जोड़ता है।",
+  "lesson": 4
  }
 }

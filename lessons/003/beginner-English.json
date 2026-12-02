@@ -1,0 +1,113 @@
+{
+ "title": "AC vs DC, frequency and phase sequence",
+ "summary": "DC flows one way at a steady voltage, AC reverses direction 50 times a second in India, and in three-phase supply the order of the phases decides which way a motor turns.",
+ "why_it_matters": "Mixing up AC and DC destroys devices, and a wrong phase sequence runs pumps and conveyors backwards.",
+ "key_points": [
+  "DC (direct current) has fixed + and − terminals; PLCs, sensors and relays usually run on 24 V DC from an SMPS.",
+  "AC (alternating current) changes direction every half cycle; mains in India is 230 V single-phase or 415 V three-phase at 50 Hz.",
+  "Frequency is cycles per second in hertz (Hz); India and Europe use 50 Hz, the USA uses 60 Hz.",
+  "Phase sequence is the order L1-L2-L3 (R-Y-B); swapping any two phases reverses a three-phase motor."
+ ],
+ "field_example": {
+  "scenario": "After a cable repair, a pump motor runs but the pump gives almost no water.",
+  "steps": [
+   "Check rotation direction against the arrow on the pump body.",
+   "Confirm with a phase sequence meter at the motor terminals.",
+   "Isolate, then swap any two incoming phases at the motor terminal box."
+  ]
+ },
+ "numbers": {
+  "title": "Time for one AC cycle",
+  "working": [
+   "Period T = 1 ÷ f = 1 ÷ 50 Hz = 0.02 s = 20 ms",
+   "Each half cycle = 10 ms, so the current reverses 100 times per second"
+  ],
+  "result": "A 50 Hz supply completes one full cycle every 20 ms."
+ },
+ "mistakes": [
+  {
+   "mistake": "Connecting a 24 V DC coil to 230 V AC",
+   "fix": "Read the coil voltage label; AC and DC coils are not interchangeable."
+  },
+  {
+   "mistake": "Swapping phases on a running system to test rotation",
+   "fix": "Always isolate and apply LOTO before changing any power wiring."
+  }
+ ],
+ "pro_tip": "Mark the motor's correct rotation with an arrow sticker during commissioning; it saves time after every future repair.",
+ "quiz": [
+  {
+   "q": "What is the mains frequency in India?",
+   "options": [
+    "60 Hz",
+    "50 Hz",
+    "100 Hz",
+    "0 Hz"
+   ],
+   "answer": 1,
+   "why": "India's grid runs at 50 Hz, like Europe."
+  },
+  {
+   "q": "How do you reverse a three-phase induction motor?",
+   "options": [
+    "Swap any two phases",
+    "Swap neutral and earth",
+    "Reduce the voltage",
+    "Change the fuse"
+   ],
+   "answer": 0,
+   "why": "Swapping two phases reverses the phase sequence, which reverses the rotating magnetic field."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "DC",
+   "meaning": "Direct current, which flows in one direction with fixed polarity. Batteries and 24 V control supplies give DC."
+  },
+  {
+   "term": "AC",
+   "meaning": "Alternating current, which reverses direction many times a second. Mains power from the grid is AC."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "How many full AC cycles happen each second, measured in hertz (Hz). Motor speed depends directly on it."
+  },
+  {
+   "term": "Phase sequence",
+   "meaning": "The order in which the three phases reach their peak, such as R-Y-B. It sets the rotation direction of three-phase motors."
+  },
+  {
+   "term": "three-phase",
+   "meaning": "A supply with three AC voltages shifted by 120°. Factories use it to run motors and big loads efficiently."
+  },
+  {
+   "term": "phase sequence meter",
+   "meaning": "A tester that shows whether the phase order is correct (clockwise) or reversed. It is used before connecting motors and pumps."
+  },
+  {
+   "term": "SMPS",
+   "meaning": "Switched-Mode Power Supply that converts AC mains into DC, usually 24 V for control circuits."
+  },
+  {
+   "term": "LOTO",
+   "meaning": "Lockout/tagout, the procedure of isolating, locking and tagging energy sources before work, so no one can switch them on."
+  }
+ ],
+ "try_today": "Look at three appliance labels and note whether each runs on AC or DC, and at what voltage and frequency.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 3,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "AC and DC supply, electrical frequency and phase sequence"
+}

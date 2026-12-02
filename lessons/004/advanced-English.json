@@ -1,0 +1,114 @@
+{
+ "title": "Star and delta: currents, power and system earthing",
+ "summary": "Star and delta change winding voltage, line current and power by fixed √3 ratios, and the transformer's star point and earthing system shape fault behaviour.",
+ "why_it_matters": "Correct connection, neutral sizing and earthing system choice decide motor life, fault current and whether protective devices actually trip.",
+ "key_points": [
+  "Star: V_line = √3 × V_phase, I_line = I_phase. Delta: V_line = V_phase, I_line = √3 × I_phase.",
+  "Three-phase power P = √3 × V_L × I_L × PF, whichever connection is used.",
+  "A delta-connected winding on a star-rated supply sees √3 more voltage; one on a delta-rated supply in star gives only one third of the torque.",
+  "Most Indian LV networks are TN-S or TN-C-S from a Dyn11 transformer; the earthed star point allows fault current to trip breakers."
+ ],
+ "field_example": {
+  "scenario": "A 22 kW 415 V Δ pump motor is planned for star-delta starting from a long feeder.",
+  "steps": [
+   "Confirm the nameplate says 415 V Δ, so both winding ends are available.",
+   "Size the line contactor and delta contactor at 0.58 × motor current and star at 0.33 ×.",
+   "Check the pump torque at reduced voltage can still accelerate the load."
+  ]
+ },
+ "numbers": {
+  "title": "Current of a 22 kW motor in delta",
+  "working": [
+   "P_in = 22 kW ÷ 0.92 efficiency ≈ 23.9 kW",
+   "I_L = 23 900 ÷ (√3 × 415 × 0.86) ≈ 38.7 A",
+   "Winding (phase) current in delta = 38.7 ÷ √3 ≈ 22.3 A"
+  ],
+  "result": "Line current is about 39 A; star-delta main and delta contactors carry about 22 A each."
+ },
+ "mistakes": [
+  {
+   "mistake": "Sharing one neutral among many single-phase SMPS loads",
+   "fix": "Triplen harmonics add in the neutral; size it for 100–170% of phase current."
+  },
+  {
+   "mistake": "Assuming delta is always stronger and therefore better",
+   "fix": "Use the connection that matches the supply voltage to the nameplate."
+  }
+ ],
+ "pro_tip": "Use a clamp meter on all three lines and the neutral of a distribution board; high neutral current with balanced phases means harmonics.",
+ "quiz": [
+  {
+   "q": "In delta, if line current is 34.6 A, what is the winding current?",
+   "options": [
+    "34.6 A",
+    "20 A",
+    "60 A",
+    "11.5 A"
+   ],
+   "answer": 1,
+   "why": "Phase current = line current ÷ √3 = 34.6 ÷ 1.732 ≈ 20 A."
+  },
+  {
+   "q": "A delta-rated motor started in star develops about what share of its delta torque?",
+   "options": [
+    "100%",
+    "58%",
+    "33%",
+    "173%"
+   ],
+   "answer": 2,
+   "why": "Winding voltage drops by √3, and torque goes with voltage squared: (1/√3)² ≈ 1/3."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "√3",
+   "meaning": "The square root of 3, about 1.732. It links line and phase quantities in three-phase systems because the phases are 120° apart."
+  },
+  {
+   "term": "PF",
+   "meaning": "Power factor, the ratio of real power to apparent power. It appears in every three-phase power calculation."
+  },
+  {
+   "term": "TN-S",
+   "meaning": "An earthing system where neutral and protective earth are separate conductors from the transformer onward. It gives clean earthing for electronics."
+  },
+  {
+   "term": "TN-C-S",
+   "meaning": "An earthing system where neutral and earth share one conductor (PEN) for part of the route, then split. Common in Indian supplies."
+  },
+  {
+   "term": "Dyn11",
+   "meaning": "A transformer vector group: delta primary, star secondary with neutral, 30° phase shift. It is standard for LV distribution."
+  },
+  {
+   "term": "star-delta",
+   "meaning": "A starting method that runs a delta motor in star first to cut starting current to one third, then switches to delta."
+  },
+  {
+   "term": "Triplen harmonics",
+   "meaning": "Harmonics at multiples of three times the fundamental, such as 150 Hz. They add up in the neutral instead of cancelling."
+  },
+  {
+   "term": "clamp meter",
+   "meaning": "A meter that measures current by clamping around a single conductor, without breaking the circuit."
+  }
+ ],
+ "try_today": "Measure the current in all three phases and the neutral of one distribution board and work out whether the load is balanced.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 4,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Single-phase vs three-phase systems, star and delta connections"
+}

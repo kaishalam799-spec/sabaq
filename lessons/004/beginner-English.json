@@ -1,0 +1,113 @@
+{
+ "title": "Single-phase, three-phase, star and delta",
+ "summary": "Homes use single-phase 230 V, factories use three-phase 415 V, and loads on three-phase are connected either in star or in delta.",
+ "why_it_matters": "Connecting a motor in the wrong star or delta arrangement can burn it out in minutes or leave it too weak to start the load.",
+ "key_points": [
+  "Single-phase has one live (L) and a neutral (N); in India it is 230 V, used for lights, sockets and small machines.",
+  "Three-phase has three lives (L1, L2, L3); voltage between any two lines is 415 V and between any line and neutral is 230 V.",
+  "Star (Y): one end of each winding joins at a common point; each winding gets the phase voltage, 230 V.",
+  "Delta (Δ): windings form a closed triangle; each winding gets the full line voltage, 415 V."
+ ],
+ "field_example": {
+  "scenario": "A new motor nameplate says 230/400 V Δ/Y, and the supply is 415 V three-phase.",
+  "steps": [
+   "Read the nameplate: the 400 V rating is for star connection.",
+   "Fit the terminal box links in star: U2, V2 and W2 joined together.",
+   "Connect L1, L2 and L3 to U1, V1 and W1, then check the current."
+  ]
+ },
+ "numbers": {
+  "title": "Line and phase voltage",
+  "working": [
+   "Line voltage = √3 × phase voltage",
+   "230 V × 1.732 = 398 V ≈ 400 to 415 V"
+  ],
+  "result": "That is why Indian three-phase supply is about 415 V between lines and 230 V from line to neutral."
+ },
+ "mistakes": [
+  {
+   "mistake": "Connecting a 230/400 V motor in delta on 415 V",
+   "fix": "On 415 V this motor must be in star; delta over-voltages the windings."
+  },
+  {
+   "mistake": "Using the neutral as an earth wire",
+   "fix": "Neutral carries current; earth (PE) must be a separate protective conductor."
+  }
+ ],
+ "pro_tip": "Before wiring any motor, photograph the terminal box links and the nameplate; most star/delta mistakes come from guessing.",
+ "quiz": [
+  {
+   "q": "In India, what is the voltage between two lines of a three-phase supply?",
+   "options": [
+    "230 V",
+    "415 V",
+    "110 V",
+    "24 V"
+   ],
+   "answer": 1,
+   "why": "Line-to-line voltage is √3 × 230 ≈ 400–415 V."
+  },
+  {
+   "q": "In star connection, what voltage does each winding get on a 415 V supply?",
+   "options": [
+    "415 V",
+    "230 V",
+    "0 V",
+    "720 V"
+   ],
+   "answer": 1,
+   "why": "In star, each winding sits between a line and the star point, so it gets the phase voltage of about 230 V."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Single-phase",
+   "meaning": "A supply with one live wire and a neutral, 230 V in India. It powers homes, offices and small equipment."
+  },
+  {
+   "term": "Three-phase",
+   "meaning": "A supply with three live wires whose voltages are 120° apart. It runs industrial motors and large loads smoothly."
+  },
+  {
+   "term": "neutral",
+   "meaning": "The return conductor connected to the star point of the transformer. It normally carries current, unlike earth."
+  },
+  {
+   "term": "Star",
+   "meaning": "A connection where one end of each of the three windings joins at a common star point. Each winding then gets the phase voltage."
+  },
+  {
+   "term": "Delta",
+   "meaning": "A connection where the three windings form a triangle. Each winding then gets the full line-to-line voltage."
+  },
+  {
+   "term": "phase voltage",
+   "meaning": "The voltage across one winding or between a line and neutral, about 230 V in India."
+  },
+  {
+   "term": "line voltage",
+   "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India."
+  },
+  {
+   "term": "nameplate",
+   "meaning": "The metal label on a motor with its voltage, current, power, speed and connection. Always read it before wiring."
+  }
+ ],
+ "try_today": "Find a motor nameplate and write down both voltages it shows and which connection (star or delta) each one uses.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 4,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Single-phase vs three-phase systems, star and delta connections"
+}

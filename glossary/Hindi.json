@@ -1,38 +1,103 @@
 {
+ "2-wire dc sensors": {
+  "term": "2-wire DC sensors",
+  "meaning": "ऐसे सेंसर जो सिग्नल वाले उन्हीं दो तारों से पावर लेते हैं, इसलिए हमेशा थोड़ा leakage current बहाते हैं। वायरिंग बचती है, पर संवेदनशील इनपुट के साथ दिक्कत होती है।",
+  "lesson": 33
+ },
+ "3-wire sensors": {
+  "term": "3-wire sensors",
+  "meaning": "ऐसे सेंसर जिनमें सप्लाई, 0 V और सिग्नल के लिए अलग तार होते हैं। फ़ैक्टरी के ज़्यादातर proximity और photoelectric सेंसर 3-wire DC होते हैं।",
+  "lesson": 33
+ },
  "8e1": {
   "term": "8E1",
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
   "lesson": 1
+ },
+ "ac-3": {
+  "term": "AC-3",
+  "meaning": "Squirrel-cage मोटर को स्टार्ट और स्टॉप करने की utilization category। Contactor का साइज़ इसी AC-3 करंट या kW रेटिंग से चुना जाता है।",
+  "lesson": 17
+ },
+ "ac-4": {
+  "term": "AC-4",
+  "meaning": "मोटर की inching, plugging और reversing की utilization category। यह सबसे कठिन ड्यूटी है और इसमें रेटेड करंट और लाइफ़ सबसे कम होती है।",
+  "lesson": 17
  },
  "baud rate": {
   "term": "baud rate",
   "meaning": "लाइन की स्पीड, बिट प्रति सेकंड में, जैसे 9600 या 19200। लाइन पर हर डिवाइस का baud rate एक जैसा होना चाहिए।",
   "lesson": 1
  },
+ "bleed resistor": {
+  "term": "bleed resistor",
+  "meaning": "इनपुट के आर-पार लगाया गया रेज़िस्टर जो leakage current को रास्ता देकर वोल्टेज नीचे रखता है। इससे सेंसर OFF होने पर इनपुट पक्का OFF पढ़ता है।",
+  "lesson": 33
+ },
+ "brownout": {
+  "term": "brownout",
+  "meaning": "सप्लाई वोल्टेज में छोटी गिरावट, जो PLC, HMI या सेंसर को पूरी तरह बंद किए बिना रीसेट कर देती है।",
+  "lesson": 2
+ },
  "character times": {
   "term": "character times",
   "meaning": "एक बाइट भेजने का समय, start, parity और stop बिट मिलाकर, Modbus RTU में 11 बिट। 3.5 अक्षर की खामोशी जैसे टाइमिंग नियम इसी इकाई में गिने जाते हैं।",
   "lesson": 1
+ },
+ "coil voltage": {
+  "term": "coil voltage",
+  "meaning": "Relay या contactor की कॉइल चलाने के लिए ज़रूरी वोल्टेज, जैसे 24 V DC या 230 V AC। यह कंट्रोल सर्किट से मेल खाना चाहिए।",
+  "lesson": 17
+ },
+ "contactor": {
+  "term": "contactor",
+  "meaning": "मोटर, हीटर और बड़े करंट वाले लोड के लिए बना बड़ा relay। मोटर स्टार्टर का मुख्य स्विच यही होता है।",
+  "lesson": 17
  },
  "crc": {
   "term": "CRC",
   "meaning": "Cyclic Redundancy Check, हर Modbus RTU फ़्रेम के आख़िर का 16-bit चेकसम। CRC एरर का मतलब है तार पर बिट खराब हुए, आमतौर पर नॉइज़, रिफ़्लेक्शन या गलत टाइमिंग से।",
   "lesson": 1
  },
+ "current": {
+  "term": "Current",
+  "meaning": "बिजली के चार्ज का बहाव, एम्पियर (A) में नापा जाता है। इसी से तय होता है कि तार कितना मोटा हो और कौन सा फ़्यूज़ लगे।",
+  "lesson": 2
+ },
  "cyclic interrupt": {
   "term": "cyclic interrupt",
   "meaning": "Siemens का OB30–OB38 जैसा block जो तय अंतराल पर, जैसे हर 5 ms, चलता है। PID और समय-संवेदनशील लॉजिक के लिए इस्तेमाल होता है।",
-  "lesson": 2
+  "lesson": 48
  },
  "daisy chain": {
   "term": "daisy chain",
   "meaning": "वायरिंग जिसमें केबल पहले डिवाइस से दूसरे, फिर तीसरे तक एक लाइन में जाती है। RS-485 में सिग्नल साफ़ रखने के लिए यही तरीका ज़रूरी है।",
   "lesson": 1
  },
+ "derating": {
+  "term": "derating",
+  "meaning": "ज़्यादा तापमान, ऊँचाई या दूसरी परिस्थितियों के कारण किसी पार्ट की उपयोगी रेटिंग घटाना। वेंडर datasheet में derating कर्व देते हैं।",
+  "lesson": 17
+ },
+ "earth fault": {
+  "term": "earth fault",
+  "meaning": "किसी लाइव तार और earth के बीच अनचाहा कनेक्शन। कंट्रोल सर्किट में यह वायरिंग के हिसाब से सिग्नल को गलत ON या OFF दिखा सकता है।",
+  "lesson": 33
+ },
+ "electrical life": {
+  "term": "electrical life",
+  "meaning": "लोड पर contactor कितनी बार स्विच कर सकता है, इससे पहले कि कॉन्टैक्ट घिस जाएँ। ज़्यादा करंट पर यह तेज़ी से घटती है।",
+  "lesson": 17
+ },
  "energy meter": {
   "term": "energy meter",
   "meaning": "पैनल में वोल्टेज, करंट और kWh नापने वाला मीटर। कई energy meter में Modbus RTU पोर्ट होता है ताकि PLC या SCADA उनकी रीडिंग पढ़ सके।",
   "lesson": 1
+ },
+ "et 200sp": {
+  "term": "ET 200SP",
+  "meaning": "Siemens का कॉम्पैक्ट distributed I/O सिस्टम, आमतौर पर PROFINET पर। इसमें sinking और sourcing दोनों तरह के डिजिटल इनपुट मॉड्यूल मिलते हैं।",
+  "lesson": 33
  },
  "fail-safe bias": {
   "term": "fail-safe bias",
@@ -44,55 +109,115 @@
   "meaning": "Modbus function code 3, Read Holding Registers। यह एक रिक्वेस्ट में 125 तक लगातार 16-bit रजिस्टर पढ़ता है।",
   "lesson": 1
  },
+ "heatsink": {
+  "term": "heatsink",
+  "meaning": "फ़िन वाला धातु का ब्लॉक जो इलेक्ट्रॉनिक पार्ट की गर्मी बाहर निकालता है। SSR को इसकी ज़रूरत होती है क्योंकि करंट चलते समय वह गरम होता है।",
+  "lesson": 17
+ },
  "high-speed counter": {
   "term": "high-speed counter",
   "meaning": "PLC का ख़ास इनपुट जो scan से अलग, हार्डवेयर में पल्स गिनता है। यह encoder और तेज़ सेंसर के लिए इस्तेमाल होता है।",
-  "lesson": 2
+  "lesson": 48
  },
  "holding register": {
   "term": "holding register",
   "meaning": "पढ़ने-लिखने वाला 16-bit Modbus डेटा मान, मैनुअल में अक्सर 4xxxx लिखा होता है। सेटपॉइंट, स्पीड रेफ़रेंस और पैरामीटर आमतौर पर holding register में होते हैं।",
   "lesson": 1
  },
+ "iec 60947-4-1": {
+  "term": "IEC 60947-4-1",
+  "meaning": "Contactor और मोटर स्टार्टर का अंतरराष्ट्रीय स्टैंडर्ड। इसमें utilization category, रेटिंग और mirror contacts परिभाषित हैं।",
+  "lesson": 17
+ },
+ "iec 61131-2": {
+  "term": "IEC 61131-2",
+  "meaning": "PLC हार्डवेयर स्टैंडर्ड, जो 24 V DC टॉलरेंस और डिजिटल इनपुट थ्रेशोल्ड तय करता है।",
+  "lesson": 2
+ },
+ "input card": {
+  "term": "input card",
+  "meaning": "PLC का वह मॉड्यूल जिससे फ़ील्ड के तार जुड़ते हैं। इसका common टर्मिनल तय करता है कि यह sinking है या sourcing।",
+  "lesson": 33
+ },
  "input image": {
   "term": "input image",
   "meaning": "वह मेमोरी टेबल जिसमें PLC हर scan की शुरुआत में सारे इनपुट की तस्वीर रखता है। प्रोग्राम यही कॉपी पढ़ता है, सीधे टर्मिनल नहीं।",
+  "lesson": 48
+ },
+ "inrush": {
+  "term": "inrush",
+  "meaning": "ऑन करते समय कुछ देर के लिए लोड का लिया ऊँचा करंट, जैसे कॉइल या कैपेसिटर चार्ज होते समय। लिमिट पर चल रही सप्लाई इससे ट्रिप हो सकती है।",
   "lesson": 2
+ },
+ "interposing relay": {
+  "term": "interposing relay",
+  "meaning": "फ़ील्ड डिवाइस और PLC के बीच लगा छोटा रिले, जो वोल्टेज लेवल या सिग्नल polarity बदलता है। यह PLC को फ़ील्ड की गड़बड़ियों से भी अलग रखता है।",
+  "lesson": 33
  },
  "interrupt input": {
   "term": "interrupt input",
   "meaning": "ऐसा इनपुट जो PLC को साधारण scan रोककर तुरंत एक छोटा प्रोग्राम चलाने पर मजबूर करता है। जब scan time से तेज़ प्रतिक्रिया चाहिए, तब काम आता है।",
-  "lesson": 2
+  "lesson": 48
+ },
+ "io-link": {
+  "term": "IO-Link",
+  "meaning": "सामान्य 3-wire सेंसर केबल पर चलने वाला point-to-point डिजिटल प्रोटोकॉल। यह ON/OFF के साथ डायग्नॉस्टिक्स और पैरामीटर भी भेजता है।",
+  "lesson": 33
  },
  "iot": {
   "term": "IOT",
   "meaning": "Rockwell Logix का Immediate Output निर्देश, जो आउटपुट वैल्यू सामान्य अपडेट का इंतज़ार किए बिना तुरंत मॉड्यूल को भेजता है।",
+  "lesson": 48
+ },
+ "i²r": {
+  "term": "I²R",
+  "meaning": "रेज़िस्टेंस में गर्मी बनकर खोई पावर, करंट का वर्ग × रेज़िस्टेंस। इसी से केबल और कॉन्टैक्ट गरम होते हैं।",
   "lesson": 2
  },
  "jitter": {
   "term": "jitter",
   "meaning": "एक cycle से दूसरे cycle तक समय में होने वाला बदलाव। Scan jitter एक तय reaction time को एक रेंज बना देता है, जो तेज़ reject और cut-off सिस्टम में मायने रखता है।",
-  "lesson": 2
+  "lesson": 48
  },
  "master": {
   "term": "master",
   "meaning": "Modbus नेटवर्क पर हर बातचीत शुरू करने वाला डिवाइस, आमतौर पर PLC, HMI या SCADA कंप्यूटर। एक Modbus RTU लाइन पर सिर्फ़ एक master हो सकता है।",
   "lesson": 1
  },
+ "mirror contacts": {
+  "term": "mirror contacts",
+  "meaning": "Normally closed auxiliary कॉन्टैक्ट, जो मेन कॉन्टैक्ट बंद या चिपके होने पर पक्का खुले रहते हैं। सेफ़्टी फ़ीडबैक के लिए इस्तेमाल होते हैं।",
+  "lesson": 17
+ },
  "modbus rtu": {
   "term": "Modbus RTU",
   "meaning": "एक आसान और बहुत आम प्रोटोकॉल, जिसमें master नंबर वाले सवाल पूछता है और डिवाइस छोटे बाइनरी संदेशों में जवाब देते हैं। ड्राइव, energy meter, टेम्परेचर कंट्रोलर और PLC में इसका खूब इस्तेमाल होता है।",
   "lesson": 1
  },
+ "no/nc": {
+  "term": "NO/NC",
+  "meaning": "Normally Open या Normally Closed: कुछ डिटेक्ट न होने पर आउटपुट OFF रहता है या ON। बदले जाने वाले सेंसर का फ़ंक्शन भी यही होना चाहिए।",
+  "lesson": 33
+ },
+ "npn": {
+  "term": "NPN",
+  "meaning": "सेंसर आउटपुट का प्रकार जो लोड को 0 V से जोड़ता है। जापानी और पुरानी मशीनों पर यह आम है।",
+  "lesson": 33
+ },
  "ob1": {
   "term": "OB1",
   "meaning": "Siemens S7 PLC का मुख्य program cycle organization block। यह लगातार चलता है और इसका cycle time ही पारंपरिक 'scan time' है।",
+  "lesson": 48
+ },
+ "ohm's law": {
+  "term": "Ohm's law",
+  "meaning": "नियम V = I × R, जो वोल्टेज, करंट और रेज़िस्टेंस को जोड़ता है। लोड जाँचने और फ़ॉल्ट ढूँढने का पहला औज़ार यही है।",
   "lesson": 2
  },
  "output coil": {
   "term": "output coil",
   "meaning": "Rung के दाएँ सिरे का निर्देश जो आउटपुट को ON या OFF करता है। यह आमतौर पर रिले, कॉन्टैक्टर, वाल्व या लैंप चलाता है।",
-  "lesson": 2
+  "lesson": 48
  },
  "parity": {
   "term": "parity",
@@ -102,17 +227,52 @@
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, एक इंडस्ट्रियल कंप्यूटर जो सेंसर पढ़ता है और मोटर, वाल्व व लैंप चलाता है। ज़्यादातर मशीनों का दिमाग यही होता है।",
+  "lesson": 48
+ },
+ "pnp": {
+  "term": "PNP",
+  "meaning": "सेंसर आउटपुट का प्रकार जो लोड को पॉज़िटिव सप्लाई (+24 V) देता है। भारत और यूरोप की मशीनों पर यही सबसे आम है।",
+  "lesson": 33
+ },
+ "power": {
+  "term": "Power",
+  "meaning": "काम करने या गर्मी बनाने की दर, वॉट (W) में नापी जाती है। DC में यह वोल्ट × एम्पियर है।",
   "lesson": 2
  },
  "process image": {
   "term": "process image",
   "meaning": "इनपुट और आउटपुट की मेमोरी कॉपी जिसे PLC हर cycle में एक बार अपडेट करता है। लॉजिक इसी image को पढ़ता-लिखता है, ताकि scan भर डेटा एक जैसा रहे।",
+  "lesson": 48
+ },
+ "proximity sensor": {
+  "term": "proximity sensor",
+  "meaning": "बिना छुए वस्तु पहचानने वाला सेंसर, जैसे मेटल पहचानने वाला inductive सेंसर। लगभग हर मशीन पर पोज़िशन जाँचने में लगता है।",
+  "lesson": 33
+ },
+ "rc snubbers": {
+  "term": "RC snubbers",
+  "meaning": "सीरीज़ में रेज़िस्टर और कैपेसिटर, जो कॉइल या कॉन्टैक्ट के आर-पार वोल्टेज स्पाइक सोखने के लिए लगते हैं। ये कॉन्टैक्ट बचाते हैं और नॉइज़ घटाते हैं।",
+  "lesson": 17
+ },
+ "relay": {
+  "term": "relay",
+  "meaning": "बिजली से चलने वाला स्विच: कॉइल का छोटा करंट कॉन्टैक्ट हिलाकर दूसरा सर्किट चालू-बंद करता है। कंट्रोल सिग्नल और छोटे लोड के लिए इस्तेमाल होता है।",
+  "lesson": 17
+ },
+ "residual voltage": {
+  "term": "residual voltage",
+  "meaning": "ON होने पर सेंसर के आउटपुट ट्रांज़िस्टर में गिरने वाला वोल्टेज, आमतौर पर 1–2.5 V। इससे PLC इनपुट तक पहुँचने वाला वोल्टेज कम हो जाता है।",
+  "lesson": 33
+ },
+ "resistance": {
+  "term": "Resistance",
+  "meaning": "कोई पदार्थ करंट को कितना रोकता है, ओम (Ω) में नापा जाता है। कॉइल, हीटर और लंबे तार सबमें रेज़िस्टेंस होता है।",
   "lesson": 2
  },
  "rpi": {
   "term": "RPI",
   "meaning": "Rockwell सिस्टम में Requested Packet Interval, यानी I/O मॉड्यूल या डिवाइस किस दर से डेटा बदलता है। यह task scan से अलग चलता है।",
-  "lesson": 2
+  "lesson": 48
  },
  "rs-485": {
   "term": "RS-485",
@@ -122,11 +282,16 @@
  "rung": {
   "term": "rung",
   "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
-  "lesson": 2
+  "lesson": 48
  },
  "scan time": {
   "term": "scan time",
   "meaning": "PLC को input read, logic solve और output write का एक पूरा लूप करने में लगने वाला समय। यह डायग्नॉस्टिक्स में दिखता है और आमतौर पर कुछ मिलीसेकंड होता है।",
+  "lesson": 48
+ },
+ "series": {
+  "term": "series",
+  "meaning": "एक के बाद एक एक ही रास्ते में जुड़ा होना, ताकि सब में एक जैसा करंट बहे। एमीटर हमेशा लोड के series में लगता है।",
   "lesson": 2
  },
  "shielded twisted pair": {
@@ -134,15 +299,45 @@
   "meaning": "twisted pair केबल जिसके चारों ओर फ़ॉइल या ब्रेड की शील्ड होती है। RS-485 में शील्ड आमतौर पर एक ही जगह PE से जोड़ी जाती है ताकि पास की मोटर केबल का नॉइज़ निकल जाए।",
   "lesson": 1
  },
+ "sinking": {
+  "term": "sinking",
+  "meaning": "ऐसा इनपुट या आउटपुट जिसमें करंट अंदर की ओर 0 V तक बहता है। PNP सेंसर के साथ sinking PLC इनपुट लगता है।",
+  "lesson": 33
+ },
  "slave": {
   "term": "slave",
   "meaning": "वह डिवाइस जो सिर्फ़ master के पूछने पर जवाब देता है, जैसे ड्राइव या मीटर। नए दस्तावेज़ों में इसे server कहा जाता है।",
   "lesson": 1
  },
+ "smps": {
+  "term": "SMPS",
+  "meaning": "Switched-Mode Power Supply, जो 230 V AC को PLC, सेंसर और रिले के लिए 24 V DC में बदलता है।",
+  "lesson": 2
+ },
+ "solenoid valve": {
+  "term": "solenoid valve",
+  "meaning": "बिजली की कॉइल से खुलने-बंद होने वाला वाल्व। मशीनों पर एयर सिलेंडर और लिक्विड फ़्लो कंट्रोल करने में लगता है।",
+  "lesson": 2
+ },
+ "solid-state relay": {
+  "term": "solid-state relay",
+  "meaning": "ऐसा relay जो हिलते कॉन्टैक्ट की जगह thyristor जैसे सेमीकंडक्टर से स्विच करता है। यह शांत, तेज़ और लंबा चलने वाला होता है।",
+  "lesson": 17
+ },
+ "sourcing": {
+  "term": "sourcing",
+  "meaning": "ऐसा इनपुट या आउटपुट जो +24 V से करंट देता है। NPN सेंसर के साथ sourcing PLC इनपुट लगता है।",
+  "lesson": 33
+ },
+ "ssr": {
+  "term": "SSR",
+  "meaning": "Solid-state relay का छोटा नाम। प्लास्टिक मशीन, ओवन और पैकेजिंग सीलर में हीटर कंट्रोल के लिए खूब लगता है।",
+  "lesson": 17
+ },
  "state machine": {
   "term": "state machine",
   "meaning": "क्रमांकित स्टेप में बना कोड, जिसमें हर scan सिर्फ़ मौजूदा स्टेप की शर्तें देखता है। इससे लंबे sequence scan को ब्लॉक किए बिना चलते हैं।",
-  "lesson": 2
+  "lesson": 48
  },
  "terminator": {
   "term": "terminator",
@@ -153,6 +348,11 @@
   "term": "TIA-485",
   "meaning": "RS-485 इलेक्ट्रिकल स्टैंडर्ड का आज का नाम (पहले EIA-485)। यह डिफ़रेंशियल सिग्नलिंग, ड्राइवर लेवल और unit load की परिभाषा देता है।",
   "lesson": 1
+ },
+ "tj": {
+  "term": "Tj",
+  "meaning": "Junction temperature, यानी सेमीकंडक्टर के अंदर का तापमान। Maximum Tj पार होने पर SSR नष्ट हो जाता है।",
+  "lesson": 17
  },
  "turnaround": {
   "term": "turnaround",
@@ -169,14 +369,34 @@
   "meaning": "एक RS-485 रिसीवर का मानक इनपुट लोड। एक सेगमेंट 32 unit load चला सकता है, इसलिए कम लोड वाले ट्रांसीवर से ज़्यादा डिवाइस लगते हैं।",
   "lesson": 1
  },
+ "valve island": {
+  "term": "valve island",
+  "meaning": "एक manifold पर कई solenoid वाल्व का ब्लॉक, अक्सर fieldbus कनेक्शन के साथ। कई वाल्व एक साथ चलने पर peak करंट लेता है।",
+  "lesson": 2
+ },
  "vfd": {
   "term": "VFD",
   "meaning": "Variable Frequency Drive, जो आउटपुट फ़्रीक्वेंसी बदलकर मोटर की स्पीड कंट्रोल करती है। इसका तेज़ स्विचिंग आउटपुट पास की RS-485 केबल के लिए बड़ा नॉइज़ स्रोत है।",
   "lesson": 1
  },
+ "voltage": {
+  "term": "Voltage",
+  "meaning": "बिजली का दबाव जो करंट को धकेलता है, वोल्ट (V) में नापा जाता है। पैनल में 415 V, 230 V AC और 24 V DC मिलते हैं।",
+  "lesson": 2
+ },
+ "voltage drop": {
+  "term": "Voltage drop",
+  "meaning": "केबल के रेज़िस्टेंस के कारण रास्ते में खोया वोल्टेज, करंट × केबल रेज़िस्टेंस। ज़्यादा ड्रॉप से दूर के डिवाइस गड़बड़ करते हैं।",
+  "lesson": 2
+ },
  "watchdog": {
   "term": "watchdog",
   "meaning": "एक टाइमर जो scan बहुत लंबा होने पर CPU को fault में डाल देता है। यह मशीन को लूप में फँसे PLC से बचाता है।",
-  "lesson": 2
+  "lesson": 48
+ },
+ "zero-cross": {
+  "term": "zero-cross",
+  "meaning": "ऐसा SSR जो तभी ON होता है जब AC वोल्टेज शून्य से गुज़रता है। हीटर स्विच करते समय इससे बिजली का नॉइज़ कम होता है।",
+  "lesson": 17
  }
 }

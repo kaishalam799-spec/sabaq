@@ -1,0 +1,114 @@
+{
+ "title": "Switching device selection: duty, life and failure",
+ "summary": "Select by utilization category, electrical life at your duty cycle, failure mode and thermal limits, not just by nominal current.",
+ "why_it_matters": "Undersized or wrong-category switching devices cause welded contacts, nuisance failures and unsafe stuck-ON loads.",
+ "key_points": [
+  "IEC 60947-4-1 categories: AC-1 resistive, AC-3 motor start/stop, AC-4 inching/plugging; AC-4 cuts rated current heavily.",
+  "Electrical life drops with current and duty: a contactor rated 1–2 million AC-3 operations may last only a fraction of that in AC-4 duty.",
+  "SSR derating: check load current vs ambient temperature curves; panel temperature of 50 °C can halve the usable rating.",
+  "For safety functions use contactors with mirror contacts (IEC 60947-4-1 Annex F), monitored by the safety relay."
+ ],
+ "field_example": {
+  "scenario": "A hoist contactor sized by motor kW welds after a few months of frequent inching.",
+  "steps": [
+   "Count actual operations per hour and confirm the duty is AC-4, not AC-3.",
+   "Re-select the contactor using the vendor's AC-4 life curve.",
+   "Consider a VFD to remove inching stress from the contactor completely."
+  ]
+ },
+ "numbers": {
+  "title": "SSR heatsink sizing for a 25 A heater",
+  "working": [
+   "Power loss ≈ 1.6 V × 25 A = 40 W",
+   "Allowed rise: Tj max 125 °C − ambient 45 °C = 80 °C; minus junction-to-case 0.3 K/W × 40 W = 12 °C → 68 °C left",
+   "Heatsink + interface ≤ 68 ÷ 40 = 1.7 K/W"
+  ],
+  "result": "Choose a heatsink rated around 1.2–1.5 K/W to keep margin for dust and panel heating."
+ },
+ "mistakes": [
+  {
+   "mistake": "Sizing a contactor for inching duty by AC-3 rating",
+   "fix": "Use AC-4 ratings or life curves for inching, plugging and reversing."
+  },
+  {
+   "mistake": "Using an SSR alone as an emergency stop isolator",
+   "fix": "Add a contactor with mirror contacts; SSRs can fail shorted."
+  }
+ ],
+ "pro_tip": "Fit RC snubbers or varistors across AC contactor coils driven by PLC relay outputs; they cut contact erosion and EMI noticeably.",
+ "quiz": [
+  {
+   "q": "Which category applies to frequent inching and plugging of a motor?",
+   "options": [
+    "AC-1",
+    "AC-3",
+    "AC-4",
+    "DC-1"
+   ],
+   "answer": 2,
+   "why": "AC-4 covers starting, plugging and inching, the hardest duty for contacts."
+  },
+  {
+   "q": "What are mirror contacts used for?",
+   "options": [
+    "Doubling current rating",
+    "Reliable feedback that main contacts are open",
+    "Reducing coil power",
+    "Arc suppression"
+   ],
+   "answer": 1,
+   "why": "Mirror contacts cannot be closed while any main contact is welded, so they give reliable feedback for safety monitoring."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60947-4-1",
+   "meaning": "The international standard for contactors and motor starters. It defines utilization categories, ratings and mirror contacts."
+  },
+  {
+   "term": "AC-4",
+   "meaning": "Utilization category for inching, plugging and reversing motors. It is the most severe duty and gives the lowest rated current and life."
+  },
+  {
+   "term": "electrical life",
+   "meaning": "The number of switching operations a contactor can make under load before its contacts wear out. It falls sharply at higher currents."
+  },
+  {
+   "term": "derating",
+   "meaning": "Reducing a component's usable rating because of high temperature, altitude or other conditions. Vendors publish derating curves in datasheets."
+  },
+  {
+   "term": "mirror contacts",
+   "meaning": "Normally closed auxiliary contacts that are guaranteed open whenever a main contact is closed or welded. They are used for safety feedback."
+  },
+  {
+   "term": "Tj",
+   "meaning": "Junction temperature, the temperature inside the semiconductor. Exceeding the maximum Tj destroys the SSR."
+  },
+  {
+   "term": "RC snubbers",
+   "meaning": "A resistor and capacitor in series placed across a coil or contact to absorb voltage spikes. They protect contacts and reduce electrical noise."
+  },
+  {
+   "term": "VFD",
+   "meaning": "Variable Frequency Drive, which controls motor speed electronically. It removes the need for frequent contactor switching in inching applications."
+  }
+ ],
+ "try_today": "Find the datasheet of one contactor in your plant and look up its AC-3 and AC-4 ratings and electrical life curve.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 17,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "Contactors, intermediate relays and SSRs: choosing the right switch"
+}

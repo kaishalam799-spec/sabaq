@@ -1,0 +1,114 @@
+{
+ "title": "स्विचिंग डिवाइस का चुनाव: ड्यूटी, लाइफ़ और फ़ेलियर",
+ "summary": "सिर्फ़ nominal करंट नहीं, utilization category, आपकी ड्यूटी पर electrical life, फ़ेलियर का तरीका और thermal लिमिट देखकर चुनें।",
+ "why_it_matters": "छोटे या गलत category के स्विचिंग डिवाइस से कॉन्टैक्ट चिपकते हैं, बार-बार फ़ेलियर होते हैं और लोड ख़तरनाक तरीके से ON रह जाता है।",
+ "key_points": [
+  "IEC 60947-4-1 की category: AC-1 resistive, AC-3 मोटर start/stop, AC-4 inching/plugging; AC-4 में रेटेड करंट बहुत घट जाता है।",
+  "करंट और ड्यूटी बढ़ने पर electrical life घटती है: 1–2 मिलियन AC-3 ऑपरेशन वाला contactor AC-4 ड्यूटी में उसका छोटा हिस्सा ही चलता है।",
+  "SSR derating: लोड करंट बनाम ambient तापमान के कर्व देखें; पैनल का 50 °C तापमान उपयोगी रेटिंग आधी कर सकता है।",
+  "सेफ़्टी फ़ंक्शन के लिए mirror contacts (IEC 60947-4-1 Annex F) वाले contactor लें, जिन्हें safety relay मॉनिटर करे।"
+ ],
+ "field_example": {
+  "scenario": "मोटर kW से चुना गया hoist का contactor बार-बार inching के बाद कुछ महीनों में चिपक जाता है।",
+  "steps": [
+   "प्रति घंटे के असली ऑपरेशन गिनें और पक्का करें कि ड्यूटी AC-4 है, AC-3 नहीं।",
+   "वेंडर के AC-4 life कर्व से contactor दोबारा चुनें।",
+   "Contactor से inching का तनाव पूरी तरह हटाने के लिए VFD पर विचार करें।"
+  ]
+ },
+ "numbers": {
+  "title": "25 A हीटर के SSR के लिए heatsink साइज़",
+  "working": [
+   "पावर लॉस ≈ 1.6 V × 25 A = 40 W",
+   "अनुमत बढ़त: Tj max 125 °C − ambient 45 °C = 80 °C; junction-to-case 0.3 K/W × 40 W = 12 °C घटाकर → 68 °C बचा",
+   "Heatsink + इंटरफ़ेस ≤ 68 ÷ 40 = 1.7 K/W"
+  ],
+  "result": "धूल और पैनल की गर्मी के मार्जिन के लिए लगभग 1.2–1.5 K/W वाला heatsink चुनें।"
+ },
+ "mistakes": [
+  {
+   "mistake": "Inching ड्यूटी के contactor को AC-3 रेटिंग से चुनना",
+   "fix": "Inching, plugging और reversing के लिए AC-4 रेटिंग या life कर्व इस्तेमाल करें।"
+  },
+  {
+   "mistake": "Emergency stop आइसोलेटर के रूप में अकेला SSR लगाना",
+   "fix": "Mirror contacts वाला contactor जोड़ें; SSR शॉर्ट होकर फ़ेल हो सकता है।"
+  }
+ ],
+ "pro_tip": "PLC relay आउटपुट से चलने वाली AC contactor कॉइल पर RC snubbers या varistor लगाएँ; कॉन्टैक्ट का घिसना और EMI काफ़ी घटता है।",
+ "quiz": [
+  {
+   "q": "मोटर की बार-बार inching और plugging पर कौन सी category लागू होती है?",
+   "options": [
+    "AC-1",
+    "AC-3",
+    "AC-4",
+    "DC-1"
+   ],
+   "answer": 2,
+   "why": "AC-4 में starting, plugging और inching आती है, जो कॉन्टैक्ट के लिए सबसे कठिन ड्यूटी है।"
+  },
+  {
+   "q": "Mirror contacts किस काम आते हैं?",
+   "options": [
+    "करंट रेटिंग दोगुनी करने",
+    "भरोसेमंद फ़ीडबैक कि मेन कॉन्टैक्ट खुले हैं",
+    "कॉइल पावर घटाने",
+    "आर्क दबाने"
+   ],
+   "answer": 1,
+   "why": "कोई मेन कॉन्टैक्ट चिपका हो तो mirror contacts बंद नहीं हो सकते, इसलिए सेफ़्टी मॉनिटरिंग के लिए भरोसेमंद फ़ीडबैक देते हैं।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60947-4-1",
+   "meaning": "Contactor और मोटर स्टार्टर का अंतरराष्ट्रीय स्टैंडर्ड। इसमें utilization category, रेटिंग और mirror contacts परिभाषित हैं।"
+  },
+  {
+   "term": "AC-4",
+   "meaning": "मोटर की inching, plugging और reversing की utilization category। यह सबसे कठिन ड्यूटी है और इसमें रेटेड करंट और लाइफ़ सबसे कम होती है।"
+  },
+  {
+   "term": "electrical life",
+   "meaning": "लोड पर contactor कितनी बार स्विच कर सकता है, इससे पहले कि कॉन्टैक्ट घिस जाएँ। ज़्यादा करंट पर यह तेज़ी से घटती है।"
+  },
+  {
+   "term": "derating",
+   "meaning": "ज़्यादा तापमान, ऊँचाई या दूसरी परिस्थितियों के कारण किसी पार्ट की उपयोगी रेटिंग घटाना। वेंडर datasheet में derating कर्व देते हैं।"
+  },
+  {
+   "term": "mirror contacts",
+   "meaning": "Normally closed auxiliary कॉन्टैक्ट, जो मेन कॉन्टैक्ट बंद या चिपके होने पर पक्का खुले रहते हैं। सेफ़्टी फ़ीडबैक के लिए इस्तेमाल होते हैं।"
+  },
+  {
+   "term": "Tj",
+   "meaning": "Junction temperature, यानी सेमीकंडक्टर के अंदर का तापमान। Maximum Tj पार होने पर SSR नष्ट हो जाता है।"
+  },
+  {
+   "term": "RC snubbers",
+   "meaning": "सीरीज़ में रेज़िस्टर और कैपेसिटर, जो कॉइल या कॉन्टैक्ट के आर-पार वोल्टेज स्पाइक सोखने के लिए लगते हैं। ये कॉन्टैक्ट बचाते हैं और नॉइज़ घटाते हैं।"
+  },
+  {
+   "term": "VFD",
+   "meaning": "Variable Frequency Drive, जो मोटर की स्पीड इलेक्ट्रॉनिक तरीके से कंट्रोल करता है। Inching वाले काम में बार-बार contactor स्विचिंग की ज़रूरत ख़त्म करता है।"
+  }
+ ],
+ "try_today": "अपने प्लांट के किसी एक contactor की datasheet ढूँढें और उसकी AC-3 व AC-4 रेटिंग और electrical life कर्व देखें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 17,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Industrial Components",
+ "topic": "Contactors, intermediate relays and SSRs: choosing the right switch"
+}

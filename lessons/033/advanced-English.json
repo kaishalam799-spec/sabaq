@@ -1,0 +1,114 @@
+{
+ "title": "Sinking, sourcing and mixed I/O in practice",
+ "summary": "Output type, input topology, leakage current and wire-break behaviour must be designed together; 'PNP' alone does not guarantee a working or safe input.",
+ "why_it_matters": "Mixed NPN/PNP retrofits, leakage on 2-wire sensors and wrong commons cause intermittent inputs that waste days of troubleshooting.",
+ "key_points": [
+  "IEC 61131-2 Type 1/3 inputs switch ON above 11–15 V and need a few mA; check the sensor's residual voltage and minimum load.",
+  "2-wire DC sensors leak about 0.8–1.5 mA when OFF; if this exceeds the input's OFF current, the input chatters or stays ON.",
+  "Mixed types on one card: use cards with isolated commons per group, or an interposing relay for the odd sensor.",
+  "Choose PNP for safety-relevant signals in grounded-0 V systems: an earth fault on the signal wire reads OFF, not a false ON."
+ ],
+ "field_example": {
+  "scenario": "A Japanese machine with NPN sensors is integrated into a plant standard built on PNP and Siemens ET 200SP I/O.",
+  "steps": [
+   "List every sensor's output type and check whether sourcing input modules exist for the platform.",
+   "Group NPN sensors onto a sourcing input module with its own common.",
+   "Document the different common polarity clearly on drawings and module labels."
+  ]
+ },
+ "numbers": {
+  "title": "Will a 2-wire sensor's leakage switch the input ON?",
+  "working": [
+   "Sensor OFF leakage 1.2 mA × input impedance 4.7 kΩ ≈ 5.6 V at the input",
+   "Type 1 input OFF limit is 5 V or 1.5 mA (IEC 61131-2); 5.6 V is above the voltage limit",
+   "Add a 10 kΩ bleed resistor in parallel: 4.7 kΩ ∥ 10 kΩ = 3.2 kΩ → 1.2 mA × 3.2 kΩ ≈ 3.8 V"
+  ],
+  "result": "The bleed resistor holds the input in a clean OFF state while still letting the ON current through."
+ },
+ "mistakes": [
+  {
+   "mistake": "Tying NPN and PNP sensors to one shared input common",
+   "fix": "Separate groups with isolated commons, or convert using interposing relays."
+  },
+  {
+   "mistake": "Ignoring a sensor's residual voltage at full load",
+   "fix": "Check ON voltage stays above the input threshold at minimum supply."
+  }
+ ],
+ "pro_tip": "For long sensor runs in noisy plants, choose IO-Link or Type 3 inputs with input filtering, and avoid running signal cores next to VFD motor cables.",
+ "quiz": [
+  {
+   "q": "In a system with 0 V bonded to earth, why is PNP preferred for safety signals?",
+   "options": [
+    "It is faster",
+    "An earth fault forces the signal OFF",
+    "It uses less current",
+    "It needs no common"
+   ],
+   "answer": 1,
+   "why": "A PNP signal shorted to earth goes to 0 V, giving a safe OFF state, while an NPN signal shorted to earth would read ON."
+  },
+  {
+   "q": "A 2-wire sensor keeps an input ON when nothing is detected. Most likely cause?",
+   "options": [
+    "Wrong baud rate",
+    "OFF-state leakage current too high for the input",
+    "Sensor is PNP",
+    "Cable too short"
+   ],
+   "answer": 1,
+   "why": "2-wire sensors always pass a small current to power themselves; with high-impedance inputs it can exceed the OFF threshold."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 61131-2",
+   "meaning": "The standard for PLC hardware, including digital input types 1, 2 and 3 and their ON/OFF voltage and current limits. Input module datasheets refer to these types."
+  },
+  {
+   "term": "residual voltage",
+   "meaning": "The voltage lost inside a sensor's output transistor when it is ON, typically 1–2.5 V. It lowers the voltage seen by the PLC input."
+  },
+  {
+   "term": "2-wire DC sensors",
+   "meaning": "Sensors powered through the same two wires as the signal, so they always pass a small leakage current. They save wiring but cause problems with sensitive inputs."
+  },
+  {
+   "term": "interposing relay",
+   "meaning": "A small relay placed between a field device and the PLC to change voltage levels or signal polarity. It also isolates the PLC from field faults."
+  },
+  {
+   "term": "ET 200SP",
+   "meaning": "Siemens' compact distributed I/O system, usually on PROFINET. It offers both sinking and sourcing digital input modules."
+  },
+  {
+   "term": "bleed resistor",
+   "meaning": "A resistor added across an input to carry leakage current and pull the voltage down. It ensures the input reads OFF when the sensor is OFF."
+  },
+  {
+   "term": "IO-Link",
+   "meaning": "A point-to-point digital protocol over standard 3-wire sensor cables. It sends diagnostics and parameters as well as switching state."
+  },
+  {
+   "term": "earth fault",
+   "meaning": "An unintended connection between a live conductor and earth. In control circuits it can make signals read falsely ON or OFF depending on the wiring."
+  }
+ ],
+ "try_today": "Pick one input module in your panel, read its datasheet for ON/OFF thresholds and OFF current, and compare with the sensors wired to it.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 33,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "PNP vs NPN sensors, sinking vs sourcing, NO vs NC outputs"
+}

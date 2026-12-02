@@ -1,0 +1,109 @@
+{
+ "title": "How a PLC thinks: the scan cycle",
+ "summary": "A PLC works in a fast, endless loop: read all inputs, run the program from top to bottom, then switch all outputs.",
+ "why_it_matters": "Knowing the scan cycle explains why very short signals get missed and why an output only changes at the end of each scan.",
+ "key_points": [
+  "Step 1, input read: the PLC copies every input terminal into memory called the input image, all at once.",
+  "Step 2, logic solve: the program runs rung by rung, top to bottom, using only that saved copy of the inputs.",
+  "Step 3, output write: results are sent to the output terminals together, after the whole program has run.",
+  "One full loop is the scan time, usually 1 to 20 ms; a signal shorter than one scan can be missed completely."
+ ],
+ "field_example": {
+  "scenario": "A bottle counter misses some bottles when the conveyor runs fast, but counts correctly at slow speed.",
+  "steps": [
+   "Check the PLC scan time in the diagnostics screen.",
+   "Measure how long the sensor stays ON for each bottle.",
+   "If the pulse is shorter than the scan, use a high-speed counter input."
+  ]
+ },
+ "numbers": {
+  "title": "Can the PLC see this sensor pulse?",
+  "working": [
+   "Bottle width 30 mm, conveyor speed 1.5 m/s → pulse = 0.03 ÷ 1.5 = 20 ms",
+   "PLC scan time = 25 ms, which is longer than the 20 ms pulse"
+  ],
+  "result": "The pulse can fall between two input reads, so some bottles will not be counted."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using the same output coil on two different rungs",
+   "fix": "Only the last rung wins; drive each coil from one rung only."
+  },
+  {
+   "mistake": "Counting very fast pulses with normal inputs",
+   "fix": "Use a high-speed counter or an interrupt input for fast signals."
+  }
+ ],
+ "pro_tip": "When a machine does something 'random', first check whether a signal is shorter than the scan time; it explains many mysteries.",
+ "quiz": [
+  {
+   "q": "When does a PLC update its physical outputs?",
+   "options": [
+    "As soon as a rung turns true",
+    "After the whole program has run",
+    "Only when an input changes",
+    "Once every second"
+   ],
+   "answer": 1,
+   "why": "In the normal scan cycle, outputs are written together at the end of each scan."
+  },
+  {
+   "q": "The scan time is 10 ms. Which sensor pulse might be missed?",
+   "options": [
+    "5 ms",
+    "50 ms",
+    "100 ms",
+    "1 second"
+   ],
+   "answer": 0,
+   "why": "A 5 ms pulse is shorter than one scan, so it can start and end between two input reads."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "PLC",
+   "meaning": "Programmable Logic Controller, an industrial computer that reads sensors and switches motors, valves and lamps. It is the brain of most machines and process lines."
+  },
+  {
+   "term": "input image",
+   "meaning": "A memory table where the PLC stores a snapshot of all its inputs at the start of each scan. The program reads this snapshot, not the live terminals."
+  },
+  {
+   "term": "scan time",
+   "meaning": "The time a PLC takes to complete one loop of input read, logic solve and output write. It is shown in the PLC's diagnostics and is usually a few milliseconds."
+  },
+  {
+   "term": "rung",
+   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom."
+  },
+  {
+   "term": "output coil",
+   "meaning": "The instruction at the right end of a rung that turns an output ON or OFF. It usually drives a relay, contactor, valve or lamp."
+  },
+  {
+   "term": "high-speed counter",
+   "meaning": "A special PLC input that counts pulses in hardware, independent of the scan. It is used for encoders and fast sensors that normal inputs would miss."
+  },
+  {
+   "term": "interrupt input",
+   "meaning": "An input that makes the PLC pause the normal scan and run a short routine immediately. It is used when a signal needs a reaction faster than the scan time."
+  }
+ ],
+ "try_today": "Open any PLC software or a free simulator, find where it shows the scan time, and note the minimum, maximum and current values.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 48,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC scan cycle: input read, logic solve, output write"
+}

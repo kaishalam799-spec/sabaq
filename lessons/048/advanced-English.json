@@ -1,0 +1,114 @@
+{
+ "title": "Scan cycle timing and its side effects",
+ "summary": "Process image, cyclic and event tasks, and communication load decide when logic actually sees an input and when the field sees an output.",
+ "why_it_matters": "Response time, missed edges and output races come from scan behaviour, not faulty I/O, and they show up only under load.",
+ "key_points": [
+  "Worst-case response ≈ input filter + 2 × scan + output delay, because an input can change just after the image is read.",
+  "Siemens S7-1500 uses OB1 free-cycle plus cyclic interrupt OBs; Rockwell uses continuous, periodic and event tasks with priorities.",
+  "Direct (peripheral) access such as %IW256:P or IOT bypasses the image but costs bus time; use it sparingly and deliberately.",
+  "Set a watchdog margin: if maximum scan time approaches the cycle monitoring limit, the CPU faults to STOP."
+ ],
+ "field_example": {
+  "scenario": "A reject gate fires late on fast product after the HMI and SCADA were added to the PLC.",
+  "steps": [
+   "Compare minimum and maximum scan times before and after the HMI and SCADA load.",
+   "Move the reject logic to a fixed-period task with higher priority.",
+   "Trigger the gate from a timestamped or hardware-latched input, not free-cycle logic."
+  ]
+ },
+ "numbers": {
+  "title": "Reject gate position error from scan jitter",
+  "working": [
+   "Input filter 3 ms + 2 × max scan 18 ms + output 1 ms = 40 ms worst case",
+   "Belt speed 2 m/s × 40 ms = 80 mm; best case 3 + 0 + 1 = 4 ms → 8 mm",
+   "Position uncertainty ≈ 80 − 8 = 72 mm"
+  ],
+  "result": "On a 100 mm product pitch this misses the wrong item, so a 2 ms periodic task or hardware output cam is needed."
+ },
+ "mistakes": [
+  {
+   "mistake": "Assuming tags read twice in one scan stay equal",
+   "fix": "Buffer asynchronous I/O or comms data into a local copy at task start."
+  },
+  {
+   "mistake": "Using a large FOR loop to wait for a signal",
+   "fix": "Never block the scan; build waiting logic as a state machine."
+  }
+ ],
+ "pro_tip": "Trend minimum, average and maximum scan time for a full production shift; the maximum, not the average, decides your worst-case response.",
+ "quiz": [
+  {
+   "q": "Max scan 10 ms, input filter 2 ms, output delay 1 ms. Approximate worst-case response?",
+   "options": [
+    "13 ms",
+    "23 ms",
+    "12 ms",
+    "33 ms"
+   ],
+   "answer": 1,
+   "why": "2 + 2 × 10 + 1 = 23 ms, because the change can just miss one image read and then wait a full scan for output."
+  },
+  {
+   "q": "In Logix 5000, what happens to I/O data during a scan?",
+   "options": [
+    "It is frozen for the whole scan",
+    "It updates asynchronously at the RPI",
+    "It updates only in event tasks",
+    "It updates only at program end"
+   ],
+   "answer": 1,
+   "why": "ControlLogix I/O updates at the requested packet interval, independent of the scan, so values can change mid-scan."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "process image",
+   "meaning": "The memory copy of inputs and outputs that a PLC updates once per cycle. Logic reads and writes the image, so data stays consistent through the scan."
+  },
+  {
+   "term": "OB1",
+   "meaning": "The main program cycle organization block in Siemens S7 PLCs. It runs continuously and its cycle time is the classic 'scan time'."
+  },
+  {
+   "term": "cyclic interrupt",
+   "meaning": "A Siemens organization block such as OB30–OB38 that runs at a fixed period, for example every 5 ms. It is used for PID and time-critical logic."
+  },
+  {
+   "term": "watchdog",
+   "meaning": "A timer that faults the CPU if a scan takes too long. It protects the machine from a PLC stuck in a loop."
+  },
+  {
+   "term": "RPI",
+   "meaning": "Requested Packet Interval in Rockwell systems, the rate at which an I/O module or device exchanges data. It runs independently of the task scan."
+  },
+  {
+   "term": "IOT",
+   "meaning": "Immediate Output instruction in Rockwell Logix that sends an output value to the module straight away, without waiting for the normal update."
+  },
+  {
+   "term": "state machine",
+   "meaning": "Code organized as numbered steps, where each scan checks only the current step's conditions. It lets long sequences run without blocking the scan."
+  },
+  {
+   "term": "jitter",
+   "meaning": "Variation in timing from one cycle to the next. Scan jitter turns a fixed reaction time into a range, which matters for fast reject and cut-off systems."
+  }
+ ],
+ "try_today": "Log maximum scan time on one running PLC for an hour, then calculate the worst-case response for its fastest input-to-output function.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 48,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC scan cycle: input read, logic solve, output write"
+}

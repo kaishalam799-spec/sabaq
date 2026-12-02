@@ -1,0 +1,113 @@
+{
+ "title": "NPN vs PNP sensors, made simple",
+ "summary": "A PNP sensor switches +24 V to the input, an NPN sensor switches 0 V to it, so the sensor type must match how the PLC input card is wired.",
+ "why_it_matters": "A wrong sensor type means the input never turns on, even though the sensor's own LED lights up.",
+ "key_points": [
+  "Most 3-wire sensors use brown for +24 V, blue for 0 V and black for the signal (output).",
+  "PNP sensor: when it detects, the black wire gives +24 V; the PLC input must be sinking to read it.",
+  "NPN sensor: when it detects, the black wire connects to 0 V; the PLC input must be sourcing to read it.",
+  "Europe and India mostly use PNP; NPN is common on Japanese and Asian machines, so always check the label."
+ ],
+ "field_example": {
+  "scenario": "A replacement proximity sensor lights its LED when metal is near, but the PLC input stays OFF.",
+  "steps": [
+   "Read the part number on the old and new sensor labels: PNP or NPN.",
+   "Measure black-to-blue voltage: about 24 V when detecting means PNP.",
+   "Order the correct type, or check if the input card common can be changed."
+  ]
+ },
+ "numbers": {
+  "title": "Checking a PNP sensor with a multimeter",
+  "working": [
+   "Meter between black (signal) and blue (0 V), sensor not detecting → about 0 V",
+   "Metal in front of the sensor → about 22 to 24 V (a small drop inside the sensor)"
+  ],
+  "result": "If you see this change, the sensor works as PNP and any fault is in the wiring or the input card."
+ },
+ "mistakes": [
+  {
+   "mistake": "Replacing a PNP sensor with an NPN one because the size matches",
+   "fix": "Match the output type, voltage and NO/NC function, not only the size."
+  },
+  {
+   "mistake": "Trusting the sensor LED as proof the PLC sees it",
+   "fix": "Check the PLC input LED or the input status online as well."
+  }
+ ],
+ "pro_tip": "Write PNP or NPN on the machine's electrical drawings next to every sensor; it saves the next technician an hour.",
+ "quiz": [
+  {
+   "q": "When a PNP sensor detects, its black wire gives...",
+   "options": [
+    "0 V",
+    "+24 V",
+    "230 V AC",
+    "Nothing changes"
+   ],
+   "answer": 1,
+   "why": "PNP sensors source current: they connect the output to the positive supply when active."
+  },
+  {
+   "q": "An NPN sensor needs which type of PLC input?",
+   "options": [
+    "Sinking",
+    "Sourcing",
+    "Analog",
+    "Relay output"
+   ],
+   "answer": 1,
+   "why": "An NPN sensor sinks current to 0 V, so the input must source current, meaning its common goes to +24 V."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "PNP",
+   "meaning": "A sensor output type that switches the positive supply (+24 V) to the load. It is the most common type on European and Indian machines."
+  },
+  {
+   "term": "NPN",
+   "meaning": "A sensor output type that switches the load to 0 V. It is common on Japanese machines and older equipment."
+  },
+  {
+   "term": "sinking",
+   "meaning": "An input or output that lets current flow into it towards 0 V. A sinking PLC input is used with PNP sensors."
+  },
+  {
+   "term": "sourcing",
+   "meaning": "An input or output that supplies current from +24 V. A sourcing PLC input is used with NPN sensors."
+  },
+  {
+   "term": "3-wire sensors",
+   "meaning": "Sensors with separate wires for supply, 0 V and signal. Most proximity and photoelectric sensors in factories are 3-wire DC types."
+  },
+  {
+   "term": "proximity sensor",
+   "meaning": "A sensor that detects an object without touching it, such as an inductive sensor that detects metal. They are used for position checks on almost every machine."
+  },
+  {
+   "term": "NO/NC",
+   "meaning": "Normally Open or Normally Closed: whether the output is OFF or ON when nothing is detected. A replacement sensor must have the same function."
+  },
+  {
+   "term": "input card",
+   "meaning": "The PLC module that the field wires connect to. Its common terminal decides whether it works as sinking or sourcing."
+  }
+ ],
+ "try_today": "Look at one sensor on any machine near you, read its label, and find out whether it is PNP or NPN and NO or NC.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 33,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Sensors & Instrumentation",
+ "topic": "PNP vs NPN sensors, sinking vs sourcing, NO vs NC outputs"
+}

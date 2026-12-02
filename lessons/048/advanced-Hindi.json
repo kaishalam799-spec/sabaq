@@ -1,0 +1,114 @@
+{
+ "title": "Scan cycle की टाइमिंग और उसके असर",
+ "summary": "Process image, cyclic और event task, और communication लोड तय करते हैं कि लॉजिक इनपुट को कब देखता है और फ़ील्ड को आउटपुट कब मिलता है।",
+ "why_it_matters": "Response time, छूटे हुए edge और आउटपुट की गड़बड़ी scan के व्यवहार से आती हैं, ख़राब I/O से नहीं, और ये लोड बढ़ने पर ही दिखती हैं।",
+ "key_points": [
+  "Worst-case response ≈ input filter + 2 × scan + output delay, क्योंकि इनपुट image पढ़े जाने के ठीक बाद बदल सकता है।",
+  "Siemens S7-1500 में OB1 free-cycle और cyclic interrupt OB होते हैं; Rockwell में priority वाले continuous, periodic और event task होते हैं।",
+  "%IW256:P या IOT जैसा direct access image को बायपास करता है पर bus का समय लेता है; इसे सोच-समझकर कम इस्तेमाल करें।",
+  "Watchdog का मार्जिन रखें: अगर maximum scan time cycle monitoring लिमिट के पास पहुँचे, तो CPU STOP में चला जाता है।"
+ ],
+ "field_example": {
+  "scenario": "PLC में HMI और SCADA जोड़ने के बाद तेज़ प्रोडक्ट पर reject gate देर से चलने लगा।",
+  "steps": [
+   "HMI और SCADA लोड से पहले और बाद का minimum और maximum scan time मिलाएँ।",
+   "Reject लॉजिक को ऊँची priority वाले fixed-period task में डालें।",
+   "Gate को timestamp या हार्डवेयर-latched इनपुट से चलाएँ, free-cycle लॉजिक से नहीं।"
+  ]
+ },
+ "numbers": {
+  "title": "Scan jitter से reject gate की पोज़िशन में गलती",
+  "working": [
+   "Input filter 3 ms + 2 × max scan 18 ms + output 1 ms = 40 ms worst case",
+   "Belt स्पीड 2 m/s × 40 ms = 80 mm; best case 3 + 0 + 1 = 4 ms → 8 mm",
+   "पोज़िशन की अनिश्चितता ≈ 80 − 8 = 72 mm"
+  ],
+  "result": "100 mm pitch वाले प्रोडक्ट पर गलत आइटम reject होगा, इसलिए 2 ms periodic task या हार्डवेयर output cam चाहिए।"
+ },
+ "mistakes": [
+  {
+   "mistake": "मान लेना कि एक scan में दो बार पढ़ा tag बराबर रहेगा",
+   "fix": "Asynchronous I/O या comms डेटा को task की शुरुआत में local कॉपी में रखें।"
+  },
+  {
+   "mistake": "किसी सिग्नल का इंतज़ार करने के लिए बड़ा FOR loop चलाना",
+   "fix": "Scan को कभी ब्लॉक न करें; इंतज़ार वाला लॉजिक state machine से बनाएँ।"
+  }
+ ],
+ "pro_tip": "पूरी शिफ़्ट के लिए minimum, average और maximum scan time ट्रेंड करें; worst-case response average से नहीं, maximum से तय होता है।",
+ "quiz": [
+  {
+   "q": "Max scan 10 ms, input filter 2 ms, output delay 1 ms। लगभग worst-case response कितना?",
+   "options": [
+    "13 ms",
+    "23 ms",
+    "12 ms",
+    "33 ms"
+   ],
+   "answer": 1,
+   "why": "2 + 2 × 10 + 1 = 23 ms, क्योंकि बदलाव एक image read से चूक सकता है और फिर आउटपुट के लिए पूरा scan इंतज़ार करता है।"
+  },
+  {
+   "q": "Logix 5000 में scan के दौरान I/O डेटा का क्या होता है?",
+   "options": [
+    "पूरे scan में फ़्रीज़ रहता है",
+    "RPI पर asynchronous अपडेट होता है",
+    "सिर्फ़ event task में अपडेट होता है",
+    "सिर्फ़ प्रोग्राम के अंत में अपडेट होता है"
+   ],
+   "answer": 1,
+   "why": "ControlLogix का I/O requested packet interval पर, scan से अलग अपडेट होता है, इसलिए scan के बीच में वैल्यू बदल सकती है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "process image",
+   "meaning": "इनपुट और आउटपुट की मेमोरी कॉपी जिसे PLC हर cycle में एक बार अपडेट करता है। लॉजिक इसी image को पढ़ता-लिखता है, ताकि scan भर डेटा एक जैसा रहे।"
+  },
+  {
+   "term": "OB1",
+   "meaning": "Siemens S7 PLC का मुख्य program cycle organization block। यह लगातार चलता है और इसका cycle time ही पारंपरिक 'scan time' है।"
+  },
+  {
+   "term": "cyclic interrupt",
+   "meaning": "Siemens का OB30–OB38 जैसा block जो तय अंतराल पर, जैसे हर 5 ms, चलता है। PID और समय-संवेदनशील लॉजिक के लिए इस्तेमाल होता है।"
+  },
+  {
+   "term": "watchdog",
+   "meaning": "एक टाइमर जो scan बहुत लंबा होने पर CPU को fault में डाल देता है। यह मशीन को लूप में फँसे PLC से बचाता है।"
+  },
+  {
+   "term": "RPI",
+   "meaning": "Rockwell सिस्टम में Requested Packet Interval, यानी I/O मॉड्यूल या डिवाइस किस दर से डेटा बदलता है। यह task scan से अलग चलता है।"
+  },
+  {
+   "term": "IOT",
+   "meaning": "Rockwell Logix का Immediate Output निर्देश, जो आउटपुट वैल्यू सामान्य अपडेट का इंतज़ार किए बिना तुरंत मॉड्यूल को भेजता है।"
+  },
+  {
+   "term": "state machine",
+   "meaning": "क्रमांकित स्टेप में बना कोड, जिसमें हर scan सिर्फ़ मौजूदा स्टेप की शर्तें देखता है। इससे लंबे sequence scan को ब्लॉक किए बिना चलते हैं।"
+  },
+  {
+   "term": "jitter",
+   "meaning": "एक cycle से दूसरे cycle तक समय में होने वाला बदलाव। Scan jitter एक तय reaction time को एक रेंज बना देता है, जो तेज़ reject और cut-off सिस्टम में मायने रखता है।"
+  }
+ ],
+ "try_today": "किसी चलते PLC पर एक घंटे तक maximum scan time लॉग करें, फिर उसके सबसे तेज़ इनपुट-से-आउटपुट फ़ंक्शन का worst-case response निकालें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 48,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "PLC",
+ "topic": "PLC scan cycle: input read, logic solve, output write"
+}

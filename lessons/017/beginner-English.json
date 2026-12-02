@@ -1,0 +1,113 @@
+{
+ "title": "Relay, contactor or solid-state relay?",
+ "summary": "All three let a small control signal switch a bigger load; relays suit small loads, contactors suit motors, and SSRs suit fast, silent switching of heaters.",
+ "why_it_matters": "Using the wrong switch makes contacts weld, burn out or overheat, which stops the machine and can be unsafe.",
+ "key_points": [
+  "A relay is a small electromagnetic switch for signals and small loads, usually up to about 5–10 A.",
+  "A contactor is a heavy-duty relay built to switch motors and big loads, rated by AC-3 current or kW.",
+  "A solid-state relay (SSR) has no moving parts; it switches with electronics, silently and millions of times.",
+  "SSRs get hot and need a heatsink; they can also fail shorted, leaving the load ON."
+ ],
+ "field_example": {
+  "scenario": "A heater controlled by a normal relay switching every few seconds burns out its relay every month.",
+  "steps": [
+   "Check how often the controller switches the heater ON and OFF.",
+   "Replace the relay with a zero-cross SSR rated above the heater current.",
+   "Mount the SSR on a heatsink and add a fuse in series."
+  ]
+ },
+ "numbers": {
+  "title": "Picking a contactor for a motor",
+  "working": [
+   "Motor: 7.5 kW, 415 V three-phase, nameplate current 14.5 A",
+   "Choose a contactor with AC-3 rating ≥ 14.5 A, e.g. an 18 A (7.5 kW) contactor"
+  ],
+  "result": "An 18 A AC-3 contactor safely switches this motor, including its starting current."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using a relay's resistive rating for a motor",
+   "fix": "Motors need contactors chosen by AC-3 rating, not resistive amps."
+  },
+  {
+   "mistake": "Mounting an SSR without a heatsink",
+   "fix": "Use the heatsink the datasheet asks for; SSRs lose about 1.5 V × amps as heat."
+  }
+ ],
+ "pro_tip": "When a contactor buzzes loudly, check the coil voltage first: a low or wrong coil voltage is the most common cause.",
+ "quiz": [
+  {
+   "q": "Which is best for switching a 7.5 kW motor?",
+   "options": [
+    "Small signal relay",
+    "Contactor",
+    "Push button",
+    "Fuse"
+   ],
+   "answer": 1,
+   "why": "Contactors are designed for motor currents and are rated by AC-3 duty."
+  },
+  {
+   "q": "A common failure mode of an SSR is...",
+   "options": [
+    "Contacts wear out",
+    "It fails shorted and keeps the load ON",
+    "It gets too cold",
+    "It needs oil"
+   ],
+   "answer": 1,
+   "why": "SSRs use semiconductors, which often fail as a short circuit, so a fuse and proper protection are important."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "relay",
+   "meaning": "An electrically operated switch: a small coil current moves contacts that switch another circuit. Used for control signals and small loads."
+  },
+  {
+   "term": "contactor",
+   "meaning": "A large relay made for switching motors, heaters and other high-current loads. It is the main switching device in motor starters."
+  },
+  {
+   "term": "solid-state relay",
+   "meaning": "A relay that switches using semiconductors such as thyristors instead of moving contacts. It is silent, fast and long-lasting."
+  },
+  {
+   "term": "SSR",
+   "meaning": "Short for solid-state relay. Widely used for heater control in plastic machines, ovens and packaging sealers."
+  },
+  {
+   "term": "AC-3",
+   "meaning": "The utilization category for starting and stopping squirrel-cage motors. Contactor sizes are chosen by their AC-3 current or kW rating."
+  },
+  {
+   "term": "heatsink",
+   "meaning": "A metal block with fins that carries heat away from electronic parts. SSRs need one because they get hot while conducting current."
+  },
+  {
+   "term": "zero-cross",
+   "meaning": "An SSR type that turns on only when the AC voltage passes through zero. It reduces electrical noise when switching heaters."
+  },
+  {
+   "term": "coil voltage",
+   "meaning": "The voltage needed to operate a relay or contactor coil, such as 24 V DC or 230 V AC. It must match the control circuit."
+  }
+ ],
+ "try_today": "Open a control panel (with permission and power off) and identify one relay, one contactor and, if present, one SSR by their labels.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 17,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Components",
+ "topic": "Contactors, intermediate relays and SSRs: choosing the right switch"
+}

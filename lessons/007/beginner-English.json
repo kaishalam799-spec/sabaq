@@ -1,0 +1,113 @@
+{
+ "title": "Short circuit vs overload",
+ "summary": "An overload is a bit too much current for too long and is cleared slowly by heat; a short circuit is a huge sudden current and must be cleared in milliseconds.",
+ "why_it_matters": "Knowing which one tripped tells you whether to look for a stuck machine or a damaged cable.",
+ "key_points": [
+  "Overload: current somewhat above rating, like 1.5 times, caused by a jammed conveyor or worn bearing; it heats cables and motors slowly.",
+  "Short circuit: live wires touch each other or earth, current can be hundreds of times normal, and it can melt copper and cause fire.",
+  "An MCB has two parts: a thermal (bimetal) trip for overload and a magnetic trip for short circuits.",
+  "A motor's thermal overload relay protects only against overload; a fuse or MCB in front protects against short circuits."
+ ],
+ "field_example": {
+  "scenario": "A conveyor motor's overload relay trips every afternoon but resets fine.",
+  "steps": [
+   "Measure the motor current with a clamp meter while running loaded.",
+   "Compare with the nameplate current and the overload relay setting.",
+   "Check the conveyor for jams, tight belts or failing bearings."
+  ]
+ },
+ "numbers": {
+  "title": "How big is a short-circuit current?",
+  "working": [
+   "Normal load current = 10 A",
+   "Short circuit at 230 V with 0.1 Ω loop → 230 ÷ 0.1 = 2300 A"
+  ],
+  "result": "That is 230 times normal, so the protection must react in milliseconds, not seconds."
+ },
+ "mistakes": [
+  {
+   "mistake": "Resetting a tripped breaker again and again",
+   "fix": "Find the cause first; repeated resets on a short circuit can start a fire."
+  },
+  {
+   "mistake": "Setting the overload relay far above motor current",
+   "fix": "Set it to the nameplate full-load current."
+  }
+ ],
+ "pro_tip": "Ask what the trip indicator shows: an overload relay trip points to mechanics, a breaker magnetic trip points to wiring.",
+ "quiz": [
+  {
+   "q": "A jammed conveyor making the motor draw 1.4× current is a...",
+   "options": [
+    "Short circuit",
+    "Overload",
+    "Earth fault",
+    "Phase sequence fault"
+   ],
+   "answer": 1,
+   "why": "Moderate extra current over time is an overload."
+  },
+  {
+   "q": "Which part of an MCB trips for a short circuit?",
+   "options": [
+    "Thermal bimetal",
+    "Magnetic coil",
+    "Neutral link",
+    "Indicator lamp"
+   ],
+   "answer": 1,
+   "why": "The magnetic coil reacts instantly to very high current."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Overload",
+   "meaning": "Current moderately above rating for a long time. It overheats cables and motors gradually."
+  },
+  {
+   "term": "Short circuit",
+   "meaning": "An unintended low-resistance path between conductors, causing very high current. It must be cleared within milliseconds."
+  },
+  {
+   "term": "MCB",
+   "meaning": "Miniature Circuit Breaker, a resettable device that trips on overload and short circuit in final circuits up to about 125 A."
+  },
+  {
+   "term": "bimetal",
+   "meaning": "Two metals bonded together that bend when heated. In breakers and overload relays they trip the contacts on sustained overcurrent."
+  },
+  {
+   "term": "magnetic trip",
+   "meaning": "An electromagnet inside a breaker that pulls the trip lever instantly when current is very high."
+  },
+  {
+   "term": "thermal overload relay",
+   "meaning": "A relay fitted under a motor contactor that trips when motor current stays above its setting. It protects motors from overheating."
+  },
+  {
+   "term": "fuse",
+   "meaning": "A device with a thin element that melts and breaks the circuit on excess current. It must be replaced after operating."
+  },
+  {
+   "term": "clamp meter",
+   "meaning": "A meter that measures current by clamping around one conductor without disconnecting it."
+  }
+ ],
+ "try_today": "Look at an MCB at home or work and find its rating (like C16) and breaking capacity (like 6000 or 10 kA) printed on it.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 7,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Short-circuit vs overload: how protection works"
+}

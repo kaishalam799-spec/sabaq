@@ -1,0 +1,114 @@
+{
+ "title": "Protection coordination: curves, Icu and let-through",
+ "summary": "Protective devices must be selected by time-current curves, breaking capacity and let-through energy so the nearest device clears each fault and cables survive it.",
+ "why_it_matters": "A breaker with too low a breaking capacity can explode during a fault, and poor selectivity shuts down the whole plant for one small fault.",
+ "key_points": [
+  "Breaking capacity (Icu/Ics for IEC 60947-2, Icn for IEC 60898) must exceed the prospective short-circuit current at that point.",
+  "Cable withstand: I²t of the protective device must be below k²S² (k = 115 for PVC copper) or the cable insulation is damaged.",
+  "Selectivity: the downstream device must clear the fault before the upstream one moves; check vendor selectivity tables, not just curves.",
+  "Type 2 coordination (IEC 60947-4-1) means the starter survives a short circuit with at most light contact welding, ready for service."
+ ],
+ "field_example": {
+  "scenario": "A short circuit on one 6 A control circuit trips the main 250 A MCCB and stops the whole line.",
+  "steps": [
+   "Calculate prospective fault current at the control circuit's location.",
+   "Compare upstream and downstream devices in the vendor's selectivity table.",
+   "Change to current-limiting devices or adjust the MCCB short-time delay."
+  ]
+ },
+ "numbers": {
+  "title": "Prospective fault current at a panel",
+  "working": [
+   "Transformer 1000 kVA, 415 V, impedance 5% → full-load I = 1000 000 ÷ (√3 × 415) ≈ 1391 A",
+   "Fault current at transformer ≈ 1391 ÷ 0.05 ≈ 27.8 kA",
+   "Cable impedance to panel reduces it to perhaps 18–22 kA"
+  ],
+  "result": "Breakers in that panel need Icu of at least 25 kA; a 10 kA MCB is unsafe there."
+ },
+ "mistakes": [
+  {
+   "mistake": "Choosing MCBs only by rated current",
+   "fix": "Check breaking capacity against calculated fault level at that point."
+  },
+  {
+   "mistake": "Assuming curves on paper guarantee selectivity",
+   "fix": "Use manufacturer-tested selectivity and back-up tables."
+  }
+ ],
+ "pro_tip": "Write the calculated fault level on each distribution board's door; every future device added there can then be checked in seconds.",
+ "quiz": [
+  {
+   "q": "A 500 kVA, 415 V transformer with 5% impedance gives about what fault current?",
+   "options": [
+    "3.5 kA",
+    "13.9 kA",
+    "50 kA",
+    "1.4 kA"
+   ],
+   "answer": 1,
+   "why": "Full-load current ≈ 696 A; ÷ 0.05 ≈ 13.9 kA."
+  },
+  {
+   "q": "What does Type 2 coordination allow after a short circuit?",
+   "options": [
+    "Starter destroyed",
+    "Light contact welding that can be separated, no other damage",
+    "Overload relay replacement",
+    "Cable replacement"
+   ],
+   "answer": 1,
+   "why": "Type 2 allows only easily separated contact welding, so the starter is quickly back in service."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Breaking capacity",
+   "meaning": "The highest fault current a protective device can safely interrupt. Exceeding it can make the device fail violently."
+  },
+  {
+   "term": "Icu",
+   "meaning": "Ultimate short-circuit breaking capacity of a circuit breaker per IEC 60947-2."
+  },
+  {
+   "term": "IEC 60947-2",
+   "meaning": "The standard for industrial circuit breakers such as MCCBs and ACBs, defining Icu, Ics and trip characteristics."
+  },
+  {
+   "term": "I²t",
+   "meaning": "Let-through energy of a protective device during a fault. It must stay below what the cable can withstand."
+  },
+  {
+   "term": "Selectivity",
+   "meaning": "Coordination so that only the protective device nearest to the fault trips, keeping the rest of the system running."
+  },
+  {
+   "term": "Type 2 coordination",
+   "meaning": "A short-circuit test result for motor starters where no damage occurs except separable contact welding."
+  },
+  {
+   "term": "MCCB",
+   "meaning": "Moulded Case Circuit Breaker, rated about 16–1600 A, often with adjustable trip settings."
+  },
+  {
+   "term": "prospective short-circuit current",
+   "meaning": "The current that would flow in a bolted fault at a point if no protective device limited it."
+  }
+ ],
+ "try_today": "Estimate the fault current at your main incomer from the transformer kVA and impedance, then check the incomer breaker's Icu.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 7,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Short-circuit vs overload: how protection works"
+}

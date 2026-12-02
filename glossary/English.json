@@ -54,10 +54,25 @@
   "meaning": "The total power the supply must deliver, in kVA, combining active and reactive power. Transformers and generators are rated in kVA.",
   "lesson": 5
  },
+ "arc-flash": {
+  "term": "Arc-flash",
+  "meaning": "An explosive release of heat and light from an electric arc during a fault. It causes severe burns even without contact.",
+  "lesson": 8
+ },
+ "backfeeds": {
+  "term": "backfeeds",
+  "meaning": "Power arriving from an unexpected direction, such as from a generator, UPS or solar inverter, into an isolated circuit.",
+  "lesson": 8
+ },
  "baud rate": {
   "term": "baud rate",
   "meaning": "The speed of the line in bits per second, such as 9600 or 19200. Every device on the line must use the same value.",
   "lesson": 1
+ },
+ "bimetal": {
+  "term": "bimetal",
+  "meaning": "Two metals bonded together that bend when heated. In breakers and overload relays they trip the contacts on sustained overcurrent.",
+  "lesson": 7
  },
  "bleed resistor": {
   "term": "bleed resistor",
@@ -68,6 +83,11 @@
   "term": "Bonding",
   "meaning": "Connecting metal parts together with conductors so they are at the same voltage. It prevents shock between two touchable parts.",
   "lesson": 6
+ },
+ "breaking capacity": {
+  "term": "Breaking capacity",
+  "meaning": "The highest fault current a protective device can safely interrupt. Exceeding it can make the device fail violently.",
+  "lesson": 7
  },
  "brownout": {
   "term": "brownout",
@@ -84,6 +104,11 @@
   "meaning": "A group of capacitors that supply reactive power locally, so it does not have to come from the grid.",
   "lesson": 5
  },
+ "cat iii": {
+  "term": "CAT III",
+  "meaning": "Meter safety category for distribution-level measurements such as panels and fixed equipment.",
+  "lesson": 8
+ },
  "character times": {
   "term": "character times",
   "meaning": "The time to send one byte including start, parity and stop bits, 11 bits in Modbus RTU. Frame timing rules such as 3.5 characters of silence are counted in these units.",
@@ -91,8 +116,8 @@
  },
  "clamp meter": {
   "term": "clamp meter",
-  "meaning": "A meter that measures current by clamping around a single conductor, without breaking the circuit.",
-  "lesson": 4
+  "meaning": "A meter that measures current by clamping around one conductor without disconnecting it.",
+  "lesson": 7
  },
  "coil voltage": {
   "term": "coil voltage",
@@ -129,10 +154,20 @@
   "meaning": "Wiring where the cable goes from the first device to the second, then to the third, in one line. RS-485 needs this layout to keep signals clean.",
   "lesson": 1
  },
+ "danger tag": {
+  "term": "danger tag",
+  "meaning": "A label fixed with the lock that shows who isolated the equipment, when and why.",
+  "lesson": 8
+ },
  "dc": {
   "term": "DC",
   "meaning": "Direct current, which flows in one direction with fixed polarity. Batteries and 24 V control supplies give DC.",
   "lesson": 3
+ },
+ "dc bus": {
+  "term": "DC bus",
+  "meaning": "The internal high-voltage DC section of a VFD, held up by large capacitors.",
+  "lesson": 8
  },
  "dc ripple": {
   "term": "DC ripple",
@@ -219,6 +254,16 @@
   "meaning": "How many full AC cycles happen each second, measured in hertz (Hz). Motor speed depends directly on it.",
   "lesson": 3
  },
+ "fuse": {
+  "term": "fuse",
+  "meaning": "A device with a thin element that melts and breaks the circuit on excess current. It must be replaced after operating.",
+  "lesson": 7
+ },
+ "hasp": {
+  "term": "hasp",
+  "meaning": "A metal clip with many holes so several workers can each fit their own lock on one isolator.",
+  "lesson": 8
+ },
  "heatsink": {
   "term": "heatsink",
   "meaning": "A metal block with fins that carries heat away from electronic parts. SSRs need one because they get hot while conducting current.",
@@ -234,6 +279,11 @@
   "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers.",
   "lesson": 1
  },
+ "icu": {
+  "term": "Icu",
+  "meaning": "Ultimate short-circuit breaking capacity of a circuit breaker per IEC 60947-2.",
+  "lesson": 7
+ },
  "iec 60204-1": {
   "term": "IEC 60204-1",
   "meaning": "The standard for the electrical equipment of machines. It sets supply tolerances, wiring colours, protection and control circuit rules.",
@@ -244,6 +294,11 @@
   "meaning": "The international standard for low-voltage electrical installations, including earthing and disconnection times.",
   "lesson": 6
  },
+ "iec 60947-2": {
+  "term": "IEC 60947-2",
+  "meaning": "The standard for industrial circuit breakers such as MCCBs and ACBs, defining Icu, Ics and trip characteristics.",
+  "lesson": 7
+ },
  "iec 60947-4-1": {
   "term": "IEC 60947-4-1",
   "meaning": "The international standard for contactors and motor starters. It defines utilization categories, ratings and mirror contacts.",
@@ -253,6 +308,11 @@
   "term": "IEC 61131-2",
   "meaning": "The PLC hardware standard that defines 24 V DC tolerance and digital input thresholds.",
   "lesson": 2
+ },
+ "incident energy": {
+  "term": "incident energy",
+  "meaning": "The heat energy reaching a worker during an arc flash, measured in cal/cm². PPE is chosen to withstand it.",
+  "lesson": 8
  },
  "input card": {
   "term": "input card",
@@ -289,10 +349,20 @@
   "meaning": "Immediate Output instruction in Rockwell Logix that sends an output value to the module straight away, without waiting for the normal update.",
   "lesson": 48
  },
+ "isolator": {
+  "term": "isolator",
+  "meaning": "A switch that disconnects a circuit completely and can be locked in the OFF position. It is the correct point for LOTO.",
+  "lesson": 8
+ },
  "i²r": {
   "term": "I²R",
   "meaning": "Power lost as heat in a resistance, equal to current squared times resistance. It explains why cables and contacts get warm.",
   "lesson": 2
+ },
+ "i²t": {
+  "term": "I²t",
+  "meaning": "Let-through energy of a protective device during a fault. It must stay below what the cable can withstand.",
+  "lesson": 7
  },
  "jitter": {
   "term": "jitter",
@@ -309,10 +379,25 @@
   "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India.",
   "lesson": 4
  },
+ "lockout/tagout": {
+  "term": "Lockout/tagout",
+  "meaning": "A safety procedure for isolating energy sources and securing them with locks and tags during maintenance.",
+  "lesson": 8
+ },
  "loto": {
   "term": "LOTO",
   "meaning": "Lockout/tagout, the procedure of isolating, locking and tagging energy sources before work, so no one can switch them on.",
   "lesson": 3
+ },
+ "magnetic trip": {
+  "term": "magnetic trip",
+  "meaning": "An electromagnet inside a breaker that pulls the trip lever instantly when current is very high.",
+  "lesson": 7
+ },
+ "maintenance mode": {
+  "term": "maintenance mode",
+  "meaning": "A temporary breaker setting that removes intentional delays so faults clear much faster during live work.",
+  "lesson": 8
  },
  "master": {
   "term": "master",
@@ -323,6 +408,11 @@
   "term": "MCB",
   "meaning": "Miniature Circuit Breaker that trips on overload or short circuit. It needs a high fault current to trip quickly.",
   "lesson": 6
+ },
+ "mccb": {
+  "term": "MCCB",
+  "meaning": "Moulded Case Circuit Breaker, rated about 16–1600 A, often with adjustable trip settings.",
+  "lesson": 7
  },
  "mirror contacts": {
   "term": "mirror contacts",
@@ -373,6 +463,11 @@
   "term": "output coil",
   "meaning": "The instruction at the right end of a rung that turns an output ON or OFF. It usually drives a relay, contactor, valve or lamp.",
   "lesson": 48
+ },
+ "overload": {
+  "term": "Overload",
+  "meaning": "Current moderately above rating for a long time. It overheats cables and motors gradually.",
+  "lesson": 7
  },
  "parity": {
   "term": "parity",
@@ -429,10 +524,20 @@
   "meaning": "The ratio of active to apparent power, between 0 and 1. A low value means extra current flows for the same work.",
   "lesson": 5
  },
+ "ppe": {
+  "term": "PPE",
+  "meaning": "Personal protective equipment such as arc-rated clothing, face shields and insulated gloves.",
+  "lesson": 8
+ },
  "process image": {
   "term": "process image",
   "meaning": "The memory copy of inputs and outputs that a PLC updates once per cycle. Logic reads and writes the image, so data stays consistent through the scan.",
   "lesson": 48
+ },
+ "prospective short-circuit current": {
+  "term": "prospective short-circuit current",
+  "meaning": "The current that would flow in a bolted fault at a point if no protective device limited it.",
+  "lesson": 7
  },
  "protective bonding circuit": {
   "term": "protective bonding circuit",
@@ -509,6 +614,11 @@
   "meaning": "The time a PLC takes to complete one loop of input read, logic solve and output write. It is shown in the PLC's diagnostics and is usually a few milliseconds.",
   "lesson": 48
  },
+ "selectivity": {
+  "term": "Selectivity",
+  "meaning": "Coordination so that only the protective device nearest to the fault trips, keeping the rest of the system running.",
+  "lesson": 7
+ },
  "series": {
   "term": "series",
   "meaning": "Connected one after another in the same path, so the same current flows through all parts. An ammeter must be in series with the load.",
@@ -518,6 +628,11 @@
   "term": "shielded twisted pair",
   "meaning": "A twisted pair cable with a foil or braid screen around it. On RS-485 the shield is usually bonded to PE at one point to drain noise from nearby motor cables.",
   "lesson": 1
+ },
+ "short circuit": {
+  "term": "Short circuit",
+  "meaning": "An unintended low-resistance path between conductors, causing very high current. It must be cleared within milliseconds.",
+  "lesson": 7
  },
  "single-phase": {
   "term": "Single-phase",
@@ -574,10 +689,25 @@
   "meaning": "Code organized as numbered steps, where each scan checks only the current step's conditions. It lets long sequences run without blocking the scan.",
   "lesson": 48
  },
+ "stored charge": {
+  "term": "stored charge",
+  "meaning": "Energy left in capacitors after power is removed. VFDs and power supplies can hold dangerous voltage for minutes.",
+  "lesson": 8
+ },
+ "supply disconnecting device": {
+  "term": "supply disconnecting device",
+  "meaning": "The main isolator of a machine that cuts all incoming power and can be locked off.",
+  "lesson": 8
+ },
  "terminator": {
   "term": "terminator",
   "meaning": "A 120 Ω resistor across A and B at each end of the cable. It absorbs the signal at the end so it does not bounce back and corrupt data.",
   "lesson": 1
+ },
+ "test before touch": {
+  "term": "Test before touch",
+  "meaning": "The rule of proving a circuit is dead with a working tester before touching any conductor.",
+  "lesson": 8
  },
  "thdi": {
   "term": "THDi",
@@ -588,6 +718,11 @@
   "term": "THDv",
   "meaning": "Total harmonic distortion of voltage. High THDv disturbs other equipment on the same bus.",
   "lesson": 5
+ },
+ "thermal overload relay": {
+  "term": "thermal overload relay",
+  "meaning": "A relay fitted under a motor contactor that trips when motor current stays above its setting. It protects motors from overheating.",
+  "lesson": 7
  },
  "three-phase": {
   "term": "three-phase",
@@ -634,6 +769,11 @@
   "meaning": "Two wires twisted around each other so outside noise affects both equally and cancels out. RS-485 networks use a twisted pair, often with a shield.",
   "lesson": 1
  },
+ "type 2 coordination": {
+  "term": "Type 2 coordination",
+  "meaning": "A short-circuit test result for motor starters where no damage occurs except separable contact welding.",
+  "lesson": 7
+ },
  "unit load": {
   "term": "unit load",
   "meaning": "The standard input load of one RS-485 receiver. A segment can drive 32 unit loads, so lower-load transceivers allow more devices on one segment.",
@@ -651,8 +791,8 @@
  },
  "vfd": {
   "term": "VFD",
-  "meaning": "Variable Frequency Drive, which controls motor speed by changing output frequency. Its fast-switching output stage is a major noise source for nearby RS-485 cables.",
-  "lesson": 1
+  "meaning": "Variable Frequency Drive that controls motor speed. It stores high voltage internally even after switch-off.",
+  "lesson": 8
  },
  "voltage": {
   "term": "Voltage",

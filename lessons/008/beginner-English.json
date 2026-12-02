@@ -1,0 +1,113 @@
+{
+ "title": "LOTO: lock it before you touch it",
+ "summary": "Lockout/tagout means switching off every energy source, putting your own lock and tag on it, and proving it is dead before any work begins.",
+ "why_it_matters": "Most electrical and machine injuries happen when someone switches a machine on while another person is working on it.",
+ "key_points": [
+  "Identify all energy sources: electricity, compressed air, hydraulics, springs, gravity and stored charge in capacitors.",
+  "Switch off and isolate at the isolator, not just the start/stop button; then fit your personal lock and tag.",
+  "Test before touch: check your tester on a known live source, test the circuit, then re-check the tester.",
+  "Only the person who put the lock may remove it; every worker uses their own lock on a multi-lock hasp."
+ ],
+ "field_example": {
+  "scenario": "A maintenance technician must replace a motor on a conveyor in a busy production area.",
+  "steps": [
+   "Inform the operator and stop the conveyor normally.",
+   "Turn the motor isolator OFF, fit your lock and danger tag.",
+   "Try to start the conveyor, then test the motor terminals for zero voltage."
+  ]
+ },
+ "numbers": {
+  "title": "How long until a VFD's DC bus is safe?",
+  "working": [
+   "VFD warning label: 'wait 10 minutes after power off'",
+   "DC bus of 415 V drive ≈ 1.35 × 415 ≈ 560 V DC when charged"
+  ],
+  "result": "Even after isolation, a VFD can hold about 560 V for minutes, so wait and measure before touching."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using the PLC stop button as isolation",
+   "fix": "Software stops are not isolation; lock the physical isolator."
+  },
+  {
+   "mistake": "Skipping the test because 'I switched it off'",
+   "fix": "Always prove dead; wrong isolators and backfeeds are common."
+  }
+ ],
+ "pro_tip": "Keep your own lock, key and tags in your tool bag; if you are sharing locks, the system is already broken.",
+ "quiz": [
+  {
+   "q": "Who may remove a LOTO lock?",
+   "options": [
+    "Any supervisor",
+    "The person who fitted it",
+    "The operator",
+    "Anyone with a spare key"
+   ],
+   "answer": 1,
+   "why": "Only the person who applied the lock removes it, so no one is surprised by energy returning."
+  },
+  {
+   "q": "What is 'test before touch'?",
+   "options": [
+    "Touching quickly",
+    "Proving the circuit is dead with a verified tester",
+    "Looking at the lamp",
+    "Asking the operator"
+   ],
+   "answer": 1,
+   "why": "Using a tester checked on a known live source proves there is no voltage before contact."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Lockout/tagout",
+   "meaning": "A safety procedure for isolating energy sources and securing them with locks and tags during maintenance."
+  },
+  {
+   "term": "isolator",
+   "meaning": "A switch that disconnects a circuit completely and can be locked in the OFF position. It is the correct point for LOTO."
+  },
+  {
+   "term": "hasp",
+   "meaning": "A metal clip with many holes so several workers can each fit their own lock on one isolator."
+  },
+  {
+   "term": "stored charge",
+   "meaning": "Energy left in capacitors after power is removed. VFDs and power supplies can hold dangerous voltage for minutes."
+  },
+  {
+   "term": "Test before touch",
+   "meaning": "The rule of proving a circuit is dead with a working tester before touching any conductor."
+  },
+  {
+   "term": "danger tag",
+   "meaning": "A label fixed with the lock that shows who isolated the equipment, when and why."
+  },
+  {
+   "term": "DC bus",
+   "meaning": "The internal high-voltage DC section of a VFD, held up by large capacitors."
+  },
+  {
+   "term": "VFD",
+   "meaning": "Variable Frequency Drive that controls motor speed. It stores high voltage internally even after switch-off."
+  }
+ ],
+ "try_today": "Find the lockable isolator for one machine at your workplace and note what other energy sources (air, gravity, springs) it has.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 8,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Lockout/tagout (LOTO) and electrical safety"
+}

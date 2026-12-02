@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:35+05:30",
+ "updated": "2026-12-02T09:37+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -561,6 +561,70 @@
      "lang": "Hindi",
      "title": "अर्थिंग: जान बचाने वाला तार",
      "file": "lessons/006/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "of": 90,
+   "track": "Electrical Fundamentals",
+   "topic": "Short-circuit vs overload: how protection works",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Protection coordination: curves, Icu and let-through",
+     "file": "lessons/007/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Protection coordination: कर्व, Icu और let-through",
+     "file": "lessons/007/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Short circuit vs overload",
+     "file": "lessons/007/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Short circuit बनाम overload",
+     "file": "lessons/007/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "of": 90,
+   "track": "Electrical Fundamentals",
+   "topic": "Lockout/tagout (LOTO) and electrical safety",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Electrical safety: isolation, arc flash and approach",
+     "file": "lessons/008/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "बिजली सुरक्षा: आइसोलेशन, arc flash और दूरी",
+     "file": "lessons/008/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "LOTO: lock it before you touch it",
+     "file": "lessons/008/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "LOTO: छूने से पहले ताला लगाएँ",
+     "file": "lessons/008/beginner-Hindi.json"
     }
    ]
   },

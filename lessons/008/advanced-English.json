@@ -1,0 +1,114 @@
+{
+ "title": "Electrical safety: isolation, arc flash and approach",
+ "summary": "Safe work combines verified isolation, stored-energy control, arc-flash risk assessment, correct PPE and approach limits, documented in a permit system.",
+ "why_it_matters": "Arc flash and backfeed incidents injure experienced engineers; procedures, not experience, prevent them.",
+ "key_points": [
+  "IEC 60204-1 requires a lockable supply disconnecting device per machine; maintenance isolators must not rely on control circuits.",
+  "Check backfeeds: UPS, generators, solar PV, capacitor banks and regenerative drives can energize an isolated circuit.",
+  "Arc-flash incident energy depends on fault current and clearing time; slow upstream protection hugely raises cal/cm².",
+  "Use CAT III/IV rated testers on panels; a CAT II meter on a 415 V incomer can fail explosively on transients."
+ ],
+ "field_example": {
+  "scenario": "A team must add an MCCB to a live 415 V distribution board that cannot be shut down.",
+  "steps": [
+   "Calculate incident energy from fault level and upstream clearing time.",
+   "Select PPE category and set arc-flash and restricted approach boundaries.",
+   "Prefer shutdown or temporary maintenance mode on the upstream breaker to cut clearing time."
+  ]
+ },
+ "numbers": {
+  "title": "Effect of clearing time on arc energy",
+  "working": [
+   "Arc energy is roughly proportional to clearing time",
+   "Upstream ACB with 0.5 s short-time delay vs maintenance mode at 0.05 s",
+   "Energy ratio ≈ 0.5 ÷ 0.05 = 10 times lower"
+  ],
+  "result": "An arc-flash maintenance switch can cut incident energy by about 90% during live work."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using a CAT II multimeter on main switchboards",
+   "fix": "Use CAT III 600 V or CAT IV rated meters and probes with covers."
+  },
+  {
+   "mistake": "Forgetting solar or UPS backfeed during isolation",
+   "fix": "List every source on the SLD and isolate each one."
+  }
+ ],
+ "pro_tip": "Treat the single line diagram as part of LOTO: if it is outdated, your isolation plan is a guess.",
+ "quiz": [
+  {
+   "q": "Which reduces arc-flash energy most directly?",
+   "options": [
+    "Longer cables",
+    "Faster protective clearing",
+    "Thicker paint",
+    "Higher voltage"
+   ],
+   "answer": 1,
+   "why": "Incident energy rises with arc duration, so faster clearing cuts it sharply."
+  },
+  {
+   "q": "Which meter category suits measurements at a building's main incomer?",
+   "options": [
+    "CAT I",
+    "CAT II",
+    "CAT III",
+    "CAT IV"
+   ],
+   "answer": 3,
+   "why": "CAT IV covers the origin of installation, where transients are highest."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 60204-1",
+   "meaning": "Machinery electrical safety standard, requiring a lockable supply disconnecting device among many rules."
+  },
+  {
+   "term": "supply disconnecting device",
+   "meaning": "The main isolator of a machine that cuts all incoming power and can be locked off."
+  },
+  {
+   "term": "backfeeds",
+   "meaning": "Power arriving from an unexpected direction, such as from a generator, UPS or solar inverter, into an isolated circuit."
+  },
+  {
+   "term": "Arc-flash",
+   "meaning": "An explosive release of heat and light from an electric arc during a fault. It causes severe burns even without contact."
+  },
+  {
+   "term": "incident energy",
+   "meaning": "The heat energy reaching a worker during an arc flash, measured in cal/cm². PPE is chosen to withstand it."
+  },
+  {
+   "term": "CAT III",
+   "meaning": "Meter safety category for distribution-level measurements such as panels and fixed equipment."
+  },
+  {
+   "term": "PPE",
+   "meaning": "Personal protective equipment such as arc-rated clothing, face shields and insulated gloves."
+  },
+  {
+   "term": "maintenance mode",
+   "meaning": "A temporary breaker setting that removes intentional delays so faults clear much faster during live work."
+  }
+ ],
+ "try_today": "Check the CAT rating printed on your multimeter and probes, and decide where in your plant it is and is not safe to use.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 8,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Electrical Fundamentals",
+ "topic": "Lockout/tagout (LOTO) and electrical safety"
+}

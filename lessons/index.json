@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:18+05:30",
+ "updated": "2026-12-03T08:22+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -2801,6 +2801,134 @@
      "lang": "Hindi",
      "title": "रोबोट काइनेमैटिक्स: फ़ॉरवर्ड और इनवर्स",
      "file": "lessons/076/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "of": 90,
+   "track": "Robotics",
+   "topic": "Robot programming: teach pendant, motion types and offline simulation",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Robot program structure, blending and offline workflows",
+     "file": "lessons/077/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "रोबोट प्रोग्राम ढाँचा, ब्लेंडिंग और ऑफ़लाइन वर्कफ़्लो",
+     "file": "lessons/077/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Robot programming: teach pendant, motions, simulation",
+     "file": "lessons/077/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "रोबोट प्रोग्रामिंग: टीच पेंडेंट, मूव और सिमुलेशन",
+     "file": "lessons/077/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "of": 90,
+   "track": "Robotics",
+   "topic": "Robot end-effectors: vacuum, pneumatic and electric grippers",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "End-effector design: forces, sensing and tool changers",
+     "file": "lessons/078/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "एंड-इफ़ेक्टर डिज़ाइन: बल, सेंसिंग और टूल चेंजर",
+     "file": "lessons/078/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Robot end-effectors: vacuum, pneumatic and electric grippers",
+     "file": "lessons/078/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "रोबोट एंड-इफ़ेक्टर: वैक्यूम, न्यूमैटिक और इलेक्ट्रिक ग्रिपर",
+     "file": "lessons/078/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 79,
+   "of": 90,
+   "track": "Robotics",
+   "topic": "Robot to PLC handshaking and robot cell integration",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Robot cell integration architecture and interlocks",
+     "file": "lessons/079/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "रोबोट सेल इंटीग्रेशन आर्किटेक्चर और इंटरलॉक",
+     "file": "lessons/079/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Robot-to-PLC handshaking and cell integration",
+     "file": "lessons/079/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "रोबोट-PLC हैंडशेक और सेल इंटीग्रेशन",
+     "file": "lessons/079/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "of": 90,
+   "track": "Robotics",
+   "topic": "Collaborative robots and robot safety: ISO 10218 and ISO/TS 15066",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Collaborative operation and robot safety engineering",
+     "file": "lessons/080/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "कोलैबोरेटिव ऑपरेशन और रोबोट सेफ़्टी इंजीनियरिंग",
+     "file": "lessons/080/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Cobots and robot safety standards",
+     "file": "lessons/080/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "कोबोट और रोबोट सुरक्षा मानक",
+     "file": "lessons/080/beginner-Hindi.json"
     }
    ]
   }

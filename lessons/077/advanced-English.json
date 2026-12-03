@@ -1,0 +1,109 @@
+{
+ "title": "Robot program structure, blending and offline workflows",
+ "summary": "Structure robot programs into main, routines and position registers, use zone/blending and speed data deliberately, and move to an offline-first workflow with calibrated cells and simulation-verified cycle times.",
+ "why_it_matters": "Well-structured programs with proper blending run faster, are easier to change and survive operator edits.",
+ "key_points": [
+  "Blending (ABB zone z10, FANUC CNT, KUKA C_DIS) rounds corners and saves time; use fine/FINE only where precision is needed.",
+  "Use position registers, tool and frame numbers, and offsets (PR[], Offs, :OFFSET) for pallet patterns instead of hundreds of taught points.",
+  "Program structure: main loop, home routine, pick/place routines, error recovery and PLC handshake routines.",
+  "Offline programming needs cell calibration (robot to fixture, TCP) and post-processors; verify reach, collisions and cycle time."
+ ],
+ "field_example": {
+  "scenario": "A palletising program has 240 taught points and takes days to change for a new pattern.",
+  "steps": [
+   "Replace taught points with a base pick point and row/column/layer offsets.",
+   "Store pattern data in registers sent from the PLC recipe.",
+   "Verify the pattern in simulation before production."
+  ]
+ },
+ "numbers": {
+  "title": "Time saved by blending",
+  "working": [
+   "20 fine points per cycle, each stop-settle about 0.15 s",
+   "Blending 16 of them saves about 16 × 0.15 = 2.4 s per cycle"
+  ],
+  "result": "On a 12 s cycle this is 20% more output from the same robot."
+ },
+ "mistakes": [
+  {
+   "mistake": "Blending through points where I/O must happen exactly",
+   "fix": "Use fine points or trigger I/O on path position (TriggL, TIME BEFORE)."
+  },
+  {
+   "mistake": "Downloading offline programs without cell calibration",
+   "fix": "Calibrate frames and TCP, then touch-up a few reference points."
+  }
+ ],
+ "pro_tip": "Keep all hard-coded numbers out of robot motion code; put them in registers or recipe data the PLC owns.",
+ "quiz": [
+  {
+   "q": "Effect of blending/zones?",
+   "options": [
+    "Higher accuracy at every point",
+    "Faster cycle by rounding corners",
+    "Lower payload",
+    "Disables I/O"
+   ],
+   "answer": 1,
+   "why": "The robot does not stop at blended points."
+  },
+  {
+   "q": "Best way to program a 4×5×6 pallet?",
+   "options": [
+    "Teach 120 points",
+    "Base point with offsets",
+    "Joint moves only",
+    "Use singularities"
+   ],
+   "answer": 1,
+   "why": "Offsets compute every position from one taught point."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Blending",
+   "meaning": "Rounding the path near a point instead of stopping exactly on it."
+  },
+  {
+   "term": "zone",
+   "meaning": "ABB term for blending radius around a point."
+  },
+  {
+   "term": "CNT",
+   "meaning": "FANUC continuous termination value controlling blending."
+  },
+  {
+   "term": "position registers",
+   "meaning": "Robot variables holding positions for calculations."
+  },
+  {
+   "term": "post-processors",
+   "meaning": "Software that converts simulation paths into a robot's language."
+  },
+  {
+   "term": "palletising",
+   "meaning": "Stacking products on pallets in patterns."
+  },
+  {
+   "term": "TriggL",
+   "meaning": "ABB instruction triggering I/O at a position along a linear move."
+  }
+ ],
+ "try_today": "Rewrite a pallet pattern as one base point plus row, column and layer offsets.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 77,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot programming: teach pendant, motion types and offline simulation"
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Cobots and robot safety standards",
+ "summary": "Industrial robots normally work behind fences, while cobots can share space with people because they limit force and speed, following ISO 10218 and ISO/TS 15066.",
+ "why_it_matters": "Robots can seriously injure people; knowing the safety rules is required before installing or changing any robot cell.",
+ "key_points": [
+  "ISO 10218-1 covers the robot; ISO 10218-2 covers the robot cell and its integration.",
+  "Guarding: fences, interlocked doors, light curtains and laser scanners keep people out or stop the robot.",
+  "Cobots use power and force limiting so a contact does not cause injury; ISO/TS 15066 gives the limits.",
+  "A cobot application still needs a risk assessment; a sharp tool on a cobot can still hurt."
+ ],
+ "field_example": {
+  "scenario": "A plant wants a cobot to pack boxes next to operators without fences.",
+  "steps": [
+   "Do a risk assessment of the whole task, including the gripper and parts.",
+   "Set speed and force limits per ISO/TS 15066.",
+   "Validate by measuring contact forces with a test device."
+  ]
+ },
+ "numbers": {
+  "title": "Speed in manual mode",
+  "working": [
+   "Manual reduced speed (T1) limit: 250 mm/s at the TCP",
+   "At 250 mm/s the tool moves 25 cm in one second"
+  ],
+  "result": "Slow enough for a person holding the enabling switch to react and release."
+ },
+ "mistakes": [
+  {
+   "mistake": "Assuming any cobot application is safe",
+   "fix": "Assess the tool, part, speed and body regions at risk."
+  },
+  {
+   "mistake": "Bypassing a door switch to save time",
+   "fix": "Never bypass; fix the cause or use an approved access mode."
+  }
+ ],
+ "pro_tip": "Keep sharp edges and pinch points off cobot grippers; the gripper, not the robot arm, causes most cobot hazards.",
+ "quiz": [
+  {
+   "q": "Which standard covers robot cell integration?",
+   "options": [
+    "ISO 10218-2",
+    "ISO 9001",
+    "IEC 61131-3",
+    "ISO 14001"
+   ],
+   "answer": 0,
+   "why": "Part 2 covers systems and integration."
+  },
+  {
+   "q": "Does a cobot always remove the need for a risk assessment?",
+   "options": [
+    "Yes",
+    "No",
+    "Only under 5 kg",
+    "Only indoors"
+   ],
+   "answer": 1,
+   "why": "Every application needs its own risk assessment."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "cobots",
+   "meaning": "Collaborative robots designed to work near people."
+  },
+  {
+   "term": "ISO 10218",
+   "meaning": "Safety standard for industrial robots and robot systems."
+  },
+  {
+   "term": "ISO/TS 15066",
+   "meaning": "Technical specification for collaborative robot operation and force limits."
+  },
+  {
+   "term": "light curtains",
+   "meaning": "Safety sensors with light beams that stop machines when broken."
+  },
+  {
+   "term": "laser scanners",
+   "meaning": "Safety sensors that monitor an area with a scanning laser."
+  },
+  {
+   "term": "power and force limiting",
+   "meaning": "Cobot mode that limits energy in a contact with a person."
+  },
+  {
+   "term": "risk assessment",
+   "meaning": "Systematic study of hazards and how to reduce them."
+  }
+ ],
+ "try_today": "List the safety devices on one robot cell and what each one protects against.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 80,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Collaborative robots and robot safety: ISO 10218 and ISO/TS 15066"
+}

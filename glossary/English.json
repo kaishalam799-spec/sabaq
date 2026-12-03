@@ -294,6 +294,11 @@
   "meaning": "Distance where the sensor is guaranteed to switch across tolerances and temperature.",
   "lesson": 34
  },
+ "at home": {
+  "term": "At home",
+  "meaning": "Robot signal that it is at its safe home position.",
+  "lesson": 79
+ },
  "atex": {
   "term": "ATEX",
   "meaning": "EU rules for equipment in explosive atmospheres.",
@@ -449,6 +454,11 @@
   "meaning": "Plain binary integer format.",
   "lesson": 58
  },
+ "biomechanical": {
+  "term": "biomechanical",
+  "meaning": "Related to forces and pressures on the human body.",
+  "lesson": 80
+ },
  "biss-c": {
   "term": "BiSS-C",
   "meaning": "Open bidirectional serial encoder protocol with fast cycle times.",
@@ -479,6 +489,11 @@
   "meaning": "A resistor added across an input to carry leakage current and pull the voltage down. It ensures the input reads OFF when the sensor is OFF.",
   "lesson": 36
  },
+ "blending": {
+  "term": "Blending",
+  "meaning": "Rounding the path near a point instead of stopping exactly on it.",
+  "lesson": 77
+ },
  "blind zone": {
   "term": "blind zone",
   "meaning": "The region close to an ultrasonic sensor face where it cannot measure.",
@@ -488,6 +503,11 @@
   "term": "blocked",
   "meaning": "Machine stopped because the downstream cannot accept product.",
   "lesson": 68
+ },
+ "blow-off": {
+  "term": "blow-off",
+  "meaning": "Short air pulse to release a part from a vacuum cup quickly.",
+  "lesson": 78
  },
  "bom": {
   "term": "BOM",
@@ -729,6 +749,11 @@
   "meaning": "The time to send one byte including start, parity and stop bits, 11 bits in Modbus RTU. Frame timing rules such as 3.5 characters of silence are counted in these units.",
   "lesson": 1
  },
+ "check valves": {
+  "term": "check valves",
+  "meaning": "Valves that keep vacuum on remaining cups if one loses seal.",
+  "lesson": 78
+ },
  "checksum": {
   "term": "checksum",
   "meaning": "A calculated value that detects changes in data.",
@@ -814,6 +839,11 @@
   "meaning": "Common-Mode Transient Immunity, the rate of common-mode voltage change an isolator tolerates.",
   "lesson": 17
  },
+ "cnt": {
+  "term": "CNT",
+  "meaning": "FANUC continuous termination value controlling blending.",
+  "lesson": 77
+ },
  "coast stop": {
   "term": "coast stop",
   "meaning": "Output switched off so the motor freewheels to rest.",
@@ -884,6 +914,11 @@
   "meaning": "Target count at which the counter triggers an action.",
   "lesson": 53
  },
+ "compliance units": {
+  "term": "compliance units",
+  "meaning": "Devices that allow small misalignment during insertion.",
+  "lesson": 78
+ },
  "configurations": {
   "term": "configurations",
   "meaning": "Different arm poses giving the same tool position.",
@@ -913,6 +948,11 @@
   "term": "control transformer",
   "meaning": "A transformer that provides isolated, lower voltage for control circuits, e.g. 415 V to 230 V or 110 V.",
   "lesson": 20
+ },
+ "control word": {
+  "term": "control word",
+  "meaning": "A word of command bits sent to a device.",
+  "lesson": 79
  },
  "conveyors": {
   "term": "Conveyors",
@@ -1108,6 +1148,11 @@
   "term": "DC ripple",
   "meaning": "The small AC variation left on a DC supply after rectification. Too much ripple disturbs analog signals and electronics.",
   "lesson": 3
+ },
+ "dcs": {
+  "term": "DCS",
+  "meaning": "FANUC Dual Check Safety for position and speed monitoring.",
+  "lesson": 79
  },
  "de-energize-to-stop": {
   "term": "de-energize-to-stop",
@@ -1354,6 +1399,11 @@
   "meaning": "Detecting the scan where a signal changes from 0 to 1 or 1 to 0.",
   "lesson": 49
  },
+ "electric grippers": {
+  "term": "Electric grippers",
+  "meaning": "Motor-driven grippers with controlled force and position.",
+  "lesson": 78
+ },
  "electrical interlock": {
   "term": "Electrical interlock",
   "meaning": "Wiring NC contacts so one contactor cannot be energized while the other is on.",
@@ -1404,6 +1454,11 @@
   "meaning": "Electromagnetic interference, unwanted electrical noise that disturbs electronic equipment.",
   "lesson": 17
  },
+ "enabling switch": {
+  "term": "enabling switch",
+  "meaning": "Three-position switch that must be held to allow robot motion.",
+  "lesson": 77
+ },
  "encapsulate": {
   "term": "Encapsulate",
   "meaning": "Keeping a block's internal data private and accessed only through its interface.",
@@ -1413,6 +1468,11 @@
   "term": "encoder",
   "meaning": "A sensor on the motor shaft that reports its position or speed.",
   "lesson": 31
+ },
+ "end-effector": {
+  "term": "end-effector",
+  "meaning": "The tool mounted on a robot's wrist.",
+  "lesson": 78
  },
  "endat": {
   "term": "EnDat",
@@ -1764,6 +1824,11 @@
   "meaning": "Difference between commanded and actual position.",
   "lesson": 72
  },
+ "force-torque sensors": {
+  "term": "force-torque sensors",
+  "meaning": "Sensors measuring forces and moments at the wrist.",
+  "lesson": 78
+ },
  "forces": {
   "term": "forces",
   "meaning": "Manual overrides of I/O values from the programming software.",
@@ -1773,6 +1838,11 @@
   "term": "Forcing",
   "meaning": "Overriding an input or output value from the software.",
   "lesson": 54
+ },
+ "form-fit": {
+  "term": "form-fit",
+  "meaning": "Grip that holds by shape rather than friction.",
+  "lesson": 78
  },
  "forward kinematics": {
   "term": "Forward kinematics",
@@ -1793,6 +1863,11 @@
   "term": "Frequency",
   "meaning": "How many full AC cycles happen each second, measured in hertz (Hz). Motor speed depends directly on it.",
   "lesson": 3
+ },
+ "friction grip": {
+  "term": "Friction grip",
+  "meaning": "Holding a part only by jaw friction.",
+  "lesson": 78
  },
  "from": {
   "term": "FROM",
@@ -1929,6 +2004,11 @@
   "meaning": "Relating camera coordinates to robot coordinates.",
   "lesson": 73
  },
+ "handshake": {
+  "term": "handshake",
+  "meaning": "Agreed exchange of request and confirm signals.",
+  "lesson": 79
+ },
  "handshakes": {
   "term": "handshakes",
   "meaning": "Agreed command and confirmation signals between two devices.",
@@ -1998,6 +2078,11 @@
   "term": "HMI",
   "meaning": "Human Machine Interface, the touch screen operators use to control and monitor a machine.",
   "lesson": 17
+ },
+ "hold": {
+  "term": "Hold",
+  "meaning": "Pause robot motion without aborting the program.",
+  "lesson": 79
  },
  "holding brakes": {
   "term": "Holding brakes",
@@ -2319,6 +2404,16 @@
   "meaning": "Division that drops the fractional part, so 7 ÷ 2 = 3.",
   "lesson": 51
  },
+ "interface specification": {
+  "term": "interface specification",
+  "meaning": "Document defining every signal and its timing between systems.",
+  "lesson": 79
+ },
+ "interference zones": {
+  "term": "Interference zones",
+  "meaning": "Shared spaces that only one machine may occupy at a time.",
+  "lesson": 79
+ },
  "interlock": {
   "term": "interlock",
   "meaning": "A wiring rule that stops two contactors from closing at the same time.",
@@ -2419,10 +2514,20 @@
   "meaning": "Standard defining enterprise-control integration levels.",
   "lesson": 68
  },
+ "iso 10218": {
+  "term": "ISO 10218",
+  "meaning": "Safety standard for industrial robots and robot systems.",
+  "lesson": 80
+ },
  "iso 13849": {
   "term": "ISO 13849",
   "meaning": "Standard for safety-related parts of machine control systems.",
   "lesson": 52
+ },
+ "iso 13855": {
+  "term": "ISO 13855",
+  "meaning": "Standard for calculating safety distances of protective devices.",
+  "lesson": 80
  },
  "iso/iec 15416": {
   "term": "ISO/IEC 15416",
@@ -2433,6 +2538,11 @@
   "term": "ISO/IEC 17025",
   "meaning": "Standard for competence of testing and calibration laboratories.",
   "lesson": 40
+ },
+ "iso/ts 15066": {
+  "term": "ISO/TS 15066",
+  "meaning": "Technical specification for collaborative robot operation and force limits.",
+  "lesson": 80
  },
  "isolation": {
   "term": "Isolation",
@@ -2494,6 +2604,11 @@
   "meaning": "Moving the robot manually with the teach pendant.",
   "lesson": 75
  },
+ "joint move": {
+  "term": "Joint move",
+  "meaning": "Move where each joint goes directly to its target angle.",
+  "lesson": 77
+ },
  "k4m0": {
   "term": "K4M0",
   "meaning": "16 consecutive M bits starting at M0 treated as one word.",
@@ -2529,6 +2644,11 @@
   "meaning": "Tuning method that sets a desired closed-loop time constant.",
   "lesson": 71
  },
+ "laser scanners": {
+  "term": "laser scanners",
+  "meaning": "Safety sensors that monitor an area with a scanning laser.",
+  "lesson": 80
+ },
  "latch": {
   "term": "latch",
   "meaning": "Mitsubishi term for retaining device values through power loss.",
@@ -2559,6 +2679,11 @@
   "meaning": "A managed set of reusable blocks and data types.",
   "lesson": 56
  },
+ "light curtains": {
+  "term": "light curtains",
+  "meaning": "Safety sensors with light beams that stop machines when broken.",
+  "lesson": 80
+ },
  "light-on": {
   "term": "Light-ON",
   "meaning": "Output switches on when the receiver sees light; Dark-ON is the opposite.",
@@ -2573,6 +2698,11 @@
   "term": "line voltage",
   "meaning": "The voltage between any two lines of a three-phase supply, about 415 V in India.",
   "lesson": 4
+ },
+ "linear move": {
+  "term": "Linear move",
+  "meaning": "Move where the TCP follows a straight line.",
+  "lesson": 77
  },
  "linear-mode": {
   "term": "linear-mode",
@@ -2854,6 +2984,11 @@
   "meaning": "Fixed preset speeds chosen by combinations of digital inputs.",
   "lesson": 43
  },
+ "muting": {
+  "term": "muting",
+  "meaning": "Temporarily and safely suspending a safety sensor for material passage.",
+  "lesson": 80
+ },
  "mv/v": {
   "term": "mV/V",
   "meaning": "Load cell sensitivity: millivolts output per volt of excitation at full capacity.",
@@ -2979,6 +3114,11 @@
   "meaning": "Timer that keeps its output on for a time after the input turns off.",
   "lesson": 50
  },
+ "offline programming": {
+  "term": "Offline programming",
+  "meaning": "Creating robot programs in software without the real robot.",
+  "lesson": 77
+ },
  "offset voltage": {
   "term": "offset voltage",
   "meaning": "A small error voltage at an op-amp's input that appears even with no signal, multiplied by the gain.",
@@ -3094,6 +3234,11 @@
   "meaning": "OMAC standard set of machine states and modes for packaging and beyond.",
   "lesson": 52
  },
+ "palletising": {
+  "term": "palletising",
+  "meaning": "Stacking products on pallets in patterns.",
+  "lesson": 77
+ },
  "panel layout": {
   "term": "panel layout",
   "meaning": "A scaled drawing of the panel showing where each component and trunking is mounted.",
@@ -3108,6 +3253,11 @@
   "term": "Park",
   "meaning": "Transform rotating alpha-beta values into the d-q frame using rotor angle.",
   "lesson": 32
+ },
+ "path-recovery": {
+  "term": "path-recovery",
+  "meaning": "Logic that lets a robot resume its path safely after a stop.",
+  "lesson": 79
  },
  "payload": {
   "term": "payload",
@@ -3143,6 +3293,11 @@
   "term": "PF",
   "meaning": "Power factor, the ratio of real power to apparent power. It appears in every three-phase power calculation.",
   "lesson": 4
+ },
+ "pfl": {
+  "term": "PFL",
+  "meaning": "Power and force limiting.",
+  "lesson": 80
  },
  "phase current": {
   "term": "phase current",
@@ -3194,6 +3349,11 @@
   "meaning": "The input and output connections of a block.",
   "lesson": 56
  },
+ "pl d": {
+  "term": "PL d",
+  "meaning": "Performance Level d per ISO 13849-1.",
+  "lesson": 80
+ },
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, an industrial controller with rugged 24 V I/O for running machines.",
@@ -3228,6 +3388,11 @@
   "term": "PMSM",
   "meaning": "Permanent Magnet Synchronous Motor, driven with sine currents; used in servos and EVs.",
   "lesson": 32
+ },
+ "pneumatic grippers": {
+  "term": "Pneumatic grippers",
+  "meaning": "Air-powered jaws that open and close.",
+  "lesson": 78
  },
  "pnp": {
   "term": "PNP",
@@ -3269,10 +3434,20 @@
   "meaning": "Position plus orientation of a frame.",
   "lesson": 75
  },
+ "position registers": {
+  "term": "position registers",
+  "meaning": "Robot variables holding positions for calculations.",
+  "lesson": 77
+ },
  "positive (direct) opening": {
   "term": "positive (direct) opening",
   "meaning": "Mechanism that forces NC contacts apart directly, required for safety switches.",
   "lesson": 34
+ },
+ "post-processors": {
+  "term": "post-processors",
+  "meaning": "Software that converts simulation paths into a robot's language.",
+  "lesson": 77
  },
  "potential-based": {
   "term": "potential-based",
@@ -3288,6 +3463,11 @@
   "term": "Power",
   "meaning": "The rate of doing work or making heat, measured in watts (W). For DC it is volts × amps.",
   "lesson": 2
+ },
+ "power and force limiting": {
+  "term": "power and force limiting",
+  "meaning": "Cobot mode that limits energy in a contact with a person.",
+  "lesson": 80
  },
  "power boost": {
   "term": "power boost",
@@ -3403,6 +3583,11 @@
   "term": "PROFIsafe",
   "meaning": "Safety protocol on PROFINET and PROFIBUS.",
   "lesson": 64
+ },
+ "program number": {
+  "term": "Program number",
+  "meaning": "A code the PLC sends to choose which robot job runs.",
+  "lesson": 79
  },
  "proneta": {
   "term": "PRONETA",
@@ -3744,6 +3929,11 @@
   "meaning": "Leftover AC variation on a DC supply. Too much ripple disturbs PLCs and analog signals.",
   "lesson": 9
  },
+ "risk assessment": {
+  "term": "risk assessment",
+  "meaning": "Systematic study of hazards and how to reduce them.",
+  "lesson": 80
+ },
  "rms torque": {
   "term": "RMS torque",
   "meaning": "Root-mean-square torque over a duty cycle; compared with continuous rating for heating.",
@@ -3823,6 +4013,21 @@
   "term": "S-curve",
   "meaning": "A ramp profile with rounded start and end to limit jerk.",
   "lesson": 42
+ },
+ "safemove": {
+  "term": "SafeMove",
+  "meaning": "ABB safety-rated motion supervision option.",
+  "lesson": 79
+ },
+ "safety factors": {
+  "term": "safety factors",
+  "meaning": "Multipliers added to cover uncertainty and dynamic loads.",
+  "lesson": 78
+ },
+ "safety-rated monitored stop": {
+  "term": "safety-rated monitored stop",
+  "meaning": "Robot stops and stays monitored while a person enters.",
+  "lesson": 80
  },
  "sallen-key": {
   "term": "Sallen-Key",
@@ -4154,6 +4359,11 @@
   "meaning": "Size on the object represented by one pixel.",
   "lesson": 73
  },
+ "speed and separation monitoring": {
+  "term": "speed and separation monitoring",
+  "meaning": "Controlling robot speed based on distance to people.",
+  "lesson": 80
+ },
  "speed reference": {
   "term": "speed reference",
   "meaning": "The signal that tells the drive what speed or frequency to run.",
@@ -4184,6 +4394,11 @@
   "meaning": "Synchronous Serial Interface for reading absolute encoder positions.",
   "lesson": 38
  },
+ "ssm": {
+  "term": "SSM",
+  "meaning": "Speed and separation monitoring.",
+  "lesson": 80
+ },
  "ssr": {
   "term": "SSR",
   "meaning": "Short for solid-state relay. Widely used for heater control in plastic machines, ovens and packaging sealers.",
@@ -4208,6 +4423,11 @@
   "term": "stall prevention",
   "meaning": "Drive function that holds or slows the ramp to avoid overcurrent or overvoltage trips.",
   "lesson": 42
+ },
+ "stand-still monitoring": {
+  "term": "stand-still monitoring",
+  "meaning": "Safety check that an axis is not moving.",
+  "lesson": 79
  },
  "standing alarms": {
   "term": "standing alarms",
@@ -4389,6 +4609,11 @@
   "meaning": "The speed of the rotating magnetic field, set by frequency and number of poles.",
   "lesson": 27
  },
+ "t1": {
+  "term": "T1",
+  "meaning": "Manual reduced-speed mode, with TCP speed limited to 250 mm/s.",
+  "lesson": 77
+ },
  "tags": {
   "term": "tags",
   "meaning": "Named links between HMI objects and PLC data.",
@@ -4403,6 +4628,11 @@
   "term": "TCP calibration",
   "meaning": "Measuring the tool tip position and orientation relative to the flange.",
   "lesson": 75
+ },
+ "teach pendant": {
+  "term": "teach pendant",
+  "meaning": "Handheld programming and jogging unit for a robot.",
+  "lesson": 77
  },
  "teach-in": {
   "term": "teach-in",
@@ -4549,6 +4779,11 @@
   "meaning": "Toothed belts that do not slip, used where position must stay exact.",
   "lesson": 33
  },
+ "timing diagram": {
+  "term": "timing diagram",
+  "meaning": "Drawing of how signals change over time.",
+  "lesson": 79
+ },
  "tj": {
   "term": "Tj",
   "meaning": "Junction temperature, the temperature inside the semiconductor. Exceeding the maximum Tj destroys the SSR.",
@@ -4583,6 +4818,11 @@
   "term": "TONR",
   "meaning": "IEC-style retentive on-delay timer.",
   "lesson": 50
+ },
+ "tool changers": {
+  "term": "Tool changers",
+  "meaning": "Couplings that let a robot swap end-effectors automatically.",
+  "lesson": 78
  },
  "tool frame": {
   "term": "Tool frame",
@@ -4648,6 +4888,11 @@
   "term": "Trends",
   "meaning": "Graphs of values over time.",
   "lesson": 67
+ },
+ "triggl": {
+  "term": "TriggL",
+  "meaning": "ABB instruction triggering I/O at a position along a linear move.",
+  "lesson": 77
  },
  "trip classes": {
   "term": "trip classes",
@@ -4763,6 +5008,21 @@
   "term": "V/f",
   "meaning": "Volts per hertz control: voltage rises in proportion to frequency to keep motor flux steady.",
   "lesson": 41
+ },
+ "vacuum cups": {
+  "term": "Vacuum cups",
+  "meaning": "Suction cups that hold parts with low pressure.",
+  "lesson": 78
+ },
+ "vacuum generator": {
+  "term": "vacuum generator",
+  "meaning": "Device using compressed air (venturi) to create vacuum.",
+  "lesson": 78
+ },
+ "vacuum switch": {
+  "term": "vacuum switch",
+  "meaning": "Sensor that signals when vacuum reaches a set level.",
+  "lesson": 78
  },
  "valve island": {
   "term": "valve island",
@@ -4903,6 +5163,11 @@
   "term": "Zero-pressure accumulation",
   "meaning": "Queueing products with gaps so they do not touch or push.",
   "lesson": 70
+ },
+ "zone": {
+  "term": "zone",
+  "meaning": "ABB term for blending radius around a point.",
+  "lesson": 77
  },
  "zones": {
   "term": "zones",

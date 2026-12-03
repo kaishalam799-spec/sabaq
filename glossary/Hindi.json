@@ -294,6 +294,11 @@
   "meaning": "दूरी जहाँ टॉलरेंस और तापमान के बावजूद सेंसर स्विच होने की गारंटी है।",
   "lesson": 34
  },
+ "at home": {
+  "term": "At home",
+  "meaning": "रोबोट का सिग्नल कि वह सुरक्षित होम पोज़िशन पर है।",
+  "lesson": 79
+ },
  "atex": {
   "term": "ATEX",
   "meaning": "विस्फोटक वातावरण में उपकरण के EU नियम।",
@@ -479,6 +484,11 @@
   "meaning": "इनपुट के आर-पार लगाया गया रेज़िस्टर जो leakage current को रास्ता देकर वोल्टेज नीचे रखता है। इससे सेंसर OFF होने पर इनपुट पक्का OFF पढ़ता है।",
   "lesson": 36
  },
+ "blending": {
+  "term": "Blending",
+  "meaning": "पॉइंट पर ठीक रुकने की जगह उसके पास पाथ गोल करना।",
+  "lesson": 77
+ },
  "blind zone": {
   "term": "blind zone",
   "meaning": "अल्ट्रासोनिक सेंसर फ़ेस के पास का क्षेत्र जहाँ वह माप नहीं सकता।",
@@ -488,6 +498,11 @@
   "term": "blocked",
   "meaning": "आगे वाला प्रोडक्ट न ले पाए, इसलिए रुकी मशीन।",
   "lesson": 68
+ },
+ "blow-off": {
+  "term": "blow-off",
+  "meaning": "वैक्यूम कप से पार्ट जल्दी छोड़ने को हवा का छोटा झोंका।",
+  "lesson": 78
  },
  "bom": {
   "term": "BOM",
@@ -729,6 +744,11 @@
   "meaning": "एक बाइट भेजने का समय, start, parity और stop बिट मिलाकर, Modbus RTU में 11 बिट। 3.5 अक्षर की खामोशी जैसे टाइमिंग नियम इसी इकाई में गिने जाते हैं।",
   "lesson": 1
  },
+ "check valves": {
+  "term": "check valves",
+  "meaning": "एक कप की सील छूटे तो बाकी कप पर वैक्यूम रखने वाले वाल्व।",
+  "lesson": 78
+ },
  "checksum": {
   "term": "checksum",
   "meaning": "डेटा में बदलाव पकड़ने वाली गणना की गई वैल्यू।",
@@ -814,6 +834,11 @@
   "meaning": "Common-Mode Transient Immunity, common-mode वोल्टेज बदलाव की वह दर जिसे isolator सह सकता है।",
   "lesson": 17
  },
+ "cnt": {
+  "term": "CNT",
+  "meaning": "Blending नियंत्रित करने वाला FANUC continuous termination मान।",
+  "lesson": 77
+ },
  "coast stop": {
   "term": "coast stop",
   "meaning": "आउटपुट बंद, मोटर अपने आप घूमते-घूमते रुकती है।",
@@ -884,6 +909,11 @@
   "meaning": "वह लक्ष्य गिनती जिस पर काउंटर एक्शन चलाता है।",
   "lesson": 53
  },
+ "compliance units": {
+  "term": "compliance units",
+  "meaning": "डालते समय छोटी गड़बड़ सीध सहने वाले उपकरण।",
+  "lesson": 78
+ },
  "configurations": {
   "term": "configurations",
   "meaning": "एक ही टूल पोज़िशन देने वाली अलग-अलग आर्म पोज़।",
@@ -913,6 +943,11 @@
   "term": "Control transformer",
   "meaning": "कंट्रोल सर्किट के लिए अलग, कम वोल्टेज देने वाला ट्रांसफ़ॉर्मर, जैसे 415 V से 230 V या 110 V।",
   "lesson": 20
+ },
+ "control word": {
+  "term": "control word",
+  "meaning": "डिवाइस को भेजे कमांड बिट का एक वर्ड।",
+  "lesson": 79
  },
  "coordinate frames": {
   "term": "coordinate frames",
@@ -1103,6 +1138,11 @@
   "term": "DC ripple",
   "meaning": "Rectification के बाद DC सप्लाई पर बचा छोटा AC उतार-चढ़ाव। ज़्यादा ripple एनालॉग सिग्नल और इलेक्ट्रॉनिक्स को परेशान करता है।",
   "lesson": 3
+ },
+ "dcs": {
+  "term": "DCS",
+  "meaning": "पोज़िशन और स्पीड निगरानी के लिए FANUC Dual Check Safety।",
+  "lesson": 79
  },
  "de-energize-to-stop": {
   "term": "de-energize-to-stop",
@@ -1344,6 +1384,11 @@
   "meaning": "वह स्कैन पकड़ना जिसमें सिग्नल 0 से 1 या 1 से 0 होता है।",
   "lesson": 49
  },
+ "electric grippers": {
+  "term": "Electric grippers",
+  "meaning": "नियंत्रित बल और पोज़िशन वाले मोटर ग्रिपर।",
+  "lesson": 78
+ },
  "electrical interlock": {
   "term": "Electrical interlock",
   "meaning": "NC कॉन्टैक्ट की वायरिंग ताकि एक contactor चालू रहते दूसरा चालू न हो।",
@@ -1394,6 +1439,11 @@
   "meaning": "Electromagnetic interference, अनचाहा बिजली का नॉइज़ जो इलेक्ट्रॉनिक उपकरण को परेशान करता है।",
   "lesson": 17
  },
+ "enabling switch": {
+  "term": "enabling switch",
+  "meaning": "तीन-पोज़िशन स्विच जिसे रोबोट गति के लिए दबाए रखना पड़ता है।",
+  "lesson": 77
+ },
  "encapsulate": {
   "term": "Encapsulate",
   "meaning": "ब्लॉक का अंदरूनी डेटा निजी रखना, सिर्फ़ इंटरफ़ेस से पहुँच।",
@@ -1403,6 +1453,11 @@
   "term": "encoder",
   "meaning": "मोटर शाफ़्ट पर सेंसर जो पोज़िशन या स्पीड बताता है।",
   "lesson": 31
+ },
+ "end-effector": {
+  "term": "end-effector",
+  "meaning": "रोबोट कलाई पर लगा टूल।",
+  "lesson": 78
  },
  "endat": {
   "term": "EnDat",
@@ -1754,10 +1809,20 @@
   "meaning": "कमांड और असली पोज़िशन का अंतर।",
   "lesson": 72
  },
+ "force-torque sensors": {
+  "term": "force-torque sensors",
+  "meaning": "कलाई पर बल और मोमेंट मापने वाले सेंसर।",
+  "lesson": 78
+ },
  "forces": {
   "term": "forces",
   "meaning": "प्रोग्रामिंग सॉफ़्टवेयर से I/O वैल्यू का मैनुअल ओवरराइड।",
   "lesson": 54
+ },
+ "form-fit": {
+  "term": "form-fit",
+  "meaning": "घर्षण नहीं, आकार से पकड़ने वाली पकड़।",
+  "lesson": 78
  },
  "forward kinematics": {
   "term": "Forward kinematics",
@@ -1778,6 +1843,11 @@
   "term": "Frequency",
   "meaning": "हर सेकंड कितने पूरे AC cycle होते हैं, हर्ट्ज़ (Hz) में। मोटर की स्पीड सीधे इस पर निर्भर करती है।",
   "lesson": 3
+ },
+ "friction grip": {
+  "term": "Friction grip",
+  "meaning": "सिर्फ़ जबड़े के घर्षण से पार्ट पकड़ना।",
+  "lesson": 78
  },
  "from": {
   "term": "FROM",
@@ -1914,6 +1984,11 @@
   "meaning": "कैमरा निर्देशांक को रोबोट निर्देशांक से जोड़ना।",
   "lesson": 73
  },
+ "handshake": {
+  "term": "handshake",
+  "meaning": "रिक्वेस्ट और पुष्टि सिग्नल का तय आदान-प्रदान।",
+  "lesson": 79
+ },
  "handshakes": {
   "term": "handshakes",
   "meaning": "दो डिवाइस के बीच तय कमांड और पुष्टि सिग्नल।",
@@ -1983,6 +2058,11 @@
   "term": "HMI",
   "meaning": "Human Machine Interface, वह टच स्क्रीन जिससे ऑपरेटर मशीन कंट्रोल और मॉनिटर करते हैं।",
   "lesson": 17
+ },
+ "hold": {
+  "term": "Hold",
+  "meaning": "प्रोग्राम बंद किए बिना रोबोट गति रोकना।",
+  "lesson": 79
  },
  "holding brakes": {
   "term": "Holding brakes",
@@ -2304,6 +2384,16 @@
   "meaning": "भाग जिसमें दशमलव हिस्सा हट जाता है, जैसे 7 ÷ 2 = 3।",
   "lesson": 51
  },
+ "interface specification": {
+  "term": "interface specification",
+  "meaning": "सिस्टम के बीच हर सिग्नल और उसकी टाइमिंग बताने वाला दस्तावेज़।",
+  "lesson": 79
+ },
+ "interference zones": {
+  "term": "Interference zones",
+  "meaning": "साझा जगहें जहाँ एक समय में एक ही मशीन रह सकती है।",
+  "lesson": 79
+ },
  "interlock": {
   "term": "interlock",
   "meaning": "वायरिंग नियम जो दो contactor को एक साथ बंद होने से रोकता है।",
@@ -2404,10 +2494,20 @@
   "meaning": "एंटरप्राइज़-कंट्रोल इंटीग्रेशन स्तर तय करने वाला मानक।",
   "lesson": 68
  },
+ "iso 10218": {
+  "term": "ISO 10218",
+  "meaning": "इंडस्ट्रियल रोबोट और रोबोट सिस्टम का सुरक्षा मानक।",
+  "lesson": 80
+ },
  "iso 13849": {
   "term": "ISO 13849",
   "meaning": "मशीन कंट्रोल सिस्टम के सुरक्षा हिस्सों का मानक।",
   "lesson": 52
+ },
+ "iso 13855": {
+  "term": "ISO 13855",
+  "meaning": "सुरक्षात्मक उपकरणों की सुरक्षा दूरी निकालने का मानक।",
+  "lesson": 80
  },
  "iso/iec 15416": {
   "term": "ISO/IEC 15416",
@@ -2418,6 +2518,11 @@
   "term": "ISO/IEC 17025",
   "meaning": "टेस्टिंग और कैलिब्रेशन लैब की क्षमता का स्टैंडर्ड।",
   "lesson": 40
+ },
+ "iso/ts 15066": {
+  "term": "ISO/TS 15066",
+  "meaning": "कोलैबोरेटिव रोबोट ऑपरेशन और बल सीमा का तकनीकी विनिर्देश।",
+  "lesson": 80
  },
  "isolation": {
   "term": "Isolation",
@@ -2479,6 +2584,11 @@
   "meaning": "टीच पेंडेंट से रोबोट को हाथ से चलाना।",
   "lesson": 75
  },
+ "joint move": {
+  "term": "Joint move",
+  "meaning": "मूव जिसमें हर जॉइंट सीधे अपने लक्ष्य कोण पर जाता है।",
+  "lesson": 77
+ },
  "k4m0": {
   "term": "K4M0",
   "meaning": "M0 से शुरू 16 लगातार M बिट, एक वर्ड की तरह।",
@@ -2514,6 +2624,11 @@
   "meaning": "चाहा गया क्लोज़्ड-लूप टाइम कॉन्स्टेंट तय करने वाला ट्यूनिंग तरीका।",
   "lesson": 71
  },
+ "laser scanners": {
+  "term": "laser scanners",
+  "meaning": "स्कैनिंग लेज़र से क्षेत्र की निगरानी करने वाले सेफ़्टी सेंसर।",
+  "lesson": 80
+ },
  "latch": {
   "term": "latch",
   "meaning": "बिजली जाने पर डिवाइस वैल्यू बचाए रखने का Mitsubishi शब्द।",
@@ -2544,6 +2659,11 @@
   "meaning": "दोबारा इस्तेमाल होने वाले ब्लॉक और डेटा टाइप का प्रबंधित सेट।",
   "lesson": 56
  },
+ "light curtains": {
+  "term": "light curtains",
+  "meaning": "रोशनी की किरणों वाले सेफ़्टी सेंसर जो टूटने पर मशीन रोकते हैं।",
+  "lesson": 80
+ },
  "light-on": {
   "term": "Light-ON",
   "meaning": "रिसीवर को रोशनी मिलने पर आउटपुट ऑन; Dark-ON इसका उल्टा।",
@@ -2558,6 +2678,11 @@
   "term": "line voltage",
   "meaning": "थ्री-फ़ेज़ सप्लाई की किन्हीं दो लाइनों के बीच का वोल्टेज, भारत में लगभग 415 V।",
   "lesson": 4
+ },
+ "linear move": {
+  "term": "Linear move",
+  "meaning": "मूव जिसमें TCP सीधी लाइन पर चलता है।",
+  "lesson": 77
  },
  "linear-mode": {
   "term": "Linear-mode",
@@ -2964,6 +3089,11 @@
   "meaning": "इनपुट ऑफ़ होने के बाद कुछ समय आउटपुट ऑन रखने वाला टाइमर।",
   "lesson": 50
  },
+ "offline programming": {
+  "term": "Offline programming",
+  "meaning": "असली रोबोट के बिना सॉफ़्टवेयर में रोबोट प्रोग्राम बनाना।",
+  "lesson": 77
+ },
  "offset voltage": {
   "term": "offset voltage",
   "meaning": "Op-amp के इनपुट पर छोटा गलत वोल्टेज, जो बिना सिग्नल के भी होता है और gain से गुणा होता है।",
@@ -3079,6 +3209,11 @@
   "meaning": "पैकेजिंग और अन्य मशीनों के लिए OMAC का स्टेट और मोड मानक।",
   "lesson": 52
  },
+ "palletising": {
+  "term": "palletising",
+  "meaning": "प्रोडक्ट को पैटर्न में पैलेट पर जमाना।",
+  "lesson": 77
+ },
  "panel layout": {
   "term": "Panel layout",
   "meaning": "पैनल की स्केल ड्रॉइंग जो हर कंपोनेंट और ट्रंकिंग की जगह दिखाती है।",
@@ -3093,6 +3228,11 @@
   "term": "Park",
   "meaning": "रोटर कोण से alpha-beta मानों को d-q frame में घुमाने वाला ट्रांसफ़ॉर्म।",
   "lesson": 32
+ },
+ "path-recovery": {
+  "term": "path-recovery",
+  "meaning": "रुकने के बाद रोबोट को सुरक्षित पाथ पर लौटाने वाला लॉजिक।",
+  "lesson": 79
  },
  "payload": {
   "term": "payload",
@@ -3128,6 +3268,11 @@
   "term": "PF",
   "meaning": "Power factor, असली पावर और apparent पावर का अनुपात। हर थ्री-फ़ेज़ पावर गणना में आता है।",
   "lesson": 4
+ },
+ "pfl": {
+  "term": "PFL",
+  "meaning": "Power and force limiting।",
+  "lesson": 80
  },
  "phase current": {
   "term": "phase current",
@@ -3184,6 +3329,11 @@
   "meaning": "ब्लॉक के इनपुट और आउटपुट कनेक्शन।",
   "lesson": 56
  },
+ "pl d": {
+  "term": "PL d",
+  "meaning": "ISO 13849-1 का परफ़ॉर्मेंस लेवल d।",
+  "lesson": 80
+ },
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, मशीन चलाने के लिए मज़बूत 24 V I/O वाला इंडस्ट्रियल कंट्रोलर।",
@@ -3218,6 +3368,11 @@
   "term": "PMSM",
   "meaning": "Permanent Magnet Synchronous Motor, साइन करंट से चलती है; servo और EV में।",
   "lesson": 32
+ },
+ "pneumatic grippers": {
+  "term": "Pneumatic grippers",
+  "meaning": "हवा से खुलने-बंद होने वाले जबड़े।",
+  "lesson": 78
  },
  "pnp": {
   "term": "PNP",
@@ -3259,10 +3414,20 @@
   "meaning": "किसी फ़्रेम की पोज़िशन और ओरिएंटेशन।",
   "lesson": 75
  },
+ "position registers": {
+  "term": "position registers",
+  "meaning": "गणना के लिए पोज़िशन रखने वाले रोबोट वेरिएबल।",
+  "lesson": 77
+ },
  "positive (direct) opening": {
   "term": "positive (direct) opening",
   "meaning": "तंत्र जो NC कॉन्टैक्ट को सीधे अलग करता है, सेफ़्टी स्विच के लिए ज़रूरी।",
   "lesson": 34
+ },
+ "post-processors": {
+  "term": "post-processors",
+  "meaning": "सिमुलेशन पाथ को रोबोट की भाषा में बदलने वाला सॉफ़्टवेयर।",
+  "lesson": 77
  },
  "potential-based": {
   "term": "potential-based",
@@ -3278,6 +3443,11 @@
   "term": "Power",
   "meaning": "काम करने या गर्मी बनाने की दर, वॉट (W) में नापी जाती है। DC में यह वोल्ट × एम्पियर है।",
   "lesson": 2
+ },
+ "power and force limiting": {
+  "term": "power and force limiting",
+  "meaning": "व्यक्ति से संपर्क में ऊर्जा सीमित करने वाला कोबोट मोड।",
+  "lesson": 80
  },
  "power boost": {
   "term": "power boost",
@@ -3393,6 +3563,11 @@
   "term": "PROFIsafe",
   "meaning": "PROFINET और PROFIBUS पर सेफ़्टी प्रोटोकॉल।",
   "lesson": 64
+ },
+ "program number": {
+  "term": "Program number",
+  "meaning": "कौन सा रोबोट काम चले, चुनने को PLC का भेजा कोड।",
+  "lesson": 79
  },
  "proneta": {
   "term": "PRONETA",
@@ -3729,6 +3904,11 @@
   "meaning": "DC सप्लाई पर बचा AC उतार-चढ़ाव। ज़्यादा ripple PLC और एनालॉग सिग्नल को परेशान करता है।",
   "lesson": 9
  },
+ "risk assessment": {
+  "term": "risk assessment",
+  "meaning": "ख़तरों और उन्हें घटाने का व्यवस्थित अध्ययन।",
+  "lesson": 80
+ },
  "rms torque": {
   "term": "RMS torque",
   "meaning": "ड्यूटी साइकिल पर root-mean-square टॉर्क; गर्मी के लिए निरंतर रेटिंग से तुलना होती है।",
@@ -3808,6 +3988,21 @@
   "term": "S-curve",
   "meaning": "गोल शुरुआत और अंत वाला रैंप, जो jerk कम करता है।",
   "lesson": 42
+ },
+ "safemove": {
+  "term": "SafeMove",
+  "meaning": "ABB का सेफ़्टी-रेटेड मोशन निगरानी विकल्प।",
+  "lesson": 79
+ },
+ "safety factor": {
+  "term": "safety factor",
+  "meaning": "अनिश्चितता और डायनेमिक लोड के लिए जोड़ा गुणक।",
+  "lesson": 78
+ },
+ "safety-rated monitored stop": {
+  "term": "safety-rated monitored stop",
+  "meaning": "इंसान के प्रवेश पर रोबोट रुका और निगरानी में रहता है।",
+  "lesson": 80
  },
  "sallen-key": {
   "term": "Sallen-Key",
@@ -4129,6 +4324,11 @@
   "meaning": "एक पिक्सेल से दिखने वाला वस्तु पर आकार।",
   "lesson": 73
  },
+ "speed and separation monitoring": {
+  "term": "speed and separation monitoring",
+  "meaning": "इंसान से दूरी के आधार पर रोबोट स्पीड नियंत्रित करना।",
+  "lesson": 80
+ },
  "speed reference": {
   "term": "speed reference",
   "meaning": "वह सिग्नल जो ड्राइव को बताता है कि किस स्पीड या फ़्रीक्वेंसी पर चलना है।",
@@ -4159,6 +4359,11 @@
   "meaning": "Absolute encoder पोज़िशन पढ़ने का Synchronous Serial Interface।",
   "lesson": 38
  },
+ "ssm": {
+  "term": "SSM",
+  "meaning": "Speed and separation monitoring।",
+  "lesson": 80
+ },
  "ssr": {
   "term": "SSR",
   "meaning": "Solid-state relay का छोटा नाम। प्लास्टिक मशीन, ओवन और पैकेजिंग सीलर में हीटर कंट्रोल के लिए खूब लगता है।",
@@ -4183,6 +4388,11 @@
   "term": "stall prevention",
   "meaning": "ड्राइव फ़ंक्शन जो ट्रिप से बचने के लिए रैंप रोकता या धीमा करता है।",
   "lesson": 42
+ },
+ "stand-still monitoring": {
+  "term": "stand-still monitoring",
+  "meaning": "एक्सिस हिल नहीं रहा, यह सेफ़्टी जाँच।",
+  "lesson": 79
  },
  "standing alarms": {
   "term": "standing alarms",
@@ -4359,6 +4569,11 @@
   "meaning": "घूमते चुंबकीय क्षेत्र की स्पीड, जो फ़्रीक्वेंसी और poles से तय होती है।",
   "lesson": 27
  },
+ "t1": {
+  "term": "T1",
+  "meaning": "मैनुअल कम-स्पीड मोड, TCP स्पीड 250 mm/s तक सीमित।",
+  "lesson": 77
+ },
  "tags": {
   "term": "tags",
   "meaning": "HMI ऑब्जेक्ट और PLC डेटा के बीच नाम वाले लिंक।",
@@ -4373,6 +4588,11 @@
   "term": "TCP calibration",
   "meaning": "फ़्लैंज के सापेक्ष टूल नोक की पोज़िशन और ओरिएंटेशन मापना।",
   "lesson": 75
+ },
+ "teach pendant": {
+  "term": "teach pendant",
+  "meaning": "रोबोट का हाथ में रखा प्रोग्रामिंग और जॉगिंग यूनिट।",
+  "lesson": 77
  },
  "teach-in": {
   "term": "teach-in",
@@ -4504,6 +4724,11 @@
   "meaning": "दाँतेदार बेल्ट जो नहीं फिसलतीं, जहाँ पोज़िशन सटीक रहनी चाहिए।",
   "lesson": 33
  },
+ "timing diagram": {
+  "term": "timing diagram",
+  "meaning": "समय के साथ सिग्नल कैसे बदलते हैं, उसका चित्र।",
+  "lesson": 79
+ },
  "tj": {
   "term": "Tj",
   "meaning": "Junction temperature, यानी सेमीकंडक्टर के अंदर का तापमान। Maximum Tj पार होने पर SSR नष्ट हो जाता है।",
@@ -4538,6 +4763,11 @@
   "term": "TONR",
   "meaning": "IEC-स्टाइल रिटेंटिव ऑन-डिले टाइमर।",
   "lesson": 50
+ },
+ "tool changers": {
+  "term": "Tool changers",
+  "meaning": "रोबोट को अपने आप एंड-इफ़ेक्टर बदलने देने वाले कपलिंग।",
+  "lesson": 78
  },
  "tool frame": {
   "term": "Tool frame",
@@ -4603,6 +4833,11 @@
   "term": "Trends",
   "meaning": "समय के साथ वैल्यू के ग्राफ़।",
   "lesson": 67
+ },
+ "triggl": {
+  "term": "TriggL",
+  "meaning": "लीनियर मूव पर किसी पोज़िशन पर I/O ट्रिगर करने वाला ABB इंस्ट्रक्शन।",
+  "lesson": 77
  },
  "trip classes": {
   "term": "trip classes",
@@ -4718,6 +4953,21 @@
   "term": "V/f",
   "meaning": "वोल्ट प्रति हर्ट्ज़ कंट्रोल: फ़्रीक्वेंसी के अनुपात में वोल्टेज, ताकि मोटर फ़्लक्स स्थिर रहे।",
   "lesson": 41
+ },
+ "vacuum cups": {
+  "term": "Vacuum cups",
+  "meaning": "कम दबाव से पार्ट पकड़ने वाले सक्शन कप।",
+  "lesson": 78
+ },
+ "vacuum generator": {
+  "term": "vacuum generator",
+  "meaning": "संपीड़ित हवा (वेंचुरी) से वैक्यूम बनाने वाला उपकरण।",
+  "lesson": 78
+ },
+ "vacuum switch": {
+  "term": "vacuum switch",
+  "meaning": "वैक्यूम तय लेवल पर पहुँचे तो संकेत देने वाला सेंसर।",
+  "lesson": 78
  },
  "valve island": {
   "term": "valve island",
@@ -4859,6 +5109,11 @@
   "meaning": "प्रोडक्ट को गैप के साथ कतार में रखना ताकि छुएँ या धकेलें नहीं।",
   "lesson": 70
  },
+ "zone": {
+  "term": "zone",
+  "meaning": "पॉइंट के चारों ओर blending त्रिज्या का ABB शब्द।",
+  "lesson": 77
+ },
  "zones": {
   "term": "zones",
   "meaning": "कन्वेयर के अलग-अलग नियंत्रित हिस्से।",
@@ -4913,6 +5168,16 @@
   "term": "फ़ोर्स",
   "meaning": "सॉफ़्टवेयर से इनपुट या आउटपुट वैल्यू ज़बरदस्ती बदलना।",
   "lesson": 54
+ },
+ "बायोमैकेनिकल": {
+  "term": "बायोमैकेनिकल",
+  "meaning": "इंसानी शरीर पर बल और दबाव के असर से जुड़ा।",
+  "lesson": 80
+ },
+ "म्यूटिंग": {
+  "term": "म्यूटिंग",
+  "meaning": "सामग्री गुज़रने के लिए सेफ़्टी सेंसर को अस्थायी, नियंत्रित रूप से बंद करना।",
+  "lesson": 80
  },
  "रेस कंडीशन": {
   "term": "रेस कंडीशन",

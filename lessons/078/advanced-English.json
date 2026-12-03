@@ -1,0 +1,113 @@
+{
+ "title": "End-effector design: forces, sensing and tool changers",
+ "summary": "Design end-effectors from grip force with dynamic safety factors, choose vacuum, pneumatic, electric or adaptive gripping, add grip verification, and use tool changers and compliance where needed.",
+ "why_it_matters": "The end-effector sets cycle time, part quality and changeover flexibility; it is often the most custom and failure-prone part of the cell.",
+ "key_points": [
+  "Friction grip: F ≥ m × (g + a) × S ÷ (μ × n); S = 2 for normal moves, 3–4 with fast or rotational moves.",
+  "Vacuum: size for flow on porous parts, use check valves or decentralised generators and blow-off for fast release.",
+  "Electric/servo grippers give programmable force and position feedback for part-presence and size checks.",
+  "Tool changers with signal and air modules allow multi-tool cells; add compliance units or force-torque sensors for insertion."
+ ],
+ "field_example": {
+  "scenario": "A pneumatic gripper crushes thin plastic parts but drops heavy ones.",
+  "steps": [
+   "Calculate required grip force for each part.",
+   "Fit a proportional pressure regulator controlled by the PLC recipe.",
+   "Or replace with an electric gripper with force setting per product."
+  ]
+ },
+ "numbers": {
+  "title": "Required jaw force",
+  "working": [
+   "Part 2 kg, acceleration 10 m/s², μ = 0.2, 2 jaws, S = 2",
+   "F = 2 × (9.81 + 10) × 2 ÷ (0.2 × 2) ≈ 198 N"
+  ],
+  "result": "Choose a gripper giving at least 200 N at the working stroke and pressure."
+ },
+ "mistakes": [
+  {
+   "mistake": "Ignoring gripper mass and inertia in robot payload data",
+   "fix": "Include full end-effector mass, CoG and inertia in the controller."
+  },
+  {
+   "mistake": "No grip-loss handling during motion",
+   "fix": "Monitor vacuum/jaw sensors during moves and stop safely on loss."
+  }
+ ],
+ "pro_tip": "Use form-fit fingers (shaped to the part) where possible; they need far less force than pure friction grip and survive pressure drops.",
+ "quiz": [
+  {
+   "q": "Why include acceleration in grip force?",
+   "options": [
+    "It reduces force",
+    "Inertial loads add to gravity during motion",
+    "Only for vacuum",
+    "It sets speed"
+   ],
+   "answer": 1,
+   "why": "Accelerating the part adds m × a to the load."
+  },
+  {
+   "q": "Best way to vary grip force per product automatically?",
+   "options": [
+    "Manual regulator",
+    "Electric gripper or proportional regulator",
+    "Bigger cylinder",
+    "Higher air pressure only"
+   ],
+   "answer": 1,
+   "why": "Both can be set from recipe data."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Friction grip",
+   "meaning": "Holding a part only by jaw friction."
+  },
+  {
+   "term": "safety factors",
+   "meaning": "Multipliers added to cover uncertainty and dynamic loads."
+  },
+  {
+   "term": "check valves",
+   "meaning": "Valves that keep vacuum on remaining cups if one loses seal."
+  },
+  {
+   "term": "blow-off",
+   "meaning": "Short air pulse to release a part from a vacuum cup quickly."
+  },
+  {
+   "term": "Tool changers",
+   "meaning": "Couplings that let a robot swap end-effectors automatically."
+  },
+  {
+   "term": "compliance units",
+   "meaning": "Devices that allow small misalignment during insertion."
+  },
+  {
+   "term": "force-torque sensors",
+   "meaning": "Sensors measuring forces and moments at the wrist."
+  },
+  {
+   "term": "form-fit",
+   "meaning": "Grip that holds by shape rather than friction."
+  }
+ ],
+ "try_today": "Calculate required grip force for a part you know using mass, acceleration and friction.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 78,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot end-effectors: vacuum, pneumatic and electric grippers"
+}

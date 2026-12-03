@@ -1,0 +1,105 @@
+{
+ "title": "Robot-to-PLC handshaking and cell integration",
+ "summary": "In a robot cell, the PLC is the boss: it tells the robot which job to run and when, and the robot answers with ready, busy and done signals in a fixed handshake.",
+ "why_it_matters": "Most robot cell stops come from broken handshakes, not from the robot or the PLC alone.",
+ "key_points": [
+  "Robot to PLC signals: Ready, Running, At home, Job done, Fault.",
+  "PLC to robot signals: Start, Program number, Stop/Hold, Reset, Part present.",
+  "Handshake rule: each request stays on until the other side confirms, then both turn off.",
+  "Robot safety (E-stop, guard doors) is wired through safety circuits, not the normal handshake."
+ ],
+ "field_example": {
+  "scenario": "A robot must unload a press only when the press is open and the part is ready.",
+  "steps": [
+   "PLC sets Program 2 and Start when press open and part present.",
+   "Robot sets Busy, picks the part, leaves the press and sets 'clear of press'.",
+   "PLC lets the press close only after 'clear of press'."
+  ]
+ },
+ "numbers": {
+  "title": "Program number by bits",
+  "working": [
+   "4 bits for program select: values 0–15",
+   "Program 6 = bits 0110 → bit1 and bit2 on"
+  ],
+  "result": "4 signals let the PLC pick any of 15 robot jobs (0 = none)."
+ },
+ "mistakes": [
+  {
+   "mistake": "Start pulse too short for the robot to see",
+   "fix": "Hold Start until the robot reports Busy."
+  },
+  {
+   "mistake": "Press closing on robot based on a timer",
+   "fix": "Use the robot's 'clear of zone' signal as an interlock."
+  }
+ ],
+ "pro_tip": "Draw the handshake as a timing diagram before coding; both PLC and robot programmers should sign it.",
+ "quiz": [
+  {
+   "q": "In a typical cell, who decides which job runs?",
+   "options": [
+    "Robot",
+    "PLC",
+    "HMI only",
+    "Operator by hand"
+   ],
+   "answer": 1,
+   "why": "The PLC coordinates the cell and selects jobs."
+  },
+  {
+   "q": "How long should a request signal stay on?",
+   "options": [
+    "One scan",
+    "Until the other side confirms",
+    "1 second",
+    "Forever"
+   ],
+   "answer": 1,
+   "why": "Holding until acknowledged prevents missed signals."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "handshake",
+   "meaning": "Agreed exchange of request and confirm signals."
+  },
+  {
+   "term": "Program number",
+   "meaning": "A code the PLC sends to choose which robot job runs."
+  },
+  {
+   "term": "At home",
+   "meaning": "Robot signal that it is at its safe home position."
+  },
+  {
+   "term": "Hold",
+   "meaning": "Pause robot motion without aborting the program."
+  },
+  {
+   "term": "timing diagram",
+   "meaning": "Drawing of how signals change over time."
+  },
+  {
+   "term": "interlock",
+   "meaning": "Condition that blocks an action until it is safe."
+  }
+ ],
+ "try_today": "Draw a timing diagram for Start, Busy and Done between a PLC and a robot.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 79,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot to PLC handshaking and robot cell integration"
+}

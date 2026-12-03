@@ -1,0 +1,109 @@
+{
+ "title": "Robot cell integration architecture and interlocks",
+ "summary": "Integrate robots with a defined PLC master architecture, fieldbus I/O maps, interference zones, recovery routines and safety functions (SafeMove/DCS), documented in an interface specification.",
+ "why_it_matters": "A clear interface spec and robust recovery turn multi-robot cells from fragile to maintainable, and avoid robot–machine collisions.",
+ "key_points": [
+  "Use fieldbus I/O (PROFINET, EtherNet/IP, CC-Link) with a documented map: control word, status word, job number, part data, error code.",
+  "Interference zones between robots or robot and machine: request/grant bits plus robot-side zone checking.",
+  "Recovery: robot must know where it is after stop; use path-recovery logic or a safe 'home from anywhere' routine.",
+  "Safety-rated functions: DCS (FANUC), SafeMove (ABB), SafeOperation (KUKA) for zones, speed and stand-still monitoring."
+ ],
+ "field_example": {
+  "scenario": "Two robots sharing a fixture occasionally collide after an E-stop.",
+  "steps": [
+   "Add interference-zone request/grant with both robots' zone flags.",
+   "Restart sequence: robots resume only after zone ownership is re-checked.",
+   "Add safety-rated zone limits as a last line of defence."
+  ]
+ },
+ "numbers": {
+  "title": "Signal latency budget",
+  "working": [
+   "PLC scan 10 ms + fieldbus 4 ms + robot I/O scan 8 ms",
+   "Worst-case one-way ≈ 22 ms; round-trip handshake ≈ 44 ms"
+  ],
+  "result": "At 10 handshakes per cycle this adds about 0.4 s; combine signals where possible."
+ },
+ "mistakes": [
+  {
+   "mistake": "Robot program logic duplicating PLC sequence decisions",
+   "fix": "One master decides the sequence; the robot executes jobs."
+  },
+  {
+   "mistake": "No defined behaviour after Hold or power loss",
+   "fix": "Specify and test restart from every step."
+  }
+ ],
+ "pro_tip": "Write an interface specification document with every bit, its meaning and timing, version it, and review it with the robot programmer before any code.",
+ "quiz": [
+  {
+   "q": "Purpose of interference-zone logic?",
+   "options": [
+    "Speed up robots",
+    "Ensure only one robot uses a shared space at a time",
+    "Reduce I/O",
+    "Replace safety"
+   ],
+   "answer": 1,
+   "why": "It prevents collisions in shared areas."
+  },
+  {
+   "q": "Which provides safety-rated zone limits on FANUC?",
+   "options": [
+    "KAREL",
+    "DCS",
+    "iRVision",
+    "TP editor"
+   ],
+   "answer": 1,
+   "why": "Dual Check Safety offers certified position and speed checks."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "interface specification",
+   "meaning": "Document defining every signal and its timing between systems."
+  },
+  {
+   "term": "control word",
+   "meaning": "A word of command bits sent to a device."
+  },
+  {
+   "term": "Interference zones",
+   "meaning": "Shared spaces that only one machine may occupy at a time."
+  },
+  {
+   "term": "path-recovery",
+   "meaning": "Logic that lets a robot resume its path safely after a stop."
+  },
+  {
+   "term": "DCS",
+   "meaning": "FANUC Dual Check Safety for position and speed monitoring."
+  },
+  {
+   "term": "SafeMove",
+   "meaning": "ABB safety-rated motion supervision option."
+  },
+  {
+   "term": "stand-still monitoring",
+   "meaning": "Safety check that an axis is not moving."
+  }
+ ],
+ "try_today": "Draft a robot I/O map with 16 bits each way and their meanings.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 79,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot to PLC handshaking and robot cell integration"
+}

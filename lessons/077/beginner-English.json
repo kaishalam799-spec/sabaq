@@ -1,0 +1,105 @@
+{
+ "title": "Robot programming: teach pendant, motions, simulation",
+ "summary": "Robots are programmed by teaching points with a teach pendant, joining them with joint, linear or circular moves, or by building the program offline in simulation software.",
+ "why_it_matters": "Knowing motion types and safe teaching practice prevents crashes and makes cycles faster.",
+ "key_points": [
+  "Teach pendant: handheld unit with enabling switch, jog keys and program editor.",
+  "Joint move (MoveJ / J): fastest path for the joints, tool path is curved; use in free space.",
+  "Linear move (MoveL / L): tool goes in a straight line; use near parts. Circular (MoveC / C) for arcs.",
+  "Offline programming (RoboDK, RobotStudio, ROBOGUIDE) builds and tests programs on a PC."
+ ],
+ "field_example": {
+  "scenario": "A robot must pick a part from a fixture and place it on a conveyor.",
+  "steps": [
+   "Teach an approach point 100 mm above the part (joint move).",
+   "Linear move down, close gripper, linear move up.",
+   "Joint move to above the conveyor, linear down, open, linear up."
+  ]
+ },
+ "numbers": {
+  "title": "Approach height",
+  "working": [
+   "Part height 60 mm; gripper fingers 40 mm long",
+   "Approach 100 mm above pick gives clearance of 100 − 40 = 60 mm"
+  ],
+  "result": "Enough room to arrive fast in joint mode, then go straight down slowly."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using joint moves close to fixtures",
+   "fix": "Use linear moves for the last approach to avoid curved crashes."
+  },
+  {
+   "mistake": "Testing new programs at 100% speed",
+   "fix": "Run first at 10–25% speed in T1 mode."
+  }
+ ],
+ "pro_tip": "Always teach an approach and a retreat point for every pick or place; it makes paths safe and easy to edit.",
+ "quiz": [
+  {
+   "q": "Which move gives a straight tool path?",
+   "options": [
+    "Joint",
+    "Linear",
+    "Home",
+    "Jog"
+   ],
+   "answer": 1,
+   "why": "Linear moves interpolate in Cartesian space."
+  },
+  {
+   "q": "What must you hold while jogging with the pendant?",
+   "options": [
+    "E-stop",
+    "Enabling switch",
+    "Power key",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "The three-position enabling switch allows motion only while held in the middle."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "teach pendant",
+   "meaning": "Handheld programming and jogging unit for a robot."
+  },
+  {
+   "term": "enabling switch",
+   "meaning": "Three-position switch that must be held to allow robot motion."
+  },
+  {
+   "term": "Joint move",
+   "meaning": "Move where each joint goes directly to its target angle."
+  },
+  {
+   "term": "Linear move",
+   "meaning": "Move where the TCP follows a straight line."
+  },
+  {
+   "term": "Offline programming",
+   "meaning": "Creating robot programs in software without the real robot."
+  },
+  {
+   "term": "T1",
+   "meaning": "Manual reduced-speed mode, with TCP speed limited to 250 mm/s."
+  }
+ ],
+ "try_today": "Write the point list (approach, pick, retreat, place) for a simple pick-and-place task.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 77,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot programming: teach pendant, motion types and offline simulation"
+}

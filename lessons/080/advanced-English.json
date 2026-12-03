@@ -1,0 +1,113 @@
+{
+ "title": "Collaborative operation and robot safety engineering",
+ "summary": "Apply ISO 10218 and ISO/TS 15066 collaborative modes, calculate separation distances per ISO 13855, achieve the required PL for safety functions, and validate contact forces against biomechanical limits.",
+ "why_it_matters": "Collaborative cells are only productive if the safety design is right; over-conservative settings kill throughput, under-designed ones injure people.",
+ "key_points": [
+  "Four modes: safety-rated monitored stop, hand guiding, speed and separation monitoring (SSM), power and force limiting (PFL).",
+  "ISO 10218-1/-2 (2025 revision) integrate collaborative requirements; robot safety functions typically PL d, Cat 3.",
+  "ISO/TS 15066 Annex A gives quasi-static and transient pressure/force limits per body region; measure with pressure film or force gauges.",
+  "Separation distance S = K × T + C (ISO 13855); SSM reduces speed dynamically with human distance."
+ ],
+ "field_example": {
+  "scenario": "A cobot palletiser with a laser scanner stops fully too often, cutting output by 30%.",
+  "steps": [
+   "Split warning zone (slow) and protective zone (stop).",
+   "Recalculate distances per ISO 13855 using measured stopping time.",
+   "Add muting or zone switching for pallet exchange."
+  ]
+ },
+ "numbers": {
+  "title": "ISO 13855 safety distance",
+  "working": [
+   "K = 1600 mm/s (walking), T = scanner 0.1 s + robot stop 0.4 s = 0.5 s",
+   "S = 1600 × 0.5 + C 850 mm (ground level, reach) ≈ 1650 mm"
+  ],
+  "result": "The scanner protective field must start at least 1.65 m from the hazard."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using catalogue values for robot stopping time",
+   "fix": "Measure actual stopping time at full payload and speed."
+  },
+  {
+   "mistake": "Allowing head-level contact in a PFL cell",
+   "fix": "Change layout or guarding to prevent contact with head and neck."
+  }
+ ],
+ "pro_tip": "Keep a force/pressure measurement report from commissioning; auditors and insurers ask for this evidence for PFL claims.",
+ "quiz": [
+  {
+   "q": "Which mode reduces robot speed based on human distance?",
+   "options": [
+    "PFL",
+    "SSM",
+    "Hand guiding",
+    "Monitored stop"
+   ],
+   "answer": 1,
+   "why": "Speed and separation monitoring adjusts speed with distance."
+  },
+  {
+   "q": "In ISO 13855, T includes:",
+   "options": [
+    "Only sensor response",
+    "Sensor response and machine stopping time",
+    "Operator reaction",
+    "Cycle time"
+   ],
+   "answer": 1,
+   "why": "The total stopping time of the whole chain."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "safety-rated monitored stop",
+   "meaning": "Robot stops and stays monitored while a person enters."
+  },
+  {
+   "term": "speed and separation monitoring",
+   "meaning": "Controlling robot speed based on distance to people."
+  },
+  {
+   "term": "SSM",
+   "meaning": "Speed and separation monitoring."
+  },
+  {
+   "term": "PFL",
+   "meaning": "Power and force limiting."
+  },
+  {
+   "term": "ISO 13855",
+   "meaning": "Standard for calculating safety distances of protective devices."
+  },
+  {
+   "term": "muting",
+   "meaning": "Temporarily and safely suspending a safety sensor for material passage."
+  },
+  {
+   "term": "PL d",
+   "meaning": "Performance Level d per ISO 13849-1."
+  },
+  {
+   "term": "biomechanical",
+   "meaning": "Related to forces and pressures on the human body."
+  }
+ ],
+ "try_today": "Calculate the ISO 13855 distance for one guard or scanner using a measured stopping time.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 80,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Collaborative robots and robot safety: ISO 10218 and ISO/TS 15066"
+}

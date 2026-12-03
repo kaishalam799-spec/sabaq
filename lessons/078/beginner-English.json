@@ -1,0 +1,105 @@
+{
+ "title": "Robot end-effectors: vacuum, pneumatic and electric grippers",
+ "summary": "The end-effector is the tool on the robot's wrist; vacuum cups, pneumatic jaws and electric grippers each suit different parts.",
+ "why_it_matters": "Most pick failures come from the gripper, not the robot, so choosing and checking it is key.",
+ "key_points": [
+  "Vacuum cups: good for flat, smooth parts like boxes and sheets; need a vacuum generator or pump.",
+  "Pneumatic grippers: strong and cheap, open/close with air; good for rigid parts.",
+  "Electric grippers: adjustable force and position, no air needed; good for delicate or varied parts.",
+  "Always confirm the grip with a sensor: vacuum switch or jaw position sensor."
+ ],
+ "field_example": {
+  "scenario": "A robot sometimes drops cardboard boxes during fast moves.",
+  "steps": [
+   "Check vacuum level at the cup while picking.",
+   "Add more or larger cups, or reduce acceleration.",
+   "Only move after the vacuum switch confirms a good grip."
+  ]
+ },
+ "numbers": {
+  "title": "Vacuum cup holding force",
+  "working": [
+   "Cup diameter 40 mm → area = 3.14 × 0.02² ≈ 0.00126 m²; vacuum −60 kPa",
+   "Force = 60,000 × 0.00126 ≈ 75 N per cup"
+  ],
+  "result": "With a safety factor of 2–4 for fast moves, one cup safely holds about 2–3 kg."
+ },
+ "mistakes": [
+  {
+   "mistake": "Moving before the grip is confirmed",
+   "fix": "Wait for the vacuum or jaw sensor before moving."
+  },
+  {
+   "mistake": "Vacuum cups on porous cardboard without enough flow",
+   "fix": "Use a higher-flow generator or foam cups."
+  }
+ ],
+ "pro_tip": "Keep spare cups and fingers near the cell; worn cups are a top cause of dropped parts.",
+ "quiz": [
+  {
+   "q": "Best gripper for a flat glass sheet?",
+   "options": [
+    "Pneumatic jaws",
+    "Vacuum cups",
+    "Magnetic",
+    "Hook"
+   ],
+   "answer": 1,
+   "why": "Smooth flat surfaces seal well with vacuum."
+  },
+  {
+   "q": "Why add a vacuum switch?",
+   "options": [
+    "Save power",
+    "Confirm the part is held",
+    "Make it faster",
+    "Reduce noise"
+   ],
+   "answer": 1,
+   "why": "It proves a good grip before moving."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "end-effector",
+   "meaning": "The tool mounted on a robot's wrist."
+  },
+  {
+   "term": "Vacuum cups",
+   "meaning": "Suction cups that hold parts with low pressure."
+  },
+  {
+   "term": "vacuum generator",
+   "meaning": "Device using compressed air (venturi) to create vacuum."
+  },
+  {
+   "term": "Pneumatic grippers",
+   "meaning": "Air-powered jaws that open and close."
+  },
+  {
+   "term": "Electric grippers",
+   "meaning": "Motor-driven grippers with controlled force and position."
+  },
+  {
+   "term": "vacuum switch",
+   "meaning": "Sensor that signals when vacuum reaches a set level."
+  }
+ ],
+ "try_today": "Calculate holding force of a 30 mm vacuum cup at −50 kPa.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 78,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot end-effectors: vacuum, pneumatic and electric grippers"
+}

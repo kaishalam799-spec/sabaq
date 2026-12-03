@@ -1,0 +1,113 @@
+{
+ "title": "Braking energy, regeneration and drive synchronisation",
+ "summary": "Size braking from the load's regenerative energy and duty cycle, consider common DC bus or active front ends for recurring regeneration, and synchronise drives by ratio, droop or position.",
+ "why_it_matters": "Wrong braking sizing burns resistors or trips lines; poor synchronisation breaks webs and crushes product.",
+ "key_points": [
+  "Resistor sizing: R ≥ manufacturer minimum; R ≈ Vdc² ÷ Ppeak; continuous rating from average power over duty cycle (%ED).",
+  "Active front end (AFE) regenerates with near-unity power factor and low THDi; pays back on hoists, centrifuges and test rigs.",
+  "Common DC bus shares energy between motoring and braking drives, reducing resistors on winders and multi-axis lines.",
+  "Sync options: speed ratio (open-loop), load sharing by droop, or encoder-based position following for exact phase."
+ ],
+ "field_example": {
+  "scenario": "A crane hoist drive's brake resistor overheats during frequent lowering cycles.",
+  "steps": [
+   "Measure lowering power and cycle time to compute real %ED.",
+   "Compare with resistor continuous rating and thermal switch setting.",
+   "Upsize resistor or propose regenerative unit with payback figures."
+  ]
+ },
+ "numbers": {
+  "title": "Brake resistor peak power",
+  "working": [
+   "Brake chopper switches on at about 760 V DC; resistor 40 Ω",
+   "Ppeak = 760² ÷ 40 ≈ 14.4 kW; duty 10% ED → continuous ≈ 1.44 kW"
+  ],
+  "result": "Choose a resistor rated at least 1.5 kW continuous with a thermal trip wired to the PLC."
+ },
+ "mistakes": [
+  {
+   "mistake": "Relying on drive braking alone on vertical loads",
+   "fix": "Use a mechanical holding brake with brake control logic and torque proving."
+  },
+  {
+   "mistake": "Running two drives on one rigid shaft in speed mode",
+   "fix": "Use torque-follower or droop to share load evenly."
+  }
+ ],
+ "pro_tip": "Wire the resistor's thermal switch into the drive's external fault input, not just to an alarm; a stuck chopper can set the resistor on fire.",
+ "quiz": [
+  {
+   "q": "Lower brake resistance gives:",
+   "options": [
+    "Less braking power",
+    "More braking power and higher chopper current",
+    "Lower DC bus voltage at rest",
+    "Higher motor speed"
+   ],
+   "answer": 1,
+   "why": "P = V²/R rises as R falls, as does current."
+  },
+  {
+   "q": "Best way to share load between two motors on one shaft?",
+   "options": [
+    "Both in speed mode",
+    "Droop or torque follower",
+    "Independent V/f",
+    "DC injection"
+   ],
+   "answer": 1,
+   "why": "Droop/torque control stops one drive fighting the other."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "duty cycle",
+   "meaning": "The fraction of time a device is working within a cycle."
+  },
+  {
+   "term": "%ED",
+   "meaning": "Duty ratio of braking on-time to cycle time, in percent."
+  },
+  {
+   "term": "Active front end",
+   "meaning": "An IGBT rectifier that can return energy to the grid with low harmonics."
+  },
+  {
+   "term": "AFE",
+   "meaning": "Short for active front end."
+  },
+  {
+   "term": "common DC bus",
+   "meaning": "Linking several drives' DC links so braking energy feeds motoring drives."
+  },
+  {
+   "term": "droop",
+   "meaning": "Speed reduces slightly with load so parallel drives share load."
+  },
+  {
+   "term": "brake chopper",
+   "meaning": "Transistor that switches the brake resistor across the DC bus."
+  },
+  {
+   "term": "torque proving",
+   "meaning": "Checking the motor makes torque before releasing a mechanical brake."
+  }
+ ],
+ "try_today": "Calculate peak and continuous braking power for one drive's fitted brake resistor.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 45,
+ "level": "advanced",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "Dynamic braking, regenerative braking and multi-VFD synchronization"
+}

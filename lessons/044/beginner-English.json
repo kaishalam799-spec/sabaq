@@ -1,0 +1,113 @@
+{
+ "title": "Connecting a PLC to a VFD",
+ "summary": "A PLC runs a VFD with digital outputs for start and direction, an analog output for speed, and reads back running and fault signals.",
+ "why_it_matters": "When a drive stops, the fault code and the PLC signals tell you in minutes what went wrong.",
+ "key_points": [
+  "PLC outputs drive STF/STR; the PLC analog output gives the speed signal.",
+  "The drive's relay output (A, B, C) tells the PLC about a fault; RUN tells it the motor is running.",
+  "Common fault codes: OC (overcurrent), OV (overvoltage), THM (motor overload), UVT (undervoltage).",
+  "Reset faults only after finding the cause; repeated resets can burn the motor."
+ ],
+ "field_example": {
+  "scenario": "A conveyor drive shows E.OV2 every time the belt stops.",
+  "steps": [
+   "Look up E.OV2 in the manual: overvoltage during constant speed or deceleration.",
+   "Increase the deceleration time.",
+   "If it still trips, ask about adding a brake resistor."
+  ]
+ },
+ "numbers": {
+  "title": "Overload setting",
+  "working": [
+   "Motor nameplate full-load current 7.5 A",
+   "Electronic thermal setting = 7.5 A (100% of nameplate)"
+  ],
+  "result": "Setting it higher stops nuisance trips but lets the motor overheat."
+ },
+ "mistakes": [
+  {
+   "mistake": "PLC sinking outputs wired to a drive set for source logic",
+   "fix": "Match sink/source setting on the drive to the PLC output type."
+  },
+  {
+   "mistake": "Ignoring the fault relay in the PLC program",
+   "fix": "Wire the fault relay to a PLC input and show an HMI alarm."
+  }
+ ],
+ "pro_tip": "Photograph the fault history screen before resetting; the last eight faults show the pattern.",
+ "quiz": [
+  {
+   "q": "Fault code OC usually means:",
+   "options": [
+    "Overvoltage",
+    "Overcurrent",
+    "Overtemperature",
+    "Open circuit"
+   ],
+   "answer": 1,
+   "why": "OC stands for overcurrent."
+  },
+  {
+   "q": "Which drive signal tells the PLC a fault happened?",
+   "options": [
+    "STF",
+    "Fault relay A-B-C",
+    "Terminal 2",
+    "R/S/T"
+   ],
+   "answer": 1,
+   "why": "The relay changes state when the drive trips."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "digital outputs",
+   "meaning": "PLC on/off outputs, used here for start and direction."
+  },
+  {
+   "term": "analog output",
+   "meaning": "A PLC output giving a variable 0-10 V or 4-20 mA signal."
+  },
+  {
+   "term": "relay output",
+   "meaning": "A dry contact on the drive that changes state on fault or running."
+  },
+  {
+   "term": "fault codes",
+   "meaning": "Short codes shown by a drive to describe why it tripped."
+  },
+  {
+   "term": "OV",
+   "meaning": "Overvoltage on the DC bus, usually from fast deceleration."
+  },
+  {
+   "term": "THM",
+   "meaning": "Mitsubishi motor overload trip from the electronic thermal relay."
+  },
+  {
+   "term": "Electronic thermal",
+   "meaning": "Drive function modelling motor heating from current to protect it."
+  },
+  {
+   "term": "sink/source",
+   "meaning": "Whether inputs are switched to 0 V (sink) or to +24 V (source)."
+  }
+ ],
+ "try_today": "Find the fault code list in a VFD manual and note the meaning of OC, OV and THM.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 44,
+ "level": "beginner",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "PLC-to-VFD interfacing, fault codes and motor protection"
+}

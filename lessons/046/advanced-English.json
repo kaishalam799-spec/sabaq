@@ -1,0 +1,113 @@
+{
+ "title": "FR-D700 commissioning beyond the basics",
+ "summary": "Commission the FR-D700 by unlocking the extended parameter list, choosing the control method and auto-tuning, configuring analog inputs and I/O assignment, and backing up with FR Configurator2.",
+ "why_it_matters": "Most FR-D700 problems on site come from hidden defaults: 0-5 V terminal 2, terminal 4 needing AU, and simple-mode parameter display.",
+ "key_points": [
+  "Pr.160 = 0 shows all parameters; the default shows only the simple set, hiding I/O and analog settings.",
+  "Terminal 2 defaults to 0-5 V (Pr.73 = 1); set Pr.73 = 0 for 0-10 V. Terminal 4 (4-20 mA) is active only while AU is on.",
+  "General-purpose magnetic flux vector: set Pr.80 motor kW, Pr.71 motor type, then Pr.96 = 1 for offline auto-tuning.",
+  "Input functions via Pr.178–182 and outputs via Pr.190–192; RS-485 Modbus RTU via Pr.549 = 1 and Pr.117–124."
+ ],
+ "field_example": {
+  "scenario": "A 0-10 V PLC speed signal gives full speed at only 5 V on a new FR-D700.",
+  "steps": [
+   "Set Pr.160 = 0 to see extended parameters.",
+   "Change Pr.73 from 1 to 0 (0-10 V).",
+   "Check C4 (Pr.903) gain still reads 50 Hz at 10 V."
+  ]
+ },
+ "numbers": {
+  "title": "Modbus speed write",
+  "working": [
+   "Running frequency register in 0.01 Hz units",
+   "For 37.5 Hz write 3750 to the frequency register"
+  ],
+  "result": "Scaling errors of 10× or 100× are the most common Modbus speed bug."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using terminal 4 without assigning and switching on AU",
+   "fix": "Assign AU to an input (Pr.178–182 = 4) and keep it on, or use terminal 2."
+  },
+  {
+   "mistake": "Running auto-tune with Pr.80 left at 9999",
+   "fix": "Set Pr.80 to motor kW first; 9999 means V/f control."
+  }
+ ],
+ "pro_tip": "Use FR Configurator2 over the PU port to read, compare and save parameters; a file per drive tag beats a notebook.",
+ "quiz": [
+  {
+   "q": "Default analog range of FR-D700 terminal 2?",
+   "options": [
+    "0-10 V",
+    "0-5 V",
+    "4-20 mA",
+    "±10 V"
+   ],
+   "answer": 1,
+   "why": "Pr.73 initial value 1 selects 0-5 V."
+  },
+  {
+   "q": "Which parameter enables offline auto-tuning?",
+   "options": [
+    "Pr.96",
+    "Pr.79",
+    "Pr.160",
+    "Pr.73"
+   ],
+   "answer": 0,
+   "why": "Pr.96 = 1 starts offline auto-tuning without motor rotation."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Pr.160",
+   "meaning": "FR-D700 parameter that selects simple or extended parameter display."
+  },
+  {
+   "term": "Pr.73",
+   "meaning": "Analog input selection for terminal 2 range: 0-5 V or 0-10 V."
+  },
+  {
+   "term": "AU",
+   "meaning": "Input signal that enables terminal 4 current input on Mitsubishi drives."
+  },
+  {
+   "term": "magnetic flux vector",
+   "meaning": "Mitsubishi control mode that improves low-speed torque using a motor model."
+  },
+  {
+   "term": "Pr.80",
+   "meaning": "Motor capacity setting; a value other than 9999 enables flux vector control."
+  },
+  {
+   "term": "Pr.96",
+   "meaning": "Auto-tuning setting/status parameter."
+  },
+  {
+   "term": "Modbus RTU",
+   "meaning": "Serial protocol over RS-485 for reading and writing registers."
+  },
+  {
+   "term": "FR Configurator2",
+   "meaning": "Mitsubishi PC software to set up, monitor and back up drives."
+  }
+ ],
+ "try_today": "Set Pr.160 = 0 on a drive or simulator and list five parameters that were hidden.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 46,
+ "level": "advanced",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "Mitsubishi FR-D700 programming step by step"
+}

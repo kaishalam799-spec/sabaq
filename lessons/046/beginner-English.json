@@ -1,0 +1,109 @@
+{
+ "title": "Programming a Mitsubishi FR-D700 step by step",
+ "summary": "On the FR-D700 you set a few key parameters with the MODE key and setting dial, then choose whether the drive is run from its keypad or from terminals.",
+ "why_it_matters": "The FR-D700 is one of the most common small drives in Indian plants, so this keypad routine is used almost every week.",
+ "key_points": [
+  "Press MODE to reach parameter setting, turn the dial to choose Pr. number, press SET to open and SET again to save.",
+  "Key parameters: Pr.1 max frequency, Pr.2 min frequency, Pr.7 acceleration, Pr.8 deceleration, Pr.9 motor current.",
+  "Pr.79 chooses the mode: 1 keypad (PU) only, 2 terminals (EXT) only, 3 terminals start with keypad speed.",
+  "Pr.4, Pr.5, Pr.6 hold the high, middle and low preset speeds for RH, RM, RL."
+ ],
+ "field_example": {
+  "scenario": "A new FR-D700 must run a 2.2 kW fan from a panel start switch and a speed knob.",
+  "steps": [
+   "Set Pr.9 = motor rated current, Pr.7 = 10 s, Pr.8 = 10 s.",
+   "Set Pr.79 = 2 for external operation.",
+   "Wire start to STF–SD and the knob to terminals 10, 2, 5."
+  ]
+ },
+ "numbers": {
+  "title": "Setting Pr.9 from the nameplate",
+  "working": [
+   "Motor nameplate: 2.2 kW, 415 V, 4.6 A",
+   "Pr.9 = 4.6 A"
+  ],
+  "result": "The drive now trips before the motor overheats from a long overload."
+ },
+ "mistakes": [
+  {
+   "mistake": "Forgetting to press SET a second time",
+   "fix": "Wait for the value and parameter number to flash; that confirms it saved."
+  },
+  {
+   "mistake": "Changing parameters while the motor runs in EXT mode",
+   "fix": "Stop the drive; many parameters can only be written when stopped."
+  }
+ ],
+ "pro_tip": "If a drive behaves strangely after someone else worked on it, Pr.CL (parameter clear) returns factory settings, but note the old values first.",
+ "quiz": [
+  {
+   "q": "Which parameter sets acceleration time on the FR-D700?",
+   "options": [
+    "Pr.1",
+    "Pr.7",
+    "Pr.9",
+    "Pr.79"
+   ],
+   "answer": 1,
+   "why": "Pr.7 is acceleration time; Pr.8 is deceleration."
+  },
+  {
+   "q": "Pr.79 = 2 means:",
+   "options": [
+    "Keypad only",
+    "External terminals only",
+    "Network",
+    "Factory reset"
+   ],
+   "answer": 1,
+   "why": "2 fixes the drive in external (EXT) operation mode."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "FR-D700",
+   "meaning": "A Mitsubishi compact VFD range for small motors, up to 15 kW."
+  },
+  {
+   "term": "MODE",
+   "meaning": "Keypad key that switches between monitor, parameter and alarm screens."
+  },
+  {
+   "term": "setting dial",
+   "meaning": "The rotary knob on the drive keypad for changing numbers."
+  },
+  {
+   "term": "PU",
+   "meaning": "Parameter Unit: the drive's own keypad, used as the command source."
+  },
+  {
+   "term": "EXT",
+   "meaning": "External operation: start and speed come from terminals."
+  },
+  {
+   "term": "Pr.CL",
+   "meaning": "Mitsubishi parameter clear: resets parameters to factory values."
+  },
+  {
+   "term": "preset speeds",
+   "meaning": "Fixed speeds stored in the drive and chosen by inputs."
+  }
+ ],
+ "try_today": "Write the FR-D700 key sequence to change Pr.7 from 5 s to 8 s.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 46,
+ "level": "beginner",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "Mitsubishi FR-D700 programming step by step"
+}

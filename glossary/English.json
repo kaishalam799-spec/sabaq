@@ -1,4 +1,9 @@
 {
+ "%ed": {
+  "term": "%ED",
+  "meaning": "Duty ratio of braking on-time to cycle time, in percent.",
+  "lesson": 45
+ },
  "%z": {
   "term": "%Z",
   "meaning": "Transformer impedance in percent. It sets the maximum fault current the transformer can deliver.",
@@ -69,6 +74,11 @@
   "meaning": "Alternating current, which reverses direction many times a second. Mains power from the grid is AC.",
   "lesson": 3
  },
+ "ac-15": {
+  "term": "AC-15",
+  "meaning": "IEC 60947-5-1 utilisation category for switching AC electromagnetic loads.",
+  "lesson": 47
+ },
  "ac-3": {
   "term": "AC-3",
   "meaning": "The utilization category for starting and stopping squirrel-cage motors. Contactor sizes are chosen by their AC-3 current or kW rating.",
@@ -89,6 +99,11 @@
   "meaning": "Time the drive takes to ramp from 0 to maximum frequency.",
   "lesson": 42
  },
+ "active front end": {
+  "term": "Active front end",
+  "meaning": "An IGBT rectifier that can return energy to the grid with low harmonics.",
+  "lesson": 45
+ },
  "active harmonic filter": {
   "term": "active harmonic filter",
   "meaning": "A power electronic device that injects opposite currents to cancel harmonics measured on the bus.",
@@ -103,6 +118,11 @@
   "term": "ADC",
   "meaning": "Analog-to-Digital Converter, which turns a voltage or current into a number. Found in every PLC analog input and microcontroller.",
   "lesson": 13
+ },
+ "afe": {
+  "term": "AFE",
+  "meaning": "Short for active front end.",
+  "lesson": 45
  },
  "agma": {
   "term": "AGMA",
@@ -119,6 +139,11 @@
   "meaning": "When signals above half the sampling rate appear as false low-frequency signals after sampling.",
   "lesson": 12
  },
+ "am/fm": {
+  "term": "AM/FM",
+  "meaning": "Mitsubishi analog/pulse monitor outputs for frequency or current.",
+  "lesson": 44
+ },
  "analog filter": {
   "term": "Analog filter",
   "meaning": "A time constant that smooths input noise.",
@@ -128,6 +153,11 @@
   "term": "analog input",
   "meaning": "A PLC input that reads a varying voltage or current, such as 0–10 V or 4–20 mA, instead of just ON/OFF.",
   "lesson": 12
+ },
+ "analog output": {
+  "term": "analog output",
+  "meaning": "A PLC output giving a variable 0-10 V or 4-20 mA signal.",
+  "lesson": 44
  },
  "anode": {
   "term": "anode",
@@ -193,6 +223,11 @@
   "term": "assured operating distance",
   "meaning": "Distance where the sensor is guaranteed to switch across tolerances and temperature.",
   "lesson": 34
+ },
+ "au": {
+  "term": "AU",
+  "meaning": "Input signal that enables terminal 4 current input on Mitsubishi drives.",
+  "lesson": 46
  },
  "auto-tune": {
   "term": "auto-tune",
@@ -314,10 +349,20 @@
   "meaning": "A capacitor-and-diode circuit that creates a gate voltage above the supply for high-side N-channel MOSFETs.",
   "lesson": 11
  },
+ "brake chopper": {
+  "term": "brake chopper",
+  "meaning": "Transistor that switches the brake resistor across the DC bus.",
+  "lesson": 45
+ },
  "brake resistor": {
   "term": "brake resistor",
   "meaning": "A resistor that burns regenerated energy from the DC bus as heat.",
   "lesson": 42
+ },
+ "brake transistor": {
+  "term": "brake transistor",
+  "meaning": "Switch inside the drive that connects the brake resistor when bus voltage rises.",
+  "lesson": 45
  },
  "braking resistor": {
   "term": "braking resistor",
@@ -529,6 +574,11 @@
   "meaning": "Correction for the temperature at the thermocouple's terminal connection.",
   "lesson": 37
  },
+ "common dc bus": {
+  "term": "common DC bus",
+  "meaning": "Linking several drives' DC links so braking energy feeds motoring drives.",
+  "lesson": 45
+ },
  "common-mode": {
   "term": "common-mode",
   "meaning": "Noise present equally on all conductors of a cable relative to earth.",
@@ -588,6 +638,11 @@
   "term": "Coupling paths",
   "meaning": "The ways noise travels from source to victim: conductive, capacitive, inductive or radiated.",
   "lesson": 17
+ },
+ "cpu": {
+  "term": "CPU",
+  "meaning": "The processor that runs the PLC program.",
+  "lesson": 47
  },
  "crc": {
   "term": "CRC",
@@ -759,6 +814,11 @@
   "meaning": "Chips that pass digital signals across an isolation barrier using capacitive or magnetic coupling.",
   "lesson": 17
  },
+ "digital outputs": {
+  "term": "digital outputs",
+  "meaning": "PLC on/off outputs, used here for start and direction.",
+  "lesson": 44
+ },
  "din rail": {
   "term": "DIN rail",
   "meaning": "A standard 35 mm metal rail on which breakers, terminals and small devices are mounted.",
@@ -794,6 +854,11 @@
   "meaning": "Direct On Line starting: the motor gets full voltage at once. Used for small motors.",
   "lesson": 28
  },
+ "droop": {
+  "term": "droop",
+  "meaning": "Speed reduces slightly with load so parallel drives share load.",
+  "lesson": 45
+ },
  "drop-out": {
   "term": "drop-out",
   "meaning": "The voltage below which a relay or contactor releases its contacts.",
@@ -818,6 +883,11 @@
   "term": "Dyn11",
   "meaning": "A transformer vector group: delta primary, star secondary with neutral, 30° phase shift. It is standard for LV distribution.",
   "lesson": 4
+ },
+ "dynamic braking": {
+  "term": "Dynamic braking",
+  "meaning": "Braking by burning energy in a resistor.",
+  "lesson": 45
  },
  "earth fault": {
   "term": "earth fault",
@@ -858,6 +928,11 @@
   "term": "electronic circuit breakers",
   "meaning": "24 V DC protection modules that limit and trip branch currents selectively.",
   "lesson": 26
+ },
+ "electronic thermal": {
+  "term": "Electronic thermal",
+  "meaning": "Drive function modelling motor heating from current to protect it.",
+  "lesson": 44
  },
  "emc filter": {
   "term": "EMC filter",
@@ -939,6 +1014,11 @@
   "meaning": "The supply voltage applied to a bridge sensor such as a load cell. Its output scales with it.",
   "lesson": 12
  },
+ "ext": {
+  "term": "EXT",
+  "meaning": "External operation: start and speed come from terminals.",
+  "lesson": 46
+ },
  "extension cable": {
   "term": "extension cable",
   "meaning": "Cable made of thermocouple-matched alloy used to carry the signal to the instrument.",
@@ -973,6 +1053,11 @@
   "term": "FAT",
   "meaning": "Factory Acceptance Test: testing the machine at the builder's site before shipment.",
   "lesson": 22
+ },
+ "fault codes": {
+  "term": "fault codes",
+  "meaning": "Short codes shown by a drive to describe why it tripped.",
+  "lesson": 44
  },
  "fault levels": {
   "term": "fault levels",
@@ -1024,6 +1109,11 @@
   "meaning": "A digital network such as PROFINET, CC-Link or Modbus between PLC and devices.",
   "lesson": 43
  },
+ "flash": {
+  "term": "flash",
+  "meaning": "Memory that keeps data without power.",
+  "lesson": 47
+ },
  "flush": {
   "term": "Flush",
   "meaning": "A sensor that can be mounted level with surrounding metal.",
@@ -1043,6 +1133,21 @@
   "term": "Flying start",
   "meaning": "Starting a drive into an already spinning motor by finding its speed first.",
   "lesson": 42
+ },
+ "follower": {
+  "term": "follower",
+  "meaning": "A drive that copies the master's speed, often with a ratio.",
+  "lesson": 45
+ },
+ "fr configurator2": {
+  "term": "FR Configurator2",
+  "meaning": "Mitsubishi PC software to set up, monitor and back up drives.",
+  "lesson": 46
+ },
+ "fr-d700": {
+  "term": "FR-D700",
+  "meaning": "A Mitsubishi compact VFD range for small motors, up to 15 kW.",
+  "lesson": 46
  },
  "frequency": {
   "term": "Frequency",
@@ -1084,6 +1189,11 @@
   "meaning": "A set of gears that reduces speed and increases torque between motor and load.",
   "lesson": 33
  },
+ "generator": {
+  "term": "generator",
+  "meaning": "A machine turning motion into electricity; a slowing motor behaves like one.",
+  "lesson": 45
+ },
  "gg": {
   "term": "gG",
   "meaning": "A general-purpose fuse type that protects cables against overload and short circuit.",
@@ -1103,6 +1213,11 @@
   "term": "Hall sensors",
   "meaning": "Magnetic sensors that detect rotor magnet position for commutation.",
   "lesson": 32
+ },
+ "handshakes": {
+  "term": "handshakes",
+  "meaning": "Agreed command and confirmation signals between two devices.",
+  "lesson": 44
  },
  "hardware latch": {
   "term": "hardware latch",
@@ -1329,6 +1444,11 @@
   "meaning": "A memory table where the PLC stores a snapshot of all its inputs at the start of each scan. The program reads this snapshot, not the live terminals.",
   "lesson": 48
  },
+ "input modules": {
+  "term": "Input modules",
+  "meaning": "Cards that convert field signals into data for the CPU.",
+  "lesson": 47
+ },
  "inrush": {
   "term": "inrush",
   "meaning": "The high current a load draws for a short time when switched on, such as a coil or capacitor charging. It can trip supplies set to their limit.",
@@ -1361,8 +1481,8 @@
  },
  "interposing relay": {
   "term": "interposing relay",
-  "meaning": "A small relay placed between a field device and the PLC to change voltage levels or signal polarity. It also isolates the PLC from field faults.",
-  "lesson": 36
+  "meaning": "A relay between PLC output and load to isolate and protect the PLC.",
+  "lesson": 47
  },
  "interrupt input": {
   "term": "interrupt input",
@@ -1539,6 +1659,11 @@
   "meaning": "Trip unit functions: Long-time, Short-time, Instantaneous and Ground fault protection.",
   "lesson": 23
  },
+ "magnetic flux vector": {
+  "term": "magnetic flux vector",
+  "meaning": "Mitsubishi control mode that improves low-speed torque using a motor model.",
+  "lesson": 46
+ },
  "magnetic trip": {
   "term": "magnetic trip",
   "meaning": "An electromagnet inside a breaker that pulls the trip lever instantly when current is very high.",
@@ -1558,6 +1683,11 @@
   "term": "master",
   "meaning": "The device that starts every conversation on a Modbus network, usually a PLC, HMI or SCADA computer. Only one master is allowed on a Modbus RTU line.",
   "lesson": 1
+ },
+ "master drive": {
+  "term": "master drive",
+  "meaning": "The drive whose speed others follow.",
+  "lesson": 45
  },
  "mcb": {
   "term": "MCB",
@@ -1608,6 +1738,11 @@
   "term": "Modbus RTU",
   "meaning": "A simple, very common protocol where a master asks numbered questions and devices reply in compact binary messages. It is used on drives, energy meters, temperature controllers and PLCs.",
   "lesson": 1
+ },
+ "mode": {
+  "term": "MODE",
+  "meaning": "Keypad key that switches between monitor, parameter and alarm screens.",
+  "lesson": 46
  },
  "mosfet": {
   "term": "MOSFET",
@@ -1754,6 +1889,11 @@
   "meaning": "The instruction at the right end of a rung that turns an output ON or OFF. It usually drives a relay, contactor, valve or lamp.",
   "lesson": 48
  },
+ "ov": {
+  "term": "OV",
+  "meaning": "Overvoltage on the DC bus, usually from fast deceleration.",
+  "lesson": 44
+ },
  "overcurrent": {
   "term": "overcurrent",
   "meaning": "Current above the drive's limit, causing a trip to protect the IGBTs.",
@@ -1793,6 +1933,11 @@
   "term": "PE",
   "meaning": "Short for protective earth. Every panel has a PE terminal or bar where all earth wires meet.",
   "lesson": 6
+ },
+ "per-common": {
+  "term": "per-common",
+  "meaning": "The total current limit for a group of outputs sharing one common terminal.",
+  "lesson": 47
  },
  "pf": {
   "term": "PF",
@@ -1914,6 +2059,16 @@
   "meaning": "Pulses Per Revolution, the number of pulses per turn on one channel.",
   "lesson": 38
  },
+ "pr.160": {
+  "term": "Pr.160",
+  "meaning": "FR-D700 parameter that selects simple or extended parameter display.",
+  "lesson": 46
+ },
+ "pr.73": {
+  "term": "Pr.73",
+  "meaning": "Analog input selection for terminal 2 range: 0-5 V or 0-10 V.",
+  "lesson": 46
+ },
  "pr.78": {
   "term": "Pr.78",
   "meaning": "Mitsubishi parameter to prevent forward or reverse rotation.",
@@ -1923,6 +2078,31 @@
   "term": "Pr.79",
   "meaning": "Mitsubishi parameter that selects operation mode: keypad (PU), external terminals or combined.",
   "lesson": 42
+ },
+ "pr.80": {
+  "term": "Pr.80",
+  "meaning": "Motor capacity setting; a value other than 9999 enables flux vector control.",
+  "lesson": 46
+ },
+ "pr.9": {
+  "term": "Pr.9",
+  "meaning": "Mitsubishi electronic thermal O/L relay current setting.",
+  "lesson": 44
+ },
+ "pr.96": {
+  "term": "Pr.96",
+  "meaning": "Auto-tuning setting/status parameter.",
+  "lesson": 46
+ },
+ "pr.cl": {
+  "term": "Pr.CL",
+  "meaning": "Mitsubishi parameter clear: resets parameters to factory values.",
+  "lesson": 46
+ },
+ "preset speeds": {
+  "term": "preset speeds",
+  "meaning": "Fixed speeds stored in the drive and chosen by inputs.",
+  "lesson": 46
  },
  "pressure transmitters": {
   "term": "Pressure transmitters",
@@ -1968,6 +2148,11 @@
   "term": "PTC",
   "meaning": "Thermistor embedded in the winding whose resistance jumps at a set temperature, used for direct winding protection.",
   "lesson": 24
+ },
+ "pu": {
+  "term": "PU",
+  "meaning": "Parameter Unit: the drive's own keypad, used as the command source.",
+  "lesson": 46
  },
  "pull-down resistor": {
   "term": "pull-down resistor",
@@ -2064,6 +2249,11 @@
   "meaning": "Voltage doubling at motor terminals due to cable impedance mismatch with fast-switching drives.",
   "lesson": 16
  },
+ "regenerative braking": {
+  "term": "Regenerative braking",
+  "meaning": "Braking that returns energy to the mains supply.",
+  "lesson": 45
+ },
  "relay": {
   "term": "relay",
   "meaning": "An electrically operated switch: a small coil current moves contacts that switch another circuit. Used for control signals and small loads.",
@@ -2073,6 +2263,21 @@
   "term": "relay module",
   "meaning": "A small board with relays and drivers that lets a microcontroller switch higher-power loads.",
   "lesson": 14
+ },
+ "relay output": {
+  "term": "relay output",
+  "meaning": "A dry contact on the drive that changes state on fault or running.",
+  "lesson": 44
+ },
+ "relay outputs": {
+  "term": "Relay outputs",
+  "meaning": "Outputs using a small relay contact; switch AC or DC.",
+  "lesson": 47
+ },
+ "remote i/o": {
+  "term": "remote I/O",
+  "meaning": "I/O stations placed near machines, linked to the CPU by a network.",
+  "lesson": 47
  },
  "residual voltage": {
   "term": "residual voltage",
@@ -2103,6 +2308,11 @@
   "term": "resonance",
   "meaning": "A condition where capacitor and system inductance amplify a harmonic, causing overvoltage and capacitor failure.",
   "lesson": 5
+ },
+ "retentive": {
+  "term": "retentive",
+  "meaning": "Memory areas that keep their values after power off.",
+  "lesson": 47
  },
  "retro-reflective": {
   "term": "Retro-reflective",
@@ -2204,6 +2414,11 @@
   "meaning": "The time a PLC takes to complete one loop of input read, logic solve and output write. It is shown in the PLC's diagnostics and is usually a few milliseconds.",
   "lesson": 48
  },
+ "scan-time": {
+  "term": "scan-time",
+  "meaning": "Time the CPU takes for one full program cycle.",
+  "lesson": 47
+ },
  "schematic": {
   "term": "Schematic",
   "meaning": "A drawing that shows how electronic parts are connected using symbols, not their physical positions.",
@@ -2269,6 +2484,11 @@
   "meaning": "A motor with position feedback controlled by a servo drive for accurate, fast motion.",
   "lesson": 31
  },
+ "setting dial": {
+  "term": "setting dial",
+  "meaning": "The rotary knob on the drive keypad for changing numbers.",
+  "lesson": 46
+ },
  "shielded cable": {
   "term": "shielded cable",
   "meaning": "Cable with a foil or braid screen around the conductors to block electrical noise.",
@@ -2313,6 +2533,16 @@
   "term": "Single-phase",
   "meaning": "A supply with one live wire and a neutral, 230 V in India. It powers homes, offices and small equipment.",
   "lesson": 4
+ },
+ "sink (npn)": {
+  "term": "sink (NPN)",
+  "meaning": "An output that switches the load to 0 V.",
+  "lesson": 47
+ },
+ "sink/source": {
+  "term": "sink/source",
+  "meaning": "Whether inputs are switched to 0 V (sink) or to +24 V (source).",
+  "lesson": 44
  },
  "sinking": {
   "term": "sinking",
@@ -2363,6 +2593,11 @@
   "term": "solid-state relay",
   "meaning": "A relay that switches using semiconductors such as thyristors instead of moving contacts. It is silent, fast and long-lasting.",
   "lesson": 25
+ },
+ "source (pnp)": {
+  "term": "source (PNP)",
+  "meaning": "An output that switches +24 V to the load.",
+  "lesson": 47
  },
  "sourcing": {
   "term": "sourcing",
@@ -2484,6 +2719,11 @@
   "meaning": "Thin resistive foils whose resistance changes as they stretch.",
   "lesson": 39
  },
+ "su": {
+  "term": "SU",
+  "meaning": "Mitsubishi up-to-frequency output: on when the motor reaches the set speed.",
+  "lesson": 44
+ },
  "supply disconnecting device": {
   "term": "supply disconnecting device",
   "meaning": "The main isolator of a machine that cuts all incoming power and can be locked off.",
@@ -2523,6 +2763,11 @@
   "term": "teach-in",
   "meaning": "Setting a sensor's threshold by showing it the target and background.",
   "lesson": 35
+ },
+ "tefc": {
+  "term": "TEFC",
+  "meaning": "Totally Enclosed Fan Cooled motor, cooled by a shaft-mounted fan.",
+  "lesson": 44
  },
  "terminal blocks": {
   "term": "Terminal blocks",
@@ -2599,6 +2844,11 @@
   "meaning": "Two different metals joined together that produce a small voltage with temperature.",
   "lesson": 37
  },
+ "thm": {
+  "term": "THM",
+  "meaning": "Mitsubishi motor overload trip from the electronic thermal relay.",
+  "lesson": 44
+ },
  "three-phase": {
   "term": "three-phase",
   "meaning": "A supply with three AC voltages shifted by 120°. Factories use it to run motors and big loads efficiently.",
@@ -2663,6 +2913,11 @@
   "term": "transistor",
   "meaning": "A semiconductor device that amplifies or switches current. It is the basic building block of all electronics.",
   "lesson": 11
+ },
+ "transistor outputs": {
+  "term": "Transistor outputs",
+  "meaning": "Solid-state DC outputs; fast and long-lasting.",
+  "lesson": 47
  },
  "transmitter": {
   "term": "transmitter",
@@ -2753,6 +3008,11 @@
   "term": "valve island",
   "meaning": "A block of several solenoid valves on one manifold, often with a fieldbus connection. It draws peaks when many valves switch together.",
   "lesson": 2
+ },
+ "varistor": {
+  "term": "varistor",
+  "meaning": "A voltage-dependent resistor that clamps surges.",
+  "lesson": 47
  },
  "varistors": {
   "term": "varistors",

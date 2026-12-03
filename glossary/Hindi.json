@@ -1,4 +1,9 @@
 {
+ "%ed": {
+  "term": "%ED",
+  "meaning": "ब्रेकिंग ऑन-टाइम और साइकिल टाइम का अनुपात, प्रतिशत में।",
+  "lesson": 45
+ },
  "%z": {
   "term": "%Z",
   "meaning": "ट्रांसफ़ॉर्मर का impedance प्रतिशत में। यही ट्रांसफ़ॉर्मर का अधिकतम फ़ॉल्ट करंट तय करता है।",
@@ -69,6 +74,11 @@
   "meaning": "Alternating current, जो हर सेकंड कई बार दिशा बदलता है। ग्रिड से आने वाली मेन बिजली AC है।",
   "lesson": 3
  },
+ "ac-15": {
+  "term": "AC-15",
+  "meaning": "AC इलेक्ट्रोमैग्नेटिक लोड स्विचिंग के लिए IEC 60947-5-1 यूटिलाइज़ेशन कैटेगरी।",
+  "lesson": 47
+ },
  "ac-3": {
   "term": "AC-3",
   "meaning": "Squirrel-cage मोटर को स्टार्ट और स्टॉप करने की utilization category। Contactor का साइज़ इसी AC-3 करंट या kW रेटिंग से चुना जाता है।",
@@ -89,6 +99,11 @@
   "meaning": "ड्राइव को 0 से मैक्स फ़्रीक्वेंसी तक पहुँचने में लगने वाला समय।",
   "lesson": 42
  },
+ "active front end": {
+  "term": "Active front end",
+  "meaning": "IGBT रेक्टिफ़ायर जो कम हार्मोनिक के साथ ग्रिड को ऊर्जा लौटा सकता है।",
+  "lesson": 45
+ },
  "active harmonic filter": {
   "term": "active harmonic filter",
   "meaning": "पावर इलेक्ट्रॉनिक डिवाइस जो बस पर नापे गए harmonics को काटने के लिए उल्टा करंट डालता है।",
@@ -103,6 +118,11 @@
   "term": "ADC",
   "meaning": "Analog-to-Digital Converter, जो वोल्टेज या करंट को संख्या में बदलता है। हर PLC एनालॉग इनपुट और माइक्रोकंट्रोलर में होता है।",
   "lesson": 13
+ },
+ "afe": {
+  "term": "AFE",
+  "meaning": "Active front end का छोटा नाम।",
+  "lesson": 45
  },
  "agma": {
   "term": "AGMA",
@@ -119,6 +139,11 @@
   "meaning": "Sampling rate के आधे से ऊपर के सिग्नल sampling के बाद नकली धीमे सिग्नल की तरह दिखना।",
   "lesson": 12
  },
+ "am/fm": {
+  "term": "AM/FM",
+  "meaning": "फ़्रीक्वेंसी या करंट के लिए Mitsubishi एनालॉग/पल्स मॉनिटर आउटपुट।",
+  "lesson": 44
+ },
  "analog filter": {
   "term": "Analog filter",
   "meaning": "इनपुट नॉइज़ स्मूद करने वाला टाइम कॉन्स्टेंट।",
@@ -128,6 +153,11 @@
   "term": "analog input",
   "meaning": "PLC का इनपुट जो सिर्फ़ ON/OFF नहीं, बदलता वोल्टेज या करंट पढ़ता है, जैसे 0–10 V या 4–20 mA।",
   "lesson": 12
+ },
+ "analog output": {
+  "term": "analog output",
+  "meaning": "PLC आउटपुट जो बदलता 0-10 V या 4-20 mA सिग्नल देता है।",
+  "lesson": 44
  },
  "anode": {
   "term": "anode",
@@ -193,6 +223,11 @@
   "term": "assured operating distance",
   "meaning": "दूरी जहाँ टॉलरेंस और तापमान के बावजूद सेंसर स्विच होने की गारंटी है।",
   "lesson": 34
+ },
+ "au": {
+  "term": "AU",
+  "meaning": "Mitsubishi ड्राइव पर टर्मिनल 4 करंट इनपुट चालू करने वाला सिग्नल।",
+  "lesson": 46
  },
  "auto-tune": {
   "term": "auto-tune",
@@ -314,10 +349,20 @@
   "meaning": "कैपेसिटर और diode का सर्किट जो high-side N-channel MOSFET के लिए सप्लाई से ऊपर gate वोल्टेज बनाता है।",
   "lesson": 11
  },
+ "brake chopper": {
+  "term": "brake chopper",
+  "meaning": "DC bus पर ब्रेक रेज़िस्टर को स्विच करने वाला ट्रांज़िस्टर।",
+  "lesson": 45
+ },
  "brake resistor": {
   "term": "brake resistor",
   "meaning": "DC bus की रीजनरेटेड ऊर्जा को गर्मी में बदलने वाला रेज़िस्टर।",
   "lesson": 42
+ },
+ "brake transistor": {
+  "term": "brake transistor",
+  "meaning": "ड्राइव के अंदर स्विच जो बस वोल्टेज बढ़ने पर ब्रेक रेज़िस्टर जोड़ता है।",
+  "lesson": 45
  },
  "braking resistor": {
   "term": "braking resistor",
@@ -529,6 +574,11 @@
   "meaning": "थर्मोकपल के टर्मिनल कनेक्शन के तापमान की भरपाई।",
   "lesson": 37
  },
+ "common dc bus": {
+  "term": "common DC bus",
+  "meaning": "कई ड्राइव के DC link जोड़ना ताकि ब्रेकिंग ऊर्जा मोटरिंग ड्राइव को मिले।",
+  "lesson": 45
+ },
  "common-mode": {
   "term": "common-mode",
   "meaning": "अर्थ के मुक़ाबले केबल के सभी तारों पर बराबर मौजूद नॉइज़।",
@@ -588,6 +638,11 @@
   "term": "Coupling paths",
   "meaning": "नॉइज़ के स्रोत से शिकार तक जाने के रास्ते: conductive, capacitive, inductive या radiated।",
   "lesson": 17
+ },
+ "cpu": {
+  "term": "CPU",
+  "meaning": "PLC प्रोग्राम चलाने वाला प्रोसेसर।",
+  "lesson": 47
  },
  "crc": {
   "term": "CRC",
@@ -759,6 +814,11 @@
   "meaning": "ऐसी चिप जो capacitive या magnetic coupling से isolation बैरियर के पार डिजिटल सिग्नल भेजती हैं।",
   "lesson": 17
  },
+ "digital outputs": {
+  "term": "digital outputs",
+  "meaning": "PLC के ऑन/ऑफ़ आउटपुट, यहाँ स्टार्ट और दिशा के लिए।",
+  "lesson": 44
+ },
  "din rail": {
   "term": "DIN rail",
   "meaning": "35 mm की स्टैंडर्ड धातु रेल जिस पर ब्रेकर, टर्मिनल और छोटे डिवाइस लगते हैं।",
@@ -794,6 +854,11 @@
   "meaning": "Direct On Line स्टार्टिंग: मोटर को एक साथ पूरा वोल्टेज। छोटी मोटरों के लिए।",
   "lesson": 28
  },
+ "droop": {
+  "term": "droop",
+  "meaning": "लोड के साथ स्पीड थोड़ी घटती है ताकि समानांतर ड्राइव लोड बाँटें।",
+  "lesson": 45
+ },
  "drop-out": {
   "term": "drop-out",
   "meaning": "वह वोल्टेज जिसके नीचे रिले या contactor अपने कॉन्टैक्ट छोड़ देता है।",
@@ -818,6 +883,11 @@
   "term": "Dyn11",
   "meaning": "ट्रांसफ़ॉर्मर vector group: delta प्राइमरी, न्यूट्रल वाला star सेकंडरी, 30° phase shift। LV डिस्ट्रीब्यूशन का स्टैंडर्ड।",
   "lesson": 4
+ },
+ "dynamic braking": {
+  "term": "Dynamic braking",
+  "meaning": "रेज़िस्टर में ऊर्जा जलाकर ब्रेक लगाना।",
+  "lesson": 45
  },
  "earth fault": {
   "term": "earth fault",
@@ -858,6 +928,11 @@
   "term": "electronic circuit breakers",
   "meaning": "24 V DC प्रोटेक्शन मॉड्यूल जो ब्रांच करंट सीमित करते और selective ट्रिप करते हैं।",
   "lesson": 26
+ },
+ "electronic thermal": {
+  "term": "Electronic thermal",
+  "meaning": "करंट से मोटर का गरम होना अनुमान लगाकर उसे बचाने वाला ड्राइव फ़ंक्शन।",
+  "lesson": 44
  },
  "emc filter": {
   "term": "EMC filter",
@@ -939,6 +1014,11 @@
   "meaning": "Load cell जैसे bridge सेंसर को दिया गया सप्लाई वोल्टेज। उसका आउटपुट इसी के अनुपात में होता है।",
   "lesson": 12
  },
+ "ext": {
+  "term": "EXT",
+  "meaning": "एक्सटर्नल ऑपरेशन: स्टार्ट और स्पीड टर्मिनल से आते हैं।",
+  "lesson": 46
+ },
  "extension cable": {
   "term": "extension cable",
   "meaning": "थर्मोकपल से मिलती धातु की केबल जो सिग्नल इंस्ट्रूमेंट तक ले जाती है।",
@@ -973,6 +1053,11 @@
   "term": "FAT",
   "meaning": "Factory Acceptance Test: शिपमेंट से पहले बिल्डर की जगह पर मशीन की जाँच।",
   "lesson": 22
+ },
+ "fault codes": {
+  "term": "fault codes",
+  "meaning": "ड्राइव के छोटे कोड जो ट्रिप की वजह बताते हैं।",
+  "lesson": 44
  },
  "fault levels": {
   "term": "fault levels",
@@ -1024,6 +1109,11 @@
   "meaning": "PLC और डिवाइस के बीच PROFINET, CC-Link या Modbus जैसा डिजिटल नेटवर्क।",
   "lesson": 43
  },
+ "flash": {
+  "term": "flash",
+  "meaning": "बिना बिजली के डेटा रखने वाली मेमोरी।",
+  "lesson": 47
+ },
  "flush": {
   "term": "Flush",
   "meaning": "सेंसर जो आसपास की धातु के बराबर लगाया जा सकता है।",
@@ -1043,6 +1133,21 @@
   "term": "Flying start",
   "meaning": "पहले से घूमती मोटर की स्पीड पहचानकर ड्राइव स्टार्ट करना।",
   "lesson": 42
+ },
+ "follower": {
+  "term": "follower",
+  "meaning": "मास्टर की स्पीड, अक्सर रेशियो के साथ, कॉपी करने वाली ड्राइव।",
+  "lesson": 45
+ },
+ "fr configurator2": {
+  "term": "FR Configurator2",
+  "meaning": "ड्राइव सेटअप, मॉनिटर और बैकअप के लिए Mitsubishi PC सॉफ़्टवेयर।",
+  "lesson": 46
+ },
+ "fr-d700": {
+  "term": "FR-D700",
+  "meaning": "छोटी मोटरों (15 kW तक) के लिए Mitsubishi की कॉम्पैक्ट VFD रेंज।",
+  "lesson": 46
  },
  "frequency": {
   "term": "Frequency",
@@ -1079,6 +1184,11 @@
   "meaning": "ऐसा IC जो पावर transistor के gate को जल्दी चार्ज और डिस्चार्ज करने के लिए ऊँचा peak करंट देता है।",
   "lesson": 11
  },
+ "generator": {
+  "term": "generator",
+  "meaning": "गति को बिजली में बदलने वाली मशीन; धीमी होती मोटर ऐसी ही बन जाती है।",
+  "lesson": 45
+ },
  "gg": {
   "term": "gG",
   "meaning": "जनरल पर्पस फ़्यूज़ टाइप जो केबल को ओवरलोड और शॉर्ट सर्किट से बचाता है।",
@@ -1098,6 +1208,11 @@
   "term": "Hall sensors",
   "meaning": "चुंबकीय सेंसर जो कम्यूटेशन के लिए रोटर चुंबक की पोज़िशन पकड़ते हैं।",
   "lesson": 32
+ },
+ "handshakes": {
+  "term": "handshakes",
+  "meaning": "दो डिवाइस के बीच तय कमांड और पुष्टि सिग्नल।",
+  "lesson": 44
  },
  "hardware latch": {
   "term": "hardware latch",
@@ -1324,6 +1439,11 @@
   "meaning": "वह मेमोरी टेबल जिसमें PLC हर scan की शुरुआत में सारे इनपुट की तस्वीर रखता है। प्रोग्राम यही कॉपी पढ़ता है, सीधे टर्मिनल नहीं।",
   "lesson": 48
  },
+ "input modules": {
+  "term": "Input modules",
+  "meaning": "फ़ील्ड सिग्नल को CPU के डेटा में बदलने वाले कार्ड।",
+  "lesson": 47
+ },
  "inrush": {
   "term": "inrush",
   "meaning": "ऑन करते समय कुछ देर के लिए लोड का लिया ऊँचा करंट, जैसे कॉइल या कैपेसिटर चार्ज होते समय। लिमिट पर चल रही सप्लाई इससे ट्रिप हो सकती है।",
@@ -1356,8 +1476,8 @@
  },
  "interposing relay": {
   "term": "interposing relay",
-  "meaning": "फ़ील्ड डिवाइस और PLC के बीच लगा छोटा रिले, जो वोल्टेज लेवल या सिग्नल polarity बदलता है। यह PLC को फ़ील्ड की गड़बड़ियों से भी अलग रखता है।",
-  "lesson": 36
+  "meaning": "PLC आउटपुट और लोड के बीच रिले, PLC को अलग और सुरक्षित रखने के लिए।",
+  "lesson": 47
  },
  "interrupt input": {
   "term": "interrupt input",
@@ -1534,6 +1654,11 @@
   "meaning": "ट्रिप यूनिट फ़ंक्शन: Long-time, Short-time, Instantaneous और Ground fault प्रोटेक्शन।",
   "lesson": 23
  },
+ "magnetic flux vector": {
+  "term": "magnetic flux vector",
+  "meaning": "मोटर मॉडल से कम स्पीड का टॉर्क सुधारने वाला Mitsubishi कंट्रोल मोड।",
+  "lesson": 46
+ },
  "magnetic trip": {
   "term": "magnetic trip",
   "meaning": "ब्रेकर के अंदर का इलेक्ट्रोमैग्नेट जो बहुत ज़्यादा करंट पर तुरंत ट्रिप लीवर खींच लेता है।",
@@ -1553,6 +1678,11 @@
   "term": "master",
   "meaning": "Modbus नेटवर्क पर हर बातचीत शुरू करने वाला डिवाइस, आमतौर पर PLC, HMI या SCADA कंप्यूटर। एक Modbus RTU लाइन पर सिर्फ़ एक master हो सकता है।",
   "lesson": 1
+ },
+ "master drive": {
+  "term": "master drive",
+  "meaning": "वह ड्राइव जिसकी स्पीड बाकी फ़ॉलो करती हैं।",
+  "lesson": 45
  },
  "mcb": {
   "term": "MCB",
@@ -1603,6 +1733,11 @@
   "term": "Modbus RTU",
   "meaning": "एक आसान और बहुत आम प्रोटोकॉल, जिसमें master नंबर वाले सवाल पूछता है और डिवाइस छोटे बाइनरी संदेशों में जवाब देते हैं। ड्राइव, energy meter, टेम्परेचर कंट्रोलर और PLC में इसका खूब इस्तेमाल होता है।",
   "lesson": 1
+ },
+ "mode": {
+  "term": "MODE",
+  "meaning": "मॉनिटर, पैरामीटर और अलार्म स्क्रीन बदलने वाली कीपैड की।",
+  "lesson": 46
  },
  "mosfet": {
   "term": "MOSFET",
@@ -1749,6 +1884,11 @@
   "meaning": "Rung के दाएँ सिरे का निर्देश जो आउटपुट को ON या OFF करता है। यह आमतौर पर रिले, कॉन्टैक्टर, वाल्व या लैंप चलाता है।",
   "lesson": 48
  },
+ "ov": {
+  "term": "OV",
+  "meaning": "DC bus पर ओवरवोल्टेज, ज़्यादातर तेज़ डीसेलरेशन से।",
+  "lesson": 44
+ },
  "overcurrent": {
   "term": "overcurrent",
   "meaning": "ड्राइव लिमिट से ज़्यादा करंट, जिस पर IGBT बचाने के लिए ट्रिप होता है।",
@@ -1788,6 +1928,11 @@
   "term": "PE",
   "meaning": "Protective earth का छोटा नाम। हर पैनल में PE टर्मिनल या बार होता है जहाँ सारे अर्थ तार मिलते हैं।",
   "lesson": 6
+ },
+ "per-common": {
+  "term": "per-common",
+  "meaning": "एक कॉमन टर्मिनल वाले आउटपुट ग्रुप की कुल करंट सीमा।",
+  "lesson": 47
  },
  "pf": {
   "term": "PF",
@@ -1914,6 +2059,16 @@
   "meaning": "Pulses Per Revolution, एक चैनल पर प्रति चक्कर पल्स की संख्या।",
   "lesson": 38
  },
+ "pr.160": {
+  "term": "Pr.160",
+  "meaning": "FR-D700 पैरामीटर जो सिंपल या एक्सटेंडेड पैरामीटर डिस्प्ले चुनता है।",
+  "lesson": 46
+ },
+ "pr.73": {
+  "term": "Pr.73",
+  "meaning": "टर्मिनल 2 की रेंज चुनने वाला एनालॉग इनपुट सेलेक्शन: 0-5 V या 0-10 V।",
+  "lesson": 46
+ },
  "pr.78": {
   "term": "Pr.78",
   "meaning": "फ़ॉरवर्ड या रिवर्स घूमना रोकने वाला Mitsubishi पैरामीटर।",
@@ -1923,6 +2078,31 @@
   "term": "Pr.79",
   "meaning": "Mitsubishi पैरामीटर जो ऑपरेशन मोड चुनता है: कीपैड (PU), बाहरी टर्मिनल या combined।",
   "lesson": 42
+ },
+ "pr.80": {
+  "term": "Pr.80",
+  "meaning": "मोटर क्षमता सेटिंग; 9999 के अलावा वैल्यू flux vector कंट्रोल चालू करती है।",
+  "lesson": 46
+ },
+ "pr.9": {
+  "term": "Pr.9",
+  "meaning": "Mitsubishi electronic thermal O/L रिले करंट सेटिंग।",
+  "lesson": 44
+ },
+ "pr.96": {
+  "term": "Pr.96",
+  "meaning": "Auto-tune सेटिंग/स्टेटस पैरामीटर।",
+  "lesson": 46
+ },
+ "pr.cl": {
+  "term": "Pr.CL",
+  "meaning": "Mitsubishi पैरामीटर क्लियर: पैरामीटर फ़ैक्ट्री वैल्यू पर लौटाता है।",
+  "lesson": 46
+ },
+ "preset speeds": {
+  "term": "preset speeds",
+  "meaning": "ड्राइव में रखी फ़िक्स्ड स्पीड जो इनपुट से चुनी जाती हैं।",
+  "lesson": 46
  },
  "pressure transmitters": {
   "term": "Pressure transmitters",
@@ -1968,6 +2148,11 @@
   "term": "PTC",
   "meaning": "वाइंडिंग में लगा थर्मिस्टर जिसका रेज़िस्टेंस तय तापमान पर तेज़ी से बढ़ता है; सीधी वाइंडिंग सुरक्षा के लिए।",
   "lesson": 24
+ },
+ "pu": {
+  "term": "PU",
+  "meaning": "Parameter Unit: ड्राइव का अपना कीपैड, कमांड सोर्स के रूप में।",
+  "lesson": 46
  },
  "pull-down resistor": {
   "term": "Pull-down resistor",
@@ -2064,6 +2249,11 @@
   "meaning": "तेज़ स्विचिंग ड्राइव के साथ केबल impedance मेल न खाने से मोटर टर्मिनल पर वोल्टेज का दोगुना होना।",
   "lesson": 16
  },
+ "regenerative braking": {
+  "term": "Regenerative braking",
+  "meaning": "ऊर्जा मेन सप्लाई में लौटाने वाली ब्रेकिंग।",
+  "lesson": 45
+ },
  "relay": {
   "term": "relay",
   "meaning": "बिजली से चलने वाला स्विच: कॉइल का छोटा करंट कॉन्टैक्ट हिलाकर दूसरा सर्किट चालू-बंद करता है। कंट्रोल सिग्नल और छोटे लोड के लिए इस्तेमाल होता है।",
@@ -2073,6 +2263,21 @@
   "term": "relay module",
   "meaning": "रिले और ड्राइवर वाला छोटा बोर्ड, जिससे microcontroller बड़े लोड स्विच कर सके।",
   "lesson": 14
+ },
+ "relay output": {
+  "term": "relay output",
+  "meaning": "ड्राइव का ड्राई कॉन्टैक्ट जो फ़ॉल्ट या रनिंग पर बदलता है।",
+  "lesson": 44
+ },
+ "relay outputs": {
+  "term": "Relay outputs",
+  "meaning": "छोटे रिले कॉन्टैक्ट वाले आउटपुट; AC या DC स्विच करते हैं।",
+  "lesson": 47
+ },
+ "remote i/o": {
+  "term": "remote I/O",
+  "meaning": "मशीन के पास लगे I/O स्टेशन, जो नेटवर्क से CPU से जुड़े हैं।",
+  "lesson": 47
  },
  "residual voltage": {
   "term": "residual voltage",
@@ -2103,6 +2308,11 @@
   "term": "resonance",
   "meaning": "ऐसी स्थिति जिसमें कैपेसिटर और सिस्टम का inductance किसी harmonic को बढ़ा देते हैं, जिससे ओवरवोल्टेज और कैपेसिटर फ़ेलियर होता है।",
   "lesson": 5
+ },
+ "retentive": {
+  "term": "retentive",
+  "meaning": "बिजली जाने के बाद भी वैल्यू रखने वाले मेमोरी एरिया।",
+  "lesson": 47
  },
  "retro-reflective": {
   "term": "Retro-reflective",
@@ -2264,6 +2474,11 @@
   "meaning": "पोज़िशन फ़ीडबैक वाली मोटर जिसे servo drive सटीक, तेज़ मूवमेंट के लिए चलाता है।",
   "lesson": 31
  },
+ "setting dial": {
+  "term": "setting dial",
+  "meaning": "नंबर बदलने के लिए ड्राइव कीपैड का घूमने वाला नॉब।",
+  "lesson": 46
+ },
  "shielded cable": {
   "term": "shielded cable",
   "meaning": "तारों के चारों ओर फ़ॉइल या ब्रेड स्क्रीन वाली केबल, जो बिजली का नॉइज़ रोकती है।",
@@ -2308,6 +2523,16 @@
   "term": "Single-phase",
   "meaning": "एक लाइव तार और न्यूट्रल वाली सप्लाई, भारत में 230 V। घर, ऑफ़िस और छोटे उपकरण इसी पर चलते हैं।",
   "lesson": 4
+ },
+ "sink (npn)": {
+  "term": "sink (NPN)",
+  "meaning": "आउटपुट जो लोड को 0 V पर स्विच करता है।",
+  "lesson": 47
+ },
+ "sink/source": {
+  "term": "sink/source",
+  "meaning": "इनपुट 0 V (sink) पर स्विच होते हैं या +24 V (source) पर।",
+  "lesson": 44
  },
  "sinking": {
   "term": "sinking",
@@ -2358,6 +2583,11 @@
   "term": "solid-state relay",
   "meaning": "ऐसा relay जो हिलते कॉन्टैक्ट की जगह thyristor जैसे सेमीकंडक्टर से स्विच करता है। यह शांत, तेज़ और लंबा चलने वाला होता है।",
   "lesson": 25
+ },
+ "source (pnp)": {
+  "term": "source (PNP)",
+  "meaning": "आउटपुट जो लोड को +24 V देता है।",
+  "lesson": 47
  },
  "sourcing": {
   "term": "sourcing",
@@ -2479,6 +2709,11 @@
   "meaning": "पतली रेज़िस्टिव पन्नी जिसका रेज़िस्टेंस खिंचने पर बदलता है।",
   "lesson": 39
  },
+ "su": {
+  "term": "SU",
+  "meaning": "Mitsubishi up-to-frequency आउटपुट: मोटर सेट स्पीड पर पहुँचने पर ऑन।",
+  "lesson": 44
+ },
  "supply disconnecting device": {
   "term": "supply disconnecting device",
   "meaning": "मशीन का मेन isolator जो सारी आने वाली पावर काटता है और OFF में ताला लग सकता है।",
@@ -2513,6 +2748,11 @@
   "term": "teach-in",
   "meaning": "सेंसर को टारगेट और बैकग्राउंड दिखाकर उसका थ्रेशोल्ड सेट करना।",
   "lesson": 35
+ },
+ "tefc": {
+  "term": "TEFC",
+  "meaning": "Totally Enclosed Fan Cooled मोटर, शाफ़्ट फ़ैन से ठंडी होती है।",
+  "lesson": 44
  },
  "terminal diagram": {
   "term": "Terminal diagram",
@@ -2579,6 +2819,11 @@
   "meaning": "दो अलग धातुओं का जोड़ जो तापमान से छोटा वोल्टेज बनाता है।",
   "lesson": 37
  },
+ "thm": {
+  "term": "THM",
+  "meaning": "Electronic thermal रिले से Mitsubishi मोटर ओवरलोड ट्रिप।",
+  "lesson": 44
+ },
  "three-phase": {
   "term": "three-phase",
   "meaning": "120° के अंतर वाली तीन AC वोल्टेज की सप्लाई। फ़ैक्टरियाँ मोटर और बड़े लोड कुशलता से चलाने के लिए इसे इस्तेमाल करती हैं।",
@@ -2643,6 +2888,11 @@
   "term": "transistor",
   "meaning": "करंट को बढ़ाने या स्विच करने वाला सेमीकंडक्टर डिवाइस। सारी इलेक्ट्रॉनिक्स की बुनियादी ईंट।",
   "lesson": 11
+ },
+ "transistor outputs": {
+  "term": "Transistor outputs",
+  "meaning": "सॉलिड-स्टेट DC आउटपुट; तेज़ और टिकाऊ।",
+  "lesson": 47
  },
  "transmitter": {
   "term": "transmitter",
@@ -2733,6 +2983,11 @@
   "term": "valve island",
   "meaning": "एक manifold पर कई solenoid वाल्व का ब्लॉक, अक्सर fieldbus कनेक्शन के साथ। कई वाल्व एक साथ चलने पर peak करंट लेता है।",
   "lesson": 2
+ },
+ "varistor": {
+  "term": "varistor",
+  "meaning": "वोल्टेज पर निर्भर रेज़िस्टर जो सर्ज को क्लैंप करता है।",
+  "lesson": 47
  },
  "varistors": {
   "term": "varistors",
@@ -2838,6 +3093,11 @@
   "term": "सेंसर ट्रिम",
   "meaning": "Transmitter के अंदर डिजिटल माप (PV) को रेफ़रेंस से सुधारना।",
   "lesson": 40
+ },
+ "स्कैन टाइम": {
+  "term": "स्कैन टाइम",
+  "meaning": "CPU को एक पूरा प्रोग्राम साइकिल चलाने में लगने वाला समय।",
+  "lesson": 47
  },
  "स्टार-डेल्टा": {
   "term": "स्टार-डेल्टा",

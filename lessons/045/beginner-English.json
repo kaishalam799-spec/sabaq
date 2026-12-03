@@ -1,0 +1,109 @@
+{
+ "title": "Braking with a VFD and running drives together",
+ "summary": "When a motor slows down it acts as a generator; that energy is burnt in a brake resistor or sent back to the supply, and several drives can be linked to run in step.",
+ "why_it_matters": "Without braking, fast stops trip the drive on overvoltage; without synchronisation, linked conveyors pile up or stretch product.",
+ "key_points": [
+  "Dynamic braking: a brake resistor turns extra energy into heat.",
+  "Regenerative braking: a special unit sends energy back to the mains, saving power.",
+  "DC injection braking holds the motor still at the end of a stop, but heats the motor.",
+  "Multi-drive sync: a master drive sends its speed to follower drives, often with a ratio."
+ ],
+ "field_example": {
+  "scenario": "A heavy flywheel machine takes too long to stop and the drive trips when the stop time is shortened.",
+  "steps": [
+   "Check whether the drive has a built-in brake transistor.",
+   "Fit a correctly sized brake resistor on terminals P/+ and PR.",
+   "Enable the brake duty parameter and test a fast stop."
+  ]
+ },
+ "numbers": {
+  "title": "Follower drive ratio",
+  "working": [
+   "Master conveyor at 40 Hz; follower must run 5% faster to open gaps",
+   "Follower = 40 × 1.05 = 42 Hz"
+  ],
+  "result": "If the master changes speed, the follower changes with it, keeping the 5% difference."
+ },
+ "mistakes": [
+  {
+   "mistake": "Fitting a brake resistor with too low resistance",
+   "fix": "Use the minimum ohm value from the manual or the transistor burns."
+  },
+  {
+   "mistake": "Mounting the brake resistor inside a closed panel",
+   "fix": "Mount it outside or with ventilation; it gets very hot."
+  }
+ ],
+ "pro_tip": "Feel for heat near, not on, the brake resistor after a stop; cold means the braking circuit is not working.",
+ "quiz": [
+  {
+   "q": "What does a brake resistor do?",
+   "options": [
+    "Increases speed",
+    "Turns regenerated energy into heat",
+    "Filters harmonics",
+    "Measures current"
+   ],
+   "answer": 1,
+   "why": "It dumps excess DC bus energy as heat."
+  },
+  {
+   "q": "Which braking returns energy to the supply?",
+   "options": [
+    "Dynamic",
+    "Regenerative",
+    "DC injection",
+    "Coast"
+   ],
+   "answer": 1,
+   "why": "A regenerative unit feeds energy back to the mains."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "generator",
+   "meaning": "A machine turning motion into electricity; a slowing motor behaves like one."
+  },
+  {
+   "term": "Dynamic braking",
+   "meaning": "Braking by burning energy in a resistor."
+  },
+  {
+   "term": "Regenerative braking",
+   "meaning": "Braking that returns energy to the mains supply."
+  },
+  {
+   "term": "DC injection braking",
+   "meaning": "Feeding DC into the motor to create a holding torque at stop."
+  },
+  {
+   "term": "master drive",
+   "meaning": "The drive whose speed others follow."
+  },
+  {
+   "term": "follower",
+   "meaning": "A drive that copies the master's speed, often with a ratio."
+  },
+  {
+   "term": "brake transistor",
+   "meaning": "Switch inside the drive that connects the brake resistor when bus voltage rises."
+  }
+ ],
+ "try_today": "Look at a drive and find whether it has P/+ and PR terminals for a brake resistor.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 45,
+ "level": "beginner",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "Dynamic braking, regenerative braking and multi-VFD synchronization"
+}

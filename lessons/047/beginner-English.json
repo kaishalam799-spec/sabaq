@@ -1,0 +1,113 @@
+{
+ "title": "Inside a PLC: CPU, memory and I/O",
+ "summary": "A PLC is an industrial computer made of a power supply, a CPU with memory, and input and output modules that connect to field devices.",
+ "why_it_matters": "Knowing which part does what tells you whether a fault is in the program, the module or the field wiring.",
+ "key_points": [
+  "The CPU runs the program; memory stores the program and data, kept safe by battery or flash.",
+  "Input modules read switches and sensors, usually 24 V DC; output modules switch lamps, valves and contactors.",
+  "Relay outputs switch AC or DC and higher current but are slow and wear out.",
+  "Transistor outputs are fast and long-lasting but switch DC only, usually 0.5 A each."
+ ],
+ "field_example": {
+  "scenario": "A solenoid valve on a transistor output does not switch although the output LED is on.",
+  "steps": [
+   "Measure 24 V at the output terminal with respect to 0 V.",
+   "Check the output common terminal has its 24 V supply.",
+   "Check the valve coil and wiring."
+  ]
+ },
+ "numbers": {
+  "title": "Output current check",
+  "working": [
+   "Valve coil 24 V DC, 4.8 W → I = 4.8 ÷ 24 = 0.2 A",
+   "Transistor output rating 0.5 A per point"
+  ],
+  "result": "0.2 A is within rating, so the output can drive the valve directly."
+ },
+ "mistakes": [
+  {
+   "mistake": "Driving a 230 V AC contactor from a transistor output",
+   "fix": "Use a relay output or an interposing relay."
+  },
+  {
+   "mistake": "Fast pulse output wired to a relay output",
+   "fix": "Use transistor outputs for pulses; relays wear out quickly."
+  }
+ ],
+ "pro_tip": "Put an interposing relay between PLC outputs and anything big; replacing a relay costs far less than an output card.",
+ "quiz": [
+  {
+   "q": "Which output type can switch 230 V AC?",
+   "options": [
+    "Transistor",
+    "Relay",
+    "Analog",
+    "Pulse"
+   ],
+   "answer": 1,
+   "why": "Relay contacts switch both AC and DC."
+  },
+  {
+   "q": "Which part runs the PLC program?",
+   "options": [
+    "Input module",
+    "CPU",
+    "Power supply",
+    "Output module"
+   ],
+   "answer": 1,
+   "why": "The CPU executes the logic."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "PLC",
+   "meaning": "Programmable Logic Controller: a rugged computer that controls machines."
+  },
+  {
+   "term": "CPU",
+   "meaning": "The processor that runs the PLC program."
+  },
+  {
+   "term": "flash",
+   "meaning": "Memory that keeps data without power."
+  },
+  {
+   "term": "Input modules",
+   "meaning": "Cards that convert field signals into data for the CPU."
+  },
+  {
+   "term": "Relay outputs",
+   "meaning": "Outputs using a small relay contact; switch AC or DC."
+  },
+  {
+   "term": "Transistor outputs",
+   "meaning": "Solid-state DC outputs; fast and long-lasting."
+  },
+  {
+   "term": "interposing relay",
+   "meaning": "A relay between PLC output and load to isolate and protect the PLC."
+  },
+  {
+   "term": "solenoid valve",
+   "meaning": "A valve opened and closed by an electric coil."
+  }
+ ],
+ "try_today": "Open a PLC datasheet and note the output type and current rating per point.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 47,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC architecture: CPU, memory, I/O modules, relay vs transistor outputs"
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:49+05:30",
+ "updated": "2026-12-03T07:53+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -1745,6 +1745,134 @@
      "lang": "Hindi",
      "title": "VFD को स्पीड कमांड कैसे दें",
      "file": "lessons/043/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "of": 90,
+   "track": "VFD",
+   "topic": "PLC-to-VFD interfacing, fault codes and motor protection",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "PLC–drive interface, fault analysis and protection",
+     "file": "lessons/044/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "PLC–ड्राइव इंटरफ़ेस, फ़ॉल्ट विश्लेषण और प्रोटेक्शन",
+     "file": "lessons/044/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Connecting a PLC to a VFD",
+     "file": "lessons/044/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "PLC को VFD से जोड़ना",
+     "file": "lessons/044/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "of": 90,
+   "track": "VFD",
+   "topic": "Dynamic braking, regenerative braking and multi-VFD synchronization",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Braking energy, regeneration and drive synchronisation",
+     "file": "lessons/045/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "ब्रेकिंग ऊर्जा, रीजनरेशन और ड्राइव सिंक्रोनाइज़ेशन",
+     "file": "lessons/045/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Braking with a VFD and running drives together",
+     "file": "lessons/045/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "VFD से ब्रेकिंग और ड्राइव साथ चलाना",
+     "file": "lessons/045/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "of": 90,
+   "track": "VFD",
+   "topic": "Mitsubishi FR-D700 programming step by step",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "FR-D700 commissioning beyond the basics",
+     "file": "lessons/046/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "FR-D700 कमीशनिंग: बेसिक से आगे",
+     "file": "lessons/046/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Programming a Mitsubishi FR-D700 step by step",
+     "file": "lessons/046/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Mitsubishi FR-D700 प्रोग्रामिंग स्टेप बाय स्टेप",
+     "file": "lessons/046/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "of": 90,
+   "track": "PLC",
+   "topic": "PLC architecture: CPU, memory, I/O modules, relay vs transistor outputs",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "PLC hardware selection and output design",
+     "file": "lessons/047/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "PLC हार्डवेयर चयन और आउटपुट डिज़ाइन",
+     "file": "lessons/047/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Inside a PLC: CPU, memory and I/O",
+     "file": "lessons/047/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "PLC के अंदर: CPU, मेमोरी और I/O",
+     "file": "lessons/047/beginner-Hindi.json"
     }
    ]
   },

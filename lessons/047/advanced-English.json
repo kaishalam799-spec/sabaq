@@ -1,0 +1,117 @@
+{
+ "title": "PLC hardware selection and output design",
+ "summary": "Select CPU, memory, I/O type and architecture from scan-time, retention, isolation and load-switching needs, and design outputs around their real electrical limits.",
+ "why_it_matters": "Wrong output type, missing suppression or overloaded commons cause intermittent faults and card failures years before end of life.",
+ "key_points": [
+  "Size memory with 30–50% spare; check retentive areas, latched devices and battery-less backup (flash, SD card).",
+  "Relay contact life: about 20 million mechanical but only 100,000–300,000 operations at rated inductive load.",
+  "Transistor sink (NPN) vs source (PNP) outputs: match to load and to regional practice; Europe mostly PNP.",
+  "Check per-common current limits, inductive load suppression (diode/RC/varistor) and local vs remote I/O distribution."
+ ],
+ "field_example": {
+  "scenario": "A relay output card feeding contactor coils fails every 8–10 months.",
+  "steps": [
+   "Count operations per hour and compare with inductive contact life.",
+   "Add RC snubbers across AC coils.",
+   "Move frequent switching to transistor outputs with interposing relays."
+  ]
+ },
+ "numbers": {
+  "title": "Relay life estimate",
+  "working": [
+   "Contactor switched 60 times per hour, 20 h a day → 1200 ops/day",
+   "Relay life at AC-15 load ≈ 300,000 ops → 300,000 ÷ 1200 = 250 days"
+  ],
+  "result": "The card will fail in under a year; use a solid-state or interposing solution."
+ },
+ "mistakes": [
+  {
+   "mistake": "Summing loads on one common beyond the per-common rating",
+   "fix": "Split loads across commons; check the 'per common' line in the datasheet."
+  },
+  {
+   "mistake": "No suppression on DC solenoids switched by transistor outputs",
+   "fix": "Fit a freewheel diode or use outputs with built-in clamp."
+  }
+ ],
+ "pro_tip": "Specify 20% spare I/O wired to terminals at build time; adding wiring later on a running line is ten times the cost.",
+ "quiz": [
+  {
+   "q": "Relay life at inductive load compared to mechanical life is:",
+   "options": [
+    "Higher",
+    "About the same",
+    "Much lower",
+    "Unlimited"
+   ],
+   "answer": 2,
+   "why": "Arcing on inductive loads erodes contacts."
+  },
+  {
+   "q": "Typical way to protect a transistor output switching a DC coil?",
+   "options": [
+    "Fuse only",
+    "Freewheel diode",
+    "Capacitor in series",
+    "Bigger cable"
+   ],
+   "answer": 1,
+   "why": "The diode absorbs the coil's turn-off voltage spike."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "scan-time",
+   "meaning": "Time the CPU takes for one full program cycle."
+  },
+  {
+   "term": "retentive",
+   "meaning": "Memory areas that keep their values after power off."
+  },
+  {
+   "term": "sink (NPN)",
+   "meaning": "An output that switches the load to 0 V."
+  },
+  {
+   "term": "source (PNP)",
+   "meaning": "An output that switches +24 V to the load."
+  },
+  {
+   "term": "per-common",
+   "meaning": "The total current limit for a group of outputs sharing one common terminal."
+  },
+  {
+   "term": "AC-15",
+   "meaning": "IEC 60947-5-1 utilisation category for switching AC electromagnetic loads."
+  },
+  {
+   "term": "RC snubbers",
+   "meaning": "Resistor-capacitor networks that absorb AC coil switching spikes."
+  },
+  {
+   "term": "varistor",
+   "meaning": "A voltage-dependent resistor that clamps surges."
+  },
+  {
+   "term": "remote I/O",
+   "meaning": "I/O stations placed near machines, linked to the CPU by a network."
+  }
+ ],
+ "try_today": "List one PLC's output cards with type, rating per point and per common.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 47,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC architecture: CPU, memory, I/O modules, relay vs transistor outputs"
+}

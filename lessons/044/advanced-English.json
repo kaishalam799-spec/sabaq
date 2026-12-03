@@ -1,0 +1,117 @@
+{
+ "title": "PLC–drive interface, fault analysis and protection",
+ "summary": "Design the PLC–drive interface with clear command and status handshakes, read fault history with operating data, and set motor protection to the real thermal model.",
+ "why_it_matters": "Good interfacing turns a drive trip into a diagnosable event; poor interfacing produces mystery stops and burnt motors.",
+ "key_points": [
+  "Hard-wired: run, direction, reset, fault, ready, at-speed (SU) and analog feedback of current or frequency (AM/FM).",
+  "Fault history stores output frequency, current and bus voltage at trip; compare with load cycle to find root cause.",
+  "Electronic thermal (Pr.9) needs a reduced-cooling curve for self-cooled motors below about 30 Hz; use PTC/PT100 for certainty.",
+  "Earth-fault and output phase-loss detection catch cable damage; insulation resistance test the motor with the drive disconnected."
+ ],
+ "field_example": {
+  "scenario": "A pump drive trips E.OC1 randomly during acceleration after a motor rewind.",
+  "steps": [
+   "Read trip current and frequency from the fault history.",
+   "Re-run auto-tune; rewound motors change resistance and magnetising current.",
+   "Megger the motor and cable with drive terminals disconnected."
+  ]
+ },
+ "numbers": {
+  "title": "Low-speed cooling derating",
+  "working": [
+   "Self-cooled motor at 20 Hz: continuous torque typically about 70–80% of rated",
+   "Process needs 100% torque at 20 Hz → choose forced-ventilation motor or one frame size larger"
+  ],
+  "result": "Constant-torque loads at low speed overheat TEFC motors even when current looks normal."
+ },
+ "mistakes": [
+  {
+   "mistake": "Auto-reset retries on overcurrent faults",
+   "fix": "Allow auto-reset only for supply dips; overcurrent needs investigation."
+  },
+  {
+   "mistake": "Meggering a motor with the drive still connected",
+   "fix": "Disconnect U/V/W at the drive; 500–1000 V will damage IGBTs."
+  }
+ ],
+ "pro_tip": "Trend drive current through the PLC every second; a slow upward drift reveals bearing, pump or gearbox wear weeks before a trip.",
+ "quiz": [
+  {
+   "q": "Why does a self-cooled motor need derating at low speed?",
+   "options": [
+    "Higher voltage",
+    "Fan cooling drops with speed",
+    "More slip",
+    "Lower inertia"
+   ],
+   "answer": 1,
+   "why": "The shaft fan moves less air at low speed."
+  },
+  {
+   "q": "Safest response to repeated E.OC trips?",
+   "options": [
+    "Enable auto-reset",
+    "Investigate fault data and motor",
+    "Raise current limit",
+    "Bypass drive"
+   ],
+   "answer": 1,
+   "why": "Overcurrent can mean a short or earth fault."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "handshakes",
+   "meaning": "Agreed command and confirmation signals between two devices."
+  },
+  {
+   "term": "SU",
+   "meaning": "Mitsubishi up-to-frequency output: on when the motor reaches the set speed."
+  },
+  {
+   "term": "AM/FM",
+   "meaning": "Mitsubishi analog/pulse monitor outputs for frequency or current."
+  },
+  {
+   "term": "Pr.9",
+   "meaning": "Mitsubishi electronic thermal O/L relay current setting."
+  },
+  {
+   "term": "PTC",
+   "meaning": "Thermistor in motor windings whose resistance jumps when hot."
+  },
+  {
+   "term": "PT100",
+   "meaning": "Platinum resistance sensor for measuring winding or bearing temperature."
+  },
+  {
+   "term": "TEFC",
+   "meaning": "Totally Enclosed Fan Cooled motor, cooled by a shaft-mounted fan."
+  },
+  {
+   "term": "Megger",
+   "meaning": "Insulation resistance test at high DC voltage."
+  },
+  {
+   "term": "phase-loss",
+   "meaning": "Loss of one phase at input or output, detected by the drive."
+  }
+ ],
+ "try_today": "Read one drive's fault history and note trip current and frequency for each entry.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 44,
+ "level": "advanced",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "PLC-to-VFD interfacing, fault codes and motor protection"
+}

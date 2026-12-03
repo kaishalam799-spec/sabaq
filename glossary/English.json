@@ -54,6 +54,11 @@
   "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults.",
   "lesson": 1
  },
+ "a/b channels": {
+  "term": "A/B channels",
+  "meaning": "Two encoder signals offset by 90° that show direction.",
+  "lesson": 53
+ },
  "aborted": {
   "term": "Aborted",
   "meaning": "PackML state after an abnormal stop that needs clearing and reset.",
@@ -103,6 +108,11 @@
   "term": "Acceleration time",
   "meaning": "Time the drive takes to ramp from 0 to maximum frequency.",
   "lesson": 42
+ },
+ "action qualifiers": {
+  "term": "action qualifiers",
+  "meaning": "Letters in SFC that define how and when an action runs.",
+  "lesson": 55
  },
  "active front end": {
   "term": "Active front end",
@@ -278,6 +288,11 @@
   "term": "backstop",
   "meaning": "A one-way device that stops an incline conveyor running backwards.",
   "lesson": 33
+ },
+ "backward compatibility": {
+  "term": "backward compatibility",
+  "meaning": "New versions still work with code written for old ones.",
+  "lesson": 56
  },
  "ball screw": {
   "term": "ball screw",
@@ -484,6 +499,11 @@
   "meaning": "The PWM switching frequency of a drive, typically 2–16 kHz.",
   "lesson": 16
  },
+ "case": {
+  "term": "CASE",
+  "meaning": "ST statement selecting code by an integer value, ideal for states.",
+  "lesson": 55
+ },
  "cat iii": {
   "term": "CAT III",
   "meaning": "Meter safety category for distribution-level measurements such as panels and fixed equipment.",
@@ -614,6 +634,11 @@
   "meaning": "Instructions that check if one value is equal, greater or less than another.",
   "lesson": 51
  },
+ "compare value": {
+  "term": "compare value",
+  "meaning": "Target count at which the counter triggers an action.",
+  "lesson": 53
+ },
  "contactor": {
   "term": "contactor",
   "meaning": "An electrically operated switch that turns the motor on and off.",
@@ -729,6 +754,11 @@
   "meaning": "A Siemens organization block such as OB30–OB38 that runs at a fixed period, for example every 5 ms. It is used for PID and time-critical logic.",
   "lesson": 48
  },
+ "cyclic task": {
+  "term": "cyclic task",
+  "meaning": "Program part executed at a fixed time interval.",
+  "lesson": 54
+ },
  "d-q frame": {
   "term": "d-q frame",
   "meaning": "A reference frame rotating with the rotor, where currents appear as DC values.",
@@ -834,6 +864,11 @@
   "meaning": "Gate driver protection that turns off an IGBT when its voltage rises abnormally during a short circuit.",
   "lesson": 16
  },
+ "deterministic": {
+  "term": "deterministic",
+  "meaning": "Happening in a predictable, bounded time every time.",
+  "lesson": 53
+ },
  "detuned reactors": {
   "term": "detuned reactors",
   "meaning": "Inductors in series with capacitors that shift resonance below the dominant harmonics, protecting the capacitors.",
@@ -843,6 +878,16 @@
   "term": "Device tags",
   "meaning": "Short codes like -K12 or -Q3 that identify each device on drawings and in the panel.",
   "lesson": 19
+ },
+ "dhscs": {
+  "term": "DHSCS",
+  "meaning": "Mitsubishi high-speed counter compare-set instruction that switches an output immediately.",
+  "lesson": 53
+ },
+ "di/ei": {
+  "term": "DI/EI",
+  "meaning": "Mitsubishi instructions to disable and enable interrupts.",
+  "lesson": 53
  },
  "diffuse": {
   "term": "diffuse",
@@ -999,6 +1044,11 @@
   "meaning": "Electromagnetic interference, unwanted electrical noise that disturbs electronic equipment.",
   "lesson": 17
  },
+ "encapsulate": {
+  "term": "Encapsulate",
+  "meaning": "Keeping a block's internal data private and accessed only through its interface.",
+  "lesson": 56
+ },
  "encoder": {
   "term": "encoder",
   "meaning": "A sensor on the motor shaft that reports its position or speed.",
@@ -1033,6 +1083,11 @@
   "term": "error budget",
   "meaning": "A table adding all error sources to estimate total measurement accuracy.",
   "lesson": 13
+ },
+ "error history": {
+  "term": "error history",
+  "meaning": "PLC log of faults with time and code.",
+  "lesson": 54
  },
  "esl": {
   "term": "ESL",
@@ -1079,6 +1134,16 @@
   "meaning": "Cable made of thermocouple-matched alloy used to carry the signal to the instrument.",
   "lesson": 37
  },
+ "faceplates": {
+  "term": "faceplates",
+  "meaning": "Standard HMI pop-ups showing a device's status and controls.",
+  "lesson": 56
+ },
+ "factory i/o": {
+  "term": "Factory I/O",
+  "meaning": "A 3D factory simulation that connects to real or simulated PLCs.",
+  "lesson": 54
+ },
  "fail-safe bias": {
   "term": "fail-safe bias",
   "meaning": "A pull-up and pull-down resistor pair that holds the idle bus in a defined state. Without it, receivers can read noise as data when no device is transmitting.",
@@ -1123,6 +1188,21 @@
   "term": "fault-loop impedance",
   "meaning": "The total impedance of the path a fault current takes, written Zs. It decides how much current flows and whether protection trips fast enough.",
   "lesson": 6
+ },
+ "fb": {
+  "term": "FB",
+  "meaning": "Short for function block.",
+  "lesson": 56
+ },
+ "fbd": {
+  "term": "FBD",
+  "meaning": "Function Block Diagram, a graphical signal-flow language.",
+  "lesson": 55
+ },
+ "fc/fun": {
+  "term": "FC/FUN",
+  "meaning": "A function: reusable logic without memory.",
+  "lesson": 56
  },
  "fc03": {
   "term": "FC03",
@@ -1199,6 +1279,16 @@
   "meaning": "A drive that copies the master's speed, often with a ratio.",
   "lesson": 45
  },
+ "forces": {
+  "term": "forces",
+  "meaning": "Manual overrides of I/O values from the programming software.",
+  "lesson": 54
+ },
+ "forcing": {
+  "term": "Forcing",
+  "meaning": "Overriding an input or output value from the software.",
+  "lesson": 54
+ },
  "fr configurator2": {
   "term": "FR Configurator2",
   "meaning": "Mitsubishi PC software to set up, monitor and back up drives.",
@@ -1218,6 +1308,16 @@
   "term": "full-load current",
   "meaning": "The current the motor draws at rated power, printed on the nameplate.",
   "lesson": 24
+ },
+ "function block": {
+  "term": "function block",
+  "meaning": "Reusable logic with its own memory for each use.",
+  "lesson": 56
+ },
+ "function block diagram": {
+  "term": "Function Block Diagram",
+  "meaning": "A graphical language of connected function boxes.",
+  "lesson": 55
  },
  "fuse": {
   "term": "fuse",
@@ -1263,6 +1363,11 @@
   "term": "ground loops",
   "meaning": "Unwanted current paths from multiple earth points that add errors to signals.",
   "lesson": 37
+ },
+ "gx simulator": {
+  "term": "GX Simulator",
+  "meaning": "Mitsubishi software that runs PLC programs on a PC.",
+  "lesson": 54
  },
  "h-bridge": {
   "term": "H-bridge",
@@ -1321,8 +1426,8 @@
  },
  "high-speed counters": {
   "term": "high-speed counters",
-  "meaning": "Hardware counters that count pulses independent of scan time.",
-  "lesson": 50
+  "meaning": "Hardware counters for fast pulses, independent of scan time.",
+  "lesson": 53
  },
  "hmi": {
   "term": "HMI",
@@ -1353,6 +1458,11 @@
   "term": "homing",
   "meaning": "Returning a machine to a known start position.",
   "lesson": 52
+ },
+ "hsc": {
+  "term": "HSC",
+  "meaning": "High-speed counter: hardware pulse counter.",
+  "lesson": 53
  },
  "htl": {
   "term": "HTL",
@@ -1439,6 +1549,11 @@
   "meaning": "The PLC hardware standard that defines 24 V DC tolerance and digital input thresholds.",
   "lesson": 2
  },
+ "iec 61131-3": {
+  "term": "IEC 61131-3",
+  "meaning": "International standard that defines PLC programming languages.",
+  "lesson": 55
+ },
  "iec 61439": {
   "term": "IEC 61439",
   "meaning": "Standard for low-voltage switchgear and controlgear assemblies, including temperature rise verification.",
@@ -1468,6 +1583,11 @@
   "term": "IGBTs",
   "meaning": "Insulated-Gate Bipolar Transistors, high-voltage power switches used in VFDs, servo drives and inverters.",
   "lesson": 16
+ },
+ "il": {
+  "term": "IL",
+  "meaning": "Instruction List, an assembler-like language now deprecated.",
+  "lesson": 55
  },
  "inching": {
   "term": "Inching",
@@ -1509,6 +1629,11 @@
   "meaning": "Load inertia divided by motor rotor inertia; affects tuning stability.",
   "lesson": 31
  },
+ "inout": {
+  "term": "InOut",
+  "meaning": "A block pin passed by reference, so the block can read and write it.",
+  "lesson": 56
+ },
  "input card": {
   "term": "input card",
   "meaning": "The PLC module that the field wires connect to. Its common terminal decides whether it works as sinking or sourcing.",
@@ -1538,6 +1663,11 @@
   "term": "inrush VA",
   "meaning": "The high apparent power a contactor coil takes while pulling in, before dropping to holding VA.",
   "lesson": 20
+ },
+ "instance": {
+  "term": "instance",
+  "meaning": "One copy of an FB with its own data.",
+  "lesson": 56
  },
  "instrumentation amplifier": {
   "term": "instrumentation amplifier",
@@ -1583,6 +1713,11 @@
   "term": "interrupt input",
   "meaning": "An input that makes the PLC pause the normal scan and run a short routine immediately. It is used when a signal needs a reaction faster than the scan time.",
   "lesson": 48
+ },
+ "interrupts": {
+  "term": "Interrupts",
+  "meaning": "Events that pause the main program to run a short special routine at once.",
+  "lesson": 53
  },
  "inverter": {
   "term": "inverter",
@@ -1669,10 +1804,20 @@
   "meaning": "Apparent energy. Billing on kVAh charges for poor power factor automatically, since kVAh exceeds kWh when PF is low.",
   "lesson": 5
  },
+ "ladder": {
+  "term": "Ladder",
+  "meaning": "Graphical PLC language based on relay circuits.",
+  "lesson": 55
+ },
  "ladder logic": {
   "term": "ladder logic",
   "meaning": "A PLC language drawn like relay circuits, with rungs between two rails.",
   "lesson": 49
+ },
+ "latency": {
+  "term": "latency",
+  "meaning": "Delay between an event and the start of response.",
+  "lesson": 53
  },
  "lead": {
   "term": "lead",
@@ -1688,6 +1833,11 @@
   "term": "letter codes",
   "meaning": "Single or double letters in IEC 81346-2 that classify a device by its purpose.",
   "lesson": 19
+ },
+ "library": {
+  "term": "library",
+  "meaning": "A managed set of reusable blocks and data types.",
+  "lesson": 56
  },
  "light-on": {
   "term": "Light-ON",
@@ -1794,6 +1944,11 @@
   "meaning": "A temporary breaker setting that removes intentional delays so faults clear much faster during live work.",
   "lesson": 8
  },
+ "management-of-change": {
+  "term": "management-of-change",
+  "meaning": "A formal process for reviewing and recording changes.",
+  "lesson": 54
+ },
  "marshalling": {
   "term": "marshalling",
   "meaning": "Terminal area cross-wiring field cables to controller I/O.",
@@ -1863,6 +2018,11 @@
   "term": "MODE",
   "meaning": "Keypad key that switches between monitor, parameter and alarm screens.",
   "lesson": 46
+ },
+ "monitor mode": {
+  "term": "Monitor mode",
+  "meaning": "Online view showing live program states.",
+  "lesson": 54
  },
  "mosfet": {
   "term": "MOSFET",
@@ -2009,6 +2169,11 @@
   "meaning": "Timer that turns on its output after a set delay.",
   "lesson": 50
  },
+ "online": {
+  "term": "online",
+  "meaning": "Connected live to a running PLC.",
+  "lesson": 54
+ },
  "ons": {
   "term": "ONS",
   "meaning": "Rockwell one-shot instruction.",
@@ -2139,6 +2304,11 @@
   "meaning": "Loss of one supply phase, which makes the motor overheat quickly.",
   "lesson": 30
  },
+ "pins": {
+  "term": "pins",
+  "meaning": "The input and output connections of a block.",
+  "lesson": 56
+ },
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, an industrial controller with rugged 24 V I/O for running machines.",
@@ -2148,6 +2318,16 @@
   "term": "PLC input",
   "meaning": "A terminal on the PLC that reads an on/off signal from a sensor.",
   "lesson": 34
+ },
+ "plcopen": {
+  "term": "PLCopen",
+  "meaning": "Organisation publishing PLC software standards such as motion blocks and coding guidelines.",
+  "lesson": 55
+ },
+ "plcsim": {
+  "term": "PLCSIM",
+  "meaning": "Siemens PLC simulation software.",
+  "lesson": 54
  },
  "pls/plf": {
   "term": "PLS/PLF",
@@ -2354,10 +2534,20 @@
   "meaning": "Pulse Width Modulation: switching on and off rapidly, with the ON-time ratio setting the average power.",
   "lesson": 16
  },
+ "quadrature": {
+  "term": "quadrature",
+  "meaning": "Two signals 90° apart giving direction and higher resolution.",
+  "lesson": 53
+ },
  "r, s, t": {
   "term": "R, S, T",
   "meaning": "VFD input terminals for three-phase mains, also marked L1, L2, L3.",
   "lesson": 42
+ },
+ "race conditions": {
+  "term": "race conditions",
+  "meaning": "Errors when two code parts change shared data in an unpredictable order.",
+  "lesson": 53
  },
  "radar": {
   "term": "radar",
@@ -2414,6 +2604,11 @@
   "meaning": "A glass switch with two metal reeds that close near a magnet.",
   "lesson": 35
  },
+ "refactor": {
+  "term": "refactor",
+  "meaning": "Restructuring code without changing what it does.",
+  "lesson": 56
+ },
  "reference designators": {
   "term": "reference designators",
   "meaning": "Labels like R5 or U2 that uniquely identify each part on a schematic and PCB.",
@@ -2443,6 +2638,11 @@
   "term": "registers",
   "meaning": "Memory words in the PLC that hold numbers, like D0 on Mitsubishi.",
   "lesson": 51
+ },
+ "registration marks": {
+  "term": "registration marks",
+  "meaning": "Printed marks used to line up cutting or printing.",
+  "lesson": 53
  },
  "relay": {
   "term": "relay",
@@ -2579,6 +2779,11 @@
   "meaning": "Resistance Temperature Detector, a sensor whose resistance rises with temperature.",
   "lesson": 37
  },
+ "run hours": {
+  "term": "run hours",
+  "meaning": "Total running time of a machine, used for maintenance.",
+  "lesson": 56
+ },
  "rung": {
   "term": "rung",
   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom.",
@@ -2684,6 +2889,11 @@
   "meaning": "An ordered list of machine steps.",
   "lesson": 52
  },
+ "sequential function chart": {
+  "term": "Sequential Function Chart",
+  "meaning": "A graphical language of steps and transitions.",
+  "lesson": 55
+ },
  "series": {
   "term": "series",
   "meaning": "Connected one after another in the same path, so the same current flows through all parts. An ammeter must be in series with the load.",
@@ -2709,10 +2919,20 @@
   "meaning": "Instruction that latches a bit on until reset.",
   "lesson": 49
  },
+ "setpoint": {
+  "term": "setpoint",
+  "meaning": "The desired value a control loop tries to reach.",
+  "lesson": 55
+ },
  "setting dial": {
   "term": "setting dial",
   "meaning": "The rotary knob on the drive keypad for changing numbers.",
   "lesson": 46
+ },
+ "sfc": {
+  "term": "SFC",
+  "meaning": "Sequential Function Chart, steps and transitions with actions.",
+  "lesson": 55
  },
  "shielded cable": {
   "term": "shielded cable",
@@ -2864,6 +3084,11 @@
   "meaning": "Short for solid-state relay. Widely used for heater control in plastic machines, ovens and packaging sealers.",
   "lesson": 25
  },
+ "st": {
+  "term": "ST",
+  "meaning": "Structured Text, a high-level text language.",
+  "lesson": 55
+ },
  "stall current": {
   "term": "stall current",
   "meaning": "The current a motor draws when it is powered but not turning. It is the highest current the driver must handle.",
@@ -2948,6 +3173,11 @@
   "term": "strain gauges",
   "meaning": "Thin resistive foils whose resistance changes as they stretch.",
   "lesson": 39
+ },
+ "structured text": {
+  "term": "Structured Text",
+  "meaning": "A text PLC language similar to Pascal.",
+  "lesson": 55
  },
  "su": {
   "term": "SU",
@@ -3104,6 +3334,11 @@
   "meaning": "R × C (or L ÷ R), the time for a circuit to reach about 63% of its final value after a step.",
   "lesson": 9
  },
+ "timed interrupt": {
+  "term": "timed interrupt",
+  "meaning": "A routine called at a fixed time interval.",
+  "lesson": 53
+ },
  "timer": {
   "term": "timer",
   "meaning": "A relay that switches after a set delay; here it changes star to delta.",
@@ -3158,6 +3393,11 @@
   "term": "totaliser",
   "meaning": "A value that accumulates flow or production over time.",
   "lesson": 51
+ },
+ "trace": {
+  "term": "Trace",
+  "meaning": "Recording selected values over time at scan or fixed intervals.",
+  "lesson": 54
  },
  "traceability": {
   "term": "Traceability",
@@ -3244,6 +3484,11 @@
   "meaning": "Universal Asynchronous Receiver-Transmitter, a simple serial link using TX and RX with a set baud rate.",
   "lesson": 15
  },
+ "udt": {
+  "term": "UDT",
+  "meaning": "User-defined data type grouping related variables.",
+  "lesson": 56
+ },
  "udts": {
   "term": "UDTs",
   "meaning": "User-defined data types grouping related values into one structure.",
@@ -3298,6 +3543,11 @@
   "term": "VFD",
   "meaning": "Variable Frequency Drive that controls motor speed. It stores high voltage internally even after switch-off.",
   "lesson": 8
+ },
+ "virtual commissioning": {
+  "term": "Virtual commissioning",
+  "meaning": "Testing control software against a simulated machine before site.",
+  "lesson": 54
  },
  "voltage": {
   "term": "Voltage",

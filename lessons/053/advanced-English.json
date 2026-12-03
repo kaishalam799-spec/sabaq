@@ -1,0 +1,113 @@
+{
+ "title": "Interrupt design and high-speed counter integration",
+ "summary": "Use event and cyclic interrupts for deterministic response, configure HSCs with the right count mode and hardware compare, and protect shared data between interrupt and main code.",
+ "why_it_matters": "Poor interrupt design causes jitter, missed events and race conditions that only appear at full line speed.",
+ "key_points": [
+  "Response = input filter + interrupt latency (typically 10–100 µs on FX5) + routine time; budget the worst case.",
+  "HSC modes: 1-phase, 2-phase 1×/2×/4× (quadrature); 4× quadruples resolution but also the counter input frequency.",
+  "Use hardware compare (DHSCS on FX5 HSC) for outputs that must switch without scan jitter.",
+  "Disable interrupts (DI/EI) around reads of shared values in the main program, or double-buffer them."
+ ],
+ "field_example": {
+  "scenario": "A flying cutter's length varies ±3 mm at 1.5 m/s.",
+  "steps": [
+   "Find: compare is in scan logic with 4–9 ms scan.",
+   "Move to hardware compare output (DHSCS).",
+   "Re-measure variation; expect below ±0.5 mm."
+  ]
+ },
+ "numbers": {
+  "title": "Scan jitter converted to length",
+  "working": [
+   "Line speed 1.5 m/s = 1.5 mm/ms",
+   "Scan jitter 4 ms → 1.5 × 4 = 6 mm (±3 mm) cut variation"
+  ],
+  "result": "A hardware compare at about 50 µs cuts variation to under 0.1 mm."
+ },
+ "mistakes": [
+  {
+   "mistake": "Forgetting input frequency limit at 4× quadrature",
+   "fix": "Check pulse rate × mode against HSC max."
+  },
+  {
+   "mistake": "Letting interrupts write step bits of the main sequence",
+   "fix": "Interrupts set flags only; the main program acts on them."
+  }
+ ],
+ "pro_tip": "Toggle a spare output inside the interrupt and scope it while testing; real latency often differs from the datasheet.",
+ "quiz": [
+  {
+   "q": "4× quadrature gives:",
+   "options": [
+    "Fewer pulses",
+    "Four counts per pulse of 1×",
+    "No direction",
+    "Slower response"
+   ],
+   "answer": 1,
+   "why": "Every edge of A and B is counted."
+  },
+  {
+   "q": "Why disable interrupts while reading a multi-word value in main code?",
+   "options": [
+    "Reduce CPU load",
+    "Avoid a race condition",
+    "Speed scan",
+    "Save comms"
+   ],
+   "answer": 1,
+   "why": "An interrupt mid-read can leave the value half-updated."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "latency",
+   "meaning": "Delay between an event and the start of response."
+  },
+  {
+   "term": "quadrature",
+   "meaning": "Two signals 90° apart giving direction and higher resolution."
+  },
+  {
+   "term": "HSC",
+   "meaning": "High-speed counter: hardware pulse counter."
+  },
+  {
+   "term": "DHSCS",
+   "meaning": "Mitsubishi high-speed counter compare-set instruction that switches an output immediately."
+  },
+  {
+   "term": "DI/EI",
+   "meaning": "Mitsubishi instructions to disable and enable interrupts."
+  },
+  {
+   "term": "jitter",
+   "meaning": "Unwanted variation in the timing of an event."
+  },
+  {
+   "term": "race conditions",
+   "meaning": "Errors when two code parts change shared data in an unpredictable order."
+  },
+  {
+   "term": "deterministic",
+   "meaning": "Happening in a predictable, bounded time every time."
+  }
+ ],
+ "try_today": "Look up one PLC's HSC input frequency limit and compare it with an encoder axis you know.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 53,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Interrupt programming and high-speed counter programming"
+}

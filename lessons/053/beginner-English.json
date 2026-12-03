@@ -1,0 +1,109 @@
+{
+ "title": "Interrupts and high-speed counters",
+ "summary": "Interrupts let a PLC react to an event immediately instead of waiting for the next scan, and high-speed counters count fast pulses in hardware.",
+ "why_it_matters": "Cutting to length, registration marks and encoders are too fast for normal scan-based logic.",
+ "key_points": [
+  "A normal input is read once per scan, so a 2 ms pulse can be missed in a 10 ms scan.",
+  "An input interrupt runs a small program the moment the input changes.",
+  "A timed interrupt runs a program at a fixed interval, such as every 10 ms.",
+  "High-speed counters count encoder pulses at many kHz and can compare against a target in hardware."
+ ],
+ "field_example": {
+  "scenario": "A cutter must cut a film every 500 mm using an encoder on the feed roller.",
+  "steps": [
+   "Wire encoder A/B channels to the PLC high-speed counter inputs.",
+   "Set the compare value equal to the pulses for 500 mm.",
+   "On reaching it, fire the cutter output and reset the count."
+  ]
+ },
+ "numbers": {
+  "title": "Pulses per length",
+  "working": [
+   "Encoder 1000 pulses per revolution, roller circumference 250 mm",
+   "500 mm = 2 revolutions = 2000 pulses"
+  ],
+  "result": "Each pulse is 0.25 mm, so the cut length resolution is 0.25 mm."
+ },
+ "mistakes": [
+  {
+   "mistake": "Wiring the encoder to an ordinary input",
+   "fix": "Use the dedicated high-speed inputs listed in the manual."
+  },
+  {
+   "mistake": "Writing long programs inside an interrupt",
+   "fix": "Keep interrupt code short; do heavy work in the main program."
+  }
+ ],
+ "pro_tip": "Use shielded, twisted-pair cable for encoders and keep it away from motor cables, or you will count noise.",
+ "quiz": [
+  {
+   "q": "Why use an interrupt?",
+   "options": [
+    "Save memory",
+    "React without waiting for the scan",
+    "Make the HMI faster",
+    "Reduce wiring"
+   ],
+   "answer": 1,
+   "why": "Interrupts run immediately when the event occurs."
+  },
+  {
+   "q": "Encoder 1000 PPR on a 200 mm roller: one pulse =",
+   "options": [
+    "0.2 mm",
+    "2 mm",
+    "5 mm",
+    "0.02 mm"
+   ],
+   "answer": 0,
+   "why": "200 ÷ 1000 = 0.2 mm."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Interrupts",
+   "meaning": "Events that pause the main program to run a short special routine at once."
+  },
+  {
+   "term": "high-speed counters",
+   "meaning": "Hardware counters for fast pulses, independent of scan time."
+  },
+  {
+   "term": "timed interrupt",
+   "meaning": "A routine called at a fixed time interval."
+  },
+  {
+   "term": "encoder",
+   "meaning": "A sensor that gives pulses as a shaft turns."
+  },
+  {
+   "term": "A/B channels",
+   "meaning": "Two encoder signals offset by 90° that show direction."
+  },
+  {
+   "term": "compare value",
+   "meaning": "Target count at which the counter triggers an action."
+  },
+  {
+   "term": "registration marks",
+   "meaning": "Printed marks used to line up cutting or printing."
+  }
+ ],
+ "try_today": "Calculate pulses per millimetre for an encoder and roller on any machine you know.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 53,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Interrupt programming and high-speed counter programming"
+}

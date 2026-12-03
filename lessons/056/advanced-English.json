@@ -1,0 +1,109 @@
+{
+ "title": "Designing a reusable PLC function block library",
+ "summary": "Build a versioned library of device and module FBs with a standard interface, encapsulated state, diagnostics and HMI faceplates, and structure programs in layers above it.",
+ "why_it_matters": "A good library makes every machine consistent, cuts engineering time and lets any engineer maintain any line.",
+ "key_points": [
+  "Standard interface: commands (Auto/Manual, Start, Stop, Reset), status (Running, Fault, Interlocked), and a fault code integer.",
+  "Encapsulate: no global writes inside FBs; pass I/O and settings via pins or InOut UDTs.",
+  "Layer the program: I/O mapping → device FBs (motor, valve) → unit/module logic → sequence → HMI interface.",
+  "Version the library; changing an FB interface forces re-download, so plan changes and keep backward compatibility."
+ ],
+ "field_example": {
+  "scenario": "Three engineers write motors three different ways on one plant.",
+  "steps": [
+   "Define one Motor FB with standard interface and alarm codes.",
+   "Pair it with one HMI faceplate bound to a UDT.",
+   "Release as library v1.0 and refactor lines during planned stops."
+  ]
+ },
+ "numbers": {
+  "title": "Engineering hours",
+  "working": [
+   "Without library: 2 h per motor × 120 motors = 240 h",
+   "With library: 40 h to build + 0.3 h × 120 = 76 h"
+  ],
+  "result": "The library pays back on the first project and saves more on each one after."
+ },
+ "mistakes": [
+  {
+   "mistake": "Changing FB interface on a running plant without planning",
+   "fix": "Add optional pins at the end; schedule download in a planned stop."
+  },
+  {
+   "mistake": "Hiding interlocks deep inside device FBs",
+   "fix": "Expose an Interlock input and show its source on the faceplate."
+  }
+ ],
+ "pro_tip": "Give every FB an 'Interlocked by' output text or code; operators then see why a device will not start without calling you.",
+ "quiz": [
+  {
+   "q": "Why avoid global writes inside FBs?",
+   "options": [
+    "Speed",
+    "Hidden coupling breaks reuse",
+    "Memory",
+    "Licence"
+   ],
+   "answer": 1,
+   "why": "Global writes make instances interfere with each other."
+  },
+  {
+   "q": "Correct program layering bottom-up:",
+   "options": [
+    "Sequence → I/O → device",
+    "I/O mapping → device FBs → unit logic → sequence",
+    "HMI → I/O → sequence",
+    "Device → HMI → I/O"
+   ],
+   "answer": 1,
+   "why": "Each layer uses only the one below it."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "library",
+   "meaning": "A managed set of reusable blocks and data types."
+  },
+  {
+   "term": "faceplates",
+   "meaning": "Standard HMI pop-ups showing a device's status and controls."
+  },
+  {
+   "term": "Encapsulate",
+   "meaning": "Keeping a block's internal data private and accessed only through its interface."
+  },
+  {
+   "term": "InOut",
+   "meaning": "A block pin passed by reference, so the block can read and write it."
+  },
+  {
+   "term": "UDT",
+   "meaning": "User-defined data type grouping related variables."
+  },
+  {
+   "term": "backward compatibility",
+   "meaning": "New versions still work with code written for old ones."
+  },
+  {
+   "term": "refactor",
+   "meaning": "Restructuring code without changing what it does."
+  }
+ ],
+ "try_today": "Write the full interface (inputs, outputs, InOut, fault codes) for a standard Motor FB.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 56,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Function blocks and reusable PLC code structure"
+}

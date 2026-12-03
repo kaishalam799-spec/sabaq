@@ -1,0 +1,105 @@
+{
+ "title": "Function blocks and reusable PLC code",
+ "summary": "A function block is a reusable piece of logic with inputs, outputs and its own memory, so you write a motor or valve once and use it many times.",
+ "why_it_matters": "Reusable blocks make programs shorter, consistent and much faster to fault-find.",
+ "key_points": [
+  "A function (FC/FUN) has no memory; same inputs always give the same output.",
+  "A function block (FB) has memory, so each copy (instance) keeps its own timers and states.",
+  "Example: one Motor FB with Start, Stop, Overload inputs and Run, Fault outputs, used for 20 motors.",
+  "Fix a bug once in the FB and every motor gets the fix."
+ ],
+ "field_example": {
+  "scenario": "A line has 15 conveyors that all need start, stop, overload alarm and run hours.",
+  "steps": [
+   "Write one Conveyor FB with those inputs, outputs and a run-hour counter.",
+   "Create 15 instances, one per conveyor.",
+   "Connect each instance to its own I/O."
+  ]
+ },
+ "numbers": {
+  "title": "Lines of logic saved",
+  "working": [
+   "Each conveyor written separately: 12 rungs × 15 = 180 rungs",
+   "FB: 12 rungs once + 15 calls = 27 rungs"
+  ],
+  "result": "About 85% less logic to write and check."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using one FB instance for two motors",
+   "fix": "Every motor needs its own instance."
+  },
+  {
+   "mistake": "Using global addresses inside the FB",
+   "fix": "Pass everything in and out through the block's pins."
+  }
+ ],
+ "pro_tip": "Name instances after the equipment tag, like CV101_Motor, so they match drawings and HMI.",
+ "quiz": [
+  {
+   "q": "What does an FB have that a function does not?",
+   "options": [
+    "Inputs",
+    "Memory (instance data)",
+    "Outputs",
+    "A name"
+   ],
+   "answer": 1,
+   "why": "FB instances store their state between scans."
+  },
+  {
+   "q": "15 motors using one Motor FB need how many instances?",
+   "options": [
+    "1",
+    "5",
+    "15",
+    "30"
+   ],
+   "answer": 2,
+   "why": "One instance per motor."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "function block",
+   "meaning": "Reusable logic with its own memory for each use."
+  },
+  {
+   "term": "FB",
+   "meaning": "Short for function block."
+  },
+  {
+   "term": "FC/FUN",
+   "meaning": "A function: reusable logic without memory."
+  },
+  {
+   "term": "instance",
+   "meaning": "One copy of an FB with its own data."
+  },
+  {
+   "term": "run hours",
+   "meaning": "Total running time of a machine, used for maintenance."
+  },
+  {
+   "term": "pins",
+   "meaning": "The input and output connections of a block."
+  }
+ ],
+ "try_today": "List the inputs and outputs a Valve FB would need: open, close, feedback, alarm.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 56,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Function blocks and reusable PLC code structure"
+}

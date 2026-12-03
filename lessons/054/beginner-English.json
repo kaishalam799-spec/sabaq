@@ -1,0 +1,105 @@
+{
+ "title": "PLC diagnostics, online monitoring and simulation",
+ "summary": "Go online with the PLC software to watch live values, read the error log, and test programs on a simulator before touching a real machine.",
+ "why_it_matters": "Online monitoring is the fastest way to find why an output is off, and simulation prevents crashes from untested changes.",
+ "key_points": [
+  "PLC status LEDs: RUN (running), ERR or ERROR (fault), BAT (battery low).",
+  "Monitor mode shows contacts and coils lit when true, and live register values.",
+  "The diagnostics or error history shows fault codes with time stamps.",
+  "Simulators such as GX Simulator or PLCSIM run your program on the PC with no hardware."
+ ],
+ "field_example": {
+  "scenario": "A pump does not start although the operator presses start on the HMI.",
+  "steps": [
+   "Go online and open the pump rung in monitor mode.",
+   "Find the open contact, for example a low-level interlock.",
+   "Check that sensor in the field."
+  ]
+ },
+ "numbers": {
+  "title": "Battery life check",
+  "working": [
+   "PLC battery lasts about 5 years; installed 2021",
+   "2021 + 5 = 2026: due for replacement now"
+  ],
+  "result": "Replace before the BAT LED comes on to avoid losing retained data."
+ },
+ "mistakes": [
+  {
+   "mistake": "Forcing an input and forgetting to remove it",
+   "fix": "Note every force and clear all forces before leaving."
+  },
+  {
+   "mistake": "Editing online without a backup",
+   "fix": "Upload and save the program before any change."
+  }
+ ],
+ "pro_tip": "Before blaming the program, check the input LED on the card; if the LED is off, the problem is in the field.",
+ "quiz": [
+  {
+   "q": "Which LED warns of a low memory battery?",
+   "options": [
+    "RUN",
+    "BAT",
+    "ERR",
+    "PWR"
+   ],
+   "answer": 1,
+   "why": "BAT lights when the battery voltage is low."
+  },
+  {
+   "q": "Best way to test a new sequence safely?",
+   "options": [
+    "On the live machine",
+    "In a simulator first",
+    "Only on paper",
+    "With forces"
+   ],
+   "answer": 1,
+   "why": "A simulator tests logic with no risk to people or machine."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Monitor mode",
+   "meaning": "Online view showing live program states."
+  },
+  {
+   "term": "error history",
+   "meaning": "PLC log of faults with time and code."
+  },
+  {
+   "term": "GX Simulator",
+   "meaning": "Mitsubishi software that runs PLC programs on a PC."
+  },
+  {
+   "term": "PLCSIM",
+   "meaning": "Siemens PLC simulation software."
+  },
+  {
+   "term": "Forcing",
+   "meaning": "Overriding an input or output value from the software."
+  },
+  {
+   "term": "online",
+   "meaning": "Connected live to a running PLC."
+  }
+ ],
+ "try_today": "Open a PLC program in a simulator and watch a timer count in monitor mode.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 54,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC diagnostics, online monitoring and simulation"
+}

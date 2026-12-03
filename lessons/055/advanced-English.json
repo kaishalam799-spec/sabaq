@@ -1,0 +1,117 @@
+{
+ "title": "Choosing and combining IEC 61131-3 languages",
+ "summary": "Use each IEC 61131-3 language where it is strongest, write ST that is readable and scan-safe, and use SFC with clear action qualifiers and step supervision.",
+ "why_it_matters": "Language choice affects maintainability, online-edit options and the time maintenance needs to find a fault.",
+ "key_points": [
+  "ST: loops must be bounded; a FOR over 10,000 elements can blow the watchdog; prefer CASE for state machines.",
+  "FBD suits continuous control (PID, scaling, filters) and safety PLC logic with certified blocks.",
+  "SFC action qualifiers: N (while active), S/R (stored/reset), P (pulse), L/D (time-limited/delayed); know them before editing.",
+  "IL (Instruction List) is deprecated in IEC 61131-3 edition 3; migrate it when modernising."
+ ],
+ "field_example": {
+  "scenario": "A 2000-entry recipe search in ST causes a watchdog fault.",
+  "steps": [
+   "Find the unbounded WHILE loop searching the array.",
+   "Split the search across scans, 200 entries per scan.",
+   "Or use an index lookup table keyed by recipe number."
+  ]
+ },
+ "numbers": {
+  "title": "Loop cost against watchdog",
+  "working": [
+   "Loop body ≈ 0.5 µs × 10,000 iterations = 5 ms",
+   "Normal scan 8 ms + 5 ms = 13 ms; watchdog 200 ms OK, but cycle-time budget 10 ms exceeded"
+  ],
+  "result": "Even without a watchdog trip, long loops cause jitter in time-critical logic."
+ },
+ "mistakes": [
+  {
+   "mistake": "Writing timers inside IF blocks in ST",
+   "fix": "Call timer FB instances every scan; only change IN inside IF."
+  },
+  {
+   "mistake": "Using S qualifier in SFC without a matching R",
+   "fix": "Pair each stored action with a reset or use N."
+  }
+ ],
+ "pro_tip": "Agree a site coding standard (naming, language per task, comment rules) before the project; PLCopen coding guidelines are a solid base.",
+ "quiz": [
+  {
+   "q": "Why must timer FBs be called every scan in ST?",
+   "options": [
+    "Save memory",
+    "They only update when called",
+    "Faster output",
+    "To reset"
+   ],
+   "answer": 1,
+   "why": "If not called, elapsed time does not update correctly."
+  },
+  {
+   "q": "SFC qualifier N means:",
+   "options": [
+    "Action runs while step is active",
+    "Pulse once",
+    "Stored",
+    "Delayed"
+   ],
+   "answer": 0,
+   "why": "N = non-stored, active only during the step."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 61131-3",
+   "meaning": "Standard defining PLC languages and software model."
+  },
+  {
+   "term": "ST",
+   "meaning": "Structured Text, a high-level text language."
+  },
+  {
+   "term": "CASE",
+   "meaning": "ST statement selecting code by an integer value, ideal for states."
+  },
+  {
+   "term": "FBD",
+   "meaning": "Function Block Diagram, a graphical signal-flow language."
+  },
+  {
+   "term": "SFC",
+   "meaning": "Sequential Function Chart, steps and transitions with actions."
+  },
+  {
+   "term": "action qualifiers",
+   "meaning": "Letters in SFC that define how and when an action runs."
+  },
+  {
+   "term": "IL",
+   "meaning": "Instruction List, an assembler-like language now deprecated."
+  },
+  {
+   "term": "watchdog",
+   "meaning": "CPU timer that faults the PLC if a scan takes too long."
+  },
+  {
+   "term": "PLCopen",
+   "meaning": "Organisation publishing PLC software standards such as motion blocks and coding guidelines."
+  }
+ ],
+ "try_today": "Rewrite a small sequence as an ST CASE statement and compare readability with the ladder version.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 55,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Structured Text, Function Block Diagram and Sequential Function Chart"
+}

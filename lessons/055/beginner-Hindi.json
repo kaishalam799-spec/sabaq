@@ -1,0 +1,105 @@
+{
+ "title": "Structured Text, FBD और SFC",
+ "summary": "लैडर के अलावा IEC 61131-3 में गणित के लिए Structured Text, सिग्नल फ़्लो के लिए Function Block Diagram और स्टेप sequence के लिए Sequential Function Chart भी हैं।",
+ "why_it_matters": "आजकल PLC प्रोग्राम में कई भाषाएँ मिली होती हैं, इसलिए मशीन संभालने के लिए सब पढ़ना आना चाहिए।",
+ "key_points": [
+  "Structured Text (ST) कोड जैसा दिखता है: IF Level > 80 THEN Pump := FALSE; END_IF;",
+  "Function Block Diagram (FBD) बॉक्स को लाइन से जोड़ता है, एनालॉग और PID लॉजिक के लिए अच्छा।",
+  "Sequential Function Chart (SFC) स्टेप और ट्रांज़िशन बनाता है, मशीन sequence के लिए अच्छा।",
+  "Ladder (LD) अभी भी सिंपल ऑन/ऑफ़ लॉजिक के लिए सबसे अच्छा, जिसे इलेक्ट्रीशियन पढ़ते हैं।"
+ ],
+ "field_example": {
+  "scenario": "चार सेंसर से टैंक का औसत तापमान चाहिए।",
+  "steps": [
+   "ST में लिखें: Avg := (T1 + T2 + T3 + T4) / 4.0;",
+   "उसी ST ब्लॉक में Avg की setpoint से तुलना करें।",
+   "मोटर स्टार्ट-स्टॉप लॉजिक इलेक्ट्रीशियन के लिए लैडर में रहने दें।"
+  ]
+ },
+ "numbers": {
+  "title": "एक लॉजिक, अलग आकार",
+  "working": [
+   "4 REAL वैल्यू का औसत: लैडर में 3 ADD + 1 DIV बॉक्स",
+   "ST में 1 लाइन"
+  ],
+  "result": "गणित के लिए ST और सिंपल इंटरलॉक के लिए लैडर लें।"
+ },
+ "mistakes": [
+  {
+   "mistake": "ST में असाइनमेंट के लिए := की जगह =",
+   "fix": "ST में := असाइन करता है और = तुलना।"
+  },
+  {
+   "mistake": "पूरी मशीन एक बड़े ST ब्लॉक में लिखना",
+   "fix": "साफ़ नाम वाले छोटे ब्लॉक में बाँटें।"
+  }
+ ],
+ "pro_tip": "शक हो तो वह भाषा चुनें जिसे उस साइट की मेंटेनेंस टीम रात 3 बजे पढ़ सके।",
+ "quiz": [
+  {
+   "q": "स्टेप sequence के लिए सबसे अच्छी भाषा?",
+   "options": [
+    "ST",
+    "FBD",
+    "SFC",
+    "IL"
+   ],
+   "answer": 2,
+   "why": "SFC सीधे स्टेप और ट्रांज़िशन बनाता है।"
+  },
+  {
+   "q": "ST में := का मतलब:",
+   "options": [
+    "तुलना",
+    "असाइन",
+    "जोड़",
+    "कमेंट"
+   ],
+   "answer": 1,
+   "why": ":= वेरिएबल में वैल्यू लिखता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 61131-3",
+   "meaning": "PLC प्रोग्रामिंग भाषाएँ तय करने वाला अंतरराष्ट्रीय मानक।"
+  },
+  {
+   "term": "Structured Text",
+   "meaning": "Pascal जैसी टेक्स्ट PLC भाषा।"
+  },
+  {
+   "term": "Function Block Diagram",
+   "meaning": "जुड़े फ़ंक्शन बॉक्स वाली ग्राफ़िकल भाषा।"
+  },
+  {
+   "term": "Sequential Function Chart",
+   "meaning": "स्टेप और ट्रांज़िशन वाली ग्राफ़िकल भाषा।"
+  },
+  {
+   "term": "Ladder",
+   "meaning": "रिले सर्किट पर आधारित ग्राफ़िकल PLC भाषा।"
+  },
+  {
+   "term": "setpoint",
+   "meaning": "वह चाही गई वैल्यू जिस तक कंट्रोल लूप पहुँचना चाहता है।"
+  }
+ ],
+ "try_today": "एक सिंपल स्टार्ट-स्टॉप rung को काग़ज़ पर Structured Text में लिखें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 55,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "PLC",
+ "topic": "Structured Text, Function Block Diagram and Sequential Function Chart"
+}

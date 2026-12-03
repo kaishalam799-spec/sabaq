@@ -1,0 +1,109 @@
+{
+ "title": "Structured PLC diagnostics and virtual commissioning",
+ "summary": "Diagnose systematically from CPU diagnostics, module status and cross-references, manage online changes and forces under control, and use simulation and virtual commissioning to test before site.",
+ "why_it_matters": "Disciplined diagnostics and simulation cut commissioning time by weeks and stop unreviewed online edits from causing incidents.",
+ "key_points": [
+  "Use cross-reference and 'find where written' to locate every write to a misbehaving bit, especially double coils.",
+  "Trace/sampling tools (GX Works3 data logging, TIA Trace) capture fast signal sequences that monitor mode cannot show.",
+  "Control online edits: management-of-change log, compare offline vs online before and after, forces visible on HMI.",
+  "Virtual commissioning: PLC simulator linked to a 3D or behavioural model (e.g. Mitsubishi Gemini, Siemens NX MCD, Factory I/O)."
+ ],
+ "field_example": {
+  "scenario": "A diverter fires late about once every 200 products.",
+  "steps": [
+   "Set up a trigger-based trace on sensor, step and output bits.",
+   "Capture several events and check scan time at the moment.",
+   "Find HMI-triggered recipe copy spiking scan; move it to a cyclic task."
+  ]
+ },
+ "numbers": {
+  "title": "Commissioning time saved",
+  "working": [
+   "Typical site debug: 15 days; virtual commissioning finds about 60% of logic faults earlier",
+   "Saving ≈ 15 × 0.6 = 9 days of site time per line"
+  ],
+  "result": "Simulation pays back even on mid-sized machines when site days are expensive."
+ },
+ "mistakes": [
+  {
+   "mistake": "Leaving forces active after commissioning",
+   "fix": "Alarm on 'forces active' and include it in handover checks."
+  },
+  {
+   "mistake": "Online edits without uploading a fresh backup",
+   "fix": "Upload, compare and archive with date before and after edits."
+  }
+ ],
+ "pro_tip": "Build an I/O simulation routine (disabled in production) that mimics cylinders and sensors; it lets you test sequences on the bench.",
+ "quiz": [
+  {
+   "q": "Best tool to catch a 5 ms glitch between scans?",
+   "options": [
+    "Monitor mode",
+    "Trace / data sampling",
+    "Cross-reference",
+    "Error history"
+   ],
+   "answer": 1,
+   "why": "Trace records values every scan or at fixed intervals."
+  },
+  {
+   "q": "Virtual commissioning tests the PLC program against:",
+   "options": [
+    "Real machine",
+    "A simulated machine model",
+    "Paper drawings",
+    "HMI only"
+   ],
+   "answer": 1,
+   "why": "A model reproduces machine behaviour before hardware exists."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "cross-reference",
+   "meaning": "List of every place a tag or address is used in a program."
+  },
+  {
+   "term": "Trace",
+   "meaning": "Recording selected values over time at scan or fixed intervals."
+  },
+  {
+   "term": "management-of-change",
+   "meaning": "A formal process for reviewing and recording changes."
+  },
+  {
+   "term": "Virtual commissioning",
+   "meaning": "Testing control software against a simulated machine before site."
+  },
+  {
+   "term": "Factory I/O",
+   "meaning": "A 3D factory simulation that connects to real or simulated PLCs."
+  },
+  {
+   "term": "cyclic task",
+   "meaning": "Program part executed at a fixed time interval."
+  },
+  {
+   "term": "forces",
+   "meaning": "Manual overrides of I/O values from the programming software."
+  }
+ ],
+ "try_today": "Set up a trace on three signals in any PLC software or simulator and capture one cycle.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 54,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC diagnostics, online monitoring and simulation"
+}

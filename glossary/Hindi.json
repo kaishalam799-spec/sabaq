@@ -54,6 +54,11 @@
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
   "lesson": 1
  },
+ "a/b channels": {
+  "term": "A/B channels",
+  "meaning": "90° के अंतर वाले दो एनकोडर सिग्नल जो दिशा बताते हैं।",
+  "lesson": 53
+ },
  "aborted": {
   "term": "Aborted",
   "meaning": "असामान्य स्टॉप के बाद की PackML स्टेट जिसे क्लियर और रीसेट चाहिए।",
@@ -103,6 +108,11 @@
   "term": "Acceleration time",
   "meaning": "ड्राइव को 0 से मैक्स फ़्रीक्वेंसी तक पहुँचने में लगने वाला समय।",
   "lesson": 42
+ },
+ "action qualifiers": {
+  "term": "action qualifiers",
+  "meaning": "SFC के अक्षर जो तय करते हैं एक्शन कैसे और कब चले।",
+  "lesson": 55
  },
  "active front end": {
   "term": "Active front end",
@@ -278,6 +288,11 @@
   "term": "backstop",
   "meaning": "एक-दिशा डिवाइस जो ढलान वाले कन्वेयर को उल्टा चलने से रोकता है।",
   "lesson": 33
+ },
+ "backward compatibility": {
+  "term": "backward compatibility",
+  "meaning": "नया वर्ज़न पुराने के लिए लिखे कोड के साथ भी चले।",
+  "lesson": 56
  },
  "ball screw": {
   "term": "Ball screw",
@@ -484,6 +499,11 @@
   "meaning": "ड्राइव की PWM स्विचिंग फ़्रीक्वेंसी, आमतौर पर 2–16 kHz।",
   "lesson": 16
  },
+ "case": {
+  "term": "CASE",
+  "meaning": "इंटीजर वैल्यू से कोड चुनने वाला ST स्टेटमेंट, स्टेट के लिए आदर्श।",
+  "lesson": 55
+ },
  "cat iii": {
   "term": "CAT III",
   "meaning": "पैनल और फ़िक्स्ड उपकरण जैसे डिस्ट्रीब्यूशन-लेवल माप के लिए मीटर की सुरक्षा कैटेगरी।",
@@ -614,6 +634,11 @@
   "meaning": "एक वैल्यू बराबर, बड़ी या छोटी है यह जाँचने वाले इंस्ट्रक्शन।",
   "lesson": 51
  },
+ "compare value": {
+  "term": "compare value",
+  "meaning": "वह लक्ष्य गिनती जिस पर काउंटर एक्शन चलाता है।",
+  "lesson": 53
+ },
  "contactor": {
   "term": "contactor",
   "meaning": "बिजली से चलने वाला स्विच जो मोटर चालू-बंद करता है।",
@@ -729,6 +754,11 @@
   "meaning": "Siemens का OB30–OB38 जैसा block जो तय अंतराल पर, जैसे हर 5 ms, चलता है। PID और समय-संवेदनशील लॉजिक के लिए इस्तेमाल होता है।",
   "lesson": 48
  },
+ "cyclic task": {
+  "term": "cyclic task",
+  "meaning": "तय समय अंतराल पर चलने वाला प्रोग्राम हिस्सा।",
+  "lesson": 54
+ },
  "d-q frame": {
   "term": "d-q frame",
   "meaning": "रोटर के साथ घूमता रेफ़रेंस फ़्रेम, जिसमें करंट DC मान जैसे दिखते हैं।",
@@ -843,6 +873,16 @@
   "term": "Device tags",
   "meaning": "-K12 या -Q3 जैसे छोटे कोड जो ड्रॉइंग और पैनल में हर डिवाइस को पहचानते हैं।",
   "lesson": 19
+ },
+ "dhscs": {
+  "term": "DHSCS",
+  "meaning": "Mitsubishi हाई-स्पीड काउंटर compare-set इंस्ट्रक्शन जो तुरंत आउटपुट ऑन करता है।",
+  "lesson": 53
+ },
+ "di/ei": {
+  "term": "DI/EI",
+  "meaning": "Mitsubishi के इंटरप्ट बंद और चालू करने वाले इंस्ट्रक्शन।",
+  "lesson": 53
  },
  "diffuse": {
   "term": "diffuse",
@@ -999,6 +1039,11 @@
   "meaning": "Electromagnetic interference, अनचाहा बिजली का नॉइज़ जो इलेक्ट्रॉनिक उपकरण को परेशान करता है।",
   "lesson": 17
  },
+ "encapsulate": {
+  "term": "Encapsulate",
+  "meaning": "ब्लॉक का अंदरूनी डेटा निजी रखना, सिर्फ़ इंटरफ़ेस से पहुँच।",
+  "lesson": 56
+ },
  "encoder": {
   "term": "encoder",
   "meaning": "मोटर शाफ़्ट पर सेंसर जो पोज़िशन या स्पीड बताता है।",
@@ -1033,6 +1078,11 @@
   "term": "error budget",
   "meaning": "कुल माप सटीकता का अनुमान लगाने के लिए सारे गलती स्रोतों को जोड़ने वाली टेबल।",
   "lesson": 13
+ },
+ "error history": {
+  "term": "error history",
+  "meaning": "समय और कोड के साथ फ़ॉल्ट का PLC लॉग।",
+  "lesson": 54
  },
  "esl": {
   "term": "ESL",
@@ -1079,6 +1129,16 @@
   "meaning": "थर्मोकपल से मिलती धातु की केबल जो सिग्नल इंस्ट्रूमेंट तक ले जाती है।",
   "lesson": 37
  },
+ "faceplates": {
+  "term": "faceplates",
+  "meaning": "डिवाइस की स्थिति और कंट्रोल दिखाने वाले स्टैंडर्ड HMI पॉप-अप।",
+  "lesson": 56
+ },
+ "factory i/o": {
+  "term": "Factory I/O",
+  "meaning": "असली या सिम्युलेटेड PLC से जुड़ने वाला 3D फ़ैक्ट्री सिमुलेशन।",
+  "lesson": 54
+ },
  "fail-safe bias": {
   "term": "fail-safe bias",
   "meaning": "pull-up और pull-down रेज़िस्टर की जोड़ी जो खाली बस को तय हालत में रखती है। इसके बिना, जब कोई डिवाइस नहीं भेज रहा, रिसीवर नॉइज़ को डेटा समझ सकता है।",
@@ -1123,6 +1183,21 @@
   "term": "fault-loop impedance",
   "meaning": "फ़ॉल्ट करंट के पूरे रास्ते का impedance, Zs। यही तय करता है कि कितना करंट बहेगा और सुरक्षा समय पर ट्रिप होगी या नहीं।",
   "lesson": 6
+ },
+ "fb": {
+  "term": "FB",
+  "meaning": "Function block का छोटा नाम।",
+  "lesson": 56
+ },
+ "fbd": {
+  "term": "FBD",
+  "meaning": "Function Block Diagram, ग्राफ़िकल सिग्नल-फ़्लो भाषा।",
+  "lesson": 55
+ },
+ "fc/fun": {
+  "term": "FC/FUN",
+  "meaning": "फ़ंक्शन: बिना मेमोरी वाला दोबारा इस्तेमाल लॉजिक।",
+  "lesson": 56
  },
  "fc03": {
   "term": "FC03",
@@ -1199,6 +1274,11 @@
   "meaning": "मास्टर की स्पीड, अक्सर रेशियो के साथ, कॉपी करने वाली ड्राइव।",
   "lesson": 45
  },
+ "forces": {
+  "term": "forces",
+  "meaning": "प्रोग्रामिंग सॉफ़्टवेयर से I/O वैल्यू का मैनुअल ओवरराइड।",
+  "lesson": 54
+ },
  "fr configurator2": {
   "term": "FR Configurator2",
   "meaning": "ड्राइव सेटअप, मॉनिटर और बैकअप के लिए Mitsubishi PC सॉफ़्टवेयर।",
@@ -1218,6 +1298,16 @@
   "term": "full-load current",
   "meaning": "रेटेड पावर पर मोटर का करंट, नेमप्लेट पर छपा होता है।",
   "lesson": 24
+ },
+ "function block": {
+  "term": "function block",
+  "meaning": "हर इस्तेमाल के लिए अपनी मेमोरी वाला दोबारा इस्तेमाल होने वाला लॉजिक।",
+  "lesson": 56
+ },
+ "function block diagram": {
+  "term": "Function Block Diagram",
+  "meaning": "जुड़े फ़ंक्शन बॉक्स वाली ग्राफ़िकल भाषा।",
+  "lesson": 55
  },
  "fuse": {
   "term": "fuse",
@@ -1258,6 +1348,11 @@
   "term": "ground loops",
   "meaning": "कई अर्थ बिंदुओं से बने अनचाहे करंट रास्ते जो सिग्नल में त्रुटि जोड़ते हैं।",
   "lesson": 37
+ },
+ "gx simulator": {
+  "term": "GX Simulator",
+  "meaning": "PC पर PLC प्रोग्राम चलाने वाला Mitsubishi सॉफ़्टवेयर।",
+  "lesson": 54
  },
  "h-bridge": {
   "term": "H-bridge",
@@ -1316,8 +1411,8 @@
  },
  "high-speed counters": {
   "term": "high-speed counters",
-  "meaning": "स्कैन टाइम से अलग पल्स गिनने वाले हार्डवेयर काउंटर।",
-  "lesson": 50
+  "meaning": "स्कैन टाइम से अलग तेज़ पल्स गिनने वाले हार्डवेयर काउंटर।",
+  "lesson": 53
  },
  "hmi": {
   "term": "HMI",
@@ -1348,6 +1443,11 @@
   "term": "homing",
   "meaning": "मशीन को ज्ञात शुरुआती पोज़िशन पर लौटाना।",
   "lesson": 52
+ },
+ "hsc": {
+  "term": "HSC",
+  "meaning": "High-speed counter: हार्डवेयर पल्स काउंटर।",
+  "lesson": 53
  },
  "htl": {
   "term": "HTL",
@@ -1434,6 +1534,11 @@
   "meaning": "PLC हार्डवेयर स्टैंडर्ड, जो 24 V DC टॉलरेंस और डिजिटल इनपुट थ्रेशोल्ड तय करता है।",
   "lesson": 2
  },
+ "iec 61131-3": {
+  "term": "IEC 61131-3",
+  "meaning": "PLC प्रोग्रामिंग भाषाएँ तय करने वाला अंतरराष्ट्रीय मानक।",
+  "lesson": 55
+ },
  "iec 61439": {
   "term": "IEC 61439",
   "meaning": "लो-वोल्टेज स्विचगियर और कंट्रोलगियर असेंबली का स्टैंडर्ड, तापमान वृद्धि जाँच सहित।",
@@ -1463,6 +1568,11 @@
   "term": "IGBTs",
   "meaning": "Insulated-Gate Bipolar Transistor, VFD, सर्वो ड्राइव और इन्वर्टर में लगने वाले हाई-वोल्टेज पावर स्विच।",
   "lesson": 16
+ },
+ "il": {
+  "term": "IL",
+  "meaning": "Instruction List, असेंबलर जैसी भाषा जो अब हटाई जा रही है।",
+  "lesson": 55
  },
  "inching": {
   "term": "Inching",
@@ -1504,6 +1614,11 @@
   "meaning": "लोड inertia ÷ मोटर रोटर inertia; ट्यूनिंग स्थिरता पर असर डालता है।",
   "lesson": 31
  },
+ "inout": {
+  "term": "InOut",
+  "meaning": "रेफ़रेंस से दिया गया ब्लॉक पिन, जिसे ब्लॉक पढ़-लिख सकता है।",
+  "lesson": 56
+ },
  "input card": {
   "term": "input card",
   "meaning": "PLC का वह मॉड्यूल जिससे फ़ील्ड के तार जुड़ते हैं। इसका common टर्मिनल तय करता है कि यह sinking है या sourcing।",
@@ -1533,6 +1648,11 @@
   "term": "inrush VA",
   "meaning": "Contactor कॉइल के खिंचते समय ली गई ऊँची apparent पावर, जो बाद में holding VA तक गिरती है।",
   "lesson": 20
+ },
+ "instance": {
+  "term": "instance",
+  "meaning": "अपने डेटा के साथ FB की एक कॉपी।",
+  "lesson": 56
  },
  "instrumentation amplifier": {
   "term": "instrumentation amplifier",
@@ -1578,6 +1698,11 @@
   "term": "interrupt input",
   "meaning": "ऐसा इनपुट जो PLC को साधारण scan रोककर तुरंत एक छोटा प्रोग्राम चलाने पर मजबूर करता है। जब scan time से तेज़ प्रतिक्रिया चाहिए, तब काम आता है।",
   "lesson": 48
+ },
+ "interrupts": {
+  "term": "Interrupts",
+  "meaning": "घटनाएँ जो मुख्य प्रोग्राम रोककर तुरंत छोटा खास रूटीन चलाती हैं।",
+  "lesson": 53
  },
  "inverter": {
   "term": "inverter",
@@ -1664,10 +1789,20 @@
   "meaning": "Apparent ऊर्जा। kVAh पर बिलिंग कम power factor की क़ीमत अपने आप वसूलती है, क्योंकि तब kVAh, kWh से ज़्यादा होता है।",
   "lesson": 5
  },
+ "ladder": {
+  "term": "Ladder",
+  "meaning": "रिले सर्किट पर आधारित ग्राफ़िकल PLC भाषा।",
+  "lesson": 55
+ },
  "ladder logic": {
   "term": "ladder logic",
   "meaning": "रिले सर्किट जैसी बनी PLC भाषा, दो रेल के बीच rung के साथ।",
   "lesson": 49
+ },
+ "latency": {
+  "term": "latency",
+  "meaning": "इवेंट और रिस्पॉन्स शुरू होने के बीच की देरी।",
+  "lesson": 53
  },
  "lead": {
   "term": "lead",
@@ -1683,6 +1818,11 @@
   "term": "letter codes",
   "meaning": "IEC 81346-2 के एक या दो अक्षर जो डिवाइस को उसके उद्देश्य से वर्गीकृत करते हैं।",
   "lesson": 19
+ },
+ "library": {
+  "term": "library",
+  "meaning": "दोबारा इस्तेमाल होने वाले ब्लॉक और डेटा टाइप का प्रबंधित सेट।",
+  "lesson": 56
  },
  "light-on": {
   "term": "Light-ON",
@@ -1789,6 +1929,11 @@
   "meaning": "ब्रेकर की अस्थायी सेटिंग जो जानबूझकर रखी delay हटाती है, ताकि चालू काम के दौरान फ़ॉल्ट बहुत जल्दी कटे।",
   "lesson": 8
  },
+ "management-of-change": {
+  "term": "management-of-change",
+  "meaning": "बदलाव की समीक्षा और रिकॉर्ड की औपचारिक प्रक्रिया।",
+  "lesson": 54
+ },
  "marshalling": {
   "term": "Marshalling",
   "meaning": "फ़ील्ड केबल और कंट्रोलर I/O के बीच क्रॉस-वायरिंग टर्मिनल क्षेत्र।",
@@ -1858,6 +2003,11 @@
   "term": "MODE",
   "meaning": "मॉनिटर, पैरामीटर और अलार्म स्क्रीन बदलने वाली कीपैड की।",
   "lesson": 46
+ },
+ "monitor mode": {
+  "term": "Monitor mode",
+  "meaning": "लाइव प्रोग्राम स्थिति दिखाने वाला ऑनलाइन व्यू।",
+  "lesson": 54
  },
  "mosfet": {
   "term": "MOSFET",
@@ -2004,6 +2154,11 @@
   "meaning": "तय देरी के बाद आउटपुट ऑन करने वाला टाइमर।",
   "lesson": 50
  },
+ "online": {
+  "term": "online",
+  "meaning": "चलते PLC से लाइव जुड़ा होना।",
+  "lesson": 54
+ },
  "ons": {
   "term": "ONS",
   "meaning": "Rockwell वन-शॉट इंस्ट्रक्शन।",
@@ -2139,6 +2294,11 @@
   "meaning": "सप्लाई का एक फ़ेज़ चला जाना, जिसे single-phasing भी कहते हैं। चलती मोटर तब ज़्यादा करंट लेकर जल सकती है।",
   "lesson": 3
  },
+ "pins": {
+  "term": "pins",
+  "meaning": "ब्लॉक के इनपुट और आउटपुट कनेक्शन।",
+  "lesson": 56
+ },
  "plc": {
   "term": "PLC",
   "meaning": "Programmable Logic Controller, मशीन चलाने के लिए मज़बूत 24 V I/O वाला इंडस्ट्रियल कंट्रोलर।",
@@ -2148,6 +2308,16 @@
   "term": "PLC input",
   "meaning": "PLC का टर्मिनल जो सेंसर से ऑन/ऑफ़ सिग्नल पढ़ता है।",
   "lesson": 34
+ },
+ "plcopen": {
+  "term": "PLCopen",
+  "meaning": "मोशन ब्लॉक और कोडिंग गाइडलाइन जैसे PLC सॉफ़्टवेयर मानक बनाने वाली संस्था।",
+  "lesson": 55
+ },
+ "plcsim": {
+  "term": "PLCSIM",
+  "meaning": "Siemens PLC सिमुलेशन सॉफ़्टवेयर।",
+  "lesson": 54
  },
  "pls/plf": {
   "term": "PLS/PLF",
@@ -2354,6 +2524,11 @@
   "meaning": "Pulse Width Modulation: तेज़ी से ON-OFF करना, जिसमें ON-टाइम का अनुपात औसत पावर तय करता है।",
   "lesson": 16
  },
+ "quadrature": {
+  "term": "quadrature",
+  "meaning": "90° अंतर वाले दो सिग्नल जिनसे दिशा और ज़्यादा resolution मिलता है।",
+  "lesson": 53
+ },
  "r, s, t": {
   "term": "R, S, T",
   "meaning": "थ्री-फ़ेज़ मेन के लिए VFD इनपुट टर्मिनल, जिन्हें L1, L2, L3 भी लिखते हैं।",
@@ -2414,6 +2589,11 @@
   "meaning": "दो धातु पत्तियों वाला काँच का स्विच जो चुंबक के पास बंद होता है।",
   "lesson": 35
  },
+ "refactor": {
+  "term": "refactor",
+  "meaning": "काम बदले बिना कोड का ढाँचा सुधारना।",
+  "lesson": 56
+ },
  "reference designators": {
   "term": "reference designators",
   "meaning": "R5 या U2 जैसे लेबल जो schematic और PCB पर हर पार्ट को अलग पहचान देते हैं।",
@@ -2443,6 +2623,11 @@
   "term": "registers",
   "meaning": "PLC में नंबर रखने वाले मेमोरी वर्ड, जैसे Mitsubishi पर D0।",
   "lesson": 51
+ },
+ "registration marks": {
+  "term": "registration marks",
+  "meaning": "कटिंग या प्रिंटिंग मिलाने के लिए छपे निशान।",
+  "lesson": 53
  },
  "relay": {
   "term": "relay",
@@ -2579,6 +2764,11 @@
   "meaning": "Resistance Temperature Detector, सेंसर जिसका रेज़िस्टेंस तापमान के साथ बढ़ता है।",
   "lesson": 37
  },
+ "run hours": {
+  "term": "run hours",
+  "meaning": "मशीन का कुल चलने का समय, मेंटेनेंस के लिए।",
+  "lesson": 56
+ },
  "rung": {
   "term": "rung",
   "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
@@ -2674,6 +2864,11 @@
   "meaning": "मशीन स्टेप की क्रमबद्ध सूची।",
   "lesson": 52
  },
+ "sequential function chart": {
+  "term": "Sequential Function Chart",
+  "meaning": "स्टेप और ट्रांज़िशन वाली ग्राफ़िकल भाषा।",
+  "lesson": 55
+ },
  "series": {
   "term": "series",
   "meaning": "एक के बाद एक एक ही रास्ते में जुड़ा होना, ताकि सब में एक जैसा करंट बहे। एमीटर हमेशा लोड के series में लगता है।",
@@ -2699,10 +2894,20 @@
   "meaning": "बिट को रीसेट होने तक ऑन रखने वाला इंस्ट्रक्शन।",
   "lesson": 49
  },
+ "setpoint": {
+  "term": "setpoint",
+  "meaning": "वह चाही गई वैल्यू जिस तक कंट्रोल लूप पहुँचना चाहता है।",
+  "lesson": 55
+ },
  "setting dial": {
   "term": "setting dial",
   "meaning": "नंबर बदलने के लिए ड्राइव कीपैड का घूमने वाला नॉब।",
   "lesson": 46
+ },
+ "sfc": {
+  "term": "SFC",
+  "meaning": "Sequential Function Chart, एक्शन वाले स्टेप और ट्रांज़िशन।",
+  "lesson": 55
  },
  "shielded cable": {
   "term": "shielded cable",
@@ -2854,6 +3059,11 @@
   "meaning": "Solid-state relay का छोटा नाम। प्लास्टिक मशीन, ओवन और पैकेजिंग सीलर में हीटर कंट्रोल के लिए खूब लगता है।",
   "lesson": 25
  },
+ "st": {
+  "term": "ST",
+  "meaning": "Structured Text, हाई-लेवल टेक्स्ट भाषा।",
+  "lesson": 55
+ },
  "stall current": {
   "term": "stall current",
   "meaning": "पावर मिलने पर भी न घूमती मोटर का करंट। ड्राइवर को संभालना पड़ने वाला सबसे बड़ा करंट यही है।",
@@ -2938,6 +3148,11 @@
   "term": "strain gauges",
   "meaning": "पतली रेज़िस्टिव पन्नी जिसका रेज़िस्टेंस खिंचने पर बदलता है।",
   "lesson": 39
+ },
+ "structured text": {
+  "term": "Structured Text",
+  "meaning": "Pascal जैसी टेक्स्ट PLC भाषा।",
+  "lesson": 55
  },
  "su": {
   "term": "SU",
@@ -3079,6 +3294,11 @@
   "meaning": "R × C (या L ÷ R), स्टेप के बाद सर्किट को अंतिम वैल्यू के लगभग 63% तक पहुँचने का समय।",
   "lesson": 9
  },
+ "timed interrupt": {
+  "term": "timed interrupt",
+  "meaning": "तय समय अंतराल पर चलने वाला रूटीन।",
+  "lesson": 53
+ },
  "timer": {
   "term": "timer",
   "meaning": "रिले जो तय देरी के बाद स्विच करता है; यहाँ स्टार से डेल्टा बदलता है।",
@@ -3133,6 +3353,11 @@
   "term": "totaliser",
   "meaning": "समय के साथ फ़्लो या प्रोडक्शन जोड़ने वाली वैल्यू।",
   "lesson": 51
+ },
+ "trace": {
+  "term": "Trace",
+  "meaning": "चुनी वैल्यू को स्कैन या तय अंतराल पर समय के साथ रिकॉर्ड करना।",
+  "lesson": 54
  },
  "traceability": {
   "term": "Traceability",
@@ -3219,6 +3444,11 @@
   "meaning": "Universal Asynchronous Receiver-Transmitter, TX और RX और तय baud rate वाला आसान सीरियल लिंक।",
   "lesson": 15
  },
+ "udt": {
+  "term": "UDT",
+  "meaning": "संबंधित वेरिएबल को समूह में रखने वाला यूज़र-डिफ़ाइंड डेटा टाइप।",
+  "lesson": 56
+ },
  "udts": {
   "term": "UDTs",
   "meaning": "संबंधित वैल्यू को एक स्ट्रक्चर में रखने वाले यूज़र-डिफ़ाइंड डेटा टाइप।",
@@ -3273,6 +3503,11 @@
   "term": "VFD",
   "meaning": "Variable Frequency Drive, जो मोटर की स्पीड कंट्रोल करता है। बंद करने के बाद भी अंदर हाई वोल्टेज रखता है।",
   "lesson": 8
+ },
+ "virtual commissioning": {
+  "term": "Virtual commissioning",
+  "meaning": "साइट से पहले सिम्युलेटेड मशीन पर कंट्रोल सॉफ़्टवेयर टेस्ट करना।",
+  "lesson": 54
  },
  "voltage": {
   "term": "Voltage",
@@ -3349,15 +3584,35 @@
   "meaning": "गियर का सेट जो मोटर और लोड के बीच स्पीड घटाता और टॉर्क बढ़ाता है।",
   "lesson": 33
  },
+ "जिटर": {
+  "term": "जिटर",
+  "meaning": "किसी इवेंट के समय में अनचाहा बदलाव।",
+  "lesson": 53
+ },
  "टर्मिनल ब्लॉक": {
   "term": "टर्मिनल ब्लॉक",
   "meaning": "DIN rail पर लगने वाले कनेक्टर जहाँ तार जुड़ते हैं; फ़ीड-थ्रू, अर्थ, फ़्यूज़ आदि प्रकार।",
   "lesson": 26
  },
+ "डिटरमिनिस्टिक": {
+  "term": "डिटरमिनिस्टिक",
+  "meaning": "हर बार अनुमानित, सीमित समय में होने वाला।",
+  "lesson": 53
+ },
  "थर्मल मॉडल": {
   "term": "थर्मल मॉडल",
   "meaning": "करंट इतिहास से वाइंडिंग तापमान की गणना, ओवरलोड ट्रिप के लिए।",
   "lesson": 30
+ },
+ "फ़ोर्स": {
+  "term": "फ़ोर्स",
+  "meaning": "सॉफ़्टवेयर से इनपुट या आउटपुट वैल्यू ज़बरदस्ती बदलना।",
+  "lesson": 54
+ },
+ "रेस कंडीशन": {
+  "term": "रेस कंडीशन",
+  "meaning": "दो कोड हिस्से एक ही डेटा अप्रत्याशित क्रम में बदलें तो आने वाली गलती।",
+  "lesson": 53
  },
  "लोड सेल": {
   "term": "लोड सेल",

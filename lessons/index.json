@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:57+05:30",
+ "updated": "2026-12-03T08:00+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -2033,6 +2033,134 @@
      "lang": "Hindi",
      "title": "इंटरलॉक और स्टेप-बाय-स्टेप sequence",
      "file": "lessons/052/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "of": 90,
+   "track": "PLC",
+   "topic": "Interrupt programming and high-speed counter programming",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Interrupt design and high-speed counter integration",
+     "file": "lessons/053/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "इंटरप्ट डिज़ाइन और हाई-स्पीड काउंटर इंटीग्रेशन",
+     "file": "lessons/053/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Interrupts and high-speed counters",
+     "file": "lessons/053/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "इंटरप्ट और हाई-स्पीड काउंटर",
+     "file": "lessons/053/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "of": 90,
+   "track": "PLC",
+   "topic": "PLC diagnostics, online monitoring and simulation",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Structured PLC diagnostics and virtual commissioning",
+     "file": "lessons/054/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "स्ट्रक्चर्ड PLC डायग्नोस्टिक्स और वर्चुअल कमीशनिंग",
+     "file": "lessons/054/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "PLC diagnostics, online monitoring and simulation",
+     "file": "lessons/054/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "PLC डायग्नोस्टिक्स, ऑनलाइन मॉनिटरिंग और सिमुलेशन",
+     "file": "lessons/054/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "of": 90,
+   "track": "PLC",
+   "topic": "Structured Text, Function Block Diagram and Sequential Function Chart",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Choosing and combining IEC 61131-3 languages",
+     "file": "lessons/055/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "IEC 61131-3 भाषाएँ चुनना और मिलाना",
+     "file": "lessons/055/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Structured Text, FBD and SFC",
+     "file": "lessons/055/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Structured Text, FBD और SFC",
+     "file": "lessons/055/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "of": 90,
+   "track": "PLC",
+   "topic": "Function blocks and reusable PLC code structure",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Designing a reusable PLC function block library",
+     "file": "lessons/056/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "दोबारा इस्तेमाल वाली PLC फ़ंक्शन ब्लॉक library बनाना",
+     "file": "lessons/056/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Function blocks and reusable PLC code",
+     "file": "lessons/056/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "फ़ंक्शन ब्लॉक और दोबारा इस्तेमाल होने वाला PLC कोड",
+     "file": "lessons/056/beginner-Hindi.json"
     }
    ]
   }

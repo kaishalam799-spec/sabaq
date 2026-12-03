@@ -1,0 +1,105 @@
+{
+ "title": "Structured Text, FBD and SFC",
+ "summary": "Besides ladder, IEC 61131-3 offers Structured Text for maths, Function Block Diagram for signal flow and Sequential Function Chart for step sequences.",
+ "why_it_matters": "Modern PLC programs mix languages, so you must be able to read all of them to maintain a machine.",
+ "key_points": [
+  "Structured Text (ST) looks like code: IF Level > 80 THEN Pump := FALSE; END_IF;",
+  "Function Block Diagram (FBD) connects boxes with lines, good for analog and PID logic.",
+  "Sequential Function Chart (SFC) draws steps and transitions, good for machine sequences.",
+  "Ladder (LD) is still best for simple on/off logic that electricians read."
+ ],
+ "field_example": {
+  "scenario": "A tank average temperature is needed from four sensors.",
+  "steps": [
+   "Write it in ST: Avg := (T1 + T2 + T3 + T4) / 4.0;",
+   "Compare Avg with the setpoint in the same ST block.",
+   "Leave motor start-stop logic in ladder for electricians."
+  ]
+ },
+ "numbers": {
+  "title": "Same logic, different size",
+  "working": [
+   "Average of 4 REAL values: ladder needs 3 ADD + 1 DIV boxes",
+   "ST needs 1 line"
+  ],
+  "result": "Use ST for maths and ladder for simple interlocks."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using = instead of := for assignment in ST",
+   "fix": "In ST, := assigns and = compares."
+  },
+  {
+   "mistake": "Writing whole machines in one huge ST block",
+   "fix": "Split into small blocks with clear names."
+  }
+ ],
+ "pro_tip": "When in doubt, choose the language the maintenance team on that site can read at 3 AM.",
+ "quiz": [
+  {
+   "q": "Which language is best for step sequences?",
+   "options": [
+    "ST",
+    "FBD",
+    "SFC",
+    "IL"
+   ],
+   "answer": 2,
+   "why": "SFC draws steps and transitions directly."
+  },
+  {
+   "q": "In ST, := means:",
+   "options": [
+    "Compare",
+    "Assign",
+    "Add",
+    "Comment"
+   ],
+   "answer": 1,
+   "why": ":= writes a value to a variable."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IEC 61131-3",
+   "meaning": "International standard that defines PLC programming languages."
+  },
+  {
+   "term": "Structured Text",
+   "meaning": "A text PLC language similar to Pascal."
+  },
+  {
+   "term": "Function Block Diagram",
+   "meaning": "A graphical language of connected function boxes."
+  },
+  {
+   "term": "Sequential Function Chart",
+   "meaning": "A graphical language of steps and transitions."
+  },
+  {
+   "term": "Ladder",
+   "meaning": "Graphical PLC language based on relay circuits."
+  },
+  {
+   "term": "setpoint",
+   "meaning": "The desired value a control loop tries to reach."
+  }
+ ],
+ "try_today": "Rewrite a simple start-stop rung in Structured Text on paper.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 55,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Structured Text, Function Block Diagram and Sequential Function Chart"
+}

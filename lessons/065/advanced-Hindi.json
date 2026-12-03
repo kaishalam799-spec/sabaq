@@ -1,0 +1,117 @@
+{
+ "title": "OPC UA, MQTT आर्किटेक्चर और नेटवर्क फ़ोरेंसिक्स",
+ "summary": "OT-से-IT डेटा फ़्लो को OPC UA इन्फ़ॉर्मेशन मॉडल और सुरक्षा मोड, MQTT को Sparkplug B और QoS चुनाव के साथ डिज़ाइन करें, और Wireshark फ़िल्टर, एक्सपर्ट इन्फ़ो और डिसेक्टर से जाँचें।",
+ "why_it_matters": "IIoT प्रोजेक्ट कनेक्टिविटी पर नहीं, सुरक्षा, डेटा मॉडल और चुपचाप डेटा खोने पर फ़ेल होते हैं; फ़ोरेंसिक कौशल आउटेज दिनों से घंटों में लाता है।",
+ "key_points": [
+  "OPC UA सुरक्षा: Basic256Sha256 या नए के साथ SignAndEncrypt, यूज़र ऑथेंटिकेशन और प्रबंधित सर्टिफ़िकेट ट्रस्ट लिस्ट।",
+  "OPC UA subscriptions (पब्लिशिंग और सैंपलिंग अंतराल, deadband) polling से बेहतर; companion specs (PackML, Robotics, Machinery) साझा मॉडल देते हैं।",
+  "MQTT QoS 0/1/2 और retained मैसेज; Sparkplug B SCADA के लिए birth/death सर्टिफ़िकेट और स्टेट जानकारी जोड़ता है।",
+  "Wireshark: modbus.exception_code, tcp.analysis.retransmission, pn_io, enip जैसे फ़िल्टर; टाइमिंग गैप के लिए I/O ग्राफ़।"
+ ],
+ "field_example": {
+  "scenario": "क्लाउड डैशबोर्ड एक घंटे सपाट लाइन दिखाता है, जबकि प्लांट सामान्य चला।",
+  "steps": [
+   "MQTT एज बफ़र और broker लॉग में डिस्कनेक्शन देखें।",
+   "QoS 1 के साथ एज पर store-and-forward चालू करें।",
+   "Sparkplug death मैसेज से डैशबोर्ड पर डेटा stale चिह्नित करें।"
+  ]
+ },
+ "numbers": {
+  "title": "ट्रैफ़िक पर deadband का असर",
+  "working": [
+   "1000 टैग 1 s पर सैंपल = कच्चा भेजें तो 1000 बदलाव/s",
+   "0.5% deadband से लगभग 8% बदलते हैं → लगभग 80 नोटिफ़िकेशन/s"
+  ],
+  "result": "Deadband सार्थक बदलाव खोए बिना ट्रैफ़िक 90% से ज़्यादा घटाता है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "PLC OPC UA सर्वर सीधे इंटरनेट पर खोलना",
+   "fix": "DMZ गेटवे, सिर्फ़ आउटबाउंड कनेक्शन और IEC 62443 ज़ोन रखें।"
+  },
+  {
+   "mistake": "बिलिंग या बैच रिकॉर्ड के लिए MQTT QoS 0",
+   "fix": "idempotent कंज़्यूमर के साथ QoS 1 और एज बफ़रिंग लें।"
+  }
+ ],
+ "pro_tip": "Wireshark में 'Time since previous displayed packet' कॉलम लगाएँ; प्रोटोकॉल टाइमआउट तुरंत दिखते हैं।",
+ "quiz": [
+  {
+   "q": "MQTT का कौन सा फ़ीचर SCADA को बताता है कि एज नोड ऑफ़लाइन है?",
+   "options": [
+    "Retained मैसेज",
+    "Sparkplug death सर्टिफ़िकेट (Last Will)",
+    "QoS 0",
+    "टॉपिक एलियास"
+   ],
+   "answer": 1,
+   "why": "क्लाइंट डिस्कनेक्ट होने पर broker Last Will (NDEATH) पब्लिश करता है।"
+  },
+  {
+   "q": "OPC UA deadband क्या घटाता है?",
+   "options": [
+    "सुरक्षा",
+    "छोटे बदलाव के नोटिफ़िकेशन",
+    "सर्टिफ़िकेट साइज़",
+    "एड्रेस स्पेस"
+   ],
+   "answer": 1,
+   "why": "Deadband के अंदर के छोटे बदलाव रिपोर्ट नहीं होते।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SignAndEncrypt",
+   "meaning": "OPC UA सुरक्षा मोड जिसमें मैसेज साइन और एन्क्रिप्ट होते हैं।"
+  },
+  {
+   "term": "subscriptions",
+   "meaning": "OPC UA तरीका जिसमें सर्वर बदलाव क्लाइंट को भेजता है।"
+  },
+  {
+   "term": "deadband",
+   "meaning": "नई वैल्यू रिपोर्ट होने से पहले ज़रूरी न्यूनतम बदलाव।"
+  },
+  {
+   "term": "companion specs",
+   "meaning": "उद्योग-विशेष OPC UA इन्फ़ॉर्मेशन मॉडल।"
+  },
+  {
+   "term": "QoS",
+   "meaning": "MQTT डिलीवरी गारंटी: 0 अधिकतम एक बार, 1 कम से कम एक बार, 2 ठीक एक बार।"
+  },
+  {
+   "term": "Sparkplug B",
+   "meaning": "इंडस्ट्रियल इस्तेमाल के लिए MQTT टॉपिक, पेलोड और स्टेट तय करने वाला Eclipse स्पेसिफ़िकेशन।"
+  },
+  {
+   "term": "store-and-forward",
+   "meaning": "आउटेज में डेटा स्थानीय रूप से रखकर बाद में भेजना।"
+  },
+  {
+   "term": "DMZ",
+   "meaning": "OT और IT के बीच का नेटवर्क ज़ोन जहाँ गेटवे और सर्वर रहते हैं।"
+  },
+  {
+   "term": "idempotent",
+   "meaning": "एक ही मैसेज दो बार प्रोसेस करने पर भी वही नतीजा।"
+  }
+ ],
+ "try_today": "Wireshark में Modbus या PROFINET का सैंपल कैप्चर खोलें और तीन प्रोटोकॉल फ़िल्टर लगाएँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 65,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Industrial Communication",
+ "topic": "OPC UA, MQTT and network troubleshooting with Wireshark"
+}

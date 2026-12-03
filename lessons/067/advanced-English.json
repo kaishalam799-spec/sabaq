@@ -1,0 +1,113 @@
+{
+ "title": "Alarm management, logging and recipe integrity",
+ "summary": "Apply ISA-18.2 alarm management, design logging for diagnosis and traceability, keep recipes validated and version-controlled, and secure HMI access and backups.",
+ "why_it_matters": "Alarm floods hide the real fault, and unvalidated recipe or setting changes cause quality escapes that audits will find.",
+ "key_points": [
+  "ISA-18.2: every alarm needs a defined response; target ≤ 6 alarms per operator per hour in steady state, no standing alarms.",
+  "Use priorities, first-out logic and suppression by state (e.g. no low-pressure alarms when the pump is stopped).",
+  "Recipes: validate ranges in the PLC, log who downloaded which version and when, and checksum recipe sets.",
+  "Audit trail and user management for regulated sites (21 CFR Part 11 style); back up GOT project, recipe and log files together."
+ ],
+ "field_example": {
+  "scenario": "After one air-supply loss, the HMI shows 85 alarms and operators miss the root cause.",
+  "steps": [
+   "Add first-out capture showing which alarm came first.",
+   "Suppress downstream pressure alarms while 'air low' is active.",
+   "Review alarm rate weekly against the ISA-18.2 target."
+  ]
+ },
+ "numbers": {
+  "title": "Alarm rate benchmark",
+  "working": [
+   "Shift log: 480 alarms in 8 h = 60 per hour",
+   "ISA-18.2 manageable ≈ 6 per hour → 10× too many"
+  ],
+  "result": "Rationalise the top ten 'bad actor' alarms first; they usually cause over half the load."
+ },
+ "mistakes": [
+  {
+   "mistake": "Making every fault high priority",
+   "fix": "Assign priority by consequence and time to respond."
+  },
+  {
+   "mistake": "Recipes edited on HMI with no record",
+   "fix": "Log edits with user, old/new values and time; require approval for release."
+  }
+ ],
+ "pro_tip": "Run a monthly top-ten frequent alarms report; fixing chattering sensors and bad limits gives quick, visible wins.",
+ "quiz": [
+  {
+   "q": "Which ISA standard covers alarm management?",
+   "options": [
+    "ISA-88",
+    "ISA-95",
+    "ISA-18.2",
+    "ISA-101"
+   ],
+   "answer": 2,
+   "why": "ISA-18.2 defines alarm management lifecycle."
+  },
+  {
+   "q": "First-out logic shows:",
+   "options": [
+    "Most recent alarm",
+    "The alarm that occurred first in a cascade",
+    "Highest priority only",
+    "Acknowledged alarms"
+   ],
+   "answer": 1,
+   "why": "It captures the initiating event."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ISA-18.2",
+   "meaning": "Standard for alarm management in process industries."
+  },
+  {
+   "term": "standing alarms",
+   "meaning": "Alarms active for a long time that operators learn to ignore."
+  },
+  {
+   "term": "first-out",
+   "meaning": "Logic that records which of several alarms came first."
+  },
+  {
+   "term": "suppression",
+   "meaning": "Hiding alarms that are expected in a known state."
+  },
+  {
+   "term": "checksum",
+   "meaning": "A calculated value that detects changes in data."
+  },
+  {
+   "term": "Audit trail",
+   "meaning": "Secure record of who changed what and when."
+  },
+  {
+   "term": "21 CFR Part 11",
+   "meaning": "US FDA rule for electronic records and signatures."
+  },
+  {
+   "term": "bad actor",
+   "meaning": "An alarm that triggers far more often than others."
+  }
+ ],
+ "try_today": "Count alarms on one machine for a shift and list the top five by frequency.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 67,
+ "level": "advanced",
+ "lang": "English",
+ "track": "HMI & SCADA",
+ "topic": "HMI alarms, data logging, trends, recipes, user levels and backup"
+}

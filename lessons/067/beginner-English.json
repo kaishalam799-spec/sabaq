@@ -1,0 +1,109 @@
+{
+ "title": "HMI alarms, trends, recipes, users and backup",
+ "summary": "Beyond buttons, an HMI shows alarms, logs data into trends, stores product recipes, controls who can change what, and must be backed up like a PLC.",
+ "why_it_matters": "Good alarms and trends tell you what happened before a fault, and recipes cut changeover mistakes.",
+ "key_points": [
+  "Alarms: each alarm is a PLC bit with a clear message, time on, time off and acknowledge.",
+  "Trends plot values like temperature over time; data logging saves them to an SD card or USB.",
+  "Recipes store sets of settings per product (speed, temperature, count) and send them to the PLC.",
+  "User levels: operators run the machine, technicians change settings, engineers change everything."
+ ],
+ "field_example": {
+  "scenario": "A product changeover often goes wrong because operators type settings by hand.",
+  "steps": [
+   "Create a recipe with all settings for each product.",
+   "Give operators a 'Load recipe' button only.",
+   "Allow technicians to edit and save recipes with a password."
+  ]
+ },
+ "numbers": {
+  "title": "Logging storage",
+  "working": [
+   "5 values logged every 1 s, about 20 bytes per record",
+   "20 × 86,400 = 1.7 MB per day → about 630 MB per year"
+  ],
+  "result": "A 4 GB SD card holds several years of this log."
+ },
+ "mistakes": [
+  {
+   "mistake": "Alarm texts like 'Fault 23'",
+   "fix": "Write what and where: 'Conveyor 3 motor overload'."
+  },
+  {
+   "mistake": "No backup of the HMI project",
+   "fix": "Keep the GT Designer3 project file and a GOT data backup."
+  }
+ ],
+ "pro_tip": "Every alarm message should tell the operator what to check first, not just what failed.",
+ "quiz": [
+  {
+   "q": "What does a recipe store?",
+   "options": [
+    "Alarm history",
+    "A set of machine settings for a product",
+    "Screen images",
+    "Passwords only"
+   ],
+   "answer": 1,
+   "why": "Recipes group settings per product."
+  },
+  {
+   "q": "Who should be allowed to edit recipes?",
+   "options": [
+    "Anyone",
+    "Technicians/engineers with a password",
+    "Nobody",
+    "Visitors"
+   ],
+   "answer": 1,
+   "why": "User levels protect important settings."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Alarms",
+   "meaning": "Messages that tell operators about abnormal conditions."
+  },
+  {
+   "term": "acknowledge",
+   "meaning": "Operator confirming they have seen an alarm."
+  },
+  {
+   "term": "Trends",
+   "meaning": "Graphs of values over time."
+  },
+  {
+   "term": "data logging",
+   "meaning": "Saving values periodically to storage."
+  },
+  {
+   "term": "Recipes",
+   "meaning": "Stored sets of parameters for different products."
+  },
+  {
+   "term": "User levels",
+   "meaning": "Password levels that control access to HMI functions."
+  },
+  {
+   "term": "changeover",
+   "meaning": "Switching a machine from one product to another."
+  }
+ ],
+ "try_today": "Rewrite three vague alarm messages from a machine into clear 'what, where, check' form.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 67,
+ "level": "beginner",
+ "lang": "English",
+ "track": "HMI & SCADA",
+ "topic": "HMI alarms, data logging, trends, recipes, user levels and backup"
+}

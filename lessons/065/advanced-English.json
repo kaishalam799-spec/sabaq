@@ -1,0 +1,117 @@
+{
+ "title": "OPC UA, MQTT architectures and network forensics",
+ "summary": "Design OT-to-IT data flows with OPC UA information models and security modes, MQTT with Sparkplug B and QoS choices, and troubleshoot with Wireshark filters, expert info and protocol dissectors.",
+ "why_it_matters": "IIoT projects fail on security, data modelling and silent data loss, not on connectivity; forensics skills shorten outages from days to hours.",
+ "key_points": [
+  "OPC UA security: use SignAndEncrypt with Basic256Sha256 or newer, user authentication and a managed certificate trust list.",
+  "OPC UA subscriptions (publishing and sampling interval, deadband) beat polling; companion specs (PackML, Robotics, Machinery) give shared models.",
+  "MQTT QoS 0/1/2 and retained messages; Sparkplug B adds birth/death certificates and state awareness for SCADA.",
+  "Wireshark: filters like modbus.exception_code, tcp.analysis.retransmission, pn_io, enip; use I/O graphs for timing gaps."
+ ],
+ "field_example": {
+  "scenario": "Cloud dashboard shows flat lines for an hour, yet the plant ran normally.",
+  "steps": [
+   "Check MQTT edge buffer and broker logs for disconnections.",
+   "Enable store-and-forward at the edge with QoS 1.",
+   "Use Sparkplug death messages to mark data stale on the dashboard."
+  ]
+ },
+ "numbers": {
+  "title": "Deadband effect on traffic",
+  "working": [
+   "1000 tags sampled at 1 s = 1000 changes/s if sent raw",
+   "Deadband 0.5% leaves about 8% changing → about 80 notifications/s"
+  ],
+  "result": "Deadbands cut traffic by over 90% without losing meaningful change."
+ },
+ "mistakes": [
+  {
+   "mistake": "Exposing PLC OPC UA servers directly to the internet",
+   "fix": "Use a DMZ gateway, outbound-only connections and IEC 62443 zones."
+  },
+  {
+   "mistake": "MQTT QoS 0 for billing or batch records",
+   "fix": "Use QoS 1 with idempotent consumers, plus edge buffering."
+  }
+ ],
+ "pro_tip": "In Wireshark, set 'Time since previous displayed packet' as a column; protocol timeouts become obvious at a glance.",
+ "quiz": [
+  {
+   "q": "Which MQTT feature tells SCADA an edge node went offline?",
+   "options": [
+    "Retained message",
+    "Sparkplug death certificate (Last Will)",
+    "QoS 0",
+    "Topic alias"
+   ],
+   "answer": 1,
+   "why": "The broker publishes the Last Will (NDEATH) when the client disconnects."
+  },
+  {
+   "q": "OPC UA deadband reduces:",
+   "options": [
+    "Security",
+    "Notifications for tiny changes",
+    "Certificate size",
+    "Address space"
+   ],
+   "answer": 1,
+   "why": "Small changes inside the deadband are not reported."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SignAndEncrypt",
+   "meaning": "OPC UA security mode where messages are signed and encrypted."
+  },
+  {
+   "term": "subscriptions",
+   "meaning": "OPC UA mechanism where the server pushes changes to the client."
+  },
+  {
+   "term": "deadband",
+   "meaning": "Minimum change needed before a new value is reported."
+  },
+  {
+   "term": "companion specs",
+   "meaning": "Industry-specific OPC UA information models."
+  },
+  {
+   "term": "QoS",
+   "meaning": "MQTT delivery guarantee level: 0 at most once, 1 at least once, 2 exactly once."
+  },
+  {
+   "term": "Sparkplug B",
+   "meaning": "Eclipse specification defining MQTT topics, payloads and state for industrial use."
+  },
+  {
+   "term": "store-and-forward",
+   "meaning": "Buffering data locally during outages and sending it later."
+  },
+  {
+   "term": "DMZ",
+   "meaning": "Network zone between OT and IT where gateways and servers sit."
+  },
+  {
+   "term": "idempotent",
+   "meaning": "Processing the same message twice gives the same result."
+  }
+ ],
+ "try_today": "Open a sample Modbus or PROFINET capture in Wireshark and apply three protocol filters.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 65,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "OPC UA, MQTT and network troubleshooting with Wireshark"
+}

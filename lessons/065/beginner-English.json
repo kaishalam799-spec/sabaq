@@ -1,0 +1,109 @@
+{
+ "title": "OPC UA, MQTT and Wireshark basics",
+ "summary": "OPC UA lets different systems read machine data in a secure, standard way, MQTT sends data to the cloud through a broker, and Wireshark shows what is really travelling on the network.",
+ "why_it_matters": "Plants now connect machines to dashboards and the cloud, and network faults are found fastest by looking at the actual traffic.",
+ "key_points": [
+  "OPC UA: a server on the PLC or a gateway offers tags; clients like SCADA browse and read them, with security certificates.",
+  "MQTT: devices publish messages to topics on a broker; other systems subscribe to those topics.",
+  "Wireshark captures network packets on your laptop so you can see who talks to whom.",
+  "First network checks: link LEDs, ping, correct IP and subnet, then Wireshark."
+ ],
+ "field_example": {
+  "scenario": "An HMI loses connection to the PLC a few times a day.",
+  "steps": [
+   "Connect a laptop to a mirrored switch port and start Wireshark.",
+   "Filter by the PLC IP address, e.g. ip.addr == 192.168.1.10.",
+   "Look for retransmissions or another device using the same IP."
+  ]
+ },
+ "numbers": {
+  "title": "MQTT data volume",
+  "working": [
+   "10 values, each message 100 bytes, sent every 5 s",
+   "10 × 100 × (86,400 ÷ 5) = 17.3 MB per day"
+  ],
+  "result": "Sending only on change can cut this a lot on slow mobile links."
+ },
+ "mistakes": [
+  {
+   "mistake": "Ignoring OPC UA certificate trust errors by turning security off",
+   "fix": "Trust the correct certificates on both sides."
+  },
+  {
+   "mistake": "Running Wireshark on a normal switch port and seeing nothing useful",
+   "fix": "Use a port mirror (SPAN) or a network tap."
+  }
+ ],
+ "pro_tip": "Save a Wireshark capture of a healthy network; comparing it with a faulty one shows the difference quickly.",
+ "quiz": [
+  {
+   "q": "In MQTT, devices send data to a:",
+   "options": [
+    "Broker",
+    "Switch",
+    "PLC",
+    "Router only"
+   ],
+   "answer": 0,
+   "why": "The broker receives and forwards published messages."
+  },
+  {
+   "q": "Which tool shows packets on a network?",
+   "options": [
+    "Excel",
+    "Wireshark",
+    "GX Works",
+    "Notepad"
+   ],
+   "answer": 1,
+   "why": "Wireshark captures and decodes packets."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "OPC UA",
+   "meaning": "Open Platform Communications Unified Architecture: secure standard for machine data."
+  },
+  {
+   "term": "MQTT",
+   "meaning": "Lightweight publish/subscribe messaging protocol."
+  },
+  {
+   "term": "broker",
+   "meaning": "Server that receives MQTT messages and passes them to subscribers."
+  },
+  {
+   "term": "topics",
+   "meaning": "Names like plant/line1/temp that organise MQTT messages."
+  },
+  {
+   "term": "Wireshark",
+   "meaning": "Free tool to capture and inspect network traffic."
+  },
+  {
+   "term": "certificates",
+   "meaning": "Digital identity files used to trust and encrypt connections."
+  },
+  {
+   "term": "port mirror",
+   "meaning": "Switch setting that copies traffic from one port to another for analysis."
+  }
+ ],
+ "try_today": "Install Wireshark and capture your own laptop's traffic for one minute.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 65,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "OPC UA, MQTT and network troubleshooting with Wireshark"
+}

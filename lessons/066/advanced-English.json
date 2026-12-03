@@ -1,0 +1,105 @@
+{
+ "title": "HMI architecture and GT Designer3 engineering",
+ "summary": "Engineer GOT projects with a screen hierarchy, reusable templates and faceplates, consistent tag structures and ISA-101 style graphics so operators see abnormal situations immediately.",
+ "why_it_matters": "Cluttered, colourful screens hide abnormal conditions; structured HMI design reduces operator errors and engineering time.",
+ "key_points": [
+  "ISA-101 style: grey backgrounds, colour reserved for abnormal states and alarms, level 1–4 display hierarchy.",
+  "Use GT Designer3 templates, parts libraries and window screens with indirect device (offset) addressing for one faceplate serving many motors.",
+  "Bind to structured PLC data (labels/UDT-like D blocks) so adding a device needs only a new offset.",
+  "Plan GOT performance: limit objects per screen and monitored devices; use script and trigger actions sparingly."
+ ],
+ "field_example": {
+  "scenario": "An HMI has 60 motor pop-ups, each built and maintained separately.",
+  "steps": [
+   "Arrange motor data in PLC blocks of 20 words per motor.",
+   "Build one window screen using an offset device for the block start.",
+   "Each motor icon sets the offset and opens the same window."
+  ]
+ },
+ "numbers": {
+  "title": "Offset addressing",
+  "working": [
+   "Motor block size 20 words starting at D1000",
+   "Motor 7 data starts at D1000 + 6 × 20 = D1120"
+  ],
+  "result": "One faceplate serves all 60 motors by changing a single offset value."
+ },
+ "mistakes": [
+  {
+   "mistake": "Bright colours for normal running states",
+   "fix": "Keep normal states muted; colour draws attention only when abnormal."
+  },
+  {
+   "mistake": "Writing PLC setpoints directly without range or permission checks",
+   "fix": "Use input limits, user levels and PLC-side validation."
+  }
+ ],
+ "pro_tip": "Show interlock reasons and the active sequence step on every equipment faceplate; most operator calls then disappear.",
+ "quiz": [
+  {
+   "q": "ISA-101 recommends colour mainly for:",
+   "options": [
+    "Decoration",
+    "Abnormal conditions and alarms",
+    "Running motors",
+    "Brand logos"
+   ],
+   "answer": 1,
+   "why": "Reserving colour makes abnormal situations stand out."
+  },
+  {
+   "q": "One pop-up for many motors relies on:",
+   "options": [
+    "Copying screens",
+    "Offset/indirect addressing",
+    "Scripts only",
+    "Separate tags per motor"
+   ],
+   "answer": 1,
+   "why": "Changing the offset points the same objects at different data."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ISA-101",
+   "meaning": "Standard for HMI design in process and manufacturing."
+  },
+  {
+   "term": "faceplates",
+   "meaning": "Standard pop-ups showing one device's status and controls."
+  },
+  {
+   "term": "templates",
+   "meaning": "Reusable screen designs applied to many screens."
+  },
+  {
+   "term": "indirect device",
+   "meaning": "GOT addressing where an offset value shifts the device used."
+  },
+  {
+   "term": "display hierarchy",
+   "meaning": "Organisation of screens from plant overview down to device detail."
+  },
+  {
+   "term": "user levels",
+   "meaning": "Security levels controlling who can change what on the HMI."
+  }
+ ],
+ "try_today": "Review one HMI screen and list every place colour is used for a normal state.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 66,
+ "level": "advanced",
+ "lang": "English",
+ "track": "HMI & SCADA",
+ "topic": "HMI architecture, Mitsubishi GOT and GT Designer3 screens and tags"
+}

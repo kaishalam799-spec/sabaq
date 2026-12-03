@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:08+05:30",
+ "updated": "2026-12-03T08:11+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -2417,6 +2417,134 @@
      "lang": "Hindi",
      "title": "PROFINET, PROFIBUS, EtherNet/IP और EtherCAT",
      "file": "lessons/064/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "of": 90,
+   "track": "Industrial Communication",
+   "topic": "OPC UA, MQTT and network troubleshooting with Wireshark",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "OPC UA, MQTT architectures and network forensics",
+     "file": "lessons/065/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "OPC UA, MQTT आर्किटेक्चर और नेटवर्क फ़ोरेंसिक्स",
+     "file": "lessons/065/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "OPC UA, MQTT and Wireshark basics",
+     "file": "lessons/065/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "OPC UA, MQTT और Wireshark की शुरुआत",
+     "file": "lessons/065/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "of": 90,
+   "track": "HMI & SCADA",
+   "topic": "HMI architecture, Mitsubishi GOT and GT Designer3 screens and tags",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "HMI architecture and GT Designer3 engineering",
+     "file": "lessons/066/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "HMI आर्किटेक्चर और GT Designer3 इंजीनियरिंग",
+     "file": "lessons/066/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "HMI basics with Mitsubishi GOT and GT Designer3",
+     "file": "lessons/066/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Mitsubishi GOT और GT Designer3 के साथ HMI बेसिक्स",
+     "file": "lessons/066/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "of": 90,
+   "track": "HMI & SCADA",
+   "topic": "HMI alarms, data logging, trends, recipes, user levels and backup",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Alarm management, logging and recipe integrity",
+     "file": "lessons/067/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "अलार्म प्रबंधन, लॉगिंग और रेसिपी अखंडता",
+     "file": "lessons/067/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "HMI alarms, trends, recipes, users and backup",
+     "file": "lessons/067/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "HMI अलार्म, ट्रेंड, रेसिपी, यूज़र और बैकअप",
+     "file": "lessons/067/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "of": 90,
+   "track": "HMI & SCADA",
+   "topic": "SCADA architecture, historians and OEE",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "SCADA architecture, historians and OEE systems",
+     "file": "lessons/068/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "SCADA आर्किटेक्चर, historian और OEE सिस्टम",
+     "file": "lessons/068/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "SCADA, historians and OEE",
+     "file": "lessons/068/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "SCADA, historian और OEE",
+     "file": "lessons/068/beginner-Hindi.json"
     }
    ]
   }

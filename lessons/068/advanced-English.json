@@ -1,0 +1,113 @@
+{
+ "title": "SCADA architecture, historians and OEE systems",
+ "summary": "Architect SCADA with redundant servers, client/server separation and ISA-95 layering, size historians with compression and store-and-forward, and compute OEE from reliable state models.",
+ "why_it_matters": "SCADA and historian design decides whether plant data is trustworthy enough for maintenance, energy and investment decisions.",
+ "key_points": [
+  "ISA-95 levels: 0–1 field, 2 control and SCADA, 3 MES/historian, 4 ERP; keep control traffic below level 3.",
+  "Redundant SCADA servers with automatic failover; thin clients or web clients for operators.",
+  "Historian compression (swinging door, deadband) keeps fidelity at a fraction of raw storage; buffer at the edge during outages.",
+  "OEE needs a clear machine state model (running, starved, blocked, faulted, changeover) captured in the PLC, not inferred later."
+ ],
+ "field_example": {
+  "scenario": "OEE reports blame a filler, but the real constraint is a downstream labeller.",
+  "steps": [
+   "Add starved and blocked states to each machine's PLC state model.",
+   "Report OEE with losses by state in the historian.",
+   "Find the filler is 'blocked' 18% of time by the labeller."
+  ]
+ },
+ "numbers": {
+  "title": "Historian storage sizing",
+  "working": [
+   "5000 tags, 1 s sampling, 16 bytes per value raw → 5000 × 16 × 86,400 ≈ 6.9 GB per day",
+   "Compression ratio 10:1 → about 0.7 GB per day ≈ 250 GB per year"
+  ],
+  "result": "Plan storage and retention per tag class; not all data needs 1 s for 10 years."
+ },
+ "mistakes": [
+  {
+   "mistake": "SCADA writing setpoints directly with no PLC validation",
+   "fix": "PLC must range-check and own interlocks for every write."
+  },
+  {
+   "mistake": "Inferring machine state from motor running only",
+   "fix": "Build explicit state logic with starved/blocked inputs."
+  }
+ ],
+ "pro_tip": "Time-synchronise PLCs, SCADA and historian with NTP; event sequences across machines are meaningless if clocks differ by seconds.",
+ "quiz": [
+  {
+   "q": "In ISA-95, MES sits at level:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "why": "Level 3 covers manufacturing operations management."
+  },
+  {
+   "q": "A filler waiting for downstream space is:",
+   "options": [
+    "Starved",
+    "Blocked",
+    "Faulted",
+    "Running"
+   ],
+   "answer": 1,
+   "why": "Blocked means the output is full."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ISA-95",
+   "meaning": "Standard defining enterprise-control integration levels."
+  },
+  {
+   "term": "failover",
+   "meaning": "Automatic switch to a standby server when the primary fails."
+  },
+  {
+   "term": "swinging door",
+   "meaning": "Historian compression algorithm keeping points that change the trend line."
+  },
+  {
+   "term": "starved",
+   "meaning": "Machine stopped because it has no input material."
+  },
+  {
+   "term": "blocked",
+   "meaning": "Machine stopped because the downstream cannot accept product."
+  },
+  {
+   "term": "ERP",
+   "meaning": "Enterprise resource planning system for business processes."
+  },
+  {
+   "term": "NTP",
+   "meaning": "Network Time Protocol for synchronising clocks."
+  },
+  {
+   "term": "MES",
+   "meaning": "Manufacturing execution system."
+  }
+ ],
+ "try_today": "Write the state model (with starved and blocked) for one machine and list the PLC signals needed.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 68,
+ "level": "advanced",
+ "lang": "English",
+ "track": "HMI & SCADA",
+ "topic": "SCADA architecture, historians and OEE"
+}

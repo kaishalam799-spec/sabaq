@@ -19,6 +19,11 @@
   "meaning": "ऐसे सेंसर जो सिग्नल वाले उन्हीं दो तारों से पावर लेते हैं, इसलिए हमेशा थोड़ा leakage current बहाते हैं। वायरिंग बचती है, पर संवेदनशील इनपुट के साथ दिक्कत होती है।",
   "lesson": 36
  },
+ "21 cfr part 11": {
+  "term": "21 CFR Part 11",
+  "meaning": "इलेक्ट्रॉनिक रिकॉर्ड और हस्ताक्षर का US FDA नियम।",
+  "lesson": 67
+ },
  "3-wire sensors": {
   "term": "3-wire sensors",
   "meaning": "ऐसे सेंसर जिनमें सप्लाई, 0 V और सिग्नल के लिए अलग तार होते हैं। फ़ैक्टरी के ज़्यादातर proximity और photoelectric सेंसर 3-wire DC होते हैं।",
@@ -114,6 +119,11 @@
   "meaning": "ड्राइव को 0 से मैक्स फ़्रीक्वेंसी तक पहुँचने में लगने वाला समय।",
   "lesson": 42
  },
+ "acknowledge": {
+  "term": "acknowledge",
+  "meaning": "ऑपरेटर का पुष्टि करना कि अलार्म देख लिया।",
+  "lesson": 67
+ },
  "action qualifiers": {
   "term": "action qualifiers",
   "meaning": "SFC के अक्षर जो तय करते हैं एक्शन कैसे और कब चले।",
@@ -153,6 +163,11 @@
   "term": "AGMA",
   "meaning": "American Gear Manufacturers Association, गियर रेटिंग और service factor स्टैंडर्ड जारी करता है।",
   "lesson": 33
+ },
+ "alarms": {
+  "term": "Alarms",
+  "meaning": "ऑपरेटर को असामान्य स्थिति बताने वाले मैसेज।",
+  "lesson": 67
  },
  "alias": {
   "term": "Alias",
@@ -259,6 +274,11 @@
   "meaning": "Mitsubishi ड्राइव पर टर्मिनल 4 करंट इनपुट चालू करने वाला सिग्नल।",
   "lesson": 46
  },
+ "audit trail": {
+  "term": "Audit trail",
+  "meaning": "किसने क्या कब बदला, इसका सुरक्षित रिकॉर्ड।",
+  "lesson": 67
+ },
  "auto-tune": {
   "term": "auto-tune",
   "meaning": "ड्राइव का रूटीन जो मोटर रेज़िस्टेंस, इंडक्टेंस और मैग्नेटाइज़िंग करंट मापता है।",
@@ -278,6 +298,11 @@
   "term": "Auxiliary contacts",
   "meaning": "Contactor पर छोटे अतिरिक्त कॉन्टैक्ट, कंट्रोल सर्किट में होल्डिंग और interlock के लिए।",
   "lesson": 28
+ },
+ "availability": {
+  "term": "Availability",
+  "meaning": "प्लान्ड समय का वह हिस्सा जिसमें मशीन सच में चली।",
+  "lesson": 68
  },
  "averaging": {
   "term": "averaging",
@@ -314,6 +339,11 @@
   "meaning": "नया वर्ज़न पुराने के लिए लिखे कोड के साथ भी चले।",
   "lesson": 56
  },
+ "bad actor": {
+  "term": "bad actor",
+  "meaning": "दूसरों से कहीं ज़्यादा बार आने वाला अलार्म।",
+  "lesson": 67
+ },
  "ball screw": {
   "term": "Ball screw",
   "meaning": "नट में गेंदों वाला स्क्रू जो घुमाव को सटीक सीधी गति में बदलता है।",
@@ -323,6 +353,11 @@
   "term": "barrier",
   "meaning": "खतरनाक क्षेत्र में ऊर्जा सीमित करने वाला intrinsic safety डिवाइस; लूप रेज़िस्टेंस बढ़ाता है।",
   "lesson": 37
+ },
+ "base screens": {
+  "term": "Base screens",
+  "meaning": "पूरे आकार के मुख्य HMI पेज।",
+  "lesson": 66
  },
  "baud rate": {
   "term": "baud rate",
@@ -399,6 +434,11 @@
   "meaning": "अल्ट्रासोनिक सेंसर फ़ेस के पास का क्षेत्र जहाँ वह माप नहीं सकता।",
   "lesson": 35
  },
+ "blocked": {
+  "term": "blocked",
+  "meaning": "आगे वाला प्रोडक्ट न ले पाए, इसलिए रुकी मशीन।",
+  "lesson": 68
+ },
  "bom": {
   "term": "BOM",
   "meaning": "Bill of Materials, सभी पार्ट की सूची, वैल्यू, रेटिंग और निर्माता नंबर के साथ।",
@@ -458,6 +498,11 @@
   "term": "Bridge rectifier",
   "meaning": "चार diode का ऐसा जोड़ जो AC की दोनों आधी लहरों से DC बनाता है। लगभग हर पावर सप्लाई और ड्राइव के इनपुट में होता है।",
   "lesson": 10
+ },
+ "broker": {
+  "term": "broker",
+  "meaning": "MQTT मैसेज लेकर सब्सक्राइबर तक पहुँचाने वाला सर्वर।",
+  "lesson": 65
  },
  "brown-out reset": {
   "term": "brown-out reset",
@@ -594,10 +639,25 @@
   "meaning": "यूरोपीय अनुरूपता चिह्न; मशीन इलेक्ट्रिक्स के लिए आमतौर पर IEC 60204-1 से कंप्लायंस दिखाया जाता है।",
   "lesson": 22
  },
+ "certificates": {
+  "term": "certificates",
+  "meaning": "कनेक्शन पर भरोसा और एन्क्रिप्शन के लिए डिजिटल पहचान फ़ाइलें।",
+  "lesson": 65
+ },
+ "changeover": {
+  "term": "changeover",
+  "meaning": "मशीन को एक प्रोडक्ट से दूसरे पर बदलना।",
+  "lesson": 67
+ },
  "character times": {
   "term": "character times",
   "meaning": "एक बाइट भेजने का समय, start, parity और stop बिट मिलाकर, Modbus RTU में 11 बिट। 3.5 अक्षर की खामोशी जैसे टाइमिंग नियम इसी इकाई में गिने जाते हैं।",
   "lesson": 1
+ },
+ "checksum": {
+  "term": "checksum",
+  "meaning": "डेटा में बदलाव पकड़ने वाली गणना की गई वैल्यू।",
+  "lesson": 67
  },
  "chip-select": {
   "term": "chip-select",
@@ -718,6 +778,11 @@
   "term": "commutation angle",
   "meaning": "Encoder शून्य और रोटर चुंबकीय पोज़िशन का ऑफ़सेट, सही करंट दिशा के लिए ज़रूरी।",
   "lesson": 32
+ },
+ "companion specs": {
+  "term": "companion specs",
+  "meaning": "उद्योग-विशेष OPC UA इन्फ़ॉर्मेशन मॉडल।",
+  "lesson": 65
  },
  "comparator": {
   "term": "Comparator",
@@ -889,6 +954,11 @@
   "meaning": "Dielectric absorption ratio, 60 s IR ÷ 30 s IR; PI का तेज़ रूप।",
   "lesson": 30
  },
+ "data logging": {
+  "term": "data logging",
+  "meaning": "वैल्यू को समय-समय पर स्टोरेज में सेव करना।",
+  "lesson": 67
+ },
  "data register": {
   "term": "data register",
   "meaning": "नंबर रखने वाला 16-बिट मेमोरी वर्ड (D)।",
@@ -948,6 +1018,11 @@
   "term": "dead time",
   "meaning": "एक स्विच बंद करने और दूसरा चालू करने के बीच छोटी देरी, जो shoot-through रोकती है।",
   "lesson": 16
+ },
+ "deadband": {
+  "term": "deadband",
+  "meaning": "नई वैल्यू रिपोर्ट होने से पहले ज़रूरी न्यूनतम बदलाव।",
+  "lesson": 65
  },
  "deceleration": {
   "term": "deceleration",
@@ -1064,6 +1139,11 @@
   "meaning": "सिर्फ़ मूल वोल्टेज और करंट के phase shift से आने वाला power factor, cos φ। कैपेसिटर यही हिस्सा ठीक करते हैं।",
   "lesson": 5
  },
+ "display hierarchy": {
+  "term": "display hierarchy",
+  "meaning": "प्लांट ओवरव्यू से डिवाइस डिटेल तक स्क्रीन की व्यवस्था।",
+  "lesson": 66
+ },
  "distributed clocks": {
   "term": "distributed clocks",
   "meaning": "सब डिवाइस की घड़ी मिलाने वाला EtherCAT तरीका।",
@@ -1073,6 +1153,11 @@
   "term": "DMOV",
   "meaning": "Mitsubishi PLC का 32-बिट मूव इंस्ट्रक्शन।",
   "lesson": 58
+ },
+ "dmz": {
+  "term": "DMZ",
+  "meaning": "OT और IT के बीच का नेटवर्क ज़ोन जहाँ गेटवे और सर्वर रहते हैं।",
+  "lesson": 65
  },
  "dn value": {
   "term": "DN value",
@@ -1224,6 +1309,11 @@
   "meaning": "धातु संरचनाओं को आपस में जोड़ना ताकि उनका पोटेंशियल एक रहे, जिससे करंट का ख़तरा और नॉइज़ करंट घटते हैं।",
   "lesson": 6
  },
+ "erp": {
+  "term": "ERP",
+  "meaning": "बिज़नेस प्रक्रियाओं का enterprise resource planning सिस्टम।",
+  "lesson": 68
+ },
  "err led": {
   "term": "ERR LED",
   "meaning": "PLC में एरर होने पर जलने या ब्लिंक होने वाली LED।",
@@ -1323,6 +1413,11 @@
   "term": "fail-safe bias",
   "meaning": "pull-up और pull-down रेज़िस्टर की जोड़ी जो खाली बस को तय हालत में रखती है। इसके बिना, जब कोई डिवाइस नहीं भेज रहा, रिसीवर नॉइज़ को डेटा समझ सकता है।",
   "lesson": 1
+ },
+ "failover": {
+  "term": "failover",
+  "meaning": "मुख्य सर्वर फ़ेल होने पर स्टैंडबाय पर अपने आप जाना।",
+  "lesson": 68
  },
  "false-echo suppression": {
   "term": "false-echo suppression",
@@ -1428,6 +1523,11 @@
   "term": "file registers",
   "meaning": "टेबल और रेसिपी के लिए बड़ा रिटेन डेटा एरिया (R)।",
   "lesson": 58
+ },
+ "first-out": {
+  "term": "first-out",
+  "meaning": "कई अलार्म में से कौन पहले आया, दर्ज करने वाला लॉजिक।",
+  "lesson": 67
  },
  "flash": {
   "term": "flash",
@@ -1584,6 +1684,11 @@
   "meaning": "कई अर्थ बिंदुओं से बने अनचाहे करंट रास्ते जो सिग्नल में त्रुटि जोड़ते हैं।",
   "lesson": 37
  },
+ "gt designer3": {
+  "term": "GT Designer3",
+  "meaning": "GOT स्क्रीन बनाने का Mitsubishi सॉफ़्टवेयर।",
+  "lesson": 66
+ },
  "gx simulator": {
   "term": "GX Simulator",
   "meaning": "PC पर PLC प्रोग्राम चलाने वाला Mitsubishi सॉफ़्टवेयर।",
@@ -1669,6 +1774,11 @@
   "meaning": "काउंटर जैसे हाई-स्पीड I/O फ़ंक्शन चालू करने वाला FX5 इंस्ट्रक्शन।",
   "lesson": 59
  },
+ "historian": {
+  "term": "historian",
+  "meaning": "टाइम-सीरीज़ प्रोसेस डेटा के लिए खास डेटाबेस।",
+  "lesson": 68
+ },
  "hmi": {
   "term": "HMI",
   "meaning": "Human Machine Interface, वह टच स्क्रीन जिससे ऑपरेटर मशीन कंट्रोल और मॉनिटर करते हैं।",
@@ -1738,6 +1848,11 @@
   "term": "Icu",
   "meaning": "IEC 60947-2 के अनुसार सर्किट ब्रेकर की ultimate short-circuit breaking capacity।",
   "lesson": 7
+ },
+ "idempotent": {
+  "term": "idempotent",
+  "meaning": "एक ही मैसेज दो बार प्रोसेस करने पर भी वही नतीजा।",
+  "lesson": 65
  },
  "iec 60034-30-1": {
   "term": "IEC 60034-30-1",
@@ -1868,6 +1983,11 @@
   "term": "indirect addressing",
   "meaning": "इंडेक्स रजिस्टर से तय करना कि कौन सी मेमोरी पढ़नी या लिखनी है।",
   "lesson": 51
+ },
+ "indirect device": {
+  "term": "indirect device",
+  "meaning": "GOT एड्रेसिंग जिसमें ऑफ़सेट वैल्यू इस्तेमाल होने वाला डिवाइस बदलती है।",
+  "lesson": 66
  },
  "inductive proximity sensors": {
   "term": "Inductive proximity sensors",
@@ -2039,10 +2159,25 @@
   "meaning": "मोशन के लिए आरक्षित बैंडविड्थ वाला PROFINET आइसोक्रोनस रियल-टाइम।",
   "lesson": 64
  },
+ "isa-101": {
+  "term": "ISA-101",
+  "meaning": "प्रोसेस और मैन्युफ़ैक्चरिंग में HMI डिज़ाइन का मानक।",
+  "lesson": 66
+ },
+ "isa-18.2": {
+  "term": "ISA-18.2",
+  "meaning": "प्रोसेस उद्योग में अलार्म प्रबंधन का मानक।",
+  "lesson": 67
+ },
  "isa-88": {
   "term": "ISA-88",
   "meaning": "मोड, स्टेट और प्रक्रिया तय करने वाला बैच कंट्रोल मानक।",
   "lesson": 52
+ },
+ "isa-95": {
+  "term": "ISA-95",
+  "meaning": "एंटरप्राइज़-कंट्रोल इंटीग्रेशन स्तर तय करने वाला मानक।",
+  "lesson": 68
  },
  "iso 13849": {
   "term": "ISO 13849",
@@ -2364,6 +2499,11 @@
   "meaning": "मॉनिटर, पैरामीटर और अलार्म स्क्रीन बदलने वाली कीपैड की।",
   "lesson": 46
  },
+ "momentary": {
+  "term": "momentary",
+  "meaning": "स्विच जो सिर्फ़ दबाए रखने तक ऑन रहता है।",
+  "lesson": 66
+ },
  "monitor mode": {
   "term": "Monitor mode",
   "meaning": "लाइव प्रोग्राम स्थिति दिखाने वाला ऑनलाइन व्यू।",
@@ -2388,6 +2528,11 @@
   "term": "MPCB",
   "meaning": "Motor Protection Circuit Breaker, जो मोटर के लिए short-circuit और overload सुरक्षा एक साथ देता है।",
   "lesson": 20
+ },
+ "mqtt": {
+  "term": "MQTT",
+  "meaning": "हल्का publish/subscribe मैसेजिंग प्रोटोकॉल।",
+  "lesson": 65
  },
  "mtpa": {
   "term": "MTPA",
@@ -2489,6 +2634,11 @@
   "meaning": "सेंसर आउटपुट का प्रकार जो लोड को 0 V से जोड़ता है। जापानी और पुरानी मशीनों पर यह आम है।",
   "lesson": 36
  },
+ "ntp": {
+  "term": "NTP",
+  "meaning": "घड़ियाँ सिंक करने का Network Time Protocol।",
+  "lesson": 68
+ },
  "nyquist": {
   "term": "Nyquist",
   "meaning": "Sampling फ़्रीक्वेंसी का आधा। इससे ऊपर के सिग्नल ADC से पहले फ़िल्टर करने ज़रूरी हैं।",
@@ -2503,6 +2653,11 @@
   "term": "octal",
   "meaning": "बेस-8 नंबरिंग, सिर्फ़ 0–7 अंक।",
   "lesson": 58
+ },
+ "oee": {
+  "term": "OEE",
+  "meaning": "Overall Equipment Effectiveness: असली उत्पादक समय का माप।",
+  "lesson": 68
  },
  "off-delay timer": {
   "term": "Off-delay timer",
@@ -2551,8 +2706,8 @@
  },
  "opc ua": {
   "term": "OPC UA",
-  "meaning": "सुरक्षित, प्लेटफ़ॉर्म-स्वतंत्र इंडस्ट्रियल डेटा एक्सचेंज मानक।",
-  "lesson": 62
+  "meaning": "Open Platform Communications Unified Architecture: मशीन डेटा का सुरक्षित मानक।",
+  "lesson": 65
  },
  "open loop": {
   "term": "open loop",
@@ -2648,6 +2803,11 @@
   "term": "per-common",
   "meaning": "एक कॉमन टर्मिनल वाले आउटपुट ग्रुप की कुल करंट सीमा।",
   "lesson": 47
+ },
+ "performance": {
+  "term": "Performance",
+  "meaning": "असली स्पीड बनाम आदर्श स्पीड।",
+  "lesson": 68
  },
  "pf": {
   "term": "PF",
@@ -2758,6 +2918,11 @@
   "term": "polling",
   "meaning": "क्लाइंट का सर्वर से बार-बार डेटा माँगना।",
   "lesson": 62
+ },
+ "port mirror": {
+  "term": "port mirror",
+  "meaning": "विश्लेषण के लिए एक पोर्ट का ट्रैफ़िक दूसरे पर कॉपी करने वाली स्विच सेटिंग।",
+  "lesson": 65
  },
  "positive (direct) opening": {
   "term": "positive (direct) opening",
@@ -2954,10 +3119,20 @@
   "meaning": "मध्यम और बड़ी मशीनों के लिए Mitsubishi मॉड्यूलर PLC रेंज।",
   "lesson": 57
  },
+ "qos": {
+  "term": "QoS",
+  "meaning": "MQTT डिलीवरी गारंटी: 0 अधिकतम एक बार, 1 कम से कम एक बार, 2 ठीक एक बार।",
+  "lesson": 65
+ },
  "quadrature": {
   "term": "quadrature",
   "meaning": "90° अंतर वाले दो सिग्नल जिनसे दिशा और ज़्यादा resolution मिलता है।",
   "lesson": 53
+ },
+ "quality": {
+  "term": "Quality",
+  "meaning": "कुल बने पार्ट में अच्छे पार्ट का हिस्सा।",
+  "lesson": 68
  },
  "r, s, t": {
   "term": "R, S, T",
@@ -3008,6 +3183,16 @@
   "term": "REAL",
   "meaning": "लगभग 7 सार्थक अंकों वाला 32-बिट फ़्लोटिंग पॉइंट नंबर।",
   "lesson": 51
+ },
+ "reason codes": {
+  "term": "reason codes",
+  "meaning": "मशीन रुकने की वजह बताने के लिए चुनी जाने वाली श्रेणियाँ।",
+  "lesson": 68
+ },
+ "recipes": {
+  "term": "Recipes",
+  "meaning": "अलग प्रोडक्ट के लिए रखे पैरामीटर सेट।",
+  "lesson": 67
  },
  "rectifier": {
   "term": "rectifier",
@@ -3259,6 +3444,11 @@
   "meaning": "जब मोटर का लोहा और चुंबकीय flux नहीं ले पाता, तो करंट तेज़ी से बढ़ता है और गर्मी बढ़ती है।",
   "lesson": 3
  },
+ "scada": {
+  "term": "SCADA",
+  "meaning": "कई साइट या मशीन की निगरानी और नियंत्रण का सॉफ़्टवेयर।",
+  "lesson": 68
+ },
  "scaling": {
   "term": "scaling",
   "meaning": "PLC में mA या काउंट जैसे कच्चे मान को इंजीनियरिंग यूनिट में बदलना।",
@@ -3399,6 +3589,11 @@
   "meaning": "Oversampling ADC टाइप जो कम स्पीड पर ऊँचा resolution और मज़बूत नॉइज़ rejection देता है।",
   "lesson": 13
  },
+ "signandencrypt": {
+  "term": "SignAndEncrypt",
+  "meaning": "OPC UA सुरक्षा मोड जिसमें मैसेज साइन और एन्क्रिप्ट होते हैं।",
+  "lesson": 65
+ },
  "silkscreen": {
   "term": "silkscreen",
   "meaning": "PCB पर छपा टेक्स्ट और आकार जो पार्ट की जगह और designator दिखाता है।",
@@ -3499,6 +3694,11 @@
   "meaning": "इंस्ट्रूमेंट रेंज के ऊपर और नीचे का अंतर।",
   "lesson": 40
  },
+ "sparkplug b": {
+  "term": "Sparkplug B",
+  "meaning": "इंडस्ट्रियल इस्तेमाल के लिए MQTT टॉपिक, पेलोड और स्टेट तय करने वाला Eclipse स्पेसिफ़िकेशन।",
+  "lesson": 65
+ },
  "speed reference": {
   "term": "speed reference",
   "meaning": "वह सिग्नल जो ड्राइव को बताता है कि किस स्पीड या फ़्रीक्वेंसी पर चलना है।",
@@ -3549,6 +3749,11 @@
   "meaning": "ड्राइव फ़ंक्शन जो ट्रिप से बचने के लिए रैंप रोकता या धीमा करता है।",
   "lesson": 42
  },
+ "standing alarms": {
+  "term": "standing alarms",
+  "meaning": "लंबे समय सक्रिय अलार्म जिन्हें ऑपरेटर अनदेखा करना सीख जाते हैं।",
+  "lesson": 67
+ },
  "star": {
   "term": "Star",
   "meaning": "ऐसा कनेक्शन जिसमें तीनों windings का एक-एक सिरा एक कॉमन star पॉइंट पर जुड़ता है। हर winding को phase voltage मिलता है।",
@@ -3558,6 +3763,11 @@
   "term": "star-delta",
   "meaning": "स्टार्टिंग का तरीका जिसमें delta मोटर पहले star में चलती है, जिससे स्टार्टिंग करंट एक तिहाई होता है, फिर delta में बदलती है।",
   "lesson": 4
+ },
+ "starved": {
+  "term": "starved",
+  "meaning": "इनपुट सामग्री न होने से रुकी मशीन।",
+  "lesson": 68
  },
  "state machine": {
   "term": "state machine",
@@ -3614,6 +3824,11 @@
   "meaning": "स्टॉप कमांड से ख़तरनाक गति रुकने तक का समय। गार्ड की सेफ़्टी दूरी इसी से निकलती है।",
   "lesson": 10
  },
+ "store-and-forward": {
+  "term": "store-and-forward",
+  "meaning": "आउटेज में डेटा स्थानीय रूप से रखकर बाद में भेजना।",
+  "lesson": 65
+ },
  "stored charge": {
   "term": "stored charge",
   "meaning": "पावर हटाने के बाद कैपेसिटर में बची ऊर्जा। VFD और पावर सप्लाई मिनटों तक ख़तरनाक वोल्टेज रख सकते हैं।",
@@ -3649,15 +3864,30 @@
   "meaning": "बताता है IP एड्रेस का कौन सा हिस्सा नेटवर्क है।",
   "lesson": 61
  },
+ "subscriptions": {
+  "term": "subscriptions",
+  "meaning": "OPC UA तरीका जिसमें सर्वर बदलाव क्लाइंट को भेजता है।",
+  "lesson": 65
+ },
  "supply disconnecting device": {
   "term": "supply disconnecting device",
   "meaning": "मशीन का मेन isolator जो सारी आने वाली पावर काटता है और OFF में ताला लग सकता है।",
   "lesson": 8
  },
+ "suppression": {
+  "term": "suppression",
+  "meaning": "ज्ञात स्थिति में अपेक्षित अलार्म छिपाना।",
+  "lesson": 67
+ },
  "surge testing": {
   "term": "Surge testing",
   "meaning": "तेज़ ऊँचे वोल्टेज पल्स देकर वाइंडिंग वेवफ़ॉर्म मिलाना और टर्न फ़ॉल्ट ढूँढना।",
   "lesson": 30
+ },
+ "swinging door": {
+  "term": "swinging door",
+  "meaning": "ट्रेंड लाइन बदलने वाले पॉइंट रखने वाला historian कम्प्रेशन एल्गोरिद्म।",
+  "lesson": 68
  },
  "switching frequency": {
   "term": "Switching frequency",
@@ -3684,6 +3914,11 @@
   "meaning": "घूमते चुंबकीय क्षेत्र की स्पीड, जो फ़्रीक्वेंसी और poles से तय होती है।",
   "lesson": 27
  },
+ "tags": {
+  "term": "tags",
+  "meaning": "HMI ऑब्जेक्ट और PLC डेटा के बीच नाम वाले लिंक।",
+  "lesson": 66
+ },
  "teach-in": {
   "term": "teach-in",
   "meaning": "सेंसर को टारगेट और बैकग्राउंड दिखाकर उसका थ्रेशोल्ड सेट करना।",
@@ -3693,6 +3928,11 @@
   "term": "TEFC",
   "meaning": "Totally Enclosed Fan Cooled मोटर, शाफ़्ट फ़ैन से ठंडी होती है।",
   "lesson": 44
+ },
+ "templates": {
+  "term": "templates",
+  "meaning": "कई स्क्रीन पर लगने वाले दोबारा इस्तेमाल वाले डिज़ाइन।",
+  "lesson": 66
  },
  "terminal diagram": {
   "term": "Terminal diagram",
@@ -3839,6 +4079,11 @@
   "meaning": "IEC-स्टाइल रिटेंटिव ऑन-डिले टाइमर।",
   "lesson": 50
  },
+ "topics": {
+  "term": "topics",
+  "meaning": "plant/line1/temp जैसे नाम जो MQTT मैसेज व्यवस्थित करते हैं।",
+  "lesson": 65
+ },
  "torque proving": {
   "term": "torque proving",
   "meaning": "ब्रेक खोलने से पहले ड्राइव की जाँच कि मोटर टॉर्क बना रही है।",
@@ -3878,6 +4123,11 @@
   "term": "transmitter",
   "meaning": "डिवाइस जो प्रेशर जैसे माप को 4-20 mA जैसे स्टैंडर्ड सिग्नल में बदलता है।",
   "lesson": 37
+ },
+ "trends": {
+  "term": "Trends",
+  "meaning": "समय के साथ वैल्यू के ग्राफ़।",
+  "lesson": 67
  },
  "trip classes": {
   "term": "trip classes",
@@ -3974,6 +4224,11 @@
   "meaning": "PLC से PC पर प्रोग्राम कॉपी करना (Read from PLC)।",
   "lesson": 60
  },
+ "user levels": {
+  "term": "User levels",
+  "meaning": "HMI फ़ंक्शन तक पहुँच नियंत्रित करने वाले पासवर्ड स्तर।",
+  "lesson": 67
+ },
  "v-belts": {
   "term": "V-belts",
   "meaning": "पच्चर के आकार की बेल्ट जो घर्षण से पकड़ती हैं; सरल पर फिसल सकती हैं।",
@@ -4058,6 +4313,16 @@
   "term": "Wiegand",
   "meaning": "चुंबकीय तार पल्स से बिना बैटरी मल्टी-टर्न गिनती।",
   "lesson": 38
+ },
+ "window screens": {
+  "term": "window screens",
+  "meaning": "Base स्क्रीन के ऊपर दिखने वाले पॉप-अप पेज।",
+  "lesson": 66
+ },
+ "wireshark": {
+  "term": "Wireshark",
+  "meaning": "नेटवर्क ट्रैफ़िक पकड़ने और देखने का मुफ़्त टूल।",
+  "lesson": 65
  },
  "word order": {
   "term": "word order",

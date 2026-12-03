@@ -1,0 +1,109 @@
+{
+ "title": "HMI basics with Mitsubishi GOT and GT Designer3",
+ "summary": "An HMI is the operator's touch screen; on a Mitsubishi GOT you build screens in GT Designer3 and link buttons and displays to PLC devices.",
+ "why_it_matters": "Operators run the machine through the HMI, so clear screens and correct tags directly affect safety and output.",
+ "key_points": [
+  "An HMI shows machine status and sends commands; it is not a safety device.",
+  "In GT Designer3, choose the GOT model, then set the PLC connection (Ethernet, RS-422 or USB).",
+  "Objects: lamps show bits, switches write bits, numerical displays and inputs show or set D registers.",
+  "Base screens are main pages; window screens are pop-ups."
+ ],
+ "field_example": {
+  "scenario": "Operators need a speed setting on the HMI for a conveyor.",
+  "steps": [
+   "Add a numerical input linked to D100 with limits 0–50.",
+   "In the PLC, move D100 to the drive speed command.",
+   "Add a numerical display of actual speed next to it."
+  ]
+ },
+ "numbers": {
+  "title": "Showing decimals",
+  "working": [
+   "PLC stores 125 in D100 meaning 12.5 Hz",
+   "Set the display with 1 decimal place (scaling ÷ 10)"
+  ],
+  "result": "The operator sees 12.5 while the PLC keeps simple integers."
+ },
+ "mistakes": [
+  {
+   "mistake": "No limits on numerical inputs",
+   "fix": "Set minimum and maximum so wrong entries are refused."
+  },
+  {
+   "mistake": "Using HMI buttons as emergency stop",
+   "fix": "Emergency stop must be a hard-wired red mushroom button."
+  }
+ ],
+ "pro_tip": "Use momentary switches for jog and start buttons; alternate (toggle) switches can leave motors running if the screen changes.",
+ "quiz": [
+  {
+   "q": "Which object lets an operator enter a number?",
+   "options": [
+    "Lamp",
+    "Numerical input",
+    "Bit switch",
+    "Text"
+   ],
+   "answer": 1,
+   "why": "Numerical input writes a value to a word device."
+  },
+  {
+   "q": "Is an HMI stop button a safety stop?",
+   "options": [
+    "Yes",
+    "No",
+    "Only in manual",
+    "Only on GOT"
+   ],
+   "answer": 1,
+   "why": "Safety functions need hard-wired or safety-rated devices."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "HMI",
+   "meaning": "Human Machine Interface: the operator's screen."
+  },
+  {
+   "term": "GOT",
+   "meaning": "Mitsubishi Graphic Operation Terminal (HMI)."
+  },
+  {
+   "term": "GT Designer3",
+   "meaning": "Mitsubishi software for creating GOT screens."
+  },
+  {
+   "term": "Base screens",
+   "meaning": "Main full-size HMI pages."
+  },
+  {
+   "term": "window screens",
+   "meaning": "Pop-up pages displayed over base screens."
+  },
+  {
+   "term": "momentary",
+   "meaning": "A switch that is on only while pressed."
+  },
+  {
+   "term": "tags",
+   "meaning": "Named links between HMI objects and PLC data."
+  }
+ ],
+ "try_today": "Sketch an HMI screen for a pump: start, stop, running lamp, fault lamp and speed.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 66,
+ "level": "beginner",
+ "lang": "English",
+ "track": "HMI & SCADA",
+ "topic": "HMI architecture, Mitsubishi GOT and GT Designer3 screens and tags"
+}

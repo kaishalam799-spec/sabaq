@@ -1,0 +1,109 @@
+{
+ "title": "SCADA, historians and OEE",
+ "summary": "SCADA watches and controls many machines from a central PC, a historian stores their data for years, and OEE measures how well a machine really performs.",
+ "why_it_matters": "Managers decide on maintenance and investment using SCADA reports and OEE numbers, so the data must be correct.",
+ "key_points": [
+  "SCADA: Supervisory Control And Data Acquisition; shows plant overview, alarms and trends from many PLCs.",
+  "Historian: a database built for storing time-stamped process values efficiently.",
+  "OEE = Availability × Performance × Quality.",
+  "World-class OEE is often quoted near 85%; many plants run at 40–60%."
+ ],
+ "field_example": {
+  "scenario": "A filling line seems busy all day but output is low.",
+  "steps": [
+   "Collect run time, stop time, count and rejects from the PLC.",
+   "Calculate availability, performance and quality.",
+   "Attack the lowest factor first."
+  ]
+ },
+ "numbers": {
+  "title": "OEE calculation",
+  "working": [
+   "Planned 480 min, stopped 60 min → Availability = 420 ÷ 480 = 87.5%",
+   "Ideal 100/min × 420 = 42,000; made 36,000 → Performance 85.7%; good 35,000 → Quality 97.2%"
+  ],
+  "result": "OEE = 0.875 × 0.857 × 0.972 ≈ 72.9%."
+ },
+ "mistakes": [
+  {
+   "mistake": "Counting planned breaks as downtime",
+   "fix": "Only count stops during planned production time."
+  },
+  {
+   "mistake": "Using the current speed as 'ideal' speed",
+   "fix": "Use the machine's design or best demonstrated rate."
+  }
+ ],
+ "pro_tip": "Ask operators to pick a stop reason on the HMI after each stop over 2 minutes; reason codes turn OEE into actions.",
+ "quiz": [
+  {
+   "q": "OEE is:",
+   "options": [
+    "A + P + Q",
+    "Availability × Performance × Quality",
+    "Output ÷ hours",
+    "Downtime ÷ uptime"
+   ],
+   "answer": 1,
+   "why": "OEE multiplies the three factors."
+  },
+  {
+   "q": "A historian stores:",
+   "options": [
+    "PLC programs",
+    "Time-stamped process values",
+    "HMI screens",
+    "Wiring diagrams"
+   ],
+   "answer": 1,
+   "why": "It is a time-series database."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SCADA",
+   "meaning": "Software for supervising and controlling many sites or machines."
+  },
+  {
+   "term": "historian",
+   "meaning": "A database specialised for time-series process data."
+  },
+  {
+   "term": "OEE",
+   "meaning": "Overall Equipment Effectiveness: a measure of real productive time."
+  },
+  {
+   "term": "Availability",
+   "meaning": "Share of planned time the machine actually runs."
+  },
+  {
+   "term": "Performance",
+   "meaning": "Actual speed compared with ideal speed."
+  },
+  {
+   "term": "Quality",
+   "meaning": "Share of good parts among all parts made."
+  },
+  {
+   "term": "reason codes",
+   "meaning": "Categories selected to explain why a machine stopped."
+  }
+ ],
+ "try_today": "Calculate OEE for any machine using one shift's numbers, even rough ones.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 68,
+ "level": "beginner",
+ "lang": "English",
+ "track": "HMI & SCADA",
+ "topic": "SCADA architecture, historians and OEE"
+}

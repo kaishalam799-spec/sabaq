@@ -54,6 +54,11 @@
   "meaning": "A और B के हर उठते-गिरते एज को गिनना, प्रति पल्स चार काउंट।",
   "lesson": 38
  },
+ "5 whys": {
+  "term": "5 Whys",
+  "meaning": "रूट कॉज़ तक पहुँचने को बार-बार 'क्यों' पूछना।",
+  "lesson": 89
+ },
  "5-valve manifold": {
   "term": "5-valve manifold",
   "meaning": "DP transmitter को आइसोलेट, इक्वलाइज़ और वेंट करने का वाल्व ब्लॉक।",
@@ -189,6 +194,11 @@
   "meaning": "Active front end का छोटा नाम।",
   "lesson": 45
  },
+ "affinity law": {
+  "term": "affinity law",
+  "meaning": "पंखे और पंप की पावर स्पीड के घन के साथ बदलती है।",
+  "lesson": 90
+ },
  "agma": {
   "term": "AGMA",
   "meaning": "American Gear Manufacturers Association, गियर रेटिंग और service factor स्टैंडर्ड जारी करता है।",
@@ -198,6 +208,16 @@
   "term": "AGVs",
   "meaning": "तय गाइड पाथ पर चलने वाले automated guided vehicles।",
   "lesson": 81
+ },
+ "alarm history": {
+  "term": "alarm history",
+  "meaning": "समय के साथ अलार्म का लॉग।",
+  "lesson": 89
+ },
+ "alarm rationalisation": {
+  "term": "alarm rationalisation",
+  "meaning": "अलार्म की समीक्षा करके सिर्फ़ उपयोगी, प्राथमिकता वाले रखना।",
+  "lesson": 89
  },
  "alarms": {
   "term": "Alarms",
@@ -1119,6 +1139,21 @@
   "meaning": "कंडक्टर का cross-sectional area (mm²), जिससे करंट क्षमता और वोल्टेज ड्रॉप तय होते हैं।",
   "lesson": 21
  },
+ "ct": {
+  "term": "CT",
+  "meaning": "Current transformer: मापने को करंट घटाता है।",
+  "lesson": 90
+ },
+ "ct burden": {
+  "term": "CT burden",
+  "meaning": "CT सेकेंडरी पर जुड़ा लोड, VA में।",
+  "lesson": 90
+ },
+ "ct ratio": {
+  "term": "CT ratio",
+  "meaning": "CT का प्राइमरी से सेकेंडरी करंट अनुपात, जैसे 400/5।",
+  "lesson": 90
+ },
  "ctu": {
   "term": "CTU",
   "meaning": "अप काउंटर का IEC नाम।",
@@ -1303,6 +1338,11 @@
   "term": "Desaturation detection",
   "meaning": "Gate ड्राइवर की सुरक्षा जो शॉर्ट सर्किट में असामान्य वोल्टेज बढ़ने पर IGBT बंद करती है।",
   "lesson": 16
+ },
+ "detuned": {
+  "term": "detuned",
+  "meaning": "रेज़ोनेंस से बचने को सीरीज़ रिएक्टर वाला कैपेसिटर बैंक।",
+  "lesson": 90
  },
  "detuned reactors": {
   "term": "detuned reactors",
@@ -1624,6 +1664,11 @@
   "meaning": "Effective Number Of Bits, नॉइज़ और distortion गिनने के बाद असली resolution।",
   "lesson": 13
  },
+ "enpis": {
+  "term": "EnPIs",
+  "meaning": "kWh प्रति यूनिट जैसे ऊर्जा प्रदर्शन संकेतक।",
+  "lesson": 90
+ },
  "envelope": {
   "term": "envelope",
   "meaning": "वह जगह जहाँ तक रोबोट पहुँच सकता है।",
@@ -1934,6 +1979,11 @@
   "meaning": "कई अलार्म में से कौन पहले आया, दर्ज करने वाला लॉजिक।",
   "lesson": 67
  },
+ "fishbone": {
+  "term": "fishbone",
+  "meaning": "संभावित वजहें समूहों में दिखाने वाला कारण-प्रभाव चित्र।",
+  "lesson": 89
+ },
  "flange": {
   "term": "flange",
   "meaning": "टूल के लिए रोबोट कलाई की माउंटिंग सतह।",
@@ -2178,6 +2228,11 @@
   "term": "H-bridge",
   "meaning": "लोड के चारों ओर लगे चार स्विच, जिससे करंट किसी भी दिशा में बह सके। DC मोटर कंट्रोल में लगता है।",
   "lesson": 16
+ },
+ "half-split method": {
+  "term": "Half-split method",
+  "meaning": "फ़ॉल्ट जल्दी ढूँढने को सर्किट के बीच में जाँचना।",
+  "lesson": 89
  },
  "hall sensors": {
   "term": "Hall sensors",
@@ -2443,6 +2498,11 @@
   "term": "IEEE 43",
   "meaning": "घूमने वाली मशीनों के इंसुलेशन रेज़िस्टेंस टेस्ट की अनुशंसित पद्धति।",
   "lesson": 30
+ },
+ "ieee 519": {
+  "term": "IEEE 519",
+  "meaning": "पावर सिस्टम में हार्मोनिक सीमा का मानक।",
+  "lesson": 90
  },
  "igbt": {
   "term": "IGBT",
@@ -2764,6 +2824,11 @@
   "meaning": "ड्राइवरलेस इंडस्ट्रियल ट्रक का सेफ़्टी मानक।",
   "lesson": 81
  },
+ "iso 50001": {
+  "term": "ISO 50001",
+  "meaning": "ऊर्जा प्रबंधन सिस्टम का मानक।",
+  "lesson": 90
+ },
  "iso tr 24119": {
   "term": "ISO TR 24119",
   "meaning": "सीरीज़ इंटरलॉक में फ़ॉल्ट छिपने पर रिपोर्ट।",
@@ -2868,6 +2933,11 @@
   "term": "kVAh",
   "meaning": "Apparent ऊर्जा। kVAh पर बिलिंग कम power factor की क़ीमत अपने आप वसूलती है, क्योंकि तब kVAh, kWh से ज़्यादा होता है।",
   "lesson": 5
+ },
+ "kwh": {
+  "term": "kWh",
+  "meaning": "किलोवाट-घंटा: ली गई ऊर्जा की इकाई।",
+  "lesson": 90
  },
  "labels": {
   "term": "labels",
@@ -3114,6 +3184,11 @@
   "meaning": "वह ड्राइव जिसकी स्पीड बाकी फ़ॉलो करती हैं।",
   "lesson": 45
  },
+ "maximum demand": {
+  "term": "maximum demand",
+  "meaning": "बिलिंग अंतराल में सबसे ऊँची औसत पावर।",
+  "lesson": 90
+ },
  "mc protocol": {
   "term": "MC protocol",
   "meaning": "PLC डिवाइस पढ़ने-लिखने का MELSEC Communication प्रोटोकॉल।",
@@ -3194,6 +3269,11 @@
   "meaning": "Normally closed auxiliary कॉन्टैक्ट, जो मेन कॉन्टैक्ट बंद या चिपके होने पर पक्का खुले रहते हैं। सेफ़्टी फ़ीडबैक के लिए इस्तेमाल होते हैं।",
   "lesson": 25
  },
+ "modbus": {
+  "term": "Modbus",
+  "meaning": "पावर मीटर में इस्तेमाल होने वाला सरल, आम इंडस्ट्रियल प्रोटोकॉल।",
+  "lesson": 90
+ },
  "modbus rtu": {
   "term": "Modbus RTU",
   "meaning": "एक आसान और बहुत आम प्रोटोकॉल, जिसमें master नंबर वाले सवाल पूछता है और डिवाइस छोटे बाइनरी संदेशों में जवाब देते हैं। ड्राइव, energy meter, टेम्परेचर कंट्रोलर और PLC में इसका खूब इस्तेमाल होता है।",
@@ -3254,6 +3334,11 @@
   "meaning": "हल्का publish/subscribe मैसेजिंग प्रोटोकॉल।",
   "lesson": 65
  },
+ "mtbf": {
+  "term": "MTBF",
+  "meaning": "Mean time between failures: फ़ेल्योर के बीच औसत समय।",
+  "lesson": 89
+ },
  "mtpa": {
   "term": "MTPA",
   "meaning": "Maximum Torque Per Ampere: प्रति करंट सबसे ज़्यादा टॉर्क के लिए id और iq चुनना।",
@@ -3263,6 +3348,11 @@
   "term": "MTTFD",
   "meaning": "किसी चैनल का ख़तरनाक फ़ेल्योर तक औसत समय।",
   "lesson": 87
+ },
+ "mttr": {
+  "term": "MTTR",
+  "meaning": "Mean time to repair: मरम्मत का औसत समय।",
+  "lesson": 89
  },
  "multi-cpu": {
   "term": "multi-CPU",
@@ -3534,6 +3624,16 @@
   "meaning": "लंबे समय तक रेटिंग से थोड़ा ज़्यादा करंट। यह केबल और मोटर को धीरे-धीरे गरम करता है।",
   "lesson": 7
  },
+ "overload relay": {
+  "term": "overload relay",
+  "meaning": "ज़्यादा करंट पर मोटर ट्रिप करने वाला डिवाइस।",
+  "lesson": 89
+ },
+ "p-f interval": {
+  "term": "P-F interval",
+  "meaning": "पकड़ में आने वाली संभावित ख़राबी से असली फ़ेल्योर तक का समय।",
+  "lesson": 89
+ },
  "p_trig": {
   "term": "P_TRIG",
   "meaning": "Siemens राइज़िंग-एज डिटेक्शन इंस्ट्रक्शन।",
@@ -3553,6 +3653,11 @@
   "term": "Panel layout",
   "meaning": "पैनल की स्केल ड्रॉइंग जो हर कंपोनेंट और ट्रंकिंग की जगह दिखाती है।",
   "lesson": 21
+ },
+ "pareto": {
+  "term": "Pareto",
+  "meaning": "सबसे बड़ी कुछ वजहें ढूँढने को वजहें आकार से क्रम में रखना।",
+  "lesson": 89
  },
  "parity": {
   "term": "parity",
@@ -3583,6 +3688,11 @@
   "term": "PCB",
   "meaning": "Printed Circuit Board, तांबे की लाइनों वाला बोर्ड जो इलेक्ट्रॉनिक पार्ट को पकड़ता और जोड़ता है।",
   "lesson": 18
+ },
+ "pcc": {
+  "term": "PCC",
+  "meaning": "यूटिलिटी से जुड़ने का साझा बिंदु (point of common coupling)।",
+  "lesson": 90
  },
  "pdu": {
   "term": "PDU",
@@ -3894,6 +4004,11 @@
   "meaning": "सिस्टम को बिजली देकर चलाने से पहले की जाँच और टेस्ट।",
   "lesson": 88
  },
+ "predictive maintenance": {
+  "term": "Predictive maintenance",
+  "meaning": "उपकरण की मापी हालत से शुरू होने वाला मेंटेनेंस।",
+  "lesson": 89
+ },
  "preset": {
   "term": "preset",
   "meaning": "लक्ष्य समय या गिनती।",
@@ -3908,6 +4023,11 @@
   "term": "Pressure transmitters",
   "meaning": "इंस्ट्रूमेंट जो प्रेशर को 4-20 mA या डिजिटल सिग्नल में बदलते हैं।",
   "lesson": 39
+ },
+ "preventive maintenance": {
+  "term": "Preventive maintenance",
+  "meaning": "तय समय-सारणी पर किया मेंटेनेंस।",
+  "lesson": 89
  },
  "process image": {
   "term": "process image",
@@ -3983,6 +4103,11 @@
   "term": "proximity sensor",
   "meaning": "बिना छुए वस्तु पहचानने वाला सेंसर, जैसे मेटल पहचानने वाला inductive सेंसर। लगभग हर मशीन पर पोज़िशन जाँचने में लगता है।",
   "lesson": 36
+ },
+ "pt": {
+  "term": "PT",
+  "meaning": "Potential transformer: मापने को वोल्टेज घटाता है।",
+  "lesson": 90
  },
  "pt100": {
   "term": "PT100",
@@ -4323,6 +4448,11 @@
   "term": "RMS torque",
   "meaning": "ड्यूटी साइकिल पर root-mean-square टॉर्क; गर्मी के लिए निरंतर रेटिंग से तुलना होती है।",
   "lesson": 31
+ },
+ "root cause": {
+  "term": "root cause",
+  "meaning": "फ़ॉल्ट होने की असली वजह।",
+  "lesson": 89
  },
  "ros 2": {
   "term": "ROS 2",
@@ -5169,6 +5299,11 @@
   "meaning": "समय के साथ निर्देशांक फ़्रेम ट्रैक करने वाली ROS 2 लाइब्रेरी।",
   "lesson": 85
  },
+ "thd": {
+  "term": "THD",
+  "meaning": "वोल्टेज या करंट की कुल हार्मोनिक विकृति।",
+  "lesson": 90
+ },
  "thdi": {
   "term": "THDi",
   "meaning": "करंट का total harmonic distortion, मूल करंट के प्रतिशत में। VFD और SMPS इसे बनाते हैं।",
@@ -5198,6 +5333,11 @@
   "term": "Thermocouples",
   "meaning": "दो अलग धातुओं का जोड़ जो तापमान से छोटा वोल्टेज बनाता है।",
   "lesson": 37
+ },
+ "thermography": {
+  "term": "thermography",
+  "meaning": "गर्म जगह ढूँढने को इन्फ़्रारेड इमेजिंग।",
+  "lesson": 89
  },
  "thm": {
   "term": "THM",

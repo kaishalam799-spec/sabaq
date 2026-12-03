@@ -54,6 +54,11 @@
   "meaning": "Counting every rising and falling edge of A and B, giving four counts per pulse.",
   "lesson": 38
  },
+ "5 whys": {
+  "term": "5 Whys",
+  "meaning": "Asking why repeatedly to reach the root cause.",
+  "lesson": 89
+ },
  "5-valve manifold": {
   "term": "5-valve manifold",
   "meaning": "Valve block for isolating, equalising and venting DP transmitters.",
@@ -189,6 +194,11 @@
   "meaning": "Short for active front end.",
   "lesson": 45
  },
+ "affinity law": {
+  "term": "affinity law",
+  "meaning": "Fan and pump power varies with the cube of speed.",
+  "lesson": 90
+ },
  "agma": {
   "term": "AGMA",
   "meaning": "American Gear Manufacturers Association, which publishes gear rating and service factor standards.",
@@ -198,6 +208,16 @@
   "term": "AGVs",
   "meaning": "Automated guided vehicles following fixed guide paths.",
   "lesson": 81
+ },
+ "alarm history": {
+  "term": "alarm history",
+  "meaning": "Log of alarms with time stamps.",
+  "lesson": 89
+ },
+ "alarm rationalisation": {
+  "term": "alarm rationalisation",
+  "meaning": "Reviewing alarms to keep only useful, prioritised ones.",
+  "lesson": 89
  },
  "alarms": {
   "term": "Alarms",
@@ -1129,6 +1149,21 @@
   "meaning": "Cross-sectional area of a conductor in mm², deciding current capacity and voltage drop.",
   "lesson": 21
  },
+ "ct": {
+  "term": "CT",
+  "meaning": "Current transformer: steps current down for measuring.",
+  "lesson": 90
+ },
+ "ct burden": {
+  "term": "CT burden",
+  "meaning": "Load connected to a CT secondary, in VA.",
+  "lesson": 90
+ },
+ "ct ratio": {
+  "term": "CT ratio",
+  "meaning": "Primary to secondary current ratio of a CT, e.g. 400/5.",
+  "lesson": 90
+ },
  "ctu": {
   "term": "CTU",
   "meaning": "IEC name for up counter.",
@@ -1318,6 +1353,11 @@
   "term": "deterministic",
   "meaning": "Happening in a predictable, bounded time every time.",
   "lesson": 53
+ },
+ "detuned": {
+  "term": "detuned",
+  "meaning": "Capacitor bank with series reactors to avoid resonance.",
+  "lesson": 90
  },
  "detuned reactors": {
   "term": "detuned reactors",
@@ -1639,6 +1679,11 @@
   "meaning": "Effective Number Of Bits, the real resolution after noise and distortion are counted.",
   "lesson": 13
  },
+ "enpis": {
+  "term": "EnPIs",
+  "meaning": "Energy performance indicators such as kWh per unit.",
+  "lesson": 90
+ },
  "envelope": {
   "term": "envelope",
   "meaning": "The space the robot can reach.",
@@ -1949,6 +1994,11 @@
   "meaning": "Logic that records which of several alarms came first.",
   "lesson": 67
  },
+ "fishbone": {
+  "term": "fishbone",
+  "meaning": "Cause-and-effect diagram grouping possible causes.",
+  "lesson": 89
+ },
  "flange": {
   "term": "flange",
   "meaning": "Mounting face at the robot wrist for tools.",
@@ -2198,6 +2248,11 @@
   "term": "H-bridge",
   "meaning": "Four switches arranged around a load so current can flow through it in either direction. Used for DC motor control.",
   "lesson": 16
+ },
+ "half-split method": {
+  "term": "Half-split method",
+  "meaning": "Testing at the midpoint of a circuit to narrow down a fault fast.",
+  "lesson": 89
  },
  "hall sensors": {
   "term": "Hall sensors",
@@ -2463,6 +2518,11 @@
   "term": "IEEE 43",
   "meaning": "Recommended practice for testing insulation resistance of rotating machines.",
   "lesson": 30
+ },
+ "ieee 519": {
+  "term": "IEEE 519",
+  "meaning": "Standard for harmonic limits in power systems.",
+  "lesson": 90
  },
  "igbt": {
   "term": "IGBT",
@@ -2784,6 +2844,11 @@
   "meaning": "Safety standard for driverless industrial trucks.",
   "lesson": 81
  },
+ "iso 50001": {
+  "term": "ISO 50001",
+  "meaning": "Standard for energy management systems.",
+  "lesson": 90
+ },
  "iso tr 24119": {
   "term": "ISO TR 24119",
   "meaning": "Report on fault masking with series-connected interlocks.",
@@ -2888,6 +2953,11 @@
   "term": "kVAh",
   "meaning": "Apparent energy. Billing on kVAh charges for poor power factor automatically, since kVAh exceeds kWh when PF is low.",
   "lesson": 5
+ },
+ "kwh": {
+  "term": "kWh",
+  "meaning": "Kilowatt-hour: unit of energy used.",
+  "lesson": 90
  },
  "labels": {
   "term": "labels",
@@ -3134,6 +3204,11 @@
   "meaning": "The drive whose speed others follow.",
   "lesson": 45
  },
+ "maximum demand": {
+  "term": "maximum demand",
+  "meaning": "Highest average power in a billing interval.",
+  "lesson": 90
+ },
  "mc protocol": {
   "term": "MC protocol",
   "meaning": "MELSEC Communication protocol for reading and writing PLC devices.",
@@ -3214,6 +3289,11 @@
   "meaning": "Normally closed auxiliary contacts that are guaranteed open whenever a main contact is closed or welded. They are used for safety feedback.",
   "lesson": 25
  },
+ "modbus": {
+  "term": "Modbus",
+  "meaning": "Simple, common industrial protocol used by power meters.",
+  "lesson": 90
+ },
  "modbus rtu": {
   "term": "Modbus RTU",
   "meaning": "A simple, very common protocol where a master asks numbered questions and devices reply in compact binary messages. It is used on drives, energy meters, temperature controllers and PLCs.",
@@ -3274,6 +3354,11 @@
   "meaning": "Lightweight publish/subscribe messaging protocol.",
   "lesson": 65
  },
+ "mtbf": {
+  "term": "MTBF",
+  "meaning": "Mean time between failures.",
+  "lesson": 89
+ },
  "mtpa": {
   "term": "MTPA",
   "meaning": "Maximum Torque Per Ampere: choosing id and iq for the most torque per current.",
@@ -3283,6 +3368,11 @@
   "term": "MTTFD",
   "meaning": "Mean time to dangerous failure of a channel.",
   "lesson": 87
+ },
+ "mttr": {
+  "term": "MTTR",
+  "meaning": "Mean time to repair.",
+  "lesson": 89
  },
  "multi-cpu": {
   "term": "multi-CPU",
@@ -3559,6 +3649,16 @@
   "meaning": "Current moderately above rating for a long time. It overheats cables and motors gradually.",
   "lesson": 7
  },
+ "overload relay": {
+  "term": "overload relay",
+  "meaning": "Device that trips a motor on excess current.",
+  "lesson": 89
+ },
+ "p-f interval": {
+  "term": "P-F interval",
+  "meaning": "Time between a detectable potential failure and functional failure.",
+  "lesson": 89
+ },
  "p_trig": {
   "term": "P_TRIG",
   "meaning": "Siemens rising-edge detection instruction.",
@@ -3578,6 +3678,11 @@
   "term": "panel layout",
   "meaning": "A scaled drawing of the panel showing where each component and trunking is mounted.",
   "lesson": 21
+ },
+ "pareto": {
+  "term": "Pareto",
+  "meaning": "Ranking causes by size to find the few biggest ones.",
+  "lesson": 89
  },
  "parity": {
   "term": "parity",
@@ -3608,6 +3713,11 @@
   "term": "PCB",
   "meaning": "Printed Circuit Board, the board with copper tracks that holds and connects electronic parts.",
   "lesson": 18
+ },
+ "pcc": {
+  "term": "PCC",
+  "meaning": "Point of common coupling with the utility.",
+  "lesson": 90
  },
  "pdu": {
   "term": "PDU",
@@ -3914,6 +4024,11 @@
   "meaning": "Checks and tests before the system is energised and run.",
   "lesson": 88
  },
+ "predictive maintenance": {
+  "term": "Predictive maintenance",
+  "meaning": "Maintenance triggered by measured equipment condition.",
+  "lesson": 89
+ },
  "preset": {
   "term": "preset",
   "meaning": "The target time or count.",
@@ -3928,6 +4043,11 @@
   "term": "Pressure transmitters",
   "meaning": "Instruments that convert pressure into a 4-20 mA or digital signal.",
   "lesson": 39
+ },
+ "preventive maintenance": {
+  "term": "Preventive maintenance",
+  "meaning": "Maintenance done on a fixed schedule.",
+  "lesson": 89
  },
  "process image": {
   "term": "process image",
@@ -4003,6 +4123,11 @@
   "term": "proximity sensor",
   "meaning": "A sensor that detects an object without touching it, such as an inductive sensor that detects metal. They are used for position checks on almost every machine.",
   "lesson": 36
+ },
+ "pt": {
+  "term": "PT",
+  "meaning": "Potential transformer: steps voltage down for measuring.",
+  "lesson": 90
  },
  "pt100": {
   "term": "PT100",
@@ -4348,6 +4473,11 @@
   "term": "RMS torque",
   "meaning": "Root-mean-square torque over a duty cycle; compared with continuous rating for heating.",
   "lesson": 31
+ },
+ "root cause": {
+  "term": "root cause",
+  "meaning": "The underlying reason a fault happened.",
+  "lesson": 89
  },
  "ros 2": {
   "term": "ROS 2",
@@ -5214,6 +5344,11 @@
   "meaning": "ROS 2 library tracking coordinate frames over time.",
   "lesson": 85
  },
+ "thd": {
+  "term": "THD",
+  "meaning": "Total harmonic distortion of voltage or current.",
+  "lesson": 90
+ },
  "thdi": {
   "term": "THDi",
   "meaning": "Total harmonic distortion of current, the harmonic current as a percentage of the fundamental. VFDs and SMPS create it.",
@@ -5248,6 +5383,11 @@
   "term": "Thermocouples",
   "meaning": "Two different metals joined together that produce a small voltage with temperature.",
   "lesson": 37
+ },
+ "thermography": {
+  "term": "thermography",
+  "meaning": "Infrared imaging to find hot spots.",
+  "lesson": 89
  },
  "thm": {
   "term": "THM",

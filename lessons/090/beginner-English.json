@@ -1,0 +1,109 @@
+{
+ "title": "Power monitoring and energy efficiency",
+ "summary": "Power meters use CTs and PTs to measure current and voltage, calculate kW, kWh and power factor, and send the data to a PLC or SCADA over Modbus so a plant can see and cut its energy use.",
+ "why_it_matters": "Energy is one of a plant's biggest costs; you cannot save what you do not measure.",
+ "key_points": [
+  "CT (current transformer) steps current down, e.g. 400/5 A; PT (potential transformer) steps high voltage down.",
+  "kW is power now; kWh is energy used over time, which is what the bill charges.",
+  "Power factor shows how well current is used; low PF means extra current and penalties.",
+  "Modbus power meters send readings to the PLC, HMI or energy software."
+ ],
+ "field_example": {
+  "scenario": "A plant wants to know which line uses the most energy.",
+  "steps": [
+   "Fit a Modbus power meter with CTs on each line's feeder.",
+   "Read kWh into the PLC or SCADA every 15 minutes.",
+   "Compare kWh per part made for each line."
+  ]
+ },
+ "numbers": {
+  "title": "Energy cost of an idle machine",
+  "working": [
+   "Machine idles at 5 kW for 10 hours each night",
+   "5 × 10 = 50 kWh per night × ₹8 = ₹400 per night"
+  ],
+  "result": "About ₹1.2 lakh per year can be saved just by switching it off when idle."
+ },
+ "mistakes": [
+  {
+   "mistake": "Opening a CT secondary while current flows",
+   "fix": "Short the CT secondary first; an open CT makes dangerous high voltage."
+  },
+  {
+   "mistake": "Wrong CT ratio set in the meter",
+   "fix": "Set the meter's CT ratio to match the CTs fitted."
+  }
+ ],
+ "pro_tip": "Look at night and weekend energy use first; idle compressors, lights and machines are the easiest savings.",
+ "quiz": [
+  {
+   "q": "What does the electricity bill mainly charge for?",
+   "options": [
+    "kW",
+    "kWh",
+    "Volts",
+    "Hz"
+   ],
+   "answer": 1,
+   "why": "Energy used over time is billed in kWh."
+  },
+  {
+   "q": "Why must a CT secondary never be left open under load?",
+   "options": [
+    "It wastes energy",
+    "It can produce dangerous high voltage",
+    "Meter reads double",
+    "Nothing happens"
+   ],
+   "answer": 1,
+   "why": "With no path, the CT drives very high voltage."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "CT",
+   "meaning": "Current transformer: steps current down for measuring."
+  },
+  {
+   "term": "PT",
+   "meaning": "Potential transformer: steps voltage down for measuring."
+  },
+  {
+   "term": "kWh",
+   "meaning": "Kilowatt-hour: unit of energy used."
+  },
+  {
+   "term": "Power factor",
+   "meaning": "Ratio of real power to apparent power."
+  },
+  {
+   "term": "Modbus",
+   "meaning": "Simple, common industrial protocol used by power meters."
+  },
+  {
+   "term": "CT ratio",
+   "meaning": "Primary to secondary current ratio of a CT, e.g. 400/5."
+  },
+  {
+   "term": "feeder",
+   "meaning": "Cable and breaker supplying power to a section of the plant."
+  }
+ ],
+ "try_today": "Find the power meter on one panel and note its kW, kWh and power factor.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 90,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Power Monitoring",
+ "topic": "Power monitoring: CT/PT, kWh, Modbus power meters, harmonics and energy efficiency"
+}

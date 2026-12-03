@@ -1,0 +1,113 @@
+{
+ "title": "Systematic troubleshooting, RCA and condition-based maintenance",
+ "summary": "Combine structured troubleshooting with alarm rationalisation, root cause analysis (5 Whys, fishbone), reliability metrics and condition monitoring (vibration, thermography, motor current) to move from reactive to predictive maintenance.",
+ "why_it_matters": "Plants with reliability programs cut unplanned downtime sharply; engineers who can prove root causes and plan by condition drive that change.",
+ "key_points": [
+  "Alarm management (ISA-18.2 / EEMUA 191): prioritise, remove nuisance alarms, target ≤ 6 alarms per operator per hour in steady state.",
+  "RCA: 5 Whys for simple faults, fishbone/fault tree for complex ones; verify the cause by reproducing or removing it.",
+  "Metrics: MTBF, MTTR, availability = MTBF ÷ (MTBF + MTTR); use Pareto of downtime by cause to pick targets.",
+  "Condition monitoring: vibration (ISO 20816), IR thermography of panels, motor current signature, oil analysis; P-F interval sets inspection frequency."
+ ],
+ "field_example": {
+  "scenario": "A pump trips on overload every few weeks; motor replaced twice already.",
+  "steps": [
+   "5 Whys: overload ← high current ← high load ← partly closed valve? No: bearing wear ← misalignment.",
+   "Laser-align pump and motor; check soft foot.",
+   "Add monthly vibration readings and trend them."
+  ]
+ },
+ "numbers": {
+  "title": "Availability from MTBF and MTTR",
+  "working": [
+   "MTBF = 200 h, MTTR = 4 h",
+   "Availability = 200 ÷ (200 + 4) ≈ 98.0%"
+  ],
+  "result": "Halving MTTR to 2 h raises availability to about 99.0%: faster repair matters as much as fewer failures."
+ },
+ "mistakes": [
+  {
+   "mistake": "Stopping RCA at 'operator error' or 'part failed'",
+   "fix": "Ask why the system allowed it and why the part failed."
+  },
+  {
+   "mistake": "Collecting condition data nobody trends",
+   "fix": "Set alarm limits and a weekly review with owners."
+  }
+ ],
+ "pro_tip": "Use a downtime Pareto every month and attack only the top three causes; most gains come from a few repeat problems.",
+ "quiz": [
+  {
+   "q": "Availability with MTBF 100 h and MTTR 5 h:",
+   "options": [
+    "95.2%",
+    "98%",
+    "90%",
+    "99.5%"
+   ],
+   "answer": 0,
+   "why": "100 ÷ 105 ≈ 95.2%."
+  },
+  {
+   "q": "The P-F interval is used to:",
+   "options": [
+    "Set PLC scan time",
+    "Choose inspection frequency",
+    "Size fuses",
+    "Rate motors"
+   ],
+   "answer": 1,
+   "why": "Inspect more often than the time from detectable to failure."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "alarm rationalisation",
+   "meaning": "Reviewing alarms to keep only useful, prioritised ones."
+  },
+  {
+   "term": "ISA-18.2",
+   "meaning": "Standard for alarm management in process industries."
+  },
+  {
+   "term": "5 Whys",
+   "meaning": "Asking why repeatedly to reach the root cause."
+  },
+  {
+   "term": "fishbone",
+   "meaning": "Cause-and-effect diagram grouping possible causes."
+  },
+  {
+   "term": "MTBF",
+   "meaning": "Mean time between failures."
+  },
+  {
+   "term": "Pareto",
+   "meaning": "Ranking causes by size to find the few biggest ones."
+  },
+  {
+   "term": "thermography",
+   "meaning": "Infrared imaging to find hot spots."
+  },
+  {
+   "term": "P-F interval",
+   "meaning": "Time between a detectable potential failure and functional failure."
+  }
+ ],
+ "try_today": "Make a downtime Pareto for one machine from last month's records.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 89,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Commissioning",
+ "topic": "Fault finding, alarm analysis, preventive and predictive maintenance"
+}

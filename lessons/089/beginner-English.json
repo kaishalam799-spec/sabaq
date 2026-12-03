@@ -1,0 +1,109 @@
+{
+ "title": "Fault finding, alarms and maintenance",
+ "summary": "Good fault finding follows a method: read the alarm, check what changed, test step by step from power to signal to output, and fix the root cause; preventive and predictive maintenance stop many faults happening at all.",
+ "why_it_matters": "Fast, correct fault finding is what makes a technician valuable; guessing and swapping parts wastes time and money.",
+ "key_points": [
+  "Start with the alarm message and the alarm history: what happened first?",
+  "Half-split method: test in the middle of the chain to find which half has the fault.",
+  "Preventive maintenance: tasks on a schedule, like tightening terminals and cleaning filters.",
+  "Predictive maintenance: measure condition (vibration, temperature, current) and act before failure."
+ ],
+ "field_example": {
+  "scenario": "A conveyor motor will not start; the HMI shows 'Motor 3 overload'.",
+  "steps": [
+   "Check the overload relay: tripped? Reset only after finding why.",
+   "Measure motor current and check the conveyor for jams.",
+   "Find a seized roller bearing, replace it and log the fix."
+  ]
+ },
+ "numbers": {
+  "title": "Mean time to repair",
+  "working": [
+   "5 breakdowns in a month, total repair time 10 h",
+   "MTTR = 10 ÷ 5 = 2 h per breakdown"
+  ],
+  "result": "Tracking MTTR shows whether better spares, drawings or training are cutting repair time."
+ },
+ "mistakes": [
+  {
+   "mistake": "Resetting an alarm again and again without finding the cause",
+   "fix": "Find why it tripped before restarting."
+  },
+  {
+   "mistake": "Replacing parts by guesswork",
+   "fix": "Measure and prove the fault first."
+  }
+ ],
+ "pro_tip": "Write a short note for every fault: symptom, cause, fix. After a year it becomes the plant's best troubleshooting guide.",
+ "quiz": [
+  {
+   "q": "Which alarm usually points to the real cause?",
+   "options": [
+    "The last one",
+    "The first one in the sequence",
+    "The loudest",
+    "Any"
+   ],
+   "answer": 1,
+   "why": "Later alarms are often consequences of the first."
+  },
+  {
+   "q": "Measuring vibration to plan a bearing change is:",
+   "options": [
+    "Breakdown maintenance",
+    "Predictive maintenance",
+    "Cleaning",
+    "Calibration"
+   ],
+   "answer": 1,
+   "why": "Action is based on measured condition."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "alarm history",
+   "meaning": "Log of alarms with time stamps."
+  },
+  {
+   "term": "Half-split method",
+   "meaning": "Testing at the midpoint of a circuit to narrow down a fault fast."
+  },
+  {
+   "term": "root cause",
+   "meaning": "The underlying reason a fault happened."
+  },
+  {
+   "term": "Preventive maintenance",
+   "meaning": "Maintenance done on a fixed schedule."
+  },
+  {
+   "term": "Predictive maintenance",
+   "meaning": "Maintenance triggered by measured equipment condition."
+  },
+  {
+   "term": "MTTR",
+   "meaning": "Mean time to repair."
+  },
+  {
+   "term": "overload relay",
+   "meaning": "Device that trips a motor on excess current."
+  }
+ ],
+ "try_today": "Look at the alarm history of one machine and find the most frequent alarm.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 89,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Commissioning",
+ "topic": "Fault finding, alarm analysis, preventive and predictive maintenance"
+}

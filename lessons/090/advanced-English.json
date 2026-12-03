@@ -1,0 +1,117 @@
+{
+ "title": "Energy monitoring systems, harmonics and efficiency programs",
+ "summary": "Design metering hierarchies with correct CT/PT class, integrate meters over Modbus RTU/TCP, analyse demand, power factor and harmonics (THD, IEEE 519), and run ISO 50001-style energy programs with EnPIs.",
+ "why_it_matters": "Accurate data lets plants cut demand charges, avoid PF penalties, prevent harmonic damage and prove savings from VFDs, compressed-air fixes and scheduling.",
+ "key_points": [
+  "Metering: revenue-grade class 0.5S/0.2S CTs at the incomer, class 1 at sub-feeders; check CT burden and polarity (P1 towards the source).",
+  "Modbus: map registers (often 32-bit float, check word order), poll 1–15 min for kWh, faster for demand; use TCP gateways for RTU loops.",
+  "Harmonics from VFDs and rectifiers: measure voltage and current THD; IEEE 519 limits e.g. 5% voltage THD at the PCC; mitigate with chokes, filters or active front ends.",
+  "Energy programs: baseline, EnPIs (kWh per unit), demand control, PF correction, compressed-air leak surveys and VFDs on pumps/fans."
+ ],
+ "field_example": {
+  "scenario": "A plant pays maximum demand charges set by a 30-minute peak at shift start.",
+  "steps": [
+   "Trend 15-min demand from the incomer meter to find the peak cause.",
+   "Stagger start-up of chillers, compressors and furnaces.",
+   "Add PLC demand control that sheds non-critical loads near the limit."
+  ]
+ },
+ "numbers": {
+  "title": "Fan affinity law savings",
+  "working": [
+   "Fan at 100% speed uses 30 kW; slow to 80% with a VFD",
+   "Power ∝ speed³ → 30 × 0.8³ = 30 × 0.512 ≈ 15.4 kW"
+  ],
+  "result": "About 49% saving: VFDs on variable-flow fans and pumps are among the best energy projects."
+ },
+ "mistakes": [
+  {
+   "mistake": "Adding PF capacitors on a harmonic-rich network without checking",
+   "fix": "Check for resonance; use detuned (reactor) capacitor banks."
+  },
+  {
+   "mistake": "Wrong Modbus word order giving nonsense readings",
+   "fix": "Test with a known value and swap word/byte order as needed."
+  }
+ ],
+ "pro_tip": "Normalise energy by production (kWh per unit) before reporting; raw kWh rises and falls with output and hides real improvement.",
+ "quiz": [
+  {
+   "q": "Reducing fan speed to 50% reduces power to roughly:",
+   "options": [
+    "50%",
+    "25%",
+    "12.5%",
+    "75%"
+   ],
+   "answer": 2,
+   "why": "0.5³ = 0.125."
+  },
+  {
+   "q": "Why use detuned capacitor banks with VFD loads?",
+   "options": [
+    "Cheaper",
+    "Avoid harmonic resonance",
+    "Higher voltage",
+    "Faster switching"
+   ],
+   "answer": 1,
+   "why": "Reactors shift the resonance below the dominant harmonics."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "THD",
+   "meaning": "Total harmonic distortion of voltage or current."
+  },
+  {
+   "term": "IEEE 519",
+   "meaning": "Standard for harmonic limits in power systems."
+  },
+  {
+   "term": "PCC",
+   "meaning": "Point of common coupling with the utility."
+  },
+  {
+   "term": "CT burden",
+   "meaning": "Load connected to a CT secondary, in VA."
+  },
+  {
+   "term": "ISO 50001",
+   "meaning": "Standard for energy management systems."
+  },
+  {
+   "term": "EnPIs",
+   "meaning": "Energy performance indicators such as kWh per unit."
+  },
+  {
+   "term": "maximum demand",
+   "meaning": "Highest average power in a billing interval."
+  },
+  {
+   "term": "affinity law",
+   "meaning": "Fan and pump power varies with the cube of speed."
+  },
+  {
+   "term": "detuned",
+   "meaning": "Capacitor bank with series reactors to avoid resonance."
+  }
+ ],
+ "try_today": "Estimate savings from slowing one fan or pump to 80% speed with a VFD.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 90,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Power Monitoring",
+ "topic": "Power monitoring: CT/PT, kWh, Modbus power meters, harmonics and energy efficiency"
+}

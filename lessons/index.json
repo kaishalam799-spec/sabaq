@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:29+05:30",
+ "updated": "2026-12-03T08:31+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -3185,6 +3185,70 @@
      "lang": "Hindi",
      "title": "पैनल कमीशनिंग टेस्ट, FAT और SAT",
      "file": "lessons/088/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 89,
+   "of": 90,
+   "track": "Commissioning",
+   "topic": "Fault finding, alarm analysis, preventive and predictive maintenance",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Systematic troubleshooting, RCA and condition-based maintenance",
+     "file": "lessons/089/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "व्यवस्थित ट्रबलशूटिंग, RCA और हालत-आधारित मेंटेनेंस",
+     "file": "lessons/089/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Fault finding, alarms and maintenance",
+     "file": "lessons/089/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "फ़ॉल्ट ढूँढना, अलार्म और मेंटेनेंस",
+     "file": "lessons/089/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "of": 90,
+   "track": "Power Monitoring",
+   "topic": "Power monitoring: CT/PT, kWh, Modbus power meters, harmonics and energy efficiency",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Energy monitoring systems, harmonics and efficiency programs",
+     "file": "lessons/090/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "ऊर्जा निगरानी सिस्टम, हार्मोनिक्स और बचत प्रोग्राम",
+     "file": "lessons/090/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Power monitoring and energy efficiency",
+     "file": "lessons/090/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "पावर मॉनिटरिंग और ऊर्जा बचत",
+     "file": "lessons/090/beginner-Hindi.json"
     }
    ]
   }

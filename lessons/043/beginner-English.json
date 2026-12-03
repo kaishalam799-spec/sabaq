@@ -1,0 +1,109 @@
+{
+ "title": "Giving a VFD its speed command",
+ "summary": "A VFD gets its speed from preset multi-speed inputs, a 0-10 V signal, a 4-20 mA signal, the keypad or a network.",
+ "why_it_matters": "If the speed reference is wired or scaled wrongly, the motor runs at the wrong speed or not at all.",
+ "key_points": [
+  "Multi-speed: digital inputs RH, RM, RL select fixed speeds stored in parameters.",
+  "0-10 V on terminal 2: 0 V is 0 Hz, 10 V is maximum frequency.",
+  "4-20 mA on terminal 4: 4 mA is 0 Hz, 20 mA is maximum; below 4 mA means a broken wire.",
+  "Potentiometers connect to terminals 10 (supply), 2 (wiper) and 5 (common)."
+ ],
+ "field_example": {
+  "scenario": "A mixer must run at three fixed speeds chosen by a selector switch.",
+  "steps": [
+   "Wire the selector to RH, RM and RL.",
+   "Set the three speeds in parameters (for example 50, 30, 10 Hz).",
+   "Test each position and note the displayed frequency."
+  ]
+ },
+ "numbers": {
+  "title": "Analog signal to frequency",
+  "working": [
+   "0-10 V for 0-50 Hz: 4 V → 4 ÷ 10 × 50 = 20 Hz",
+   "4-20 mA for 0-50 Hz: 12 mA → (12 − 4) ÷ 16 × 50 = 25 Hz"
+  ],
+  "result": "12 mA is the middle of 4-20 mA, so it gives half speed."
+ },
+ "mistakes": [
+  {
+   "mistake": "Running analog wires next to motor cables",
+   "fix": "Use shielded cable, separate trays, shield earthed at drive end."
+  },
+  {
+   "mistake": "Feeding 4-20 mA into a terminal set for voltage",
+   "fix": "Check the voltage/current switch and input parameter."
+  }
+ ],
+ "pro_tip": "If the speed jumps around, measure the analog signal with a meter first; noise is usually the culprit, not the drive.",
+ "quiz": [
+  {
+   "q": "At 4 mA a 4-20 mA speed input gives:",
+   "options": [
+    "Max speed",
+    "Half speed",
+    "0 Hz (minimum)",
+    "A fault"
+   ],
+   "answer": 2,
+   "why": "4 mA is the zero point of a live-zero signal."
+  },
+  {
+   "q": "Multi-speed inputs are:",
+   "options": [
+    "Analog",
+    "Digital",
+    "Encoder",
+    "Network only"
+   ],
+   "answer": 1,
+   "why": "They are on/off inputs selecting stored speeds."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "speed reference",
+   "meaning": "The signal that tells the drive what speed or frequency to run."
+  },
+  {
+   "term": "Multi-speed",
+   "meaning": "Fixed preset speeds chosen by combinations of digital inputs."
+  },
+  {
+   "term": "RH, RM, RL",
+   "meaning": "Mitsubishi drive inputs for high, middle and low preset speed."
+  },
+  {
+   "term": "0-10 V",
+   "meaning": "A common analog voltage signal range for speed commands."
+  },
+  {
+   "term": "4-20 mA",
+   "meaning": "A current signal range; robust over long cables and detects wire breaks."
+  },
+  {
+   "term": "Potentiometers",
+   "meaning": "Variable resistors, used as a manual speed knob."
+  },
+  {
+   "term": "shielded cable",
+   "meaning": "Cable with a metal screen that blocks electrical noise."
+  }
+ ],
+ "try_today": "Calculate what frequency 6 V and 16 mA give on a 0-50 Hz drive.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 43,
+ "level": "beginner",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "VFD speed references: digital multi-speed, 0-10 V and 4-20 mA"
+}

@@ -1,0 +1,117 @@
+{
+ "title": "Drive commissioning: terminals, ramps and direction",
+ "summary": "Commission a drive by fixing the command source, motor model, ramp profile and direction logic deliberately, rather than leaving factory defaults.",
+ "why_it_matters": "Poor ramp and stop-mode choices cause overcurrent and overvoltage trips, mechanical shock and unsafe reversing.",
+ "key_points": [
+  "Set operation mode explicitly (Mitsubishi Pr.79: 0 external/PU, 2 external, 3 combined) so the source of start and speed is clear.",
+  "Use S-curve ramps (Pr.29) on conveyors and hoists to limit jerk and product spill.",
+  "Block reverse (Pr.78 = 1) on pumps and fans; use a dwell at 0 Hz when reversing high-inertia loads.",
+  "Stop mode: ramp stop for controlled stops, coast stop for fans; never rely on drive stop for a safety stop."
+ ],
+ "field_example": {
+  "scenario": "A shuttle conveyor trips on overvoltage during fast deceleration.",
+  "steps": [
+   "Check the deceleration time against load inertia.",
+   "Enable overvoltage stall prevention, or add a brake resistor.",
+   "Log DC bus voltage during stops to confirm the margin."
+  ]
+ },
+ "numbers": {
+  "title": "Minimum deceleration time without a brake resistor",
+  "working": [
+   "Load inertia J = 2 kg·m², speed 1500 RPM → ω = 157 rad/s; energy = ½ J ω² = 24.6 kJ",
+   "Drive can absorb about 1.5 kW internally → t ≈ 24.6 ÷ 1.5 ≈ 16 s"
+  ],
+  "result": "Shorter decel needs a brake resistor or regenerative unit."
+ },
+ "mistakes": [
+  {
+   "mistake": "Leaving Pr.79 at default and mixing keypad and terminal commands",
+   "fix": "Pick one command source per application and document it."
+  },
+  {
+   "mistake": "Instant reversal on high-inertia loads",
+   "fix": "Ramp to zero, dwell, then reverse; check coupling stress."
+  }
+ ],
+ "pro_tip": "Save a parameter list with only non-default values; it makes replacement drives a five-minute job.",
+ "quiz": [
+  {
+   "q": "Purpose of an S-curve ramp?",
+   "options": [
+    "Faster stop",
+    "Limit jerk at start and end of ramp",
+    "Lower DC bus",
+    "Reverse lock"
+   ],
+   "answer": 1,
+   "why": "S-curves round the corners of the ramp, limiting the rate of change of acceleration."
+  },
+  {
+   "q": "Fan coasting at start-up with drive start: which feature helps?",
+   "options": [
+    "Flying start",
+    "DC injection",
+    "S-curve",
+    "PID"
+   ],
+   "answer": 0,
+   "why": "Flying start detects the rotating speed and synchronises output to it."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Pr.79",
+   "meaning": "Mitsubishi parameter that selects operation mode: keypad (PU), external terminals or combined."
+  },
+  {
+   "term": "S-curve",
+   "meaning": "A ramp profile with rounded start and end to limit jerk."
+  },
+  {
+   "term": "jerk",
+   "meaning": "Rate of change of acceleration; high jerk shakes products and mechanics."
+  },
+  {
+   "term": "Pr.78",
+   "meaning": "Mitsubishi parameter to prevent forward or reverse rotation."
+  },
+  {
+   "term": "coast stop",
+   "meaning": "Output switched off so the motor freewheels to rest."
+  },
+  {
+   "term": "stall prevention",
+   "meaning": "Drive function that holds or slows the ramp to avoid overcurrent or overvoltage trips."
+  },
+  {
+   "term": "brake resistor",
+   "meaning": "A resistor that burns regenerated energy from the DC bus as heat."
+  },
+  {
+   "term": "Flying start",
+   "meaning": "Starting a drive into an already spinning motor by finding its speed first."
+  },
+  {
+   "term": "inertia",
+   "meaning": "Resistance of a rotating mass to speed change, in kg·m²."
+  }
+ ],
+ "try_today": "Export or note all non-default parameters of one drive and label the command source.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 42,
+ "level": "advanced",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "VFD terminals and parameter setup: acceleration, deceleration, forward and reverse"
+}

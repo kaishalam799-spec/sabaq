@@ -1,0 +1,117 @@
+{
+ "title": "VFD power stage, PWM and control modes",
+ "summary": "A 6-pulse rectifier, DC link and IGBT bridge synthesise sine-weighted PWM, while V/f, sensorless vector or closed-loop vector control decides how well torque follows the load.",
+ "why_it_matters": "Choosing the control mode, carrier frequency and cable practice decides torque at low speed, motor insulation life and EMC problems.",
+ "key_points": [
+  "6-pulse diode front end draws 5th/7th harmonics (THDi 30–40% without choke); DC choke or line reactor cuts it roughly in half.",
+  "Carrier frequency 2–16 kHz: higher is quieter but adds IGBT losses, needing derating, and more leakage current.",
+  "V/f suits fans and pumps; sensorless vector gives about 150% torque near 1 Hz; encoder vector gives full torque at zero speed.",
+  "Fast dv/dt edges cause reflected-wave overvoltage on long cables; use dv/dt or sine filters beyond about 50–100 m."
+ ],
+ "field_example": {
+  "scenario": "An extruder motor stalls at 3 Hz under load on a drive set to V/f.",
+  "steps": [
+   "Enter full motor nameplate data and run an auto-tune.",
+   "Switch to sensorless vector mode and check torque current.",
+   "Verify slip compensation and current limit at 150%."
+  ]
+ },
+ "numbers": {
+  "title": "DC bus voltage and speed per hertz",
+  "working": [
+   "DC bus ≈ 1.35 × 415 V = 560 V DC (no load, about 585 V peak)",
+   "1460 RPM 4-pole motor: slip = (1500 − 1460) ÷ 1500 = 2.7%"
+  ],
+  "result": "Overvoltage trips near 800 V DC tell you regeneration, not supply, is the usual cause."
+ },
+ "mistakes": [
+  {
+   "mistake": "Raising carrier to 16 kHz without derating the drive",
+   "fix": "Check the derating curve; size up the frame or keep carrier lower."
+  },
+  {
+   "mistake": "Auto-tuning with the motor coupled to the load",
+   "fix": "Use rotating tune uncoupled, or static tune when decoupling is impossible."
+  }
+ ],
+ "pro_tip": "On old motors fed from drives, ask for inverter-duty insulation or add a dv/dt filter; winding failures often show up months later.",
+ "quiz": [
+  {
+   "q": "Which control mode gives full torque at zero speed?",
+   "options": [
+    "V/f",
+    "Sensorless vector",
+    "Closed-loop vector with encoder",
+    "Quadratic V/f"
+   ],
+   "answer": 2,
+   "why": "Only encoder feedback measures rotor position at standstill."
+  },
+  {
+   "q": "Main penalty of a higher carrier frequency?",
+   "options": [
+    "More motor noise",
+    "More IGBT switching loss",
+    "Lower DC bus",
+    "Less torque at base speed"
+   ],
+   "answer": 1,
+   "why": "Each switching event costs energy, so losses rise with frequency."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "6-pulse",
+   "meaning": "A three-phase diode bridge producing six DC pulses per cycle; cheap but harmonic-rich."
+  },
+  {
+   "term": "THDi",
+   "meaning": "Total harmonic distortion of current, as a percentage of the fundamental."
+  },
+  {
+   "term": "DC choke",
+   "meaning": "An inductor in the DC link that smooths input current and reduces harmonics."
+  },
+  {
+   "term": "Carrier frequency",
+   "meaning": "The PWM switching frequency of the IGBTs."
+  },
+  {
+   "term": "sensorless vector",
+   "meaning": "Control that estimates flux and torque from current and a motor model, without an encoder."
+  },
+  {
+   "term": "dv/dt",
+   "meaning": "Rate of voltage change at each PWM edge; high values stress motor insulation."
+  },
+  {
+   "term": "reflected-wave",
+   "meaning": "Voltage doubling at motor terminals caused by impedance mismatch on long cables."
+  },
+  {
+   "term": "auto-tune",
+   "meaning": "A drive routine that measures motor resistance, inductance and magnetising current."
+  },
+  {
+   "term": "slip compensation",
+   "meaning": "Raising output frequency with load to hold actual speed constant."
+  }
+ ],
+ "try_today": "Check one drive's carrier frequency and control mode parameters and confirm they match the application.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 41,
+ "level": "advanced",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "How a VFD works: rectifier, DC bus, inverter, PWM, frequency and RPM"
+}

@@ -1,0 +1,113 @@
+{
+ "title": "VFD terminals and basic parameter setup",
+ "summary": "Wire power in on R/S/T, the motor on U/V/W, and set motor data, acceleration and deceleration times before the first run.",
+ "why_it_matters": "Wrong wiring or missing motor data is the most common reason a new drive trips or burns on day one.",
+ "key_points": [
+  "Mains goes to R, S, T (L1, L2, L3); the motor goes to U, V, W. Never swap them.",
+  "Control terminals: STF for forward, STR for reverse, SD or COM as common.",
+  "Enter motor nameplate current, voltage, frequency and RPM first.",
+  "Acceleration time is 0 to max frequency; deceleration is max frequency back to 0."
+ ],
+ "field_example": {
+  "scenario": "A new pump drive trips on overcurrent every time it starts.",
+  "steps": [
+   "Check the acceleration time; 1 second is too short for a heavy pump.",
+   "Increase it to 5–10 seconds.",
+   "Start again and watch the output current stay below rated."
+  ]
+ },
+ "numbers": {
+  "title": "Ramp rate",
+  "working": [
+   "Max frequency 50 Hz, acceleration time 10 s",
+   "Rate = 50 ÷ 10 = 5 Hz per second; reaching 30 Hz takes 30 ÷ 5 = 6 s"
+  ],
+  "result": "The ramp time is set for the full range, so reaching a lower speed takes proportionally less time."
+ },
+ "mistakes": [
+  {
+   "mistake": "Connecting mains to U, V, W output terminals",
+   "fix": "Mains on R/S/T only; reversing it destroys the drive at power-up."
+  },
+  {
+   "mistake": "Swapping motor wires to reverse a drive-fed motor",
+   "fix": "Use the STR terminal or a reverse parameter instead."
+  }
+ ],
+ "pro_tip": "Before changing anything, write down or back up the existing parameters so you can always go back.",
+ "quiz": [
+  {
+   "q": "Where does the motor connect on a VFD?",
+   "options": [
+    "R, S, T",
+    "U, V, W",
+    "STF, STR",
+    "P, N"
+   ],
+   "answer": 1,
+   "why": "U, V, W are the drive's output terminals."
+  },
+  {
+   "q": "Drive trips on overcurrent while starting a heavy load. Try first:",
+   "options": [
+    "Shorter accel time",
+    "Longer accel time",
+    "Higher max frequency",
+    "Remove earth"
+   ],
+   "answer": 1,
+   "why": "A slower ramp needs less current to speed up the load."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "R, S, T",
+   "meaning": "VFD input terminals for three-phase mains, also marked L1, L2, L3."
+  },
+  {
+   "term": "U, V, W",
+   "meaning": "VFD output terminals that feed the motor."
+  },
+  {
+   "term": "STF",
+   "meaning": "Mitsubishi control terminal for forward run."
+  },
+  {
+   "term": "STR",
+   "meaning": "Mitsubishi control terminal for reverse run."
+  },
+  {
+   "term": "SD",
+   "meaning": "Common terminal for Mitsubishi digital inputs in sink mode."
+  },
+  {
+   "term": "Acceleration time",
+   "meaning": "Time the drive takes to ramp from 0 to maximum frequency."
+  },
+  {
+   "term": "deceleration",
+   "meaning": "Ramping the motor down from running speed to stop."
+  },
+  {
+   "term": "overcurrent",
+   "meaning": "Current above the drive's limit, causing a trip to protect the IGBTs."
+  }
+ ],
+ "try_today": "Find the input, output and control terminal labels on a drive or its manual and sketch them.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 42,
+ "level": "beginner",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "VFD terminals and parameter setup: acceleration, deceleration, forward and reverse"
+}

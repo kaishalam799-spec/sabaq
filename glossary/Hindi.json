@@ -4,6 +4,11 @@
   "meaning": "ट्रांसफ़ॉर्मर का impedance प्रतिशत में। यही ट्रांसफ़ॉर्मर का अधिकतम फ़ॉल्ट करंट तय करता है।",
   "lesson": 20
  },
+ "0-10 v": {
+  "term": "0-10 V",
+  "meaning": "स्पीड कमांड के लिए आम एनालॉग वोल्टेज रेंज।",
+  "lesson": 43
+ },
  "2-wire dc sensors": {
   "term": "2-wire DC sensors",
   "meaning": "ऐसे सेंसर जो सिग्नल वाले उन्हीं दो तारों से पावर लेते हैं, इसलिए हमेशा थोड़ा leakage current बहाते हैं। वायरिंग बचती है, पर संवेदनशील इनपुट के साथ दिक्कत होती है।",
@@ -33,6 +38,11 @@
   "term": "5-valve manifold",
   "meaning": "DP transmitter को आइसोलेट, इक्वलाइज़ और वेंट करने का वाल्व ब्लॉक।",
   "lesson": 39
+ },
+ "6-pulse": {
+  "term": "6-pulse",
+  "meaning": "थ्री-फ़ेज़ डायोड ब्रिज जो हर साइकिल में छह DC पल्स देता है; सस्ता पर हार्मोनिक ज़्यादा।",
+  "lesson": 41
  },
  "8e1": {
   "term": "8E1",
@@ -74,6 +84,11 @@
   "meaning": "Air Circuit Breaker, मेन इनकमर के लिए बड़ा ब्रेकर, अक्सर ड्रॉआउट टाइप और इलेक्ट्रॉनिक ट्रिप यूनिट के साथ।",
   "lesson": 23
  },
+ "acceleration time": {
+  "term": "Acceleration time",
+  "meaning": "ड्राइव को 0 से मैक्स फ़्रीक्वेंसी तक पहुँचने में लगने वाला समय।",
+  "lesson": 42
+ },
  "active harmonic filter": {
   "term": "active harmonic filter",
   "meaning": "पावर इलेक्ट्रॉनिक डिवाइस जो बस पर नापे गए harmonics को काटने के लिए उल्टा करंट डालता है।",
@@ -103,6 +118,11 @@
   "term": "aliasing",
   "meaning": "Sampling rate के आधे से ऊपर के सिग्नल sampling के बाद नकली धीमे सिग्नल की तरह दिखना।",
   "lesson": 12
+ },
+ "analog filter": {
+  "term": "Analog filter",
+  "meaning": "इनपुट नॉइज़ स्मूद करने वाला टाइम कॉन्स्टेंट।",
+  "lesson": 43
  },
  "analog input": {
   "term": "analog input",
@@ -174,6 +194,11 @@
   "meaning": "दूरी जहाँ टॉलरेंस और तापमान के बावजूद सेंसर स्विच होने की गारंटी है।",
   "lesson": 34
  },
+ "auto-tune": {
+  "term": "auto-tune",
+  "meaning": "ड्राइव का रूटीन जो मोटर रेज़िस्टेंस, इंडक्टेंस और मैग्नेटाइज़िंग करंट मापता है।",
+  "lesson": 41
+ },
  "auto-tuning": {
   "term": "auto-tuning",
   "meaning": "ड्राइव फ़ंक्शन जो inertia का अनुमान लगाकर कंट्रोल गेन खुद सेट करता है।",
@@ -234,6 +259,11 @@
   "meaning": "ड्राइव के common-mode वोल्टेज से मोटर बेयरिंग में बहने वाला करंट, जो fluting नुकसान करता है।",
   "lesson": 16
  },
+ "bias and gain": {
+  "term": "bias and gain",
+  "meaning": "पैरामीटर जो न्यूनतम और अधिकतम एनालॉग सिग्नल पर फ़्रीक्वेंसी तय करते हैं।",
+  "lesson": 43
+ },
  "bimetal": {
   "term": "bimetal",
   "meaning": "दो धातुएँ जुड़ी हुई जो गरम होने पर मुड़ती हैं। ब्रेकर और overload relay में लगातार ज़्यादा करंट पर ये कॉन्टैक्ट ट्रिप करती हैं।",
@@ -283,6 +313,11 @@
   "term": "bootstrap",
   "meaning": "कैपेसिटर और diode का सर्किट जो high-side N-channel MOSFET के लिए सप्लाई से ऊपर gate वोल्टेज बनाता है।",
   "lesson": 11
+ },
+ "brake resistor": {
+  "term": "brake resistor",
+  "meaning": "DC bus की रीजनरेटेड ऊर्जा को गर्मी में बदलने वाला रेज़िस्टर।",
+  "lesson": 42
  },
  "braking resistor": {
   "term": "braking resistor",
@@ -358,6 +393,11 @@
   "term": "Calibrate",
   "meaning": "इंस्ट्रूमेंट को भरोसेमंद रेफ़रेंस से मिलाकर सही पढ़ने के लिए एडजस्ट करना।",
   "lesson": 40
+ },
+ "calibrator": {
+  "term": "calibrator",
+  "meaning": "इनपुट जाँचने के लिए सटीक mA या V देने वाला उपकरण।",
+  "lesson": 43
  },
  "can": {
   "term": "CAN",
@@ -463,6 +503,11 @@
   "term": "CMTI",
   "meaning": "Common-Mode Transient Immunity, common-mode वोल्टेज बदलाव की वह दर जिसे isolator सह सकता है।",
   "lesson": 17
+ },
+ "coast stop": {
+  "term": "coast stop",
+  "meaning": "आउटपुट बंद, मोटर अपने आप घूमते-घूमते रुकती है।",
+  "lesson": 42
  },
  "codesys": {
   "term": "CODESYS",
@@ -634,6 +679,11 @@
   "meaning": "VFD का अंदरूनी हाई-वोल्टेज DC हिस्सा, जिसे बड़े कैपेसिटर बनाए रखते हैं।",
   "lesson": 8
  },
+ "dc choke": {
+  "term": "DC choke",
+  "meaning": "DC link में इंडक्टर जो इनपुट करंट स्मूद करता है और हार्मोनिक घटाता है।",
+  "lesson": 41
+ },
  "dc injection": {
   "term": "DC injection",
   "meaning": "Stator वाइंडिंग में DC देकर ब्रेकिंग, ताकि रोटर स्थिर क्षेत्र के विरुद्ध धीमा हो।",
@@ -663,6 +713,11 @@
   "term": "dead time",
   "meaning": "एक स्विच बंद करने और दूसरा चालू करने के बीच छोटी देरी, जो shoot-through रोकती है।",
   "lesson": 16
+ },
+ "deceleration": {
+  "term": "deceleration",
+  "meaning": "मोटर को चलती स्पीड से रोकने तक धीरे-धीरे धीमा करना।",
+  "lesson": 42
  },
  "decoupling": {
   "term": "decoupling",
@@ -964,6 +1019,11 @@
   "meaning": "ड्राइव तरीका जो करंट की दिशा और मात्रा नियंत्रित करके कुशलता से टॉर्क बनाता है।",
   "lesson": 32
  },
+ "fieldbus": {
+  "term": "Fieldbus",
+  "meaning": "PLC और डिवाइस के बीच PROFINET, CC-Link या Modbus जैसा डिजिटल नेटवर्क।",
+  "lesson": 43
+ },
  "flush": {
   "term": "Flush",
   "meaning": "सेंसर जो आसपास की धातु के बराबर लगाया जा सकता है।",
@@ -978,6 +1038,11 @@
   "term": "flyback diode",
   "meaning": "Inductive लोड के आर-पार लगा diode, जो स्विच ऑफ़ पर कॉइल करंट को रास्ता देकर हाई वोल्टेज स्पाइक रोकता है।",
   "lesson": 10
+ },
+ "flying start": {
+  "term": "Flying start",
+  "meaning": "पहले से घूमती मोटर की स्पीड पहचानकर ड्राइव स्टार्ट करना।",
+  "lesson": 42
  },
  "frequency": {
   "term": "Frequency",
@@ -1299,6 +1364,11 @@
   "meaning": "ऐसा इनपुट जो PLC को साधारण scan रोककर तुरंत एक छोटा प्रोग्राम चलाने पर मजबूर करता है। जब scan time से तेज़ प्रतिक्रिया चाहिए, तब काम आता है।",
   "lesson": 48
  },
+ "inverter": {
+  "term": "inverter",
+  "meaning": "IGBT वाला हिस्सा जो DC bus से बदलती फ़्रीक्वेंसी का AC बनाता है।",
+  "lesson": 41
+ },
  "io-link": {
   "term": "IO-Link",
   "meaning": "पॉइंट-टू-पॉइंट डिजिटल लिंक (IEC 61131-9) जो सेंसर डेटा, पैरामीटर और डायग्नोस्टिक्स देता है।",
@@ -1349,6 +1419,11 @@
   "meaning": "ट्रक, ट्रैक्टर और भारी उपकरण के लिए CAN आधारित प्रोटोकॉल।",
   "lesson": 15
  },
+ "jerk": {
+  "term": "jerk",
+  "meaning": "एक्सेलरेशन बदलने की दर; ज़्यादा jerk से प्रोडक्ट और मशीन हिलते हैं।",
+  "lesson": 42
+ },
  "jitter": {
   "term": "jitter",
   "meaning": "एक cycle से दूसरे cycle तक समय में होने वाला बदलाव। Scan jitter एक तय reaction time को एक रेंज बना देता है, जो तेज़ reject और cut-off सिस्टम में मायने रखता है।",
@@ -1393,6 +1468,11 @@
   "term": "Linear-mode",
   "meaning": "Transistor को आधा ON, एक बदलते रेज़िस्टर की तरह चलाना। इसमें ज़्यादा गर्मी और तनाव होता है।",
   "lesson": 11
+ },
+ "live-zero": {
+  "term": "live-zero",
+  "meaning": "ऐसा सिग्नल जिसका शून्य 0 से ऊपर हो, जैसे 4 mA, ताकि टूटना पकड़ा जा सके।",
+  "lesson": 43
  },
  "load cell": {
   "term": "load cell",
@@ -1544,6 +1624,11 @@
   "meaning": "Maximum Torque Per Ampere: प्रति करंट सबसे ज़्यादा टॉर्क के लिए id और iq चुनना।",
   "lesson": 32
  },
+ "multi-speed": {
+  "term": "Multi-speed",
+  "meaning": "डिजिटल इनपुट के कॉम्बिनेशन से चुनी जाने वाली फ़िक्स्ड प्रीसेट स्पीड।",
+  "lesson": 43
+ },
  "mv/v": {
   "term": "mV/V",
   "meaning": "लोड सेल संवेदनशीलता: पूरी क्षमता पर प्रति वोल्ट एक्साइटेशन मिलीवोल्ट आउटपुट।",
@@ -1663,6 +1748,11 @@
   "term": "output coil",
   "meaning": "Rung के दाएँ सिरे का निर्देश जो आउटपुट को ON या OFF करता है। यह आमतौर पर रिले, कॉन्टैक्टर, वाल्व या लैंप चलाता है।",
   "lesson": 48
+ },
+ "overcurrent": {
+  "term": "overcurrent",
+  "meaning": "ड्राइव लिमिट से ज़्यादा करंट, जिस पर IGBT बचाने के लिए ट्रिप होता है।",
+  "lesson": 42
  },
  "overhung load": {
   "term": "overhung load",
@@ -1784,6 +1874,11 @@
   "meaning": "वायर नंबरिंग जिसमें एक ही इलेक्ट्रिकल नोड के सभी तारों का एक नंबर होता है।",
   "lesson": 21
  },
+ "potentiometers": {
+  "term": "Potentiometers",
+  "meaning": "बदलने वाले रेज़िस्टर, जो हाथ से स्पीड नॉब की तरह लगते हैं।",
+  "lesson": 43
+ },
  "power": {
   "term": "Power",
   "meaning": "काम करने या गर्मी बनाने की दर, वॉट (W) में नापी जाती है। DC में यह वोल्ट × एम्पियर है।",
@@ -1818,6 +1913,16 @@
   "term": "PPR",
   "meaning": "Pulses Per Revolution, एक चैनल पर प्रति चक्कर पल्स की संख्या।",
   "lesson": 38
+ },
+ "pr.78": {
+  "term": "Pr.78",
+  "meaning": "फ़ॉरवर्ड या रिवर्स घूमना रोकने वाला Mitsubishi पैरामीटर।",
+  "lesson": 42
+ },
+ "pr.79": {
+  "term": "Pr.79",
+  "meaning": "Mitsubishi पैरामीटर जो ऑपरेशन मोड चुनता है: कीपैड (PU), बाहरी टर्मिनल या combined।",
+  "lesson": 42
  },
  "pressure transmitters": {
   "term": "Pressure transmitters",
@@ -1884,6 +1989,11 @@
   "meaning": "Pulse Width Modulation: तेज़ी से ON-OFF करना, जिसमें ON-टाइम का अनुपात औसत पावर तय करता है।",
   "lesson": 16
  },
+ "r, s, t": {
+  "term": "R, S, T",
+  "meaning": "थ्री-फ़ेज़ मेन के लिए VFD इनपुट टर्मिनल, जिन्हें L1, L2, L3 भी लिखते हैं।",
+  "lesson": 42
+ },
  "radar": {
   "term": "radar",
   "meaning": "सतह से माइक्रोवेव परावर्तन से लेवल माप।",
@@ -1923,6 +2033,11 @@
   "term": "Reactive power",
   "meaning": "वह पावर जो उपयोगी काम किए बिना चुंबकीय या विद्युत क्षेत्र बनाती और छोड़ती है, kVAR में। मोटर और ट्रांसफ़ॉर्मर को चलने के लिए इसकी ज़रूरत होती है।",
   "lesson": 5
+ },
+ "rectifier": {
+  "term": "rectifier",
+  "meaning": "डायोड वाला हिस्सा जो AC मेन को DC में बदलता है।",
+  "lesson": 41
  },
  "reed": {
   "term": "reed",
@@ -2004,6 +2119,11 @@
   "meaning": "हर ड्रॉइंग पर टेबल जो वर्ज़न, तारीख और बदलाव दिखाती है।",
   "lesson": 19
  },
+ "rh, rm, rl": {
+  "term": "RH, RM, RL",
+  "meaning": "हाई, मिडिल और लो प्रीसेट स्पीड के लिए Mitsubishi ड्राइव इनपुट।",
+  "lesson": 43
+ },
  "ripple": {
   "term": "ripple",
   "meaning": "DC सप्लाई पर बचा AC उतार-चढ़ाव। ज़्यादा ripple PLC और एनालॉग सिग्नल को परेशान करता है।",
@@ -2043,6 +2163,11 @@
   "term": "rung",
   "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
   "lesson": 48
+ },
+ "s-curve": {
+  "term": "S-curve",
+  "meaning": "गोल शुरुआत और अंत वाला रैंप, जो jerk कम करता है।",
+  "lesson": 42
  },
  "sallen-key": {
   "term": "Sallen-Key",
@@ -2089,6 +2214,11 @@
   "meaning": "कम forward drop और लगभग शून्य reverse recovery वाला diode। तेज़ स्विचिंग पावर सप्लाई में लगता है।",
   "lesson": 10
  },
+ "sd": {
+  "term": "SD",
+  "meaning": "सिंक मोड में Mitsubishi डिजिटल इनपुट का कॉमन टर्मिनल।",
+  "lesson": 42
+ },
  "segregation class": {
   "term": "segregation class",
   "meaning": "सिग्नल टाइप (पावर, कंट्रोल, इंस्ट्रूमेंट) के हिसाब से केबल का समूह, ताकि इंटरफ़ेरेंस कम हो।",
@@ -2108,6 +2238,11 @@
   "term": "SELV",
   "meaning": "Safety Extra-Low Voltage, मेन से isolation के कारण छूने में सुरक्षित सर्किट।",
   "lesson": 18
+ },
+ "sensorless vector": {
+  "term": "sensorless vector",
+  "meaning": "Encoder बिना करंट और मोटर मॉडल से फ़्लक्स और टॉर्क का अनुमान लगाने वाला कंट्रोल।",
+  "lesson": 41
  },
  "series": {
   "term": "series",
@@ -2194,6 +2329,11 @@
   "meaning": "रोटर स्पीड synchronous speed से कितने प्रतिशत कम है।",
   "lesson": 27
  },
+ "slip compensation": {
+  "term": "Slip compensation",
+  "meaning": "लोड के साथ आउटपुट फ़्रीक्वेंसी बढ़ाकर असल स्पीड स्थिर रखना।",
+  "lesson": 41
+ },
  "smps": {
   "term": "SMPS",
   "meaning": "Switched-Mode Power Supply, जो 230 V AC को PLC, सेंसर और रिले के लिए 24 V DC में बदलता है।",
@@ -2229,6 +2369,11 @@
   "meaning": "इंस्ट्रूमेंट रेंज के ऊपर और नीचे का अंतर।",
   "lesson": 40
  },
+ "speed reference": {
+  "term": "speed reference",
+  "meaning": "वह सिग्नल जो ड्राइव को बताता है कि किस स्पीड या फ़्रीक्वेंसी पर चलना है।",
+  "lesson": 43
+ },
  "spi": {
   "term": "SPI",
   "meaning": "Serial Peripheral Interface, मास्टर चिप और डिस्प्ले, ADC व मेमोरी जैसे डिवाइस के बीच तेज़ क्लॉक वाला लिंक।",
@@ -2259,6 +2404,11 @@
   "meaning": "पावर मिलने पर भी न घूमती मोटर का करंट। ड्राइवर को संभालना पड़ने वाला सबसे बड़ा करंट यही है।",
   "lesson": 16
  },
+ "stall prevention": {
+  "term": "stall prevention",
+  "meaning": "ड्राइव फ़ंक्शन जो ट्रिप से बचने के लिए रैंप रोकता या धीमा करता है।",
+  "lesson": 42
+ },
  "star": {
   "term": "Star",
   "meaning": "ऐसा कनेक्शन जिसमें तीनों windings का एक-एक सिरा एक कॉमन star पॉइंट पर जुड़ता है। हर winding को phase voltage मिलता है।",
@@ -2279,10 +2429,20 @@
   "meaning": "मोटर का स्थिर बाहरी हिस्सा जिसमें घूमता क्षेत्र बनाने वाली वाइंडिंग होती है।",
   "lesson": 27
  },
+ "status words": {
+  "term": "status words",
+  "meaning": "नेटवर्क पर ड्राइव से लौटने वाले बिट: रेडी, रनिंग, फ़ॉल्ट वगैरह।",
+  "lesson": 43
+ },
  "stepper motor": {
   "term": "Stepper motor",
   "meaning": "हर पल्स पर तय कोण घूमने वाली मोटर; प्रिंटर, छोटी CNC और फ़ीडर में।",
   "lesson": 31
+ },
+ "stf": {
+  "term": "STF",
+  "meaning": "फ़ॉरवर्ड रन के लिए Mitsubishi कंट्रोल टर्मिनल।",
+  "lesson": 42
  },
  "stm32": {
   "term": "STM32",
@@ -2303,6 +2463,11 @@
   "term": "stored charge",
   "meaning": "पावर हटाने के बाद कैपेसिटर में बची ऊर्जा। VFD और पावर सप्लाई मिनटों तक ख़तरनाक वोल्टेज रख सकते हैं।",
   "lesson": 8
+ },
+ "str": {
+  "term": "STR",
+  "meaning": "रिवर्स रन के लिए Mitsubishi कंट्रोल टर्मिनल।",
+  "lesson": 42
  },
  "straight runs": {
   "term": "straight runs",
@@ -2534,6 +2699,11 @@
   "meaning": "मोटर स्टार्टर का short-circuit टेस्ट परिणाम जिसमें अलग हो सकने वाले कॉन्टैक्ट चिपकने के अलावा कोई नुकसान नहीं होता।",
   "lesson": 7
  },
+ "u, v, w": {
+  "term": "U, V, W",
+  "meaning": "मोटर को सप्लाई देने वाले VFD आउटपुट टर्मिनल।",
+  "lesson": 42
+ },
  "uart": {
   "term": "UART",
   "meaning": "Universal Asynchronous Receiver-Transmitter, TX और RX और तय baud rate वाला आसान सीरियल लिंक।",
@@ -2556,8 +2726,8 @@
  },
  "v/f": {
   "term": "V/f",
-  "meaning": "वोल्ट प्रति हर्ट्ज़, जो इंडक्शन मोटर का चुंबकीय flux तय करता है। इसे स्थिर रखने से saturation और गर्मी से बचाव होता है।",
-  "lesson": 3
+  "meaning": "वोल्ट प्रति हर्ट्ज़ कंट्रोल: फ़्रीक्वेंसी के अनुपात में वोल्टेज, ताकि मोटर फ़्लक्स स्थिर रहे।",
+  "lesson": 41
  },
  "valve island": {
   "term": "valve island",

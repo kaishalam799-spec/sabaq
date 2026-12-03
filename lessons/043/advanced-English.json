@@ -1,0 +1,113 @@
+{
+ "title": "Speed reference design: digital, analog and fieldbus",
+ "summary": "Choose and scale the speed reference for resolution, noise immunity and fail-safe behaviour on signal loss, and define priority when several sources exist.",
+ "why_it_matters": "A lost or noisy reference can drive a process to full speed or zero without any alarm if it is not designed in.",
+ "key_points": [
+  "Use bias and gain (Mitsubishi C2–C4, Pr.125/126) to map signal endpoints; check with real calibrator values, not assumptions.",
+  "4-20 mA: enable live-zero loss detection (Pr.573) and choose hold last speed, go to preset, or trip.",
+  "Analog filter (Pr.74) of 10–50 ms removes ripple but adds lag in speed loops.",
+  "Fieldbus references give 0.01 Hz resolution and status words; add a comms-loss timeout and defined action."
+ ],
+ "field_example": {
+  "scenario": "A dosing pump speeds to maximum when a field junction box floods.",
+  "steps": [
+   "Change from 0-10 V to 4-20 mA with signal-loss detection.",
+   "Set loss action to stop with alarm output to the PLC.",
+   "Test by opening the loop and confirming the response."
+  ]
+ },
+ "numbers": {
+  "title": "Analog resolution",
+  "working": [
+   "10-bit input over 0-50 Hz: 50 ÷ 1024 = 0.049 Hz per step",
+   "4-pole motor: 0.049 Hz × 30 RPM/Hz ≈ 1.5 RPM per step"
+  ],
+  "result": "Fine for pumps, but web lines needing 0.1 RPM matching need a fieldbus or encoder reference."
+ },
+ "mistakes": [
+  {
+   "mistake": "Earthing the analog shield at both ends across a large plant",
+   "fix": "Earth at drive end, or use equipotential bonding to avoid ground loops."
+  },
+  {
+   "mistake": "No priority defined between local pot and remote reference",
+   "fix": "Use a clear local/remote selector input and document priority."
+  }
+ ],
+ "pro_tip": "Display reference and actual frequency side by side on the HMI; a gap immediately reveals current limit or scaling errors.",
+ "quiz": [
+  {
+   "q": "Best reference choice when a broken wire must be detected?",
+   "options": [
+    "0-10 V",
+    "4-20 mA",
+    "Potentiometer",
+    "Multi-speed"
+   ],
+   "answer": 1,
+   "why": "Live-zero below 4 mA reveals a break; 0 V looks like a valid zero."
+  },
+  {
+   "q": "Raising the analog input filter time will:",
+   "options": [
+    "Reduce noise and add lag",
+    "Increase resolution",
+    "Detect wire breaks",
+    "Change scaling"
+   ],
+   "answer": 0,
+   "why": "Filtering averages the signal, which slows its response."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "bias and gain",
+   "meaning": "Parameters that set the frequency at minimum and maximum analog signal."
+  },
+  {
+   "term": "calibrator",
+   "meaning": "Instrument that sources exact mA or V to test inputs."
+  },
+  {
+   "term": "live-zero",
+   "meaning": "A signal whose zero is above 0, like 4 mA, so a break is detectable."
+  },
+  {
+   "term": "Analog filter",
+   "meaning": "A time constant that smooths input noise."
+  },
+  {
+   "term": "Fieldbus",
+   "meaning": "A digital network such as PROFINET, CC-Link or Modbus between PLC and devices."
+  },
+  {
+   "term": "status words",
+   "meaning": "Bits sent back by a drive over a network showing ready, running, fault and so on."
+  },
+  {
+   "term": "ground loops",
+   "meaning": "Unwanted current through shields or 0 V due to different earth potentials."
+  },
+  {
+   "term": "resolution",
+   "meaning": "The smallest change a signal or input can represent."
+  }
+ ],
+ "try_today": "Check which action one 4-20 mA drive input takes on signal loss, and test it if safe.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 43,
+ "level": "advanced",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "VFD speed references: digital multi-speed, 0-10 V and 4-20 mA"
+}

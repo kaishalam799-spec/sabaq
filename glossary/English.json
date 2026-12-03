@@ -4,6 +4,11 @@
   "meaning": "Transformer impedance in percent. It sets the maximum fault current the transformer can deliver.",
   "lesson": 20
  },
+ "0-10 v": {
+  "term": "0-10 V",
+  "meaning": "A common analog voltage signal range for speed commands.",
+  "lesson": 43
+ },
  "2-wire dc sensors": {
   "term": "2-wire DC sensors",
   "meaning": "Sensors powered through the same two wires as the signal, so they always pass a small leakage current. They save wiring but cause problems with sensitive inputs.",
@@ -33,6 +38,11 @@
   "term": "5-valve manifold",
   "meaning": "Valve block for isolating, equalising and venting DP transmitters.",
   "lesson": 39
+ },
+ "6-pulse": {
+  "term": "6-pulse",
+  "meaning": "A three-phase diode bridge producing six DC pulses per cycle; cheap but harmonic-rich.",
+  "lesson": 41
  },
  "8e1": {
   "term": "8E1",
@@ -74,6 +84,11 @@
   "meaning": "Air Circuit Breaker, a large breaker for main incomers, often drawout type with electronic trip unit.",
   "lesson": 23
  },
+ "acceleration time": {
+  "term": "Acceleration time",
+  "meaning": "Time the drive takes to ramp from 0 to maximum frequency.",
+  "lesson": 42
+ },
  "active harmonic filter": {
   "term": "active harmonic filter",
   "meaning": "A power electronic device that injects opposite currents to cancel harmonics measured on the bus.",
@@ -103,6 +118,11 @@
   "term": "aliasing",
   "meaning": "When signals above half the sampling rate appear as false low-frequency signals after sampling.",
   "lesson": 12
+ },
+ "analog filter": {
+  "term": "Analog filter",
+  "meaning": "A time constant that smooths input noise.",
+  "lesson": 43
  },
  "analog input": {
   "term": "analog input",
@@ -174,6 +194,11 @@
   "meaning": "Distance where the sensor is guaranteed to switch across tolerances and temperature.",
   "lesson": 34
  },
+ "auto-tune": {
+  "term": "auto-tune",
+  "meaning": "A drive routine that measures motor resistance, inductance and magnetising current.",
+  "lesson": 41
+ },
  "auto-tuning": {
   "term": "auto-tuning",
   "meaning": "A drive function that estimates inertia and sets control gains automatically.",
@@ -234,6 +259,11 @@
   "meaning": "Currents through motor bearings caused by common-mode voltage from drives, leading to fluting damage.",
   "lesson": 16
  },
+ "bias and gain": {
+  "term": "bias and gain",
+  "meaning": "Parameters that set the frequency at minimum and maximum analog signal.",
+  "lesson": 43
+ },
  "bimetal": {
   "term": "bimetal",
   "meaning": "Two metals bonded together that bend when heated. In breakers and overload relays they trip the contacts on sustained overcurrent.",
@@ -283,6 +313,11 @@
   "term": "bootstrap",
   "meaning": "A capacitor-and-diode circuit that creates a gate voltage above the supply for high-side N-channel MOSFETs.",
   "lesson": 11
+ },
+ "brake resistor": {
+  "term": "brake resistor",
+  "meaning": "A resistor that burns regenerated energy from the DC bus as heat.",
+  "lesson": 42
  },
  "braking resistor": {
   "term": "braking resistor",
@@ -358,6 +393,11 @@
   "term": "Calibrate",
   "meaning": "Compare an instrument with a trusted reference and adjust it to read correctly.",
   "lesson": 40
+ },
+ "calibrator": {
+  "term": "calibrator",
+  "meaning": "Instrument that sources exact mA or V to test inputs.",
+  "lesson": 43
  },
  "can": {
   "term": "CAN",
@@ -463,6 +503,11 @@
   "term": "CMTI",
   "meaning": "Common-Mode Transient Immunity, the rate of common-mode voltage change an isolator tolerates.",
   "lesson": 17
+ },
+ "coast stop": {
+  "term": "coast stop",
+  "meaning": "Output switched off so the motor freewheels to rest.",
+  "lesson": 42
  },
  "codesys": {
   "term": "CODESYS",
@@ -634,6 +679,11 @@
   "meaning": "The internal high-voltage DC section of a VFD, held up by large capacitors.",
   "lesson": 8
  },
+ "dc choke": {
+  "term": "DC choke",
+  "meaning": "An inductor in the DC link that smooths input current and reduces harmonics.",
+  "lesson": 41
+ },
  "dc injection": {
   "term": "DC injection",
   "meaning": "Braking by passing DC through stator windings so the rotor slows against a stationary field.",
@@ -663,6 +713,11 @@
   "term": "dead time",
   "meaning": "A short delay between turning one switch off and the other on, preventing shoot-through.",
   "lesson": 16
+ },
+ "deceleration": {
+  "term": "deceleration",
+  "meaning": "Ramping the motor down from running speed to stop.",
+  "lesson": 42
  },
  "decoupling": {
   "term": "decoupling",
@@ -964,6 +1019,11 @@
   "meaning": "A drive method controlling current direction and size to produce torque efficiently.",
   "lesson": 32
  },
+ "fieldbus": {
+  "term": "Fieldbus",
+  "meaning": "A digital network such as PROFINET, CC-Link or Modbus between PLC and devices.",
+  "lesson": 43
+ },
  "flush": {
   "term": "Flush",
   "meaning": "A sensor that can be mounted level with surrounding metal.",
@@ -978,6 +1038,11 @@
   "term": "flyback diode",
   "meaning": "A diode across an inductive load that gives the coil current a path when switched off, preventing high voltage spikes.",
   "lesson": 10
+ },
+ "flying start": {
+  "term": "Flying start",
+  "meaning": "Starting a drive into an already spinning motor by finding its speed first.",
+  "lesson": 42
  },
  "frequency": {
   "term": "Frequency",
@@ -1304,6 +1369,11 @@
   "meaning": "An input that makes the PLC pause the normal scan and run a short routine immediately. It is used when a signal needs a reaction faster than the scan time.",
   "lesson": 48
  },
+ "inverter": {
+  "term": "inverter",
+  "meaning": "The IGBT stage that builds variable-frequency AC from the DC bus.",
+  "lesson": 41
+ },
  "io-link": {
   "term": "IO-Link",
   "meaning": "Point-to-point digital link (IEC 61131-9) giving sensor data, parameters and diagnostics.",
@@ -1354,6 +1424,11 @@
   "meaning": "A CAN-based protocol for trucks, tractors and heavy equipment.",
   "lesson": 15
  },
+ "jerk": {
+  "term": "jerk",
+  "meaning": "Rate of change of acceleration; high jerk shakes products and mechanics.",
+  "lesson": 42
+ },
  "jitter": {
   "term": "jitter",
   "meaning": "Variation in timing from one cycle to the next. Scan jitter turns a fixed reaction time into a range, which matters for fast reject and cut-off systems.",
@@ -1398,6 +1473,11 @@
   "term": "linear-mode",
   "meaning": "Operating a transistor partly on, as a variable resistor. It produces high heat and stresses the device.",
   "lesson": 11
+ },
+ "live-zero": {
+  "term": "live-zero",
+  "meaning": "A signal whose zero is above 0, like 4 mA, so a break is detectable.",
+  "lesson": 43
  },
  "load cell": {
   "term": "load cell",
@@ -1549,6 +1629,11 @@
   "meaning": "Maximum Torque Per Ampere: choosing id and iq for the most torque per current.",
   "lesson": 32
  },
+ "multi-speed": {
+  "term": "Multi-speed",
+  "meaning": "Fixed preset speeds chosen by combinations of digital inputs.",
+  "lesson": 43
+ },
  "mv/v": {
   "term": "mV/V",
   "meaning": "Load cell sensitivity: millivolts output per volt of excitation at full capacity.",
@@ -1669,6 +1754,11 @@
   "meaning": "The instruction at the right end of a rung that turns an output ON or OFF. It usually drives a relay, contactor, valve or lamp.",
   "lesson": 48
  },
+ "overcurrent": {
+  "term": "overcurrent",
+  "meaning": "Current above the drive's limit, causing a trip to protect the IGBTs.",
+  "lesson": 42
+ },
  "overhung load": {
   "term": "overhung load",
   "meaning": "Radial force on a shaft from a pulley or sprocket, limited by bearings.",
@@ -1784,6 +1874,11 @@
   "meaning": "Wire numbering where every wire on the same electrical node gets the same number.",
   "lesson": 21
  },
+ "potentiometers": {
+  "term": "Potentiometers",
+  "meaning": "Variable resistors, used as a manual speed knob.",
+  "lesson": 43
+ },
  "power": {
   "term": "Power",
   "meaning": "The rate of doing work or making heat, measured in watts (W). For DC it is volts × amps.",
@@ -1818,6 +1913,16 @@
   "term": "PPR",
   "meaning": "Pulses Per Revolution, the number of pulses per turn on one channel.",
   "lesson": 38
+ },
+ "pr.78": {
+  "term": "Pr.78",
+  "meaning": "Mitsubishi parameter to prevent forward or reverse rotation.",
+  "lesson": 42
+ },
+ "pr.79": {
+  "term": "Pr.79",
+  "meaning": "Mitsubishi parameter that selects operation mode: keypad (PU), external terminals or combined.",
+  "lesson": 42
  },
  "pressure transmitters": {
   "term": "Pressure transmitters",
@@ -1884,6 +1989,11 @@
   "meaning": "Pulse Width Modulation: switching on and off rapidly, with the ON-time ratio setting the average power.",
   "lesson": 16
  },
+ "r, s, t": {
+  "term": "R, S, T",
+  "meaning": "VFD input terminals for three-phase mains, also marked L1, L2, L3.",
+  "lesson": 42
+ },
  "radar": {
   "term": "radar",
   "meaning": "Level measurement using microwave reflections from the surface.",
@@ -1923,6 +2033,11 @@
   "term": "Reactive power",
   "meaning": "Power that builds and releases magnetic or electric fields without doing useful work, measured in kVAR. Motors and transformers need it to operate.",
   "lesson": 5
+ },
+ "rectifier": {
+  "term": "rectifier",
+  "meaning": "The diode stage that converts AC mains into DC.",
+  "lesson": 41
  },
  "reed": {
   "term": "reed",
@@ -2004,6 +2119,11 @@
   "meaning": "The table on each drawing showing version, date and what changed.",
   "lesson": 19
  },
+ "rh, rm, rl": {
+  "term": "RH, RM, RL",
+  "meaning": "Mitsubishi drive inputs for high, middle and low preset speed.",
+  "lesson": 43
+ },
  "ripple": {
   "term": "ripple",
   "meaning": "Leftover AC variation on a DC supply. Too much ripple disturbs PLCs and analog signals.",
@@ -2043,6 +2163,11 @@
   "term": "rung",
   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom.",
   "lesson": 48
+ },
+ "s-curve": {
+  "term": "S-curve",
+  "meaning": "A ramp profile with rounded start and end to limit jerk.",
+  "lesson": 42
  },
  "sallen-key": {
   "term": "Sallen-Key",
@@ -2089,6 +2214,11 @@
   "meaning": "A diode with low forward drop and almost no reverse recovery. Used in fast switching power supplies.",
   "lesson": 10
  },
+ "sd": {
+  "term": "SD",
+  "meaning": "Common terminal for Mitsubishi digital inputs in sink mode.",
+  "lesson": 42
+ },
  "segregation class": {
   "term": "segregation class",
   "meaning": "Grouping cables by signal type (power, control, instrument) to limit interference.",
@@ -2113,6 +2243,11 @@
   "term": "sensor trim",
   "meaning": "Correcting the digital measurement (PV) inside a transmitter against a reference.",
   "lesson": 40
+ },
+ "sensorless vector": {
+  "term": "sensorless vector",
+  "meaning": "Control that estimates flux and torque from current and a motor model, without an encoder.",
+  "lesson": 41
  },
  "series": {
   "term": "series",
@@ -2199,6 +2334,11 @@
   "meaning": "The percentage by which rotor speed is below synchronous speed.",
   "lesson": 27
  },
+ "slip compensation": {
+  "term": "slip compensation",
+  "meaning": "Raising output frequency with load to hold actual speed constant.",
+  "lesson": 41
+ },
  "smps": {
   "term": "SMPS",
   "meaning": "Switched-Mode Power Supply, the box that turns 230 V AC into 24 V DC for PLCs, sensors and relays.",
@@ -2234,6 +2374,11 @@
   "meaning": "The difference between the top and bottom of an instrument's range.",
   "lesson": 40
  },
+ "speed reference": {
+  "term": "speed reference",
+  "meaning": "The signal that tells the drive what speed or frequency to run.",
+  "lesson": 43
+ },
  "spi": {
   "term": "SPI",
   "meaning": "Serial Peripheral Interface, a fast clocked link between a master chip and devices like displays, ADCs and memory.",
@@ -2264,6 +2409,11 @@
   "meaning": "The current a motor draws when it is powered but not turning. It is the highest current the driver must handle.",
   "lesson": 16
  },
+ "stall prevention": {
+  "term": "stall prevention",
+  "meaning": "Drive function that holds or slows the ramp to avoid overcurrent or overvoltage trips.",
+  "lesson": 42
+ },
  "star": {
   "term": "Star",
   "meaning": "A connection where one end of each of the three windings joins at a common star point. Each winding then gets the phase voltage.",
@@ -2284,10 +2434,20 @@
   "meaning": "The fixed outer part of the motor holding the windings that make the rotating field.",
   "lesson": 27
  },
+ "status words": {
+  "term": "status words",
+  "meaning": "Bits sent back by a drive over a network showing ready, running, fault and so on.",
+  "lesson": 43
+ },
  "stepper motors": {
   "term": "Stepper motors",
   "meaning": "Motors that rotate a fixed angle for each pulse; used in printers, small CNC and feeders.",
   "lesson": 31
+ },
+ "stf": {
+  "term": "STF",
+  "meaning": "Mitsubishi control terminal for forward run.",
+  "lesson": 42
  },
  "stm32": {
   "term": "STM32",
@@ -2308,6 +2468,11 @@
   "term": "stored charge",
   "meaning": "Energy left in capacitors after power is removed. VFDs and power supplies can hold dangerous voltage for minutes.",
   "lesson": 8
+ },
+ "str": {
+  "term": "STR",
+  "meaning": "Mitsubishi control terminal for reverse run.",
+  "lesson": 42
  },
  "straight runs": {
   "term": "straight runs",
@@ -2554,6 +2719,11 @@
   "meaning": "A short-circuit test result for motor starters where no damage occurs except separable contact welding.",
   "lesson": 7
  },
+ "u, v, w": {
+  "term": "U, V, W",
+  "meaning": "VFD output terminals that feed the motor.",
+  "lesson": 42
+ },
  "uart": {
   "term": "UART",
   "meaning": "Universal Asynchronous Receiver-Transmitter, a simple serial link using TX and RX with a set baud rate.",
@@ -2576,8 +2746,8 @@
  },
  "v/f": {
   "term": "V/f",
-  "meaning": "Volts per hertz, the ratio that sets magnetic flux in an induction motor. Keeping it constant prevents saturation and overheating.",
-  "lesson": 3
+  "meaning": "Volts per hertz control: voltage rises in proportion to frequency to keep motor flux steady.",
+  "lesson": 41
  },
  "valve island": {
   "term": "valve island",

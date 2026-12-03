@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:48+05:30",
+ "updated": "2026-12-03T07:49+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -1649,6 +1649,102 @@
      "lang": "Hindi",
      "title": "सेंसर कैलिब्रेशन और ट्रबलशूटिंग",
      "file": "lessons/040/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "of": 90,
+   "track": "VFD",
+   "topic": "How a VFD works: rectifier, DC bus, inverter, PWM, frequency and RPM",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "VFD power stage, PWM and control modes",
+     "file": "lessons/041/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "VFD पावर स्टेज, PWM और कंट्रोल मोड",
+     "file": "lessons/041/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "How a VFD controls motor speed",
+     "file": "lessons/041/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "VFD मोटर की स्पीड कैसे बदलता है",
+     "file": "lessons/041/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "of": 90,
+   "track": "VFD",
+   "topic": "VFD terminals and parameter setup: acceleration, deceleration, forward and reverse",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Drive commissioning: terminals, ramps and direction",
+     "file": "lessons/042/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "ड्राइव कमीशनिंग: टर्मिनल, रैंप और दिशा",
+     "file": "lessons/042/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "VFD terminals and basic parameter setup",
+     "file": "lessons/042/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "VFD टर्मिनल और बेसिक पैरामीटर सेटअप",
+     "file": "lessons/042/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "of": 90,
+   "track": "VFD",
+   "topic": "VFD speed references: digital multi-speed, 0-10 V and 4-20 mA",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Speed reference design: digital, analog and fieldbus",
+     "file": "lessons/043/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "स्पीड रेफ़रेंस डिज़ाइन: डिजिटल, एनालॉग और फ़ील्डबस",
+     "file": "lessons/043/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Giving a VFD its speed command",
+     "file": "lessons/043/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "VFD को स्पीड कमांड कैसे दें",
+     "file": "lessons/043/beginner-Hindi.json"
     }
    ]
   },

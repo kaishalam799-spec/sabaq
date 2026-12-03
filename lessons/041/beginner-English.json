@@ -1,0 +1,113 @@
+{
+ "title": "How a VFD controls motor speed",
+ "summary": "A VFD turns fixed 50 Hz mains into DC and then back into AC of any frequency, and motor speed follows that frequency.",
+ "why_it_matters": "Most conveyors, pumps and fans run on VFDs, so you must know what is inside before you can fault-find one.",
+ "key_points": [
+  "Three stages: rectifier (AC to DC), DC bus with capacitors, and inverter (DC back to AC).",
+  "The inverter uses IGBTs switching thousands of times a second; this is called PWM.",
+  "Motor speed is proportional to frequency: half the frequency gives about half the RPM.",
+  "The VFD also lowers voltage with frequency (V/f) so the motor does not overheat."
+ ],
+ "field_example": {
+  "scenario": "A conveyor must run slower for a new, fragile product.",
+  "steps": [
+   "Check the motor nameplate: 1440 RPM at 50 Hz.",
+   "Calculate the frequency for the new belt speed.",
+   "Set that frequency on the VFD keypad and watch the belt."
+  ]
+ },
+ "numbers": {
+  "title": "Frequency to motor speed",
+  "working": [
+   "4-pole motor: synchronous speed = 120 × f ÷ poles = 120 × 50 ÷ 4 = 1500 RPM",
+   "At 30 Hz: 120 × 30 ÷ 4 = 900 RPM (actual about 870 RPM due to slip)"
+  ],
+  "result": "Running at 30 Hz gives about 60% of full speed."
+ },
+ "mistakes": [
+  {
+   "mistake": "Touching VFD terminals right after switching off",
+   "fix": "Wait for the DC bus to discharge, usually 5–10 minutes, and measure."
+  },
+  {
+   "mistake": "Putting a contactor between VFD and motor that opens while running",
+   "fix": "Stop the VFD first; opening under load damages the inverter."
+  }
+ ],
+ "pro_tip": "The DC bus voltage shown on the VFD display is a quick health check: about 540 V DC on a 400 V supply is normal.",
+ "quiz": [
+  {
+   "q": "Which stage turns AC into DC?",
+   "options": [
+    "Inverter",
+    "Rectifier",
+    "PWM",
+    "Motor"
+   ],
+   "answer": 1,
+   "why": "The rectifier diodes convert incoming AC to DC for the bus."
+  },
+  {
+   "q": "A 4-pole motor at 25 Hz runs at about:",
+   "options": [
+    "1500 RPM",
+    "1000 RPM",
+    "750 RPM",
+    "375 RPM"
+   ],
+   "answer": 2,
+   "why": "120 × 25 ÷ 4 = 750 RPM synchronous."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "VFD",
+   "meaning": "Variable Frequency Drive: a device that changes motor speed by changing supply frequency."
+  },
+  {
+   "term": "rectifier",
+   "meaning": "The diode stage that converts AC mains into DC."
+  },
+  {
+   "term": "DC bus",
+   "meaning": "The DC link inside a VFD, smoothed by large capacitors, that feeds the inverter."
+  },
+  {
+   "term": "inverter",
+   "meaning": "The IGBT stage that builds variable-frequency AC from the DC bus."
+  },
+  {
+   "term": "IGBTs",
+   "meaning": "Insulated Gate Bipolar Transistors: fast power switches used in drives."
+  },
+  {
+   "term": "PWM",
+   "meaning": "Pulse Width Modulation: switching on and off at varying widths to make an average voltage."
+  },
+  {
+   "term": "V/f",
+   "meaning": "Volts per hertz control: voltage rises in proportion to frequency to keep motor flux steady."
+  },
+  {
+   "term": "slip",
+   "meaning": "The small difference between synchronous speed and actual induction motor speed."
+  }
+ ],
+ "try_today": "Read a VFD's display and note the output frequency, current and DC bus voltage while the motor runs.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 41,
+ "level": "beginner",
+ "lang": "English",
+ "track": "VFD",
+ "topic": "How a VFD works: rectifier, DC bus, inverter, PWM, frequency and RPM"
+}

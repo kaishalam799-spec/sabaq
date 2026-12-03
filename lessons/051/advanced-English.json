@@ -1,0 +1,117 @@
+{
+ "title": "Data handling, numeric types and robust scaling",
+ "summary": "Pick data types deliberately, scale with clamping and fault detection, and guard math against overflow, divide-by-zero and precision loss.",
+ "why_it_matters": "Silent overflows and REAL precision limits corrupt totals, PID inputs and recipes without raising any alarm.",
+ "key_points": [
+  "INT −32,768 to 32,767; DINT ±2.1 billion; REAL gives about 7 significant digits, so large totals lose small increments.",
+  "Generic scaling: EU = (raw − rawMin) × (euMax − euMin) ÷ (rawMax − rawMin) + euMin; clamp and flag out-of-range raw values.",
+  "Detect wire break from raw counts below about 3.8 mA equivalent (NAMUR NE 43) and substitute a safe value.",
+  "Use block moves (BMOV, MOVE_BLK) and structured data (UDTs) for recipes; check index bounds before indirect addressing."
+ ],
+ "field_example": {
+  "scenario": "A flow totaliser in REAL stops increasing after months of running.",
+  "steps": [
+   "Note total ≈ 20 million litres; increment per scan 0.5 L.",
+   "REAL has only about 7 digits, so 0.5 is lost on addition.",
+   "Accumulate per hour in REAL, then add to a DINT or LREAL total."
+  ]
+ },
+ "numbers": {
+  "title": "4-20 mA scaling with live zero",
+  "working": [
+   "Card: 4 mA = 0, 20 mA = 27648 counts (Siemens); range 0–150 °C",
+   "Raw 13824 → (13824 ÷ 27648) × 150 = 75 °C; NE 43 break at 3.6 mA ≈ −691 counts"
+  ],
+  "result": "Treat raw below about −1100 (3.4 mA) as a broken loop and alarm."
+ },
+ "mistakes": [
+  {
+   "mistake": "Unchecked index in indirect addressing (D0Z0)",
+   "fix": "Limit the index register before use to avoid writing outside the table."
+  },
+  {
+   "mistake": "Dividing by a value that can be zero",
+   "fix": "Check divisor ≠ 0 first; many PLCs fault or return max value."
+  }
+ ],
+ "pro_tip": "Write one scaling function block with clamping, fault and simulation inputs, and use it for every analog channel; consistency saves days.",
+ "quiz": [
+  {
+   "q": "Why can a REAL totaliser stop counting?",
+   "options": [
+    "Overflow to negative",
+    "Not enough significant digits",
+    "Scan too fast",
+    "Wrong address"
+   ],
+   "answer": 1,
+   "why": "Small additions vanish when the total is much larger."
+  },
+  {
+   "q": "NAMUR NE 43 below-range failure current?",
+   "options": [
+    "≤ 3.6 mA",
+    "4.0 mA",
+    "12 mA",
+    "≥ 24 mA"
+   ],
+   "answer": 0,
+   "why": "NE 43 defines ≤ 3.6 mA as failure low."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "INT",
+   "meaning": "16-bit signed integer."
+  },
+  {
+   "term": "DINT",
+   "meaning": "32-bit signed integer."
+  },
+  {
+   "term": "REAL",
+   "meaning": "32-bit floating point number with about 7 significant digits."
+  },
+  {
+   "term": "LREAL",
+   "meaning": "64-bit floating point with about 15 digits."
+  },
+  {
+   "term": "NAMUR NE 43",
+   "meaning": "Recommendation for 4-20 mA failure signalling levels."
+  },
+  {
+   "term": "UDTs",
+   "meaning": "User-defined data types grouping related values into one structure."
+  },
+  {
+   "term": "indirect addressing",
+   "meaning": "Using an index register to pick which memory location to read or write."
+  },
+  {
+   "term": "totaliser",
+   "meaning": "A value that accumulates flow or production over time."
+  },
+  {
+   "term": "clamp",
+   "meaning": "Limiting a value to stay between a minimum and maximum."
+  }
+ ],
+ "try_today": "Check one analog channel's scaling for clamping and wire-break detection.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 51,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Data movement, comparison, math instructions and analog scaling"
+}

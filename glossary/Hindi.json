@@ -54,6 +54,11 @@
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
   "lesson": 1
  },
+ "aborted": {
+  "term": "Aborted",
+  "meaning": "असामान्य स्टॉप के बाद की PackML स्टेट जिसे क्लियर और रीसेट चाहिए।",
+  "lesson": 52
+ },
  "absolute encoder": {
   "term": "Absolute encoder",
   "meaning": "पावर जाने के बाद भी अनोखा पोज़िशन मान बताने वाला encoder।",
@@ -509,6 +514,11 @@
   "meaning": "हाई-फ़्रीक्वेंसी नॉइज़ रोकने या करंट बदलाव सीमित करने वाले inductor, जैसे VFD की इनपुट या आउटपुट लाइन में।",
   "lesson": 9
  },
+ "clamp": {
+  "term": "clamp",
+  "meaning": "वैल्यू को न्यूनतम और अधिकतम के बीच रखना।",
+  "lesson": 51
+ },
  "clamp meter": {
   "term": "clamp meter",
   "meaning": "ऐसा मीटर जो तार काटे बिना उसके चारों ओर क्लैम्प लगाकर करंट नापता है।",
@@ -569,6 +579,11 @@
   "meaning": "Relay या contactor की कॉइल चलाने के लिए ज़रूरी वोल्टेज, जैसे 24 V DC या 230 V AC। यह कंट्रोल सर्किट से मेल खाना चाहिए।",
   "lesson": 25
  },
+ "coils": {
+  "term": "coils",
+  "meaning": "लैडर सिंबल जो बिट लिखते हैं, आमतौर पर rung के दाईं ओर।",
+  "lesson": 49
+ },
  "cold-junction compensation": {
   "term": "cold-junction compensation",
   "meaning": "थर्मोकपल के टर्मिनल कनेक्शन के तापमान की भरपाई।",
@@ -594,10 +609,20 @@
   "meaning": "ऐसा सर्किट जिसका आउटपुट इनपुट के तय थ्रेशोल्ड पार करने पर बदल जाता है। अलार्म और लेवल डिटेक्शन में इस्तेमाल।",
   "lesson": 12
  },
+ "compare instructions": {
+  "term": "Compare instructions",
+  "meaning": "एक वैल्यू बराबर, बड़ी या छोटी है यह जाँचने वाले इंस्ट्रक्शन।",
+  "lesson": 51
+ },
  "contactor": {
   "term": "contactor",
   "meaning": "बिजली से चलने वाला स्विच जो मोटर चालू-बंद करता है।",
   "lesson": 24
+ },
+ "contacts": {
+  "term": "contacts",
+  "meaning": "लैडर सिंबल जो किसी बिट की स्थिति जाँचते हैं।",
+  "lesson": 49
  },
  "continuity": {
   "term": "continuity",
@@ -633,6 +658,11 @@
   "term": "correction factor",
   "meaning": "स्टील के अलावा धातुओं पर सेंसिंग दूरी का गुणक।",
   "lesson": 34
+ },
+ "counts": {
+  "term": "counts",
+  "meaning": "एनालॉग इनपुट कार्ड किसी सिग्नल के लिए जो रॉ नंबर देता है।",
+  "lesson": 51
  },
  "coupling paths": {
   "term": "Coupling paths",
@@ -679,10 +709,20 @@
   "meaning": "कंडक्टर का cross-sectional area (mm²), जिससे करंट क्षमता और वोल्टेज ड्रॉप तय होते हैं।",
   "lesson": 21
  },
+ "ctu": {
+  "term": "CTU",
+  "meaning": "अप काउंटर का IEC नाम।",
+  "lesson": 50
+ },
  "current": {
   "term": "Current",
   "meaning": "बिजली के चार्ज का बहाव, एम्पियर (A) में नापा जाता है। इसी से तय होता है कि तार कितना मोटा हो और कौन सा फ़्यूज़ लगे।",
   "lesson": 2
+ },
+ "cycle time": {
+  "term": "cycle time",
+  "meaning": "मशीन का एक पूरा चक्र पूरा होने का समय।",
+  "lesson": 52
  },
  "cyclic interrupt": {
   "term": "cyclic interrupt",
@@ -824,6 +864,11 @@
   "meaning": "35 mm की स्टैंडर्ड धातु रेल जिस पर ब्रेकर, टर्मिनल और छोटे डिवाइस लगते हैं।",
   "lesson": 26
  },
+ "dint": {
+  "term": "DINT",
+  "meaning": "32-बिट साइन्ड इंटीजर डेटा टाइप।",
+  "lesson": 50
+ },
  "diode": {
   "term": "diode",
   "meaning": "सेमीकंडक्टर जो करंट को सिर्फ़ एक दिशा में जाने देता है। Rectifying, सुरक्षा और सिग्नल दिशा देने में इस्तेमाल होता है।",
@@ -853,6 +898,11 @@
   "term": "DOL",
   "meaning": "Direct On Line स्टार्टिंग: मोटर को एक साथ पूरा वोल्टेज। छोटी मोटरों के लिए।",
   "lesson": 28
+ },
+ "double-coil": {
+  "term": "Double-coil",
+  "meaning": "एक ही आउटपुट को एक से ज़्यादा जगह लिखना।",
+  "lesson": 49
  },
  "droop": {
   "term": "droop",
@@ -903,6 +953,11 @@
   "term": "earth resistance",
   "meaning": "अर्थिंग सिस्टम और मिट्टी के बीच का रेज़िस्टेंस, earth tester से नापा जाता है। जितना कम, उतना अच्छा।",
   "lesson": 6
+ },
+ "edge detection": {
+  "term": "Edge detection",
+  "meaning": "वह स्कैन पकड़ना जिसमें सिग्नल 0 से 1 या 1 से 0 होता है।",
+  "lesson": 49
  },
  "electrical interlock": {
   "term": "Electrical interlock",
@@ -1114,6 +1169,11 @@
   "meaning": "बिना बिजली के डेटा रखने वाली मेमोरी।",
   "lesson": 47
  },
+ "floating point": {
+  "term": "floating point",
+  "meaning": "दशमलव वाला नंबर फ़ॉर्मेट, PLC में REAL कहलाता है।",
+  "lesson": 51
+ },
  "flush": {
   "term": "Flush",
   "meaning": "सेंसर जो आसपास की धातु के बराबर लगाया जा सकता है।",
@@ -1234,6 +1294,11 @@
   "meaning": "फ़िन वाला धातु का ब्लॉक जो इलेक्ट्रॉनिक पार्ट की गर्मी बाहर निकालता है। SSR को इसकी ज़रूरत होती है क्योंकि करंट चलते समय वह गरम होता है।",
   "lesson": 25
  },
+ "held": {
+  "term": "Held",
+  "meaning": "PackML स्टेट: अंदरूनी शर्त से रुका, फिर चालू हो सकता है।",
+  "lesson": 52
+ },
  "helical-bevel": {
   "term": "helical-bevel",
   "meaning": "Helical और bevel गियर वाला समकोण गियरबॉक्स, ऊँची एफ़िशिएंसी और लंबी उम्र।",
@@ -1248,6 +1313,11 @@
   "term": "high-speed counter",
   "meaning": "PLC का विशेष हार्डवेयर जो स्कैन से अलग तेज़ पल्स गिनता है।",
   "lesson": 38
+ },
+ "high-speed counters": {
+  "term": "high-speed counters",
+  "meaning": "स्कैन टाइम से अलग पल्स गिनने वाले हार्डवेयर काउंटर।",
+  "lesson": 50
  },
  "hmi": {
   "term": "HMI",
@@ -1273,6 +1343,11 @@
   "term": "holdup",
   "meaning": "छोटे मेन कट में सप्लाई कितनी देर आउटपुट बनाए रखती है, आमतौर पर 20 ms या ज़्यादा।",
   "lesson": 26
+ },
+ "homing": {
+  "term": "homing",
+  "meaning": "मशीन को ज्ञात शुरुआती पोज़िशन पर लौटाना।",
+  "lesson": 52
  },
  "htl": {
   "term": "HTL",
@@ -1404,6 +1479,11 @@
   "meaning": "शाफ़्ट घूमने पर पल्स देने वाला encoder; पोज़िशन गिनकर मिलती है।",
   "lesson": 38
  },
+ "indirect addressing": {
+  "term": "indirect addressing",
+  "meaning": "इंडेक्स रजिस्टर से तय करना कि कौन सी मेमोरी पढ़नी या लिखनी है।",
+  "lesson": 51
+ },
  "inductive proximity sensors": {
   "term": "Inductive proximity sensors",
   "meaning": "चुंबकीय क्षेत्र से बिना छुए धातु पकड़ने वाले सेंसर।",
@@ -1469,10 +1549,25 @@
   "meaning": "कंडक्टर और अर्थ के बीच इंसुलेशन का रेज़िस्टेंस; ऊँचा मान मतलब स्वस्थ इंसुलेशन।",
   "lesson": 30
  },
+ "int": {
+  "term": "INT",
+  "meaning": "16-बिट साइन्ड इंटीजर।",
+  "lesson": 51
+ },
+ "integer division": {
+  "term": "integer division",
+  "meaning": "भाग जिसमें दशमलव हिस्सा हट जाता है, जैसे 7 ÷ 2 = 3।",
+  "lesson": 51
+ },
  "interlock": {
   "term": "interlock",
   "meaning": "वायरिंग नियम जो दो contactor को एक साथ बंद होने से रोकता है।",
   "lesson": 28
+ },
+ "interlocks": {
+  "term": "Interlocks",
+  "meaning": "लॉजिक या वायरिंग जो असुरक्षित एक्शन कॉम्बिनेशन रोकती है।",
+  "lesson": 52
  },
  "interposing relay": {
   "term": "interposing relay",
@@ -1508,6 +1603,16 @@
   "term": "Ir",
   "meaning": "Relay या MPCB की ओवरलोड करंट सेटिंग, आमतौर पर मोटर का full-load current।",
   "lesson": 24
+ },
+ "isa-88": {
+  "term": "ISA-88",
+  "meaning": "मोड, स्टेट और प्रक्रिया तय करने वाला बैच कंट्रोल मानक।",
+  "lesson": 52
+ },
+ "iso 13849": {
+  "term": "ISO 13849",
+  "meaning": "मशीन कंट्रोल सिस्टम के सुरक्षा हिस्सों का मानक।",
+  "lesson": 52
  },
  "iso/iec 17025": {
   "term": "ISO/IEC 17025",
@@ -1549,10 +1654,20 @@
   "meaning": "एक cycle से दूसरे cycle तक समय में होने वाला बदलाव। Scan jitter एक तय reaction time को एक रेंज बना देता है, जो तेज़ reject और cut-off सिस्टम में मायने रखता है।",
   "lesson": 48
  },
+ "jog": {
+  "term": "jog",
+  "meaning": "एक्सिस या एक्चुएटर को हाथ से छोटे-छोटे स्टेप में चलाना।",
+  "lesson": 52
+ },
  "kvah": {
   "term": "kVAh",
   "meaning": "Apparent ऊर्जा। kVAh पर बिलिंग कम power factor की क़ीमत अपने आप वसूलती है, क्योंकि तब kVAh, kWh से ज़्यादा होता है।",
   "lesson": 5
+ },
+ "ladder logic": {
+  "term": "ladder logic",
+  "meaning": "रिले सर्किट जैसी बनी PLC भाषा, दो रेल के बीच rung के साथ।",
+  "lesson": 49
  },
  "lead": {
   "term": "lead",
@@ -1648,6 +1763,11 @@
   "term": "low-pass filter",
   "meaning": "ऐसा सर्किट जो धीमे सिग्नल जाने देता है और cut-off फ़्रीक्वेंसी से ऊपर का तेज़ नॉइज़ घटाता है।",
   "lesson": 9
+ },
+ "lreal": {
+  "term": "LREAL",
+  "meaning": "लगभग 15 अंकों वाला 64-बिट फ़्लोटिंग पॉइंट।",
+  "lesson": 51
  },
  "lsig": {
   "term": "LSIG",
@@ -1749,6 +1869,11 @@
   "meaning": "इलेक्ट्रॉनिक रिले जो मोटर गर्मी का मॉडल बनाते और असंतुलन, अर्थ फ़ॉल्ट जैसे फ़ॉल्ट पकड़ते हैं।",
   "lesson": 30
  },
+ "mov": {
+  "term": "MOV",
+  "meaning": "वैल्यू को दूसरी जगह कॉपी करने वाला इंस्ट्रक्शन।",
+  "lesson": 51
+ },
  "mpcb": {
   "term": "MPCB",
   "meaning": "Motor Protection Circuit Breaker, जो मोटर के लिए short-circuit और overload सुरक्षा एक साथ देता है।",
@@ -1778,6 +1903,11 @@
   "term": "nameplate",
   "meaning": "मोटर पर लगा धातु का लेबल जिसमें वोल्टेज, करंट, पावर, स्पीड और कनेक्शन लिखा होता है। वायरिंग से पहले इसे ज़रूर पढ़ें।",
   "lesson": 4
+ },
+ "namur ne 43": {
+  "term": "NAMUR NE 43",
+  "meaning": "4-20 mA फ़ेल्योर सिग्नल लेवल की सिफ़ारिश।",
+  "lesson": 51
  },
  "namur ne43": {
   "term": "NAMUR NE43",
@@ -1824,6 +1954,16 @@
   "meaning": "Normally Open या Normally Closed: कुछ डिटेक्ट न होने पर आउटपुट OFF रहता है या ON। बदले जाने वाले सेंसर का फ़ंक्शन भी यही होना चाहिए।",
   "lesson": 36
  },
+ "normally closed": {
+  "term": "normally closed",
+  "meaning": "कॉन्टैक्ट जो बिट 0 होने पर पावर पास करता है।",
+  "lesson": 49
+ },
+ "normally open": {
+  "term": "Normally open",
+  "meaning": "कॉन्टैक्ट जो बिट 1 होने पर ही पावर पास करता है।",
+  "lesson": 49
+ },
  "npn": {
   "term": "NPN",
   "meaning": "सेंसर आउटपुट का प्रकार जो लोड को 0 V से जोड़ता है। जापानी और पुरानी मशीनों पर यह आम है।",
@@ -1839,6 +1979,11 @@
   "meaning": "Siemens S7 PLC का मुख्य program cycle organization block। यह लगातार चलता है और इसका cycle time ही पारंपरिक 'scan time' है।",
   "lesson": 48
  },
+ "off-delay timer": {
+  "term": "Off-delay timer",
+  "meaning": "इनपुट ऑफ़ होने के बाद कुछ समय आउटपुट ऑन रखने वाला टाइमर।",
+  "lesson": 50
+ },
  "offset voltage": {
   "term": "offset voltage",
   "meaning": "Op-amp के इनपुट पर छोटा गलत वोल्टेज, जो बिना सिग्नल के भी होता है और gain से गुणा होता है।",
@@ -1853,6 +1998,16 @@
   "term": "OIML R76",
   "meaning": "व्यापार में इस्तेमाल होने वाले नॉन-ऑटोमैटिक वेइंग इंस्ट्रूमेंट की अंतरराष्ट्रीय सिफ़ारिश।",
   "lesson": 39
+ },
+ "on-delay timer": {
+  "term": "On-delay timer",
+  "meaning": "तय देरी के बाद आउटपुट ऑन करने वाला टाइमर।",
+  "lesson": 50
+ },
+ "ons": {
+  "term": "ONS",
+  "meaning": "Rockwell वन-शॉट इंस्ट्रक्शन।",
+  "lesson": 49
  },
  "op-amp": {
   "term": "Op-amp",
@@ -1879,6 +2034,11 @@
   "meaning": "नेटवर्क से Over-The-Air firmware अपडेट। इंडस्ट्रियल डिवाइस में यह signed और fail-safe होना चाहिए।",
   "lesson": 14
  },
+ "otl/otu": {
+  "term": "OTL/OTU",
+  "meaning": "Rockwell के लैच और अनलैच आउटपुट इंस्ट्रक्शन।",
+  "lesson": 49
+ },
  "output coil": {
   "term": "output coil",
   "meaning": "Rung के दाएँ सिरे का निर्देश जो आउटपुट को ON या OFF करता है। यह आमतौर पर रिले, कॉन्टैक्टर, वाल्व या लैंप चलाता है।",
@@ -1903,6 +2063,16 @@
   "term": "Overload",
   "meaning": "लंबे समय तक रेटिंग से थोड़ा ज़्यादा करंट। यह केबल और मोटर को धीरे-धीरे गरम करता है।",
   "lesson": 7
+ },
+ "p_trig": {
+  "term": "P_TRIG",
+  "meaning": "Siemens राइज़िंग-एज डिटेक्शन इंस्ट्रक्शन।",
+  "lesson": 49
+ },
+ "packml": {
+  "term": "PackML",
+  "meaning": "पैकेजिंग और अन्य मशीनों के लिए OMAC का स्टेट और मोड मानक।",
+  "lesson": 52
  },
  "panel layout": {
   "term": "Panel layout",
@@ -1978,6 +2148,11 @@
   "term": "PLC input",
   "meaning": "PLC का टर्मिनल जो सेंसर से ऑन/ऑफ़ सिग्नल पढ़ता है।",
   "lesson": 34
+ },
+ "pls/plf": {
+  "term": "PLS/PLF",
+  "meaning": "Mitsubishi राइज़िंग और फ़ॉलिंग एज पल्स इंस्ट्रक्शन।",
+  "lesson": 49
  },
  "plugging": {
   "term": "plugging",
@@ -2099,6 +2274,11 @@
   "meaning": "Mitsubishi पैरामीटर क्लियर: पैरामीटर फ़ैक्ट्री वैल्यू पर लौटाता है।",
   "lesson": 46
  },
+ "preset": {
+  "term": "preset",
+  "meaning": "लक्ष्य समय या गिनती।",
+  "lesson": 50
+ },
  "preset speeds": {
   "term": "preset speeds",
   "meaning": "ड्राइव में रखी फ़िक्स्ड स्पीड जो इनपुट से चुनी जाती हैं।",
@@ -2219,6 +2399,11 @@
   "meaning": "वह पावर जो उपयोगी काम किए बिना चुंबकीय या विद्युत क्षेत्र बनाती और छोड़ती है, kVAR में। मोटर और ट्रांसफ़ॉर्मर को चलने के लिए इसकी ज़रूरत होती है।",
   "lesson": 5
  },
+ "real": {
+  "term": "REAL",
+  "meaning": "लगभग 7 सार्थक अंकों वाला 32-बिट फ़्लोटिंग पॉइंट नंबर।",
+  "lesson": 51
+ },
  "rectifier": {
   "term": "rectifier",
   "meaning": "डायोड वाला हिस्सा जो AC मेन को DC में बदलता है।",
@@ -2254,6 +2439,11 @@
   "meaning": "ऊर्जा मेन सप्लाई में लौटाने वाली ब्रेकिंग।",
   "lesson": 45
  },
+ "registers": {
+  "term": "registers",
+  "meaning": "PLC में नंबर रखने वाले मेमोरी वर्ड, जैसे Mitsubishi पर D0।",
+  "lesson": 51
+ },
  "relay": {
   "term": "relay",
   "meaning": "बिजली से चलने वाला स्विच: कॉइल का छोटा करंट कॉन्टैक्ट हिलाकर दूसरा सर्किट चालू-बंद करता है। कंट्रोल सिग्नल और छोटे लोड के लिए इस्तेमाल होता है।",
@@ -2278,6 +2468,11 @@
   "term": "remote I/O",
   "meaning": "मशीन के पास लगे I/O स्टेशन, जो नेटवर्क से CPU से जुड़े हैं।",
   "lesson": 47
+ },
+ "reset": {
+  "term": "RESET",
+  "meaning": "लैच्ड बिट साफ़ करने वाला इंस्ट्रक्शन।",
+  "lesson": 49
  },
  "residual voltage": {
   "term": "residual voltage",
@@ -2313,6 +2508,11 @@
   "term": "retentive",
   "meaning": "बिजली जाने के बाद भी वैल्यू रखने वाले मेमोरी एरिया।",
   "lesson": 47
+ },
+ "retentive timers": {
+  "term": "Retentive timers",
+  "meaning": "इनपुट जाने या बिजली बंद होने पर भी जमा समय रखने वाले टाइमर।",
+  "lesson": 50
  },
  "retro-reflective": {
   "term": "Retro-reflective",
@@ -2363,6 +2563,16 @@
   "term": "RS-485",
   "meaning": "दो तारों पर उलटे सिग्नल भेजकर डेटा भेजने का इलेक्ट्रिकल स्टैंडर्ड। यह शोर वाली फ़ैक्टरी में लंबी केबल पर भी चलता है, इसलिए Modbus RTU अक्सर इसी पर चलता है।",
   "lesson": 1
+ },
+ "rst": {
+  "term": "RST",
+  "meaning": "Mitsubishi रीसेट इंस्ट्रक्शन।",
+  "lesson": 50
+ },
+ "rtc": {
+  "term": "RTC",
+  "meaning": "PLC के अंदर की रियल-टाइम क्लॉक।",
+  "lesson": 50
  },
  "rtd": {
   "term": "RTD",
@@ -2429,6 +2639,11 @@
   "meaning": "सिंक मोड में Mitsubishi डिजिटल इनपुट का कॉमन टर्मिनल।",
   "lesson": 42
  },
+ "seal-in": {
+  "term": "seal-in",
+  "meaning": "आउटपुट को ऑन रखने के लिए स्टार्ट बटन के पैरेलल आउटपुट कॉन्टैक्ट।",
+  "lesson": 49
+ },
  "segregation class": {
   "term": "segregation class",
   "meaning": "सिग्नल टाइप (पावर, कंट्रोल, इंस्ट्रूमेंट) के हिसाब से केबल का समूह, ताकि इंटरफ़ेरेंस कम हो।",
@@ -2454,6 +2669,11 @@
   "meaning": "Encoder बिना करंट और मोटर मॉडल से फ़्लक्स और टॉर्क का अनुमान लगाने वाला कंट्रोल।",
   "lesson": 41
  },
+ "sequence": {
+  "term": "sequence",
+  "meaning": "मशीन स्टेप की क्रमबद्ध सूची।",
+  "lesson": 52
+ },
  "series": {
   "term": "series",
   "meaning": "एक के बाद एक एक ही रास्ते में जुड़ा होना, ताकि सब में एक जैसा करंट बहे। एमीटर हमेशा लोड के series में लगता है।",
@@ -2473,6 +2693,11 @@
   "term": "Servo motor",
   "meaning": "पोज़िशन फ़ीडबैक वाली मोटर जिसे servo drive सटीक, तेज़ मूवमेंट के लिए चलाता है।",
   "lesson": 31
+ },
+ "set": {
+  "term": "SET",
+  "meaning": "बिट को रीसेट होने तक ऑन रखने वाला इंस्ट्रक्शन।",
+  "lesson": 49
  },
  "setting dial": {
   "term": "setting dial",
@@ -2651,8 +2876,8 @@
  },
  "state machine": {
   "term": "state machine",
-  "meaning": "क्रमांकित स्टेप में बना कोड, जिसमें हर scan सिर्फ़ मौजूदा स्टेप की शर्तें देखता है। इससे लंबे sequence scan को ब्लॉक किए बिना चलते हैं।",
-  "lesson": 48
+  "meaning": "प्रोग्राम जिसमें ठीक एक स्टेट सक्रिय रहती है और शर्तों से आगे बढ़ती है।",
+  "lesson": 52
  },
  "stator": {
   "term": "Stator",
@@ -2663,6 +2888,11 @@
   "term": "status words",
   "meaning": "नेटवर्क पर ड्राइव से लौटने वाले बिट: रेडी, रनिंग, फ़ॉल्ट वगैरह।",
   "lesson": 43
+ },
+ "step numbers": {
+  "term": "step numbers",
+  "meaning": "Sequence के हर चरण को पहचानने वाले नंबर।",
+  "lesson": 52
  },
  "stepper motor": {
   "term": "Stepper motor",
@@ -2738,6 +2968,11 @@
   "term": "switching margin",
   "meaning": "सिग्नल स्विचिंग सीमा से कितना ऊपर है; कम मार्जिन मतलब अविश्वसनीय स्विचिंग।",
   "lesson": 34
+ },
+ "symbolic tags": {
+  "term": "symbolic tags",
+  "meaning": "PLC एड्रेस के पढ़ने लायक नाम।",
+  "lesson": 49
  },
  "synchronous speed": {
   "term": "Synchronous speed",
@@ -2869,15 +3104,35 @@
   "meaning": "अर्थिंग सिस्टम जिसमें ट्रांसफ़ॉर्मर से आगे न्यूट्रल और प्रोटेक्टिव अर्थ अलग तार होते हैं। इलेक्ट्रॉनिक्स के लिए साफ़ अर्थिंग देता है।",
   "lesson": 4
  },
+ "tof": {
+  "term": "TOF",
+  "meaning": "ऑफ़-डिले टाइमर का IEC नाम।",
+  "lesson": 50
+ },
  "tolerance": {
   "term": "tolerance",
   "meaning": "इंस्ट्रूमेंट एडजस्ट करने से पहले अनुमत सबसे बड़ी त्रुटि।",
   "lesson": 40
  },
+ "ton": {
+  "term": "TON",
+  "meaning": "ऑन-डिले टाइमर का IEC नाम।",
+  "lesson": 50
+ },
+ "tonr": {
+  "term": "TONR",
+  "meaning": "IEC-स्टाइल रिटेंटिव ऑन-डिले टाइमर।",
+  "lesson": 50
+ },
  "torque proving": {
   "term": "torque proving",
   "meaning": "ब्रेक खोलने से पहले ड्राइव की जाँच कि मोटर टॉर्क बना रही है।",
   "lesson": 29
+ },
+ "totaliser": {
+  "term": "totaliser",
+  "meaning": "समय के साथ फ़्लो या प्रोडक्शन जोड़ने वाली वैल्यू।",
+  "lesson": 51
  },
  "traceability": {
   "term": "Traceability",
@@ -2893,6 +3148,11 @@
   "term": "Transistor outputs",
   "meaning": "सॉलिड-स्टेट DC आउटपुट; तेज़ और टिकाऊ।",
   "lesson": 47
+ },
+ "transition": {
+  "term": "transition",
+  "meaning": "वह शर्त जो sequence को एक स्टेप से अगले पर ले जाती है।",
+  "lesson": 52
  },
  "transmitter": {
   "term": "transmitter",
@@ -2959,6 +3219,11 @@
   "meaning": "Universal Asynchronous Receiver-Transmitter, TX और RX और तय baud rate वाला आसान सीरियल लिंक।",
   "lesson": 15
  },
+ "udts": {
+  "term": "UDTs",
+  "meaning": "संबंधित वैल्यू को एक स्ट्रक्चर में रखने वाले यूज़र-डिफ़ाइंड डेटा टाइप।",
+  "lesson": 51
+ },
  "ultrasonic sensors": {
   "term": "Ultrasonic sensors",
   "meaning": "ऊँची फ़्रीक्वेंसी की आवाज़ की गूँज से दूरी मापने वाले सेंसर।",
@@ -2968,6 +3233,11 @@
   "term": "unit load",
   "meaning": "एक RS-485 रिसीवर का मानक इनपुट लोड। एक सेगमेंट 32 unit load चला सकता है, इसलिए कम लोड वाले ट्रांसीवर से ज़्यादा डिवाइस लगते हैं।",
   "lesson": 1
+ },
+ "up counter": {
+  "term": "Up counter",
+  "meaning": "हर पल्स पर एक बढ़ने वाला काउंटर।",
+  "lesson": 50
  },
  "v-belts": {
   "term": "V-belts",
@@ -3029,6 +3299,11 @@
   "meaning": "ऐसा टाइमर जो सॉफ़्टवेयर के रीफ़्रेश बंद करने पर प्रोसेसर रीसेट करता है, हैंग से उबारता है।",
   "lesson": 14
  },
+ "watchdogs": {
+  "term": "watchdogs",
+  "meaning": "उम्मीद की घटना समय पर न हो तो अलार्म देने वाले टाइमर।",
+  "lesson": 50
+ },
  "wiegand": {
   "term": "Wiegand",
   "meaning": "चुंबकीय तार पल्स से बिना बैटरी मल्टी-टर्न गिनती।",
@@ -3043,6 +3318,11 @@
   "term": "X7R",
   "meaning": "मध्यम स्थिरता वाली सिरेमिक capacitor dielectric class, −55 से +125 °C। DC bias में इसकी capacitance घटती है।",
   "lesson": 9
+ },
+ "xic": {
+  "term": "XIC",
+  "meaning": "Rockwell 'examine if closed' कॉन्टैक्ट, बिट 1 होने पर सच।",
+  "lesson": 49
  },
  "zener": {
   "term": "Zener",

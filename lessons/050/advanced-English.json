@@ -1,0 +1,113 @@
+{
+ "title": "Timer and counter design for robust machines",
+ "summary": "Choose timer type, resolution and retention to match the process, and use counters with edge handling, overflow protection and high-speed hardware when scan time is too slow.",
+ "why_it_matters": "Timer resolution errors, lost counts and timers used instead of feedback are behind many intermittent machine faults.",
+ "key_points": [
+  "Accuracy is preset ± one timer base ± one scan; a 10 ms timer in a 20 ms scan can be 30 ms out.",
+  "Retentive timers (TONR, Mitsubishi ST or T246–T255 on FX) accumulate across stops for run-hour and lubrication logic.",
+  "Software counters miss pulses faster than about half the scan rate; use high-speed counters for encoders and fast products.",
+  "Use timers as watchdogs on motion: 'cylinder extend not confirmed in 2 s' raises a specific alarm."
+ ],
+ "field_example": {
+  "scenario": "A bottle counter at 600 bottles/min reads 3–5% low.",
+  "steps": [
+   "Measure pulse width: 600/min with 50% duty = 50 ms on.",
+   "Compare with scan time spikes up to 60 ms when HMI is busy.",
+   "Move the sensor to a high-speed counter input."
+  ]
+ },
+ "numbers": {
+  "title": "Minimum detectable pulse",
+  "working": [
+   "Scan time 15 ms; input filter 10 ms",
+   "Reliable pulse needs on and off ≥ 15 + 10 = 25 ms → max about 20 pulses/s"
+  ],
+  "result": "Anything faster needs high-speed counter inputs or a reduced filter."
+ },
+ "mistakes": [
+  {
+   "mistake": "Chaining long timers to make hours",
+   "fix": "Use a seconds counter driven by a 1 s clock bit, or the RTC."
+  },
+  {
+   "mistake": "Signed 16-bit counter for lifetime production counts",
+   "fix": "Use 32-bit (DINT) counters; 16-bit overflows at 32,767."
+  }
+ ],
+ "pro_tip": "Give every motion step a watchdog timer with its own alarm text; it turns 'machine stopped' into 'gripper 3 did not open'.",
+ "quiz": [
+  {
+   "q": "Which timer keeps elapsed time when its input goes off?",
+   "options": [
+    "TON",
+    "TOF",
+    "Retentive (TONR)",
+    "TP"
+   ],
+   "answer": 2,
+   "why": "Retentive timers hold the accumulated value until reset."
+  },
+  {
+   "q": "Why do fast products get miscounted on normal inputs?",
+   "options": [
+    "Voltage too low",
+    "Pulses shorter than scan plus filter",
+    "Wrong counter type",
+    "Too many tags"
+   ],
+   "answer": 1,
+   "why": "The CPU only sees input state once per scan after filtering."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "resolution",
+   "meaning": "The smallest time step a timer can measure, its time base."
+  },
+  {
+   "term": "TONR",
+   "meaning": "IEC-style retentive on-delay timer."
+  },
+  {
+   "term": "Retentive timers",
+   "meaning": "Timers that keep accumulated time across input loss or power off."
+  },
+  {
+   "term": "high-speed counters",
+   "meaning": "Hardware counters that count pulses independent of scan time."
+  },
+  {
+   "term": "watchdogs",
+   "meaning": "Timers that raise an alarm if an expected event does not happen in time."
+  },
+  {
+   "term": "input filter",
+   "meaning": "A delay on digital inputs to reject noise and contact bounce."
+  },
+  {
+   "term": "RTC",
+   "meaning": "Real-time clock inside the PLC."
+  },
+  {
+   "term": "DINT",
+   "meaning": "32-bit signed integer data type."
+  }
+ ],
+ "try_today": "Find one counter in a program and check its data type and overflow behaviour.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 50,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Timers and counters"
+}

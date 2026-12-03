@@ -1,0 +1,109 @@
+{
+ "title": "Moving data, comparing, math and analog scaling",
+ "summary": "PLCs move numbers between registers, compare them, do arithmetic, and scale raw analog counts into real units like bar or °C.",
+ "why_it_matters": "Every tank level, temperature and speed on an HMI passes through these instructions, so errors here show wrong values everywhere.",
+ "key_points": [
+  "MOV copies a value: MOV K100 D0 puts 100 into D0.",
+  "Compare instructions (=, >, <) turn on a contact when the condition is true.",
+  "Math: ADD, SUB, MUL, DIV; watch out for integer division dropping decimals.",
+  "Scaling turns raw counts into units: value = raw × (range ÷ max count)."
+ ],
+ "field_example": {
+  "scenario": "A 0–10 bar pressure sensor gives 0–4000 counts in the PLC.",
+  "steps": [
+   "Read raw counts into D10.",
+   "Multiply by 10 and divide by 4000 (or use floating point).",
+   "Compare: if pressure > 8 bar, turn on a high-pressure alarm."
+  ]
+ },
+ "numbers": {
+  "title": "Scaling raw counts",
+  "working": [
+   "Raw = 2600 counts, full scale 4000 = 10 bar",
+   "Pressure = 2600 × 10 ÷ 4000 = 6.5 bar"
+  ],
+  "result": "In integer maths, multiply first then divide, or you lose the decimals."
+ },
+ "mistakes": [
+  {
+   "mistake": "Dividing before multiplying in integer maths",
+   "fix": "Multiply first, or use REAL (floating point) values."
+  },
+  {
+   "mistake": "Comparing with = on analog values",
+   "fix": "Use > or < with a small band; analog values rarely match exactly."
+  }
+ ],
+ "pro_tip": "Display both raw counts and scaled value during commissioning; it instantly shows whether the sensor or the maths is wrong.",
+ "quiz": [
+  {
+   "q": "MOV K50 D5 does what?",
+   "options": [
+    "Adds 50 to D5",
+    "Puts 50 into D5",
+    "Compares D5 with 50",
+    "Clears D5"
+   ],
+   "answer": 1,
+   "why": "MOV copies the source value into the destination."
+  },
+  {
+   "q": "0–4000 counts for 0–100 °C. 1000 counts =",
+   "options": [
+    "10 °C",
+    "25 °C",
+    "40 °C",
+    "100 °C"
+   ],
+   "answer": 1,
+   "why": "1000 × 100 ÷ 4000 = 25."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "registers",
+   "meaning": "Memory words in the PLC that hold numbers, like D0 on Mitsubishi."
+  },
+  {
+   "term": "MOV",
+   "meaning": "Instruction that copies a value to another location."
+  },
+  {
+   "term": "Compare instructions",
+   "meaning": "Instructions that check if one value is equal, greater or less than another."
+  },
+  {
+   "term": "integer division",
+   "meaning": "Division that drops the fractional part, so 7 ÷ 2 = 3."
+  },
+  {
+   "term": "Scaling",
+   "meaning": "Converting raw counts into engineering units."
+  },
+  {
+   "term": "counts",
+   "meaning": "The raw number an analog input card gives for a signal."
+  },
+  {
+   "term": "floating point",
+   "meaning": "Number format with decimals, called REAL in PLCs."
+  }
+ ],
+ "try_today": "Scale 3200 counts on a 0–4000 input to a 0–50 m³/h flow.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 51,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Data movement, comparison, math instructions and analog scaling"
+}

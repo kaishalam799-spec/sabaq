@@ -1,0 +1,113 @@
+{
+ "title": "PLC timers and counters",
+ "summary": "Timers add delays and counters count events, and together they handle most time and quantity logic on a machine.",
+ "why_it_matters": "Almost every machine uses timers for delays and counters for batches, so you will see them in every program.",
+ "key_points": [
+  "On-delay timer (TON): output turns on after the input stays on for the preset time.",
+  "Off-delay timer (TOF): output stays on for the preset time after the input turns off.",
+  "Up counter (CTU): adds one on each rising edge; output turns on at the preset count.",
+  "Counters keep their value until reset; Mitsubishi uses RST C0, Siemens a reset input."
+ ],
+ "field_example": {
+  "scenario": "A box must be filled with 12 bottles, then the conveyor pauses 3 seconds.",
+  "steps": [
+   "Count bottle sensor pulses with a counter preset 12.",
+   "At 12, stop the conveyor and start a 3 s on-delay timer.",
+   "When the timer is done, reset the counter and restart."
+  ]
+ },
+ "numbers": {
+  "title": "Mitsubishi timer preset",
+  "working": [
+   "T0 uses 100 ms base; 3 seconds needed",
+   "K value = 3 ÷ 0.1 = K30"
+  ],
+  "result": "Writing K3 by mistake gives only 0.3 s."
+ },
+ "mistakes": [
+  {
+   "mistake": "Forgetting to reset a counter",
+   "fix": "Reset it at batch end or the output stays on."
+  },
+  {
+   "mistake": "Using a timer when a sensor confirmation is needed",
+   "fix": "Use sensors to confirm actions; timers only as backup."
+  }
+ ],
+ "pro_tip": "Show important timer and counter values on the HMI so operators can see what the machine is waiting for.",
+ "quiz": [
+  {
+   "q": "Which timer keeps the output on after the input goes off?",
+   "options": [
+    "TON",
+    "TOF",
+    "CTU",
+    "CTD"
+   ],
+   "answer": 1,
+   "why": "Off-delay holds the output for the preset time."
+  },
+  {
+   "q": "Mitsubishi 100 ms timer for 5 s needs preset:",
+   "options": [
+    "K5",
+    "K50",
+    "K500",
+    "K5000"
+   ],
+   "answer": 1,
+   "why": "5 ÷ 0.1 = 50."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "On-delay timer",
+   "meaning": "Timer that turns on its output after a set delay."
+  },
+  {
+   "term": "TON",
+   "meaning": "IEC name for on-delay timer."
+  },
+  {
+   "term": "Off-delay timer",
+   "meaning": "Timer that keeps its output on for a time after the input turns off."
+  },
+  {
+   "term": "TOF",
+   "meaning": "IEC name for off-delay timer."
+  },
+  {
+   "term": "Up counter",
+   "meaning": "Counter that increases by one on each pulse."
+  },
+  {
+   "term": "CTU",
+   "meaning": "IEC name for up counter."
+  },
+  {
+   "term": "preset",
+   "meaning": "The target time or count."
+  },
+  {
+   "term": "RST",
+   "meaning": "Mitsubishi reset instruction."
+  }
+ ],
+ "try_today": "Write a ladder rung that turns on a lamp 5 seconds after a button is pressed.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 50,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Timers and counters"
+}

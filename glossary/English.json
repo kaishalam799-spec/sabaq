@@ -54,6 +54,11 @@
   "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults.",
   "lesson": 1
  },
+ "aborted": {
+  "term": "Aborted",
+  "meaning": "PackML state after an abnormal stop that needs clearing and reset.",
+  "lesson": 52
+ },
  "absolute encoder": {
   "term": "absolute encoder",
   "meaning": "An encoder that reports a unique position value even after power loss.",
@@ -509,6 +514,11 @@
   "meaning": "Inductors used to block high-frequency noise or limit current changes, such as in VFD input or output lines.",
   "lesson": 9
  },
+ "clamp": {
+  "term": "clamp",
+  "meaning": "Limiting a value to stay between a minimum and maximum.",
+  "lesson": 51
+ },
  "clamp meter": {
   "term": "clamp meter",
   "meaning": "A meter that measures current by clamping around one conductor without disconnecting it.",
@@ -569,6 +579,11 @@
   "meaning": "The voltage needed to operate a relay or contactor coil, such as 24 V DC or 230 V AC. It must match the control circuit.",
   "lesson": 25
  },
+ "coils": {
+  "term": "coils",
+  "meaning": "Ladder symbols that write a bit, usually at the right of a rung.",
+  "lesson": 49
+ },
  "cold-junction compensation": {
   "term": "cold-junction compensation",
   "meaning": "Correction for the temperature at the thermocouple's terminal connection.",
@@ -594,10 +609,20 @@
   "meaning": "A circuit whose output switches when the input passes a set threshold. Used for alarms and level detection.",
   "lesson": 12
  },
+ "compare instructions": {
+  "term": "Compare instructions",
+  "meaning": "Instructions that check if one value is equal, greater or less than another.",
+  "lesson": 51
+ },
  "contactor": {
   "term": "contactor",
   "meaning": "An electrically operated switch that turns the motor on and off.",
   "lesson": 24
+ },
+ "contacts": {
+  "term": "contacts",
+  "meaning": "Ladder symbols that test a bit's state.",
+  "lesson": 49
  },
  "continuity": {
   "term": "continuity",
@@ -633,6 +658,11 @@
   "term": "correction factor",
   "meaning": "Multiplier for sensing range on metals other than steel.",
   "lesson": 34
+ },
+ "counts": {
+  "term": "counts",
+  "meaning": "The raw number an analog input card gives for a signal.",
+  "lesson": 51
  },
  "coupling paths": {
   "term": "Coupling paths",
@@ -679,10 +709,20 @@
   "meaning": "Cross-sectional area of a conductor in mm², deciding current capacity and voltage drop.",
   "lesson": 21
  },
+ "ctu": {
+  "term": "CTU",
+  "meaning": "IEC name for up counter.",
+  "lesson": 50
+ },
  "current": {
   "term": "Current",
   "meaning": "The flow of electric charge, measured in amperes (A). It sets how thick a wire must be and which fuse protects it.",
   "lesson": 2
+ },
+ "cycle time": {
+  "term": "cycle time",
+  "meaning": "Time to complete one full machine cycle.",
+  "lesson": 52
  },
  "cyclic interrupt": {
   "term": "cyclic interrupt",
@@ -824,6 +864,11 @@
   "meaning": "A standard 35 mm metal rail on which breakers, terminals and small devices are mounted.",
   "lesson": 26
  },
+ "dint": {
+  "term": "DINT",
+  "meaning": "32-bit signed integer data type.",
+  "lesson": 50
+ },
  "diode": {
   "term": "diode",
   "meaning": "A semiconductor that lets current flow one way only. It is used for rectifying, protection and steering signals.",
@@ -853,6 +898,11 @@
   "term": "DOL",
   "meaning": "Direct On Line starting: the motor gets full voltage at once. Used for small motors.",
   "lesson": 28
+ },
+ "double-coil": {
+  "term": "Double-coil",
+  "meaning": "The same output written in more than one place.",
+  "lesson": 49
  },
  "droop": {
   "term": "droop",
@@ -903,6 +953,11 @@
   "term": "earth resistance",
   "meaning": "The resistance between the earthing system and the soil, measured with an earth tester. Lower is better.",
   "lesson": 6
+ },
+ "edge detection": {
+  "term": "Edge detection",
+  "meaning": "Detecting the scan where a signal changes from 0 to 1 or 1 to 0.",
+  "lesson": 49
  },
  "electrical interlock": {
   "term": "Electrical interlock",
@@ -1114,6 +1169,11 @@
   "meaning": "Memory that keeps data without power.",
   "lesson": 47
  },
+ "floating point": {
+  "term": "floating point",
+  "meaning": "Number format with decimals, called REAL in PLCs.",
+  "lesson": 51
+ },
  "flush": {
   "term": "Flush",
   "meaning": "A sensor that can be mounted level with surrounding metal.",
@@ -1239,6 +1299,11 @@
   "meaning": "A metal block with fins that carries heat away from electronic parts. SSRs need one because they get hot while conducting current.",
   "lesson": 25
  },
+ "held": {
+  "term": "Held",
+  "meaning": "PackML state: paused because of an internal condition, resumable.",
+  "lesson": 52
+ },
  "helical-bevel": {
   "term": "helical-bevel",
   "meaning": "Right-angle gearbox with helical and bevel gears, high efficiency and long life.",
@@ -1253,6 +1318,11 @@
   "term": "high-speed counter",
   "meaning": "Special PLC hardware that counts fast pulses independent of the scan.",
   "lesson": 38
+ },
+ "high-speed counters": {
+  "term": "high-speed counters",
+  "meaning": "Hardware counters that count pulses independent of scan time.",
+  "lesson": 50
  },
  "hmi": {
   "term": "HMI",
@@ -1278,6 +1348,11 @@
   "term": "holdup",
   "meaning": "How long a supply keeps its output during a short mains interruption, typically 20 ms or more.",
   "lesson": 26
+ },
+ "homing": {
+  "term": "homing",
+  "meaning": "Returning a machine to a known start position.",
+  "lesson": 52
  },
  "htl": {
   "term": "HTL",
@@ -1409,6 +1484,11 @@
   "meaning": "An encoder that outputs pulses as the shaft turns; position is found by counting.",
   "lesson": 38
  },
+ "indirect addressing": {
+  "term": "indirect addressing",
+  "meaning": "Using an index register to pick which memory location to read or write.",
+  "lesson": 51
+ },
  "inductive proximity sensors": {
   "term": "Inductive proximity sensors",
   "meaning": "Sensors that detect metal using a magnetic field, with no contact.",
@@ -1474,10 +1554,25 @@
   "meaning": "Resistance of the insulation between conductors and earth; high values mean healthy insulation.",
   "lesson": 30
  },
+ "int": {
+  "term": "INT",
+  "meaning": "16-bit signed integer.",
+  "lesson": 51
+ },
+ "integer division": {
+  "term": "integer division",
+  "meaning": "Division that drops the fractional part, so 7 ÷ 2 = 3.",
+  "lesson": 51
+ },
  "interlock": {
   "term": "interlock",
   "meaning": "A wiring rule that stops two contactors from closing at the same time.",
   "lesson": 28
+ },
+ "interlocks": {
+  "term": "Interlocks",
+  "meaning": "Logic or wiring that prevents unsafe combinations of actions.",
+  "lesson": 52
  },
  "interposing relay": {
   "term": "interposing relay",
@@ -1513,6 +1608,16 @@
   "term": "Ir",
   "meaning": "Overload current setting of the relay or MPCB, normally the motor full-load current.",
   "lesson": 24
+ },
+ "isa-88": {
+  "term": "ISA-88",
+  "meaning": "Batch control standard defining modes, states and procedures.",
+  "lesson": 52
+ },
+ "iso 13849": {
+  "term": "ISO 13849",
+  "meaning": "Standard for safety-related parts of machine control systems.",
+  "lesson": 52
  },
  "iso/iec 17025": {
   "term": "ISO/IEC 17025",
@@ -1554,10 +1659,20 @@
   "meaning": "Variation in timing from one cycle to the next. Scan jitter turns a fixed reaction time into a range, which matters for fast reject and cut-off systems.",
   "lesson": 48
  },
+ "jog": {
+  "term": "jog",
+  "meaning": "Moving an axis or actuator manually in small steps.",
+  "lesson": 52
+ },
  "kvah": {
   "term": "kVAh",
   "meaning": "Apparent energy. Billing on kVAh charges for poor power factor automatically, since kVAh exceeds kWh when PF is low.",
   "lesson": 5
+ },
+ "ladder logic": {
+  "term": "ladder logic",
+  "meaning": "A PLC language drawn like relay circuits, with rungs between two rails.",
+  "lesson": 49
  },
  "lead": {
   "term": "lead",
@@ -1653,6 +1768,11 @@
   "term": "low-pass filter",
   "meaning": "A circuit that passes slow signals and reduces fast noise above its cut-off frequency.",
   "lesson": 9
+ },
+ "lreal": {
+  "term": "LREAL",
+  "meaning": "64-bit floating point with about 15 digits.",
+  "lesson": 51
  },
  "lsig": {
   "term": "LSIG",
@@ -1754,6 +1874,11 @@
   "meaning": "Electronic relays modelling motor heating and detecting faults such as unbalance and earth fault.",
   "lesson": 30
  },
+ "mov": {
+  "term": "MOV",
+  "meaning": "Instruction that copies a value to another location.",
+  "lesson": 51
+ },
  "mpcb": {
   "term": "MPCB",
   "meaning": "Motor Protection Circuit Breaker, combining short-circuit and overload protection for a motor.",
@@ -1783,6 +1908,11 @@
   "term": "nameplate",
   "meaning": "The metal label on a motor with its voltage, current, power, speed and connection. Always read it before wiring.",
   "lesson": 4
+ },
+ "namur ne 43": {
+  "term": "NAMUR NE 43",
+  "meaning": "Recommendation for 4-20 mA failure signalling levels.",
+  "lesson": 51
  },
  "namur ne43": {
   "term": "NAMUR NE43",
@@ -1829,6 +1959,16 @@
   "meaning": "Normally Open or Normally Closed: whether the output is OFF or ON when nothing is detected. A replacement sensor must have the same function.",
   "lesson": 36
  },
+ "normally closed": {
+  "term": "normally closed",
+  "meaning": "A contact that passes power when its bit is 0.",
+  "lesson": 49
+ },
+ "normally open": {
+  "term": "Normally open",
+  "meaning": "A contact that passes power only when its bit is 1.",
+  "lesson": 49
+ },
  "npn": {
   "term": "NPN",
   "meaning": "A sensor output type that switches the load to 0 V. It is common on Japanese machines and older equipment.",
@@ -1844,6 +1984,11 @@
   "meaning": "The main program cycle organization block in Siemens S7 PLCs. It runs continuously and its cycle time is the classic 'scan time'.",
   "lesson": 48
  },
+ "off-delay timer": {
+  "term": "Off-delay timer",
+  "meaning": "Timer that keeps its output on for a time after the input turns off.",
+  "lesson": 50
+ },
  "offset voltage": {
   "term": "offset voltage",
   "meaning": "A small error voltage at an op-amp's input that appears even with no signal, multiplied by the gain.",
@@ -1858,6 +2003,16 @@
   "term": "OIML R76",
   "meaning": "International recommendation for non-automatic weighing instruments used in trade.",
   "lesson": 39
+ },
+ "on-delay timer": {
+  "term": "On-delay timer",
+  "meaning": "Timer that turns on its output after a set delay.",
+  "lesson": 50
+ },
+ "ons": {
+  "term": "ONS",
+  "meaning": "Rockwell one-shot instruction.",
+  "lesson": 49
  },
  "op-amp": {
   "term": "op-amp",
@@ -1884,6 +2039,11 @@
   "meaning": "Over-The-Air firmware update via network. It must be signed and fail-safe in industrial devices.",
   "lesson": 14
  },
+ "otl/otu": {
+  "term": "OTL/OTU",
+  "meaning": "Rockwell latch and unlatch output instructions.",
+  "lesson": 49
+ },
  "output coil": {
   "term": "output coil",
   "meaning": "The instruction at the right end of a rung that turns an output ON or OFF. It usually drives a relay, contactor, valve or lamp.",
@@ -1908,6 +2068,16 @@
   "term": "Overload",
   "meaning": "Current moderately above rating for a long time. It overheats cables and motors gradually.",
   "lesson": 7
+ },
+ "p_trig": {
+  "term": "P_TRIG",
+  "meaning": "Siemens rising-edge detection instruction.",
+  "lesson": 49
+ },
+ "packml": {
+  "term": "PackML",
+  "meaning": "OMAC standard set of machine states and modes for packaging and beyond.",
+  "lesson": 52
  },
  "panel layout": {
   "term": "panel layout",
@@ -1978,6 +2148,11 @@
   "term": "PLC input",
   "meaning": "A terminal on the PLC that reads an on/off signal from a sensor.",
   "lesson": 34
+ },
+ "pls/plf": {
+  "term": "PLS/PLF",
+  "meaning": "Mitsubishi rising and falling edge pulse instructions.",
+  "lesson": 49
  },
  "plugging": {
   "term": "plugging",
@@ -2099,6 +2274,11 @@
   "meaning": "Mitsubishi parameter clear: resets parameters to factory values.",
   "lesson": 46
  },
+ "preset": {
+  "term": "preset",
+  "meaning": "The target time or count.",
+  "lesson": 50
+ },
  "preset speeds": {
   "term": "preset speeds",
   "meaning": "Fixed speeds stored in the drive and chosen by inputs.",
@@ -2219,6 +2399,11 @@
   "meaning": "Power that builds and releases magnetic or electric fields without doing useful work, measured in kVAR. Motors and transformers need it to operate.",
   "lesson": 5
  },
+ "real": {
+  "term": "REAL",
+  "meaning": "32-bit floating point number with about 7 significant digits.",
+  "lesson": 51
+ },
  "rectifier": {
   "term": "rectifier",
   "meaning": "The diode stage that converts AC mains into DC.",
@@ -2254,6 +2439,11 @@
   "meaning": "Braking that returns energy to the mains supply.",
   "lesson": 45
  },
+ "registers": {
+  "term": "registers",
+  "meaning": "Memory words in the PLC that hold numbers, like D0 on Mitsubishi.",
+  "lesson": 51
+ },
  "relay": {
   "term": "relay",
   "meaning": "An electrically operated switch: a small coil current moves contacts that switch another circuit. Used for control signals and small loads.",
@@ -2278,6 +2468,11 @@
   "term": "remote I/O",
   "meaning": "I/O stations placed near machines, linked to the CPU by a network.",
   "lesson": 47
+ },
+ "reset": {
+  "term": "RESET",
+  "meaning": "Instruction that clears a latched bit.",
+  "lesson": 49
  },
  "residual voltage": {
   "term": "residual voltage",
@@ -2313,6 +2508,11 @@
   "term": "retentive",
   "meaning": "Memory areas that keep their values after power off.",
   "lesson": 47
+ },
+ "retentive timers": {
+  "term": "Retentive timers",
+  "meaning": "Timers that keep accumulated time across input loss or power off.",
+  "lesson": 50
  },
  "retro-reflective": {
   "term": "Retro-reflective",
@@ -2363,6 +2563,16 @@
   "term": "RS-485",
   "meaning": "An electrical standard for sending data over two wires using opposite signals. It works over long cables in noisy factories, which is why Modbus RTU usually runs on it.",
   "lesson": 1
+ },
+ "rst": {
+  "term": "RST",
+  "meaning": "Mitsubishi reset instruction.",
+  "lesson": 50
+ },
+ "rtc": {
+  "term": "RTC",
+  "meaning": "Real-time clock inside the PLC.",
+  "lesson": 50
  },
  "rtd": {
   "term": "RTD",
@@ -2434,6 +2644,11 @@
   "meaning": "Common terminal for Mitsubishi digital inputs in sink mode.",
   "lesson": 42
  },
+ "seal-in": {
+  "term": "seal-in",
+  "meaning": "An output contact in parallel with the start button to hold the output on.",
+  "lesson": 49
+ },
  "segregation class": {
   "term": "segregation class",
   "meaning": "Grouping cables by signal type (power, control, instrument) to limit interference.",
@@ -2464,6 +2679,11 @@
   "meaning": "Control that estimates flux and torque from current and a motor model, without an encoder.",
   "lesson": 41
  },
+ "sequence": {
+  "term": "sequence",
+  "meaning": "An ordered list of machine steps.",
+  "lesson": 52
+ },
  "series": {
   "term": "series",
   "meaning": "Connected one after another in the same path, so the same current flows through all parts. An ammeter must be in series with the load.",
@@ -2483,6 +2703,11 @@
   "term": "servo motor",
   "meaning": "A motor with position feedback controlled by a servo drive for accurate, fast motion.",
   "lesson": 31
+ },
+ "set": {
+  "term": "SET",
+  "meaning": "Instruction that latches a bit on until reset.",
+  "lesson": 49
  },
  "setting dial": {
   "term": "setting dial",
@@ -2661,8 +2886,8 @@
  },
  "state machine": {
   "term": "state machine",
-  "meaning": "Code organized as numbered steps, where each scan checks only the current step's conditions. It lets long sequences run without blocking the scan.",
-  "lesson": 48
+  "meaning": "A program where exactly one state is active and moves by conditions.",
+  "lesson": 52
  },
  "stator": {
   "term": "stator",
@@ -2673,6 +2898,11 @@
   "term": "status words",
   "meaning": "Bits sent back by a drive over a network showing ready, running, fault and so on.",
   "lesson": 43
+ },
+ "step numbers": {
+  "term": "step numbers",
+  "meaning": "Numbers identifying each stage of a sequence.",
+  "lesson": 52
  },
  "stepper motors": {
   "term": "Stepper motors",
@@ -2753,6 +2983,11 @@
   "term": "symbol libraries",
   "meaning": "Ready-made sets of standard drawing symbols such as contacts, coils and motors.",
   "lesson": 22
+ },
+ "symbolic tags": {
+  "term": "symbolic tags",
+  "meaning": "Readable names for PLC addresses.",
+  "lesson": 49
  },
  "synchronous speed": {
   "term": "synchronous speed",
@@ -2894,15 +3129,35 @@
   "meaning": "An earthing system where neutral and protective earth are separate conductors from the transformer onward. It gives clean earthing for electronics.",
   "lesson": 4
  },
+ "tof": {
+  "term": "TOF",
+  "meaning": "IEC name for off-delay timer.",
+  "lesson": 50
+ },
  "tolerance": {
   "term": "tolerance",
   "meaning": "The largest error allowed before an instrument must be adjusted.",
   "lesson": 40
  },
+ "ton": {
+  "term": "TON",
+  "meaning": "IEC name for on-delay timer.",
+  "lesson": 50
+ },
+ "tonr": {
+  "term": "TONR",
+  "meaning": "IEC-style retentive on-delay timer.",
+  "lesson": 50
+ },
  "torque proving": {
   "term": "torque proving",
   "meaning": "Drive check that the motor produces torque before releasing the brake.",
   "lesson": 29
+ },
+ "totaliser": {
+  "term": "totaliser",
+  "meaning": "A value that accumulates flow or production over time.",
+  "lesson": 51
  },
  "traceability": {
   "term": "Traceability",
@@ -2918,6 +3173,11 @@
   "term": "Transistor outputs",
   "meaning": "Solid-state DC outputs; fast and long-lasting.",
   "lesson": 47
+ },
+ "transition": {
+  "term": "transition",
+  "meaning": "The condition that moves a sequence from one step to the next.",
+  "lesson": 52
  },
  "transmitter": {
   "term": "transmitter",
@@ -2984,6 +3244,11 @@
   "meaning": "Universal Asynchronous Receiver-Transmitter, a simple serial link using TX and RX with a set baud rate.",
   "lesson": 15
  },
+ "udts": {
+  "term": "UDTs",
+  "meaning": "User-defined data types grouping related values into one structure.",
+  "lesson": 51
+ },
  "ultrasonic sensors": {
   "term": "Ultrasonic sensors",
   "meaning": "Sensors that measure distance using high-frequency sound echoes.",
@@ -2993,6 +3258,11 @@
   "term": "unit load",
   "meaning": "The standard input load of one RS-485 receiver. A segment can drive 32 unit loads, so lower-load transceivers allow more devices on one segment.",
   "lesson": 1
+ },
+ "up counter": {
+  "term": "Up counter",
+  "meaning": "Counter that increases by one on each pulse.",
+  "lesson": 50
  },
  "v-belts": {
   "term": "V-belts",
@@ -3054,6 +3324,11 @@
   "meaning": "A timer that resets the processor if software stops refreshing it, recovering from hangs.",
   "lesson": 14
  },
+ "watchdogs": {
+  "term": "watchdogs",
+  "meaning": "Timers that raise an alarm if an expected event does not happen in time.",
+  "lesson": 50
+ },
  "wiegand": {
   "term": "Wiegand",
   "meaning": "Battery-free multi-turn counting using magnetic wire pulses.",
@@ -3068,6 +3343,11 @@
   "term": "X7R",
   "meaning": "A ceramic capacitor dielectric class with moderate stability, −55 to +125 °C. Its capacitance drops under DC bias.",
   "lesson": 9
+ },
+ "xic": {
+  "term": "XIC",
+  "meaning": "Rockwell 'examine if closed' contact, true when the bit is 1.",
+  "lesson": 49
  },
  "zener": {
   "term": "Zener",

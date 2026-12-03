@@ -1,0 +1,117 @@
+{
+ "title": "PLC addresses, logic and ladder basics",
+ "summary": "Every PLC input, output and internal bit has an address, and ladder logic joins them with contacts and coils to build AND, OR and NOT logic.",
+ "why_it_matters": "Reading ladder is the first skill a maintenance technician needs to find why a machine will not start.",
+ "key_points": [
+  "Addresses: Mitsubishi uses X0 (input), Y0 (output), M0 (internal relay); Siemens uses I0.0, Q0.0, M0.0.",
+  "Normally open contact passes when the bit is 1; normally closed contact passes when the bit is 0.",
+  "Contacts in series make AND; contacts in parallel make OR.",
+  "SET turns a bit on and keeps it on; RESET turns it off. A normal coil follows its rung."
+ ],
+ "field_example": {
+  "scenario": "A motor must start with a Start button and stop with a Stop button.",
+  "steps": [
+   "Rung: Start (NO) in parallel with Motor output contact.",
+   "In series with Stop (NC wired button, NO contact in program).",
+   "Drive the Motor output coil; test start, stop and power loss."
+  ]
+ },
+ "numbers": {
+  "title": "Truth table for a start-stop rung",
+  "working": [
+   "Motor = (Start OR Motor) AND Stop-healthy",
+   "Start pressed → Motor 1; Start released → Motor stays 1; Stop pressed → Motor 0"
+  ],
+  "result": "The motor contact in parallel is the 'seal-in' that keeps it running."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using the same output coil on two rungs",
+   "fix": "Use one coil per output; combine conditions in one rung."
+  },
+  {
+   "mistake": "Wiring the stop button NO for convenience",
+   "fix": "Wire stop buttons NC so a broken wire stops the machine."
+  }
+ ],
+ "pro_tip": "When reading someone's ladder, start at the output that does not work and trace backwards to find which contact is open.",
+ "quiz": [
+  {
+   "q": "Two contacts in series make:",
+   "options": [
+    "OR",
+    "AND",
+    "NOT",
+    "XOR"
+   ],
+   "answer": 1,
+   "why": "Both must be true for power to flow."
+  },
+  {
+   "q": "Mitsubishi address for an output:",
+   "options": [
+    "X",
+    "Y",
+    "M",
+    "D"
+   ],
+   "answer": 1,
+   "why": "Y is used for physical outputs."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ladder logic",
+   "meaning": "A PLC language drawn like relay circuits, with rungs between two rails."
+  },
+  {
+   "term": "contacts",
+   "meaning": "Ladder symbols that test a bit's state."
+  },
+  {
+   "term": "coils",
+   "meaning": "Ladder symbols that write a bit, usually at the right of a rung."
+  },
+  {
+   "term": "Normally open",
+   "meaning": "A contact that passes power only when its bit is 1."
+  },
+  {
+   "term": "normally closed",
+   "meaning": "A contact that passes power when its bit is 0."
+  },
+  {
+   "term": "SET",
+   "meaning": "Instruction that latches a bit on until reset."
+  },
+  {
+   "term": "RESET",
+   "meaning": "Instruction that clears a latched bit."
+  },
+  {
+   "term": "seal-in",
+   "meaning": "An output contact in parallel with the start button to hold the output on."
+  },
+  {
+   "term": "rung",
+   "meaning": "One line of ladder logic."
+  }
+ ],
+ "try_today": "Draw a start-stop ladder rung with a seal-in and an overload contact.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 49,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC addressing, Boolean logic and ladder basics: contacts, coils, SET/RESET"
+}

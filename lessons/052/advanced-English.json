@@ -1,0 +1,113 @@
+{
+ "title": "State-machine sequencing with modes and recovery",
+ "summary": "Build sequences as explicit state machines with separate transition, action and fault logic, integrate auto/manual modes and pause/abort, and keep safety interlocks outside the sequence.",
+ "why_it_matters": "Ad-hoc SET/RESET sequences break on stops and restarts; structured state machines make recovery, diagnosis and change safe.",
+ "key_points": [
+  "Pattern: a step integer, transitions in one block, outputs decoded from the step in another; never set outputs inside transitions.",
+  "Every step gets a watchdog timer and a fault step with specific alarm text and recovery path.",
+  "Modes per PackML/ISA-88 ideas: Stopped, Idle, Execute, Held, Aborted; manual jog only in a defined mode with interlocks active.",
+  "Process interlocks live in PLC logic; personnel safety interlocks are hard-wired or safety-PLC, per ISO 13849."
+ ],
+ "field_example": {
+  "scenario": "After an E-stop mid-cycle, a press tries to close on a half-placed part.",
+  "steps": [
+   "Add an Aborted state that forces the sequence to a homing routine.",
+   "Require operator confirmation of part removal before Idle.",
+   "Verify all outputs are decoded from step, not latched."
+  ]
+ },
+ "numbers": {
+  "title": "Step decode count",
+  "working": [
+   "12 steps × 6 outputs; latched style needs set and reset per output transition, about 24 rungs",
+   "Decoded style: 6 rungs, each an OR of the steps where that output is on"
+  ],
+  "result": "Decoding outputs from steps halves the logic and removes forgotten resets."
+ },
+ "mistakes": [
+  {
+   "mistake": "Jumping steps with multiple MOVs in the same scan",
+   "fix": "Allow one transition per scan; evaluate from the current step only."
+  },
+  {
+   "mistake": "Putting guard-door safety in the sequence logic",
+   "fix": "Keep personnel safety in the safety circuit, independent of the sequence."
+  }
+ ],
+ "pro_tip": "Number steps in tens (10, 20, 30) so you can insert 15 later without renumbering and breaking HMI texts.",
+ "quiz": [
+  {
+   "q": "Best place to decide output states in a step sequence?",
+   "options": [
+    "Inside transitions with SET",
+    "Decoded from the active step",
+    "On the HMI",
+    "In timers"
+   ],
+   "answer": 1,
+   "why": "Decoding keeps outputs consistent with the step after any stop."
+  },
+  {
+   "q": "Personnel safety interlocks should be:",
+   "options": [
+    "In the main sequence",
+    "In the safety circuit or safety PLC",
+    "On the HMI",
+    "Optional in manual"
+   ],
+   "answer": 1,
+   "why": "Safety must not depend on standard program logic."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "transition",
+   "meaning": "The condition that moves a sequence from one step to the next."
+  },
+  {
+   "term": "PackML",
+   "meaning": "OMAC standard set of machine states and modes for packaging and beyond."
+  },
+  {
+   "term": "ISA-88",
+   "meaning": "Batch control standard defining modes, states and procedures."
+  },
+  {
+   "term": "Held",
+   "meaning": "PackML state: paused because of an internal condition, resumable."
+  },
+  {
+   "term": "Aborted",
+   "meaning": "PackML state after an abnormal stop that needs clearing and reset."
+  },
+  {
+   "term": "jog",
+   "meaning": "Moving an axis or actuator manually in small steps."
+  },
+  {
+   "term": "ISO 13849",
+   "meaning": "Standard for safety-related parts of machine control systems."
+  },
+  {
+   "term": "homing",
+   "meaning": "Returning a machine to a known start position."
+  }
+ ],
+ "try_today": "Sketch a state diagram for one machine with fault and abort states included.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 52,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Interlocking logic and sequence programming with state machines"
+}

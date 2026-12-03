@@ -1,0 +1,117 @@
+{
+ "title": "Addressing, bit logic and latch discipline",
+ "summary": "Structure addresses and tags deliberately, write Boolean logic that is fail-safe and scan-order aware, and restrict SET/RESET to places where retention is intended.",
+ "why_it_matters": "Scattered latches and double coils create logic that behaves differently after a power cycle or a stop, which is hard to debug and unsafe.",
+ "key_points": [
+  "Use symbolic tags (Motor1_Run) mapped to absolute addresses; keep I/O mapping in one routine for easy rewiring.",
+  "Double-coil: the last rung written wins at output update; most IDEs flag it, so treat the warning as an error.",
+  "SET/RESET (or OTL/OTU) on retentive bits survive power loss; decide restart behaviour explicitly.",
+  "Edge detection (PLS/PLF, P_TRIG, ONS) prevents repeated actions while a condition stays true."
+ ],
+ "field_example": {
+  "scenario": "After a power dip, a conveyor restarts on its own and injures nobody but jams product.",
+  "steps": [
+   "Find the run bit: latched with SET on a latched M (M500+) area.",
+   "Change to non-retentive bit and seal-in logic.",
+   "Add explicit restart requiring operator start after power return."
+  ]
+ },
+ "numbers": {
+  "title": "Rising edge counting",
+  "working": [
+   "Sensor on for 200 ms, scan time 10 ms → about 20 scans true",
+   "Without edge detection the count increments 20 times; with PLS it increments once"
+  ],
+  "result": "Always edge-trigger events that must happen once per occurrence."
+ },
+ "mistakes": [
+  {
+   "mistake": "Latching a run command in a retentive area",
+   "fix": "Use non-latched bits for motion; latch only process state needing retention."
+  },
+  {
+   "mistake": "Programming NC contacts for stop logic with NO-wired buttons",
+   "fix": "Wire stops NC in field and use NO (XIC) contact in program."
+  }
+ ],
+ "pro_tip": "Write the I/O list with tag, address, wiring and fail state before programming; it doubles as the commissioning check sheet.",
+ "quiz": [
+  {
+   "q": "What happens with a double coil on Y0?",
+   "options": [
+    "Both rungs OR together",
+    "The last executed rung decides",
+    "PLC faults",
+    "First rung decides"
+   ],
+   "answer": 1,
+   "why": "The output image holds the last written value at the end of the scan."
+  },
+  {
+   "q": "Why use edge detection for a counter input?",
+   "options": [
+    "Faster scan",
+    "Count once per event",
+    "Save memory",
+    "Filter noise"
+   ],
+   "answer": 1,
+   "why": "A level stays true across many scans."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "symbolic tags",
+   "meaning": "Readable names for PLC addresses."
+  },
+  {
+   "term": "Double-coil",
+   "meaning": "The same output written in more than one place."
+  },
+  {
+   "term": "OTL/OTU",
+   "meaning": "Rockwell latch and unlatch output instructions."
+  },
+  {
+   "term": "Edge detection",
+   "meaning": "Detecting the scan where a signal changes from 0 to 1 or 1 to 0."
+  },
+  {
+   "term": "PLS/PLF",
+   "meaning": "Mitsubishi rising and falling edge pulse instructions."
+  },
+  {
+   "term": "P_TRIG",
+   "meaning": "Siemens rising-edge detection instruction."
+  },
+  {
+   "term": "ONS",
+   "meaning": "Rockwell one-shot instruction."
+  },
+  {
+   "term": "XIC",
+   "meaning": "Rockwell 'examine if closed' contact, true when the bit is 1."
+  },
+  {
+   "term": "I/O list",
+   "meaning": "Table of every input and output with tag, address and description."
+  }
+ ],
+ "try_today": "Search one PLC program for SET instructions and check each has a deliberate restart behaviour.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 49,
+ "level": "advanced",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "PLC addressing, Boolean logic and ladder basics: contacts, coils, SET/RESET"
+}

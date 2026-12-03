@@ -1,0 +1,105 @@
+{
+ "title": "Interlocks and step-by-step sequences",
+ "summary": "Interlocks stop actions that must not happen together, and a sequence runs a machine one step at a time, moving on only when each step is confirmed.",
+ "why_it_matters": "Most machine crashes and damaged parts come from a missing interlock or a step that moved on too early.",
+ "key_points": [
+  "An interlock blocks an output: forward and reverse contactors must never be on together.",
+  "A sequence uses step numbers: step 10 clamp, step 20 drill, step 30 unclamp.",
+  "Each step moves to the next only when a sensor confirms the action is done.",
+  "Only one step is active at a time; this is called a state machine."
+ ],
+ "field_example": {
+  "scenario": "A drilling station: clamp the part, drill down, drill up, release.",
+  "steps": [
+   "Step 10: clamp on; go to 20 when clamp sensor is on.",
+   "Step 20: drill down; go to 30 at bottom sensor.",
+   "Step 30: drill up; at top sensor, unclamp and return to step 0."
+  ]
+ },
+ "numbers": {
+  "title": "Cycle time from steps",
+  "working": [
+   "Clamp 0.5 s + drill down 2 s + drill up 1.5 s + unclamp 0.5 s",
+   "Total = 4.5 s per part → 3600 ÷ 4.5 = 800 parts per hour"
+  ],
+  "result": "Shortening the slowest step gives the biggest output gain."
+ },
+ "mistakes": [
+  {
+   "mistake": "Moving to the next step on a timer only",
+   "fix": "Use a sensor to confirm each step is done."
+  },
+  {
+   "mistake": "Interlocks only in the PLC for forward/reverse",
+   "fix": "Also wire auxiliary contacts as a hardware interlock."
+  }
+ ],
+ "pro_tip": "Show the current step number on the HMI; when the machine stops, the step tells you which sensor to check.",
+ "quiz": [
+  {
+   "q": "Why interlock forward and reverse contactors?",
+   "options": [
+    "Save power",
+    "Prevent a phase-to-phase short",
+    "Faster reversing",
+    "Reduce noise"
+   ],
+   "answer": 1,
+   "why": "Both on together shorts two phases."
+  },
+  {
+   "q": "In a good sequence, a step ends when:",
+   "options": [
+    "A timer ends",
+    "A sensor confirms the action",
+    "The operator presses start",
+    "The scan ends"
+   ],
+   "answer": 1,
+   "why": "Sensor confirmation proves the action really happened."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Interlocks",
+   "meaning": "Logic or wiring that prevents unsafe combinations of actions."
+  },
+  {
+   "term": "sequence",
+   "meaning": "An ordered list of machine steps."
+  },
+  {
+   "term": "step numbers",
+   "meaning": "Numbers identifying each stage of a sequence."
+  },
+  {
+   "term": "state machine",
+   "meaning": "A program where exactly one state is active and moves by conditions."
+  },
+  {
+   "term": "auxiliary contacts",
+   "meaning": "Extra contacts on a contactor that show its state."
+  },
+  {
+   "term": "cycle time",
+   "meaning": "Time to complete one full machine cycle."
+  }
+ ],
+ "try_today": "Write the steps and sensors for a simple pick-and-place sequence.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 52,
+ "level": "beginner",
+ "lang": "English",
+ "track": "PLC",
+ "topic": "Interlocking logic and sequence programming with state machines"
+}

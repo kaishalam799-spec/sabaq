@@ -1,0 +1,105 @@
+{
+ "title": "Mitsubishi analog, HSC and device link integration",
+ "summary": "Configure FX/iQ analog modules with averaging, alarms and scaling, set up HSC modes and compare outputs, and integrate GOT and FR drives with defined data exchange and fault handling.",
+ "why_it_matters": "Most commissioning delays on Mitsubishi machines come from module parameter details, not ladder logic.",
+ "key_points": [
+  "FX3U-4AD: set input mode per channel (BFM #0), averaging count and read digital values from BFM #10–#13 via FROM or U□\\G□.",
+  "FX5 analog modules: use module parameters for range, scaling, averaging and alarm limits; no BFM ladder needed.",
+  "FX5 high-speed counters are set in module parameters and started with HIOEN; compare-match can drive outputs in hardware.",
+  "FR drives via RS-485: FX3U IVCK/IVDR/IVRD/IVWR or FX5 inverter instructions; monitor completion and error flags every cycle."
+ ],
+ "field_example": {
+  "scenario": "Five FR-D700 drives on one FX5U RS-485 link update slowly and sometimes miss commands.",
+  "steps": [
+   "Measure cycle per drive: about 50–100 ms per instruction at 19.2 kbps.",
+   "Only write speed when it changes; read status in a round-robin.",
+   "Or move to Ethernet drives/CC-Link IE Field Basic for faster cycles."
+  ]
+ },
+ "numbers": {
+  "title": "RS-485 link update time",
+  "working": [
+   "5 drives × (1 write + 2 reads) × ≈ 60 ms per message = 900 ms",
+   "Writing only on change: 5 × 2 reads × 60 ms = 600 ms"
+  ],
+  "result": "Serial drive links suit pumps and fans, not coordinated motion."
+ },
+ "mistakes": [
+  {
+   "mistake": "Executing several inverter instructions at once on one port",
+   "fix": "Sequence them; only one may be active per port at a time."
+  },
+  {
+   "mistake": "Ignoring analog module error and upper/lower limit flags",
+   "fix": "Map module error codes to HMI alarms."
+  }
+ ],
+ "pro_tip": "Use the GOT's FA transparent function to program the PLC through the HMI port; it saves opening the panel on live machines.",
+ "quiz": [
+  {
+   "q": "On FX5, high-speed counters are configured in:",
+   "options": [
+    "Ladder BFM writes only",
+    "Module parameters",
+    "GOT",
+    "FR Configurator"
+   ],
+   "answer": 1,
+   "why": "FX5 moves HSC setup to module parameters."
+  },
+  {
+   "q": "Why sequence inverter communication instructions?",
+   "options": [
+    "Licence",
+    "Only one can use a port at a time",
+    "Save memory",
+    "Faster scan"
+   ],
+   "answer": 1,
+   "why": "Concurrent instructions on one port conflict and error."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "averaging",
+   "meaning": "Taking the mean of several samples to smooth a reading."
+  },
+  {
+   "term": "FROM",
+   "meaning": "Mitsubishi instruction reading data from a module's buffer memory."
+  },
+  {
+   "term": "HIOEN",
+   "meaning": "FX5 instruction that enables high-speed I/O functions such as counters."
+  },
+  {
+   "term": "IVCK/IVDR/IVRD/IVWR",
+   "meaning": "FX3U instructions to monitor, control, read and write parameters on Mitsubishi drives."
+  },
+  {
+   "term": "round-robin",
+   "meaning": "Polling devices one after another in a repeating order."
+  },
+  {
+   "term": "FA transparent",
+   "meaning": "GOT feature passing programming traffic through to the PLC."
+  }
+ ],
+ "try_today": "List the module parameters you would set for one analog channel: range, scaling, averaging and alarms.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 59,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi analog and high-speed counter setup, HMI and VFD links"
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Mitsubishi analog, high-speed counters, HMI and VFD links",
+ "summary": "FX PLCs read sensors through analog channels, count fast pulses with high-speed counters, and talk to GOT HMIs and Mitsubishi drives over cables you must set up correctly.",
+ "why_it_matters": "These four connections are on almost every Mitsubishi machine, and each has a setting that is easy to miss.",
+ "key_points": [
+  "FX5U has 2 built-in analog inputs (0-10 V) and 1 analog output, with values 0–4000; enable them in module parameters.",
+  "FX3U uses add-on analog modules such as FX3U-4AD, read through buffer memory.",
+  "FX3U high-speed counters C235–C255 use inputs X0–X7 only.",
+  "A GOT HMI connects by Ethernet or RS-422; an FR drive connects by RS-485 using inverter communication."
+ ],
+ "field_example": {
+  "scenario": "A level sensor (0-10 V) is wired to an FX5U but the value stays at 0.",
+  "steps": [
+   "Open the analog input parameters in GX Works3.",
+   "Enable channel 1 A/D conversion and write the parameters.",
+   "Reset the PLC and watch the channel value change."
+  ]
+ },
+ "numbers": {
+  "title": "Analog counts to level",
+  "working": [
+   "0-10 V = 0–4000 counts = 0–200 cm",
+   "Reading 1500 counts → 1500 × 200 ÷ 4000 = 75 cm"
+  ],
+  "result": "Each count is 0.05 cm, more than enough for a tank level."
+ },
+ "mistakes": [
+  {
+   "mistake": "Wiring a 4-20 mA sensor to a 0-10 V built-in input",
+   "fix": "Use a 250 Ω resistor or a current-input module."
+  },
+  {
+   "mistake": "Wiring an encoder to X10 for a high-speed counter on FX3U",
+   "fix": "Use X0–X7 as listed for that counter."
+  }
+ ],
+ "pro_tip": "When an HMI shows 'no communication', check that the PLC station number and port settings match the GOT connection settings.",
+ "quiz": [
+  {
+   "q": "FX5U built-in analog input full scale is:",
+   "options": [
+    "0–1000",
+    "0–4000",
+    "0–27648",
+    "0–65535"
+   ],
+   "answer": 1,
+   "why": "FX5U built-in analog uses 0–4000 digital values."
+  },
+  {
+   "q": "Which FX3U inputs can be used for high-speed counters?",
+   "options": [
+    "X0–X7",
+    "X10–X17",
+    "Any X",
+    "Y0–Y7"
+   ],
+   "answer": 0,
+   "why": "Only X0–X7 have high-speed counter capability."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "analog channels",
+   "meaning": "Inputs or outputs that handle varying voltage or current signals."
+  },
+  {
+   "term": "FX3U-4AD",
+   "meaning": "Mitsubishi 4-channel analog input module for FX3U."
+  },
+  {
+   "term": "buffer memory",
+   "meaning": "Memory inside a special module that the PLC reads or writes."
+  },
+  {
+   "term": "GOT",
+   "meaning": "Graphic Operation Terminal: Mitsubishi HMI range."
+  },
+  {
+   "term": "RS-422",
+   "meaning": "Differential serial link used for older GOT and FX connections."
+  },
+  {
+   "term": "RS-485",
+   "meaning": "Multi-drop serial link used for drives and Modbus RTU."
+  },
+  {
+   "term": "inverter communication",
+   "meaning": "Mitsubishi PLC instructions to control FR drives over RS-485."
+  }
+ ],
+ "try_today": "Calculate the counts a 0–4000 input shows for 3.5 V.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 59,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi analog and high-speed counter setup, HMI and VFD links"
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Mitsubishi devices: X, Y, M, D, T, C",
+ "summary": "Mitsubishi PLCs name memory by device letters: X inputs, Y outputs, M internal relays, D data registers, T timers and C counters.",
+ "why_it_matters": "You cannot read or change a Mitsubishi program without knowing what each letter means and how it is numbered.",
+ "key_points": [
+  "On FX PLCs, X and Y are numbered in octal: X0–X7, then X10–X17; there is no X8 or X9.",
+  "M is an internal bit; D is a 16-bit data word; two D registers (D0, D1) make a 32-bit value.",
+  "K means a decimal number (K100) and H means hexadecimal (H64); both equal 100.",
+  "Special devices SM/SD (FX5) or M8000/D8000 (FX3) give system status, like M8000 = always on while running."
+ ],
+ "field_example": {
+  "scenario": "A drawing shows a sensor on input 12 of an FX3U.",
+  "steps": [
+   "Remember inputs are octal on FX.",
+   "Terminal X12 is the eleventh input (X0–X7, X10, X11, X12).",
+   "Watch X12 in monitor mode while triggering the sensor."
+  ]
+ },
+ "numbers": {
+  "title": "16-bit vs 32-bit range",
+  "working": [
+   "Single D register: −32,768 to 32,767",
+   "Double word (D0–D1) with DMOV: −2,147,483,648 to 2,147,483,647"
+  ],
+  "result": "Production totals above 32,767 must use 32-bit (D-prefix) instructions."
+ },
+ "mistakes": [
+  {
+   "mistake": "Looking for X8 or X9 on an FX PLC",
+   "fix": "FX inputs and outputs are octal; after X7 comes X10."
+  },
+  {
+   "mistake": "Using D1 for something else when D0 holds a 32-bit value",
+   "fix": "A 32-bit value uses both D0 and D1."
+  }
+ ],
+ "pro_tip": "Use device comments in GX Works for every X, Y and important M and D; they print with the ladder and save hours.",
+ "quiz": [
+  {
+   "q": "On an FX PLC, which input comes after X7?",
+   "options": [
+    "X8",
+    "X10",
+    "X9",
+    "X17"
+   ],
+   "answer": 1,
+   "why": "Octal numbering skips 8 and 9."
+  },
+  {
+   "q": "H64 equals:",
+   "options": [
+    "64",
+    "100",
+    "640",
+    "16"
+   ],
+   "answer": 1,
+   "why": "Hex 64 = 6×16 + 4 = 100."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "device",
+   "meaning": "Mitsubishi word for a named memory area like X, Y, M or D."
+  },
+  {
+   "term": "octal",
+   "meaning": "Base-8 numbering, digits 0–7 only."
+  },
+  {
+   "term": "data registers",
+   "meaning": "16-bit memory words (D) that store numbers."
+  },
+  {
+   "term": "hexadecimal",
+   "meaning": "Base-16 numbering using digits 0–9 and A–F."
+  },
+  {
+   "term": "M8000",
+   "meaning": "FX3 special relay that is on while the PLC is in RUN."
+  },
+  {
+   "term": "DMOV",
+   "meaning": "32-bit move instruction in Mitsubishi PLCs."
+  },
+  {
+   "term": "device comments",
+   "meaning": "Text labels attached to devices in GX Works."
+  }
+ ],
+ "try_today": "Write the first 16 FX input addresses in order.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 58,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi devices X, Y, M, D, T, C and data conversion"
+}

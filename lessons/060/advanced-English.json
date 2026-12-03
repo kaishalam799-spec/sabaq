@@ -1,0 +1,109 @@
+{
+ "title": "Mitsubishi fault diagnosis and lifecycle backup",
+ "summary": "Diagnose with error codes, event history and module diagnostics, use online program change and SD-card/memory backup functions correctly, and run a versioned backup process.",
+ "why_it_matters": "A clear backup and change process is what lets a plant recover a failed CPU in an hour instead of rebuilding logic for days.",
+ "key_points": [
+  "FX5/iQ-R event history logs errors, operations and power events with timestamps; read it before resetting anything.",
+  "Online change (RUN write) suits logic edits; parameter changes and some FB/label changes need STOP and reset.",
+  "FX5 SD card: backup/restore function and boot operation can reload program and data automatically on CPU swap.",
+  "Q/FX3: battery-backed RAM; check SD0/D8060-style error registers and BAT alarms; memory cassettes give flash copies."
+ ],
+ "field_example": {
+  "scenario": "An iQ-F CPU must be replaced on a night shift with no engineer on site.",
+  "steps": [
+   "Prepare an SD card with boot settings from the latest verified backup.",
+   "Technician swaps CPU, inserts card, powers up; program and data load.",
+   "Next day, verify online against the archive and record the event."
+  ]
+ },
+ "numbers": {
+  "title": "Recovery time comparison",
+  "working": [
+   "No backup: rebuild and test ≈ 3 days × 24 h = 72 h downtime",
+   "SD boot backup: swap and restore ≈ 1 h"
+  ],
+  "result": "One avoided incident pays for years of backup discipline."
+ },
+ "mistakes": [
+  {
+   "mistake": "Resetting the PLC before reading event history",
+   "fix": "Export event history and diagnostics first; some data clears on reset."
+  },
+  {
+   "mistake": "Backups stored only on one laptop",
+   "fix": "Keep a central versioned archive (server, Git or vendor tool) plus offsite copy."
+  }
+ ],
+ "pro_tip": "Set and record PLC passwords and file protection centrally; a locked PLC with a forgotten password can cost a full rewrite.",
+ "quiz": [
+  {
+   "q": "Which FX5 feature can restore program and data automatically after CPU swap?",
+   "options": [
+    "Online change",
+    "SD card boot/backup",
+    "Event history",
+    "Monitor mode"
+   ],
+   "answer": 1,
+   "why": "Boot operation loads files from the SD card at power-up."
+  },
+  {
+   "q": "What should you do before resetting a faulted PLC?",
+   "options": [
+    "Nothing",
+    "Export event history and diagnostics",
+    "Clear memory",
+    "Download program"
+   ],
+   "answer": 1,
+   "why": "Reset can clear evidence of the cause."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "event history",
+   "meaning": "Timestamped log of errors and operations in Mitsubishi CPUs."
+  },
+  {
+   "term": "Online change",
+   "meaning": "Writing program edits while the PLC stays in RUN."
+  },
+  {
+   "term": "boot operation",
+   "meaning": "Loading program and parameters from an SD card at power-up."
+  },
+  {
+   "term": "memory cassettes",
+   "meaning": "Plug-in flash memory for FX3 program storage."
+  },
+  {
+   "term": "SD0",
+   "meaning": "Q series special register holding the latest error code."
+  },
+  {
+   "term": "D8060",
+   "meaning": "FX3 special register for I/O configuration errors; part of the D8060 range of error registers."
+  },
+  {
+   "term": "file protection",
+   "meaning": "Passwords that block reading or writing a PLC program."
+  }
+ ],
+ "try_today": "Check where the latest backup of one PLC is stored and when it was last verified.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 60,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi diagnostics, upload/download, backup and restore"
+}

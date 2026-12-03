@@ -159,6 +159,11 @@
   "meaning": "फ़्रीक्वेंसी या करंट के लिए Mitsubishi एनालॉग/पल्स मॉनिटर आउटपुट।",
   "lesson": 44
  },
+ "analog channels": {
+  "term": "analog channels",
+  "meaning": "बदलते वोल्टेज या करंट सिग्नल संभालने वाले इनपुट या आउटपुट।",
+  "lesson": 59
+ },
  "analog filter": {
   "term": "Analog filter",
   "meaning": "इनपुट नॉइज़ स्मूद करने वाला टाइम कॉन्स्टेंट।",
@@ -264,6 +269,11 @@
   "meaning": "Contactor पर छोटे अतिरिक्त कॉन्टैक्ट, कंट्रोल सर्किट में होल्डिंग और interlock के लिए।",
   "lesson": 28
  },
+ "averaging": {
+  "term": "averaging",
+  "meaning": "रीडिंग स्मूद करने के लिए कई सैंपल का औसत।",
+  "lesson": 59
+ },
  "back emf": {
   "term": "back EMF",
   "meaning": "घूमती मोटर से बना वोल्टेज, स्पीड के साथ बढ़ता और सप्लाई का विरोध करता है।",
@@ -309,10 +319,20 @@
   "meaning": "लाइन की स्पीड, बिट प्रति सेकंड में, जैसे 9600 या 19200। लाइन पर हर डिवाइस का baud rate एक जैसा होना चाहिए।",
   "lesson": 1
  },
+ "bcd": {
+  "term": "BCD",
+  "meaning": "Binary-coded decimal: हर दशमलव अंक 4 बिट में।",
+  "lesson": 58
+ },
  "bearing currents": {
   "term": "bearing currents",
   "meaning": "ड्राइव के common-mode वोल्टेज से मोटर बेयरिंग में बहने वाला करंट, जो fluting नुकसान करता है।",
   "lesson": 16
+ },
+ "bfm": {
+  "term": "BFM",
+  "meaning": "Mitsubishi खास मॉड्यूल की बफ़र मेमोरी, FROM/TO या सीधे एड्रेस से पहुँच।",
+  "lesson": 57
  },
  "bias and gain": {
   "term": "bias and gain",
@@ -323,6 +343,11 @@
   "term": "bimetal",
   "meaning": "दो धातुएँ जुड़ी हुई जो गरम होने पर मुड़ती हैं। ब्रेकर और overload relay में लगातार ज़्यादा करंट पर ये कॉन्टैक्ट ट्रिप करती हैं।",
   "lesson": 7
+ },
+ "bin": {
+  "term": "BIN",
+  "meaning": "साधारण बाइनरी इंटीजर फ़ॉर्मेट।",
+  "lesson": 58
  },
  "biss-c": {
   "term": "BiSS-C",
@@ -363,6 +388,11 @@
   "term": "Bonding",
   "meaning": "धातु हिस्सों को तार से आपस में जोड़ना ताकि उनका वोल्टेज एक जैसा रहे। इससे दो छूने लायक हिस्सों के बीच करंट नहीं लगता।",
   "lesson": 6
+ },
+ "boot operation": {
+  "term": "boot operation",
+  "meaning": "पावर-अप पर SD कार्ड से प्रोग्राम और पैरामीटर लोड करना।",
+  "lesson": 60
  },
  "bootstrap": {
   "term": "bootstrap",
@@ -423,6 +453,11 @@
   "term": "Buffer",
   "meaning": "Gain 1 वाला सर्किट जो सिग्नल की कॉपी करता है और स्रोत को आगे के लोड से अलग रखता है।",
   "lesson": 12
+ },
+ "buffer memory": {
+  "term": "buffer memory",
+  "meaning": "खास मॉड्यूल के अंदर की मेमोरी जिसे PLC पढ़ता या लिखता है।",
+  "lesson": 59
  },
  "burden": {
   "term": "burden",
@@ -513,6 +548,16 @@
   "term": "cathode",
   "meaning": "Diode का धारी वाला हिस्सा, जहाँ से चलते समय करंट बाहर निकलता है।",
   "lesson": 10
+ },
+ "cc-link ie field basic": {
+  "term": "CC-Link IE Field Basic",
+  "meaning": "छोटे सिस्टम के लिए सॉफ़्टवेयर-आधारित CC-Link Ethernet प्रोटोकॉल।",
+  "lesson": 57
+ },
+ "cc-link ie tsn": {
+  "term": "CC-Link IE TSN",
+  "meaning": "डिटरमिनिस्टिक ट्रैफ़िक के लिए time-sensitive networking वाला CC-Link Ethernet।",
+  "lesson": 57
  },
  "ce marking": {
   "term": "CE marking",
@@ -764,6 +809,11 @@
   "meaning": "रोटर के साथ घूमता रेफ़रेंस फ़्रेम, जिसमें करंट DC मान जैसे दिखते हैं।",
   "lesson": 32
  },
+ "d8060": {
+  "term": "D8060",
+  "meaning": "I/O कॉन्फ़िगरेशन एरर के लिए FX3 खास रजिस्टर; D8060 रेंज के एरर रजिस्टर का हिस्सा।",
+  "lesson": 60
+ },
  "dac": {
   "term": "DAC",
   "meaning": "Digital-to-Analog Converter, जो संख्या को वोल्टेज या करंट में बदलता है। PLC एनालॉग आउटपुट में लगता है।",
@@ -783,6 +833,11 @@
   "term": "DAR",
   "meaning": "Dielectric absorption ratio, 60 s IR ÷ 30 s IR; PI का तेज़ रूप।",
   "lesson": 30
+ },
+ "data register": {
+  "term": "data register",
+  "meaning": "नंबर रखने वाला 16-बिट मेमोरी वर्ड (D)।",
+  "lesson": 58
  },
  "datasheet": {
   "term": "Datasheet",
@@ -869,6 +924,21 @@
   "meaning": "कैपेसिटर के साथ series में लगे inductor, जो resonance को मुख्य harmonics से नीचे खिसकाकर कैपेसिटर बचाते हैं।",
   "lesson": 5
  },
+ "device": {
+  "term": "device",
+  "meaning": "X, Y, M या D जैसे नाम वाले मेमोरी एरिया का Mitsubishi शब्द।",
+  "lesson": 58
+ },
+ "device comments": {
+  "term": "device comments",
+  "meaning": "GX Works में डिवाइस से जुड़े टेक्स्ट लेबल।",
+  "lesson": 58
+ },
+ "device memory": {
+  "term": "device memory",
+  "meaning": "D, M और दूसरे डिवाइस की मौजूदा वैल्यू।",
+  "lesson": 60
+ },
  "device tags": {
   "term": "Device tags",
   "meaning": "-K12 या -Q3 जैसे छोटे कोड जो ड्रॉइंग और पैनल में हर डिवाइस को पहचानते हैं।",
@@ -929,6 +999,11 @@
   "meaning": "सिर्फ़ मूल वोल्टेज और करंट के phase shift से आने वाला power factor, cos φ। कैपेसिटर यही हिस्सा ठीक करते हैं।",
   "lesson": 5
  },
+ "dmov": {
+  "term": "DMOV",
+  "meaning": "Mitsubishi PLC का 32-बिट मूव इंस्ट्रक्शन।",
+  "lesson": 58
+ },
  "dn value": {
   "term": "DN value",
   "meaning": "Ball screw व्यास (mm) × स्पीड (rpm), गेंद रीसर्कुलेशन बचाने के लिए सीमित।",
@@ -943,6 +1018,11 @@
   "term": "Double-coil",
   "meaning": "एक ही आउटपुट को एक से ज़्यादा जगह लिखना।",
   "lesson": 49
+ },
+ "download": {
+  "term": "download",
+  "meaning": "PC से PLC में प्रोग्राम भेजना (Write to PLC)।",
+  "lesson": 60
  },
  "droop": {
   "term": "droop",
@@ -1074,6 +1154,11 @@
   "meaning": "धातु संरचनाओं को आपस में जोड़ना ताकि उनका पोटेंशियल एक रहे, जिससे करंट का ख़तरा और नॉइज़ करंट घटते हैं।",
   "lesson": 6
  },
+ "err led": {
+  "term": "ERR LED",
+  "meaning": "PLC में एरर होने पर जलने या ब्लिंक होने वाली LED।",
+  "lesson": 60
+ },
  "error budget": {
   "term": "error budget",
   "meaning": "कुल माप सटीकता का अनुमान लगाने के लिए सारे गलती स्रोतों को जोड़ने वाली टेबल।",
@@ -1104,6 +1189,11 @@
   "meaning": "Siemens का कॉम्पैक्ट distributed I/O सिस्टम, आमतौर पर PROFINET पर। इसमें sinking और sourcing दोनों तरह के डिजिटल इनपुट मॉड्यूल मिलते हैं।",
   "lesson": 36
  },
+ "event history": {
+  "term": "event history",
+  "meaning": "Mitsubishi CPU में एरर और ऑपरेशन का समय-सहित लॉग।",
+  "lesson": 60
+ },
  "excepted circuits": {
   "term": "excepted circuits",
   "meaning": "मेन डिस्कनेक्ट के बाद भी चालू रहने की अनुमति वाले सर्किट, जैसे लाइटिंग; इन्हें मार्क करना ज़रूरी है।",
@@ -1128,6 +1218,11 @@
   "term": "extension cable",
   "meaning": "थर्मोकपल से मिलती धातु की केबल जो सिग्नल इंस्ट्रूमेंट तक ले जाती है।",
   "lesson": 37
+ },
+ "fa transparent": {
+  "term": "FA transparent",
+  "meaning": "प्रोग्रामिंग ट्रैफ़िक को PLC तक पहुँचाने वाला GOT फ़ीचर।",
+  "lesson": 59
  },
  "faceplates": {
   "term": "faceplates",
@@ -1239,6 +1334,16 @@
   "meaning": "PLC और डिवाइस के बीच PROFINET, CC-Link या Modbus जैसा डिजिटल नेटवर्क।",
   "lesson": 43
  },
+ "file protection": {
+  "term": "file protection",
+  "meaning": "PLC प्रोग्राम पढ़ना या लिखना रोकने वाले पासवर्ड।",
+  "lesson": 60
+ },
+ "file registers": {
+  "term": "file registers",
+  "meaning": "टेबल और रेसिपी के लिए बड़ा रिटेन डेटा एरिया (R)।",
+  "lesson": 58
+ },
  "flash": {
   "term": "flash",
   "meaning": "बिना बिजली के डेटा रखने वाली मेमोरी।",
@@ -1248,6 +1353,11 @@
   "term": "floating point",
   "meaning": "दशमलव वाला नंबर फ़ॉर्मेट, PLC में REAL कहलाता है।",
   "lesson": 51
+ },
+ "flt": {
+  "term": "FLT",
+  "meaning": "इंटीजर को फ़्लोटिंग पॉइंट में बदलने वाला FX3 इंस्ट्रक्शन।",
+  "lesson": 58
  },
  "flush": {
   "term": "Flush",
@@ -1294,6 +1404,11 @@
   "meaning": "हर सेकंड कितने पूरे AC cycle होते हैं, हर्ट्ज़ (Hz) में। मोटर की स्पीड सीधे इस पर निर्भर करती है।",
   "lesson": 3
  },
+ "from": {
+  "term": "FROM",
+  "meaning": "मॉड्यूल की बफ़र मेमोरी से डेटा पढ़ने वाला Mitsubishi इंस्ट्रक्शन।",
+  "lesson": 59
+ },
  "full-load current": {
   "term": "full-load current",
   "meaning": "रेटेड पावर पर मोटर का करंट, नेमप्लेट पर छपा होता है।",
@@ -1313,6 +1428,21 @@
   "term": "fuse",
   "meaning": "पतले एलिमेंट वाला डिवाइस जो ज़्यादा करंट पर पिघलकर सर्किट तोड़ देता है। चलने के बाद इसे बदलना पड़ता है।",
   "lesson": 7
+ },
+ "fx3u": {
+  "term": "FX3U",
+  "meaning": "FX3 सीरीज़ का लोकप्रिय Mitsubishi कॉम्पैक्ट PLC।",
+  "lesson": 57
+ },
+ "fx3u-4ad": {
+  "term": "FX3U-4AD",
+  "meaning": "FX3U के लिए Mitsubishi का 4-चैनल एनालॉग इनपुट मॉड्यूल।",
+  "lesson": 59
+ },
+ "fx5u": {
+  "term": "FX5U",
+  "meaning": "बिल्ट-इन Ethernet और एनालॉग वाला Mitsubishi iQ-F कॉम्पैक्ट PLC।",
+  "lesson": 57
  },
  "gain": {
   "term": "gain",
@@ -1344,6 +1474,11 @@
   "meaning": "जनरल पर्पस फ़्यूज़ टाइप जो केबल को ओवरलोड और शॉर्ट सर्किट से बचाता है।",
   "lesson": 23
  },
+ "got": {
+  "term": "GOT",
+  "meaning": "Graphic Operation Terminal: Mitsubishi HMI रेंज।",
+  "lesson": 59
+ },
  "ground loops": {
   "term": "ground loops",
   "meaning": "कई अर्थ बिंदुओं से बने अनचाहे करंट रास्ते जो सिग्नल में त्रुटि जोड़ते हैं।",
@@ -1353,6 +1488,16 @@
   "term": "GX Simulator",
   "meaning": "PC पर PLC प्रोग्राम चलाने वाला Mitsubishi सॉफ़्टवेयर।",
   "lesson": 54
+ },
+ "gx works2": {
+  "term": "GX Works2",
+  "meaning": "FX3, Q और L सीरीज़ PLC के लिए Mitsubishi सॉफ़्टवेयर।",
+  "lesson": 57
+ },
+ "gx works3": {
+  "term": "GX Works3",
+  "meaning": "FX5 और iQ-R PLC के लिए Mitsubishi सॉफ़्टवेयर।",
+  "lesson": 57
  },
  "h-bridge": {
   "term": "H-bridge",
@@ -1399,6 +1544,11 @@
   "meaning": "Helical और bevel गियर वाला समकोण गियरबॉक्स, ऊँची एफ़िशिएंसी और लंबी उम्र।",
   "lesson": 33
  },
+ "hexadecimal": {
+  "term": "hexadecimal",
+  "meaning": "0–9 और A–F अंकों वाली बेस-16 नंबरिंग।",
+  "lesson": 58
+ },
  "high-side": {
   "term": "High-side",
   "meaning": "सप्लाई और लोड के बीच लगी स्विचिंग। PNP-स्टाइल PLC आउटपुट high-side स्विच हैं।",
@@ -1413,6 +1563,11 @@
   "term": "high-speed counters",
   "meaning": "स्कैन टाइम से अलग तेज़ पल्स गिनने वाले हार्डवेयर काउंटर।",
   "lesson": 53
+ },
+ "hioen": {
+  "term": "HIOEN",
+  "meaning": "काउंटर जैसे हाई-स्पीड I/O फ़ंक्शन चालू करने वाला FX5 इंस्ट्रक्शन।",
+  "lesson": 59
  },
  "hmi": {
   "term": "HMI",
@@ -1589,6 +1744,11 @@
   "meaning": "शाफ़्ट घूमने पर पल्स देने वाला encoder; पोज़िशन गिनकर मिलती है।",
   "lesson": 38
  },
+ "index registers": {
+  "term": "Index registers",
+  "meaning": "ऐसे रजिस्टर जिनकी वैल्यू दूसरे डिवाइस एड्रेस को खिसकाती है।",
+  "lesson": 58
+ },
  "indirect addressing": {
   "term": "indirect addressing",
   "meaning": "इंडेक्स रजिस्टर से तय करना कि कौन सी मेमोरी पढ़नी या लिखनी है।",
@@ -1674,6 +1834,11 @@
   "meaning": "16-बिट साइन्ड इंटीजर।",
   "lesson": 51
  },
+ "int2flt": {
+  "term": "INT2FLT",
+  "meaning": "इंटीजर को फ़्लोटिंग पॉइंट में बदलने वाला FX5 इंस्ट्रक्शन।",
+  "lesson": 58
+ },
  "integer division": {
   "term": "integer division",
   "meaning": "भाग जिसमें दशमलव हिस्सा हट जाता है, जैसे 7 ÷ 2 = 3।",
@@ -1709,6 +1874,11 @@
   "meaning": "IGBT वाला हिस्सा जो DC bus से बदलती फ़्रीक्वेंसी का AC बनाता है।",
   "lesson": 41
  },
+ "inverter communication": {
+  "term": "inverter communication",
+  "meaning": "RS-485 पर FR ड्राइव चलाने वाले Mitsubishi PLC इंस्ट्रक्शन।",
+  "lesson": 59
+ },
  "io-link": {
   "term": "IO-Link",
   "meaning": "पॉइंट-टू-पॉइंट डिजिटल लिंक (IEC 61131-9) जो सेंसर डेटा, पैरामीटर और डायग्नोस्टिक्स देता है।",
@@ -1723,6 +1893,16 @@
   "term": "IPC-2221",
   "meaning": "सामान्य PCB डिज़ाइन स्टैंडर्ड, जिसमें ट्रैक चौड़ाई, दूरी और via की गाइडेंस है।",
   "lesson": 18
+ },
+ "iq-f": {
+  "term": "iQ-F",
+  "meaning": "FX5 कॉम्पैक्ट PLC परिवार का Mitsubishi नाम।",
+  "lesson": 57
+ },
+ "iq-r": {
+  "term": "iQ-R",
+  "meaning": "Mitsubishi की सबसे नई हाई-परफ़ॉर्मेंस मॉड्यूलर PLC रेंज।",
+  "lesson": 57
  },
  "ir": {
   "term": "Ir",
@@ -1754,6 +1934,11 @@
   "meaning": "ऐसा स्विच जो सर्किट को पूरी तरह काटता है और OFF पोज़िशन में ताला लग सकता है। LOTO की सही जगह यही है।",
   "lesson": 8
  },
+ "ivck/ivdr/ivrd/ivwr": {
+  "term": "IVCK/IVDR/IVRD/IVWR",
+  "meaning": "Mitsubishi ड्राइव को मॉनिटर, कंट्रोल और पैरामीटर पढ़ने-लिखने वाले FX3U इंस्ट्रक्शन।",
+  "lesson": 59
+ },
  "i²r": {
   "term": "I²R",
   "meaning": "रेज़िस्टेंस में गर्मी बनकर खोई पावर, करंट का वर्ग × रेज़िस्टेंस। इसी से केबल और कॉन्टैक्ट गरम होते हैं।",
@@ -1784,10 +1969,20 @@
   "meaning": "एक्सिस या एक्चुएटर को हाथ से छोटे-छोटे स्टेप में चलाना।",
   "lesson": 52
  },
+ "k4m0": {
+  "term": "K4M0",
+  "meaning": "M0 से शुरू 16 लगातार M बिट, एक वर्ड की तरह।",
+  "lesson": 58
+ },
  "kvah": {
   "term": "kVAh",
   "meaning": "Apparent ऊर्जा। kVAh पर बिलिंग कम power factor की क़ीमत अपने आप वसूलती है, क्योंकि तब kVAh, kWh से ज़्यादा होता है।",
   "lesson": 5
+ },
+ "labels": {
+  "term": "labels",
+  "meaning": "GX Works3 में कच्चे डिवाइस एड्रेस की जगह नाम वाले वेरिएबल।",
+  "lesson": 57
  },
  "ladder": {
   "term": "Ladder",
@@ -1798,6 +1993,11 @@
   "term": "ladder logic",
   "meaning": "रिले सर्किट जैसी बनी PLC भाषा, दो रेल के बीच rung के साथ।",
   "lesson": 49
+ },
+ "latch": {
+  "term": "latch",
+  "meaning": "बिजली जाने पर डिवाइस वैल्यू बचाए रखने का Mitsubishi शब्द।",
+  "lesson": 57
  },
  "latency": {
   "term": "latency",
@@ -1914,6 +2114,11 @@
   "meaning": "ट्रिप यूनिट फ़ंक्शन: Long-time, Short-time, Instantaneous और Ground fault प्रोटेक्शन।",
   "lesson": 23
  },
+ "m8000": {
+  "term": "M8000",
+  "meaning": "FX3 का खास रिले जो PLC के RUN में रहते ऑन रहता है।",
+  "lesson": 58
+ },
  "magnetic flux vector": {
   "term": "magnetic flux vector",
   "meaning": "मोटर मॉडल से कम स्पीड का टॉर्क सुधारने वाला Mitsubishi कंट्रोल मोड।",
@@ -1979,6 +2184,11 @@
   "meaning": "इंसुलेशन रेज़िस्टेंस टेस्टर जो ऊँचा DC वोल्टेज देकर मेगाओम पढ़ता है।",
   "lesson": 30
  },
+ "memory cassettes": {
+  "term": "memory cassettes",
+  "meaning": "FX3 प्रोग्राम रखने वाली प्लग-इन फ़्लैश मेमोरी।",
+  "lesson": 60
+ },
  "microcontroller": {
   "term": "Microcontroller",
   "meaning": "एक चिप पर छोटा कंप्यूटर, जिसमें CPU, मेमोरी और I/O पिन होते हैं, उपकरणों और बोर्ड के अंदर लगता है।",
@@ -2033,6 +2243,11 @@
   "term": "MTPA",
   "meaning": "Maximum Torque Per Ampere: प्रति करंट सबसे ज़्यादा टॉर्क के लिए id और iq चुनना।",
   "lesson": 32
+ },
+ "multi-cpu": {
+  "term": "multi-CPU",
+  "meaning": "एक बेस और डेटा साझा करने वाले कई CPU मॉड्यूल।",
+  "lesson": 57
  },
  "multi-speed": {
   "term": "Multi-speed",
@@ -2129,6 +2344,11 @@
   "meaning": "Siemens S7 PLC का मुख्य program cycle organization block। यह लगातार चलता है और इसका cycle time ही पारंपरिक 'scan time' है।",
   "lesson": 48
  },
+ "octal": {
+  "term": "octal",
+  "meaning": "बेस-8 नंबरिंग, सिर्फ़ 0–7 अंक।",
+  "lesson": 58
+ },
  "off-delay timer": {
   "term": "Off-delay timer",
   "meaning": "इनपुट ऑफ़ होने के बाद कुछ समय आउटपुट ऑन रखने वाला टाइमर।",
@@ -2158,6 +2378,11 @@
   "term": "online",
   "meaning": "चलते PLC से लाइव जुड़ा होना।",
   "lesson": 54
+ },
+ "online change": {
+  "term": "Online change",
+  "meaning": "PLC को RUN में रखते हुए प्रोग्राम एडिट लिखना।",
+  "lesson": 60
  },
  "ons": {
   "term": "ONS",
@@ -2293,6 +2518,11 @@
   "term": "Phase-loss",
   "meaning": "सप्लाई का एक फ़ेज़ चला जाना, जिसे single-phasing भी कहते हैं। चलती मोटर तब ज़्यादा करंट लेकर जल सकती है।",
   "lesson": 3
+ },
+ "phase-out": {
+  "term": "phase-out",
+  "meaning": "बिक्री से हटाया जा रहा प्रोडक्ट, सीमित भविष्य सपोर्ट के साथ।",
+  "lesson": 57
  },
  "pins": {
   "term": "pins",
@@ -2524,6 +2754,11 @@
   "meaning": "Pulse Width Modulation: तेज़ी से ON-OFF करना, जिसमें ON-टाइम का अनुपात औसत पावर तय करता है।",
   "lesson": 16
  },
+ "q series": {
+  "term": "Q series",
+  "meaning": "मध्यम और बड़ी मशीनों के लिए Mitsubishi मॉड्यूलर PLC रेंज।",
+  "lesson": 57
+ },
  "quadrature": {
   "term": "quadrature",
   "meaning": "90° अंतर वाले दो सिग्नल जिनसे दिशा और ज़्यादा resolution मिलता है।",
@@ -2734,6 +2969,11 @@
   "meaning": "शाफ़्ट से जुड़ा घूमने वाला अंदरूनी हिस्सा।",
   "lesson": 27
  },
+ "round-robin": {
+  "term": "round-robin",
+  "meaning": "डिवाइस को बारी-बारी दोहराते क्रम में पोल करना।",
+  "lesson": 59
+ },
  "rpi": {
   "term": "RPI",
   "meaning": "Rockwell सिस्टम में Requested Packet Interval, यानी I/O मॉड्यूल या डिवाइस किस दर से डेटा बदलता है। यह task scan से अलग चलता है।",
@@ -2741,8 +2981,8 @@
  },
  "rs-422": {
   "term": "RS-422",
-  "meaning": "Differential सीरियल स्टैंडर्ड, जो single-ended लॉजिक से लंबी केबल पर सिग्नल ले जाता है।",
-  "lesson": 15
+  "meaning": "पुराने GOT और FX कनेक्शन का डिफ़रेंशियल सीरियल लिंक।",
+  "lesson": 59
  },
  "rs-485": {
   "term": "RS-485",
@@ -2828,6 +3068,11 @@
   "term": "SD",
   "meaning": "सिंक मोड में Mitsubishi डिजिटल इनपुट का कॉमन टर्मिनल।",
   "lesson": 42
+ },
+ "sd0": {
+  "term": "SD0",
+  "meaning": "Q सीरीज़ का खास रजिस्टर जिसमें ताज़ा एरर कोड रहता है।",
+  "lesson": 60
  },
  "seal-in": {
   "term": "seal-in",
@@ -2989,6 +3234,11 @@
   "meaning": "लोड के साथ आउटपुट फ़्रीक्वेंसी बढ़ाकर असल स्पीड स्थिर रखना।",
   "lesson": 41
  },
+ "slmp": {
+  "term": "SLMP",
+  "meaning": "Seamless Message Protocol: MC प्रोटोकॉल पर आधारित Mitsubishi Ethernet मैसेजिंग प्रोटोकॉल।",
+  "lesson": 57
+ },
  "smps": {
   "term": "SMPS",
   "meaning": "Switched-Mode Power Supply, जो 230 V AC को PLC, सेंसर और रिले के लिए 24 V DC में बदलता है।",
@@ -3118,6 +3368,11 @@
   "term": "STM32",
   "meaning": "STMicroelectronics का 32-bit ARM माइक्रोकंट्रोलर परिवार, प्रोफ़ेशनल प्रोडक्ट और मोटर कंट्रोलर में।",
   "lesson": 14
+ },
+ "stop": {
+  "term": "STOP",
+  "meaning": "PLC मोड जिसमें प्रोग्राम नहीं चलता और आउटपुट बंद होते हैं।",
+  "lesson": 60
  },
  "stop categories": {
   "term": "stop categories",
@@ -3469,6 +3724,11 @@
   "meaning": "हर पल्स पर एक बढ़ने वाला काउंटर।",
   "lesson": 50
  },
+ "upload": {
+  "term": "upload",
+  "meaning": "PLC से PC पर प्रोग्राम कॉपी करना (Read from PLC)।",
+  "lesson": 60
+ },
  "v-belts": {
   "term": "V-belts",
   "meaning": "पच्चर के आकार की बेल्ट जो घर्षण से पकड़ती हैं; सरल पर फिसल सकती हैं।",
@@ -3498,6 +3758,11 @@
   "term": "VCE(sat)",
   "meaning": "पूरा ON होने पर IGBT के आर-पार वोल्टेज। यही conduction लॉस तय करता है।",
   "lesson": 16
+ },
+ "verify": {
+  "term": "Verify",
+  "meaning": "PC प्रोजेक्ट को PLC सामग्री से मिलाना।",
+  "lesson": 60
  },
  "vfd": {
   "term": "VFD",
@@ -3598,6 +3863,11 @@
   "term": "डिटरमिनिस्टिक",
   "meaning": "हर बार अनुमानित, सीमित समय में होने वाला।",
   "lesson": 53
+ },
+ "थंबव्हील": {
+  "term": "थंबव्हील",
+  "meaning": "ऑपरेटर सेटिंग के लिए पुराने BCD अंक स्विच।",
+  "lesson": 58
  },
  "थर्मल मॉडल": {
   "term": "थर्मल मॉडल",

@@ -1,0 +1,113 @@
+{
+ "title": "Mitsubishi device memory and data conversion",
+ "summary": "Know Mitsubishi device ranges, latch areas, indexing and word/bit access, and convert cleanly between BIN, BCD, float and strings.",
+ "why_it_matters": "Device overlaps, wrong latch ranges and conversion slips cause the classic 'value jumps after power cycle' and 'HMI shows nonsense' faults.",
+ "key_points": [
+  "Bit-in-word access: D0.5 (FX5) or K4M0 (16 bits M0–M15 as one word) packs flags for HMI and comms.",
+  "Index registers Z/V (FX3) or Z/LZ (FX5) offset addresses: D0Z0 with Z0 = 10 points to D10.",
+  "Conversions: BCD/BIN for thumbwheels and 7-segment; FLT (BIN→float), INT (float→BIN) on FX3; INT2FLT and FLT2INT on FX5.",
+  "Latched (battery or non-volatile) ranges are set in parameters; FX3U defaults latch D200–D511 and M500–M1023."
+ ],
+ "field_example": {
+  "scenario": "An HMI shows a temperature as 1.4e-41 after a program change.",
+  "steps": [
+   "Find the register holds an integer but the HMI reads it as 32-bit float.",
+   "Convert with FLT (or INT2FLT) into a separate float register pair.",
+   "Point the HMI at the float pair and keep data types consistent."
+  ]
+ },
+ "numbers": {
+  "title": "K4M0 packing",
+  "working": [
+   "M0, M2 and M5 on → bits 0, 2, 5 set",
+   "K4M0 = 2⁰ + 2² + 2⁵ = 1 + 4 + 32 = 37"
+  ],
+  "result": "One Modbus register can carry 16 status bits to SCADA."
+ },
+ "mistakes": [
+  {
+   "mistake": "Storing recipes in non-latched D registers",
+   "fix": "Use the latched range or file registers (R) and confirm battery or SD backup."
+  },
+  {
+   "mistake": "Mixing 16-bit and 32-bit instructions on the same D pair",
+   "fix": "Reserve even-numbered pairs for 32-bit values and document them."
+  }
+ ],
+ "pro_tip": "Keep a device allocation map (which D ranges are recipes, comms, HMI, scratch) in the project; it prevents overlaps when several engineers edit.",
+ "quiz": [
+  {
+   "q": "With Z0 = 5, D10Z0 refers to:",
+   "options": [
+    "D10",
+    "D5",
+    "D15",
+    "D50"
+   ],
+   "answer": 2,
+   "why": "Index adds 5 to the address."
+  },
+  {
+   "q": "Which instruction converts an integer to float on FX3?",
+   "options": [
+    "INT",
+    "FLT",
+    "BCD",
+    "BIN"
+   ],
+   "answer": 1,
+   "why": "FLT converts binary integer to floating point."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "K4M0",
+   "meaning": "16 consecutive M bits starting at M0 treated as one word."
+  },
+  {
+   "term": "Index registers",
+   "meaning": "Registers whose value offsets another device address."
+  },
+  {
+   "term": "BCD",
+   "meaning": "Binary-coded decimal: each decimal digit in 4 bits."
+  },
+  {
+   "term": "BIN",
+   "meaning": "Plain binary integer format."
+  },
+  {
+   "term": "FLT",
+   "meaning": "FX3 instruction converting integer to floating point."
+  },
+  {
+   "term": "INT2FLT",
+   "meaning": "FX5 instruction converting integer to floating point."
+  },
+  {
+   "term": "file registers",
+   "meaning": "Large retained data area (R) for tables and recipes."
+  },
+  {
+   "term": "thumbwheels",
+   "meaning": "Old BCD digit switches used for operator settings."
+  }
+ ],
+ "try_today": "Find the latch ranges in one Mitsubishi project's parameters and check recipes fall inside them.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 58,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi devices X, Y, M, D, T, C and data conversion"
+}

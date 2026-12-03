@@ -1,0 +1,113 @@
+{
+ "title": "Mitsubishi platform selection and GX Works setup",
+ "summary": "Select between FX3, FX5, Q and iQ-R on performance, networks, motion and lifecycle status, and set up GX Works projects with correct parameters, labels and connection routes.",
+ "why_it_matters": "Platform and project-structure choices fix cost, migration effort and network options for the machine's whole life.",
+ "key_points": [
+  "FX3 series is in phase-out in many regions; new designs should use FX5 (iQ-F) or iQ-R, with migration tools for FX3 code.",
+  "FX5U: built-in Ethernet (SLMP, Modbus TCP, MC protocol), 2 AI/1 AO, 4-axis pulse positioning, CC-Link IE Field Basic.",
+  "iQ-R: multi-CPU (PLC, motion, safety, process, C-language) on one base, CC-Link IE TSN, redundancy options.",
+  "GX Works3 uses labels and module configuration; set CPU parameters (watchdog, latch ranges, RUN-STOP) before writing logic."
+ ],
+ "field_example": {
+  "scenario": "A plant wants to replace ageing FX3U PLCs on 10 machines.",
+  "steps": [
+   "Convert programs with GX Works3 FX3-to-FX5 conversion and review warnings.",
+   "Replace special instructions and BFM reads with FX5 equivalents.",
+   "Use FX5 conversion adapters to keep existing extension modules where needed."
+  ]
+ },
+ "numbers": {
+  "title": "Scan time per platform",
+  "working": [
+   "Program: 20k steps of basic instructions",
+   "FX3U ≈ 0.065 µs/step → 1.3 ms; FX5U ≈ 0.034 µs/step → 0.7 ms"
+  ],
+  "result": "FX5 roughly halves basic logic scan, leaving margin for comms and ST math."
+ },
+ "mistakes": [
+  {
+   "mistake": "Assuming FX3 BFM addresses work on FX5 modules",
+   "fix": "Check FX5 buffer memory maps; many module numbers changed."
+  },
+  {
+   "mistake": "Global device addresses in GX Works3 projects",
+   "fix": "Use global and local labels so FBs and reuse work cleanly."
+  }
+ ],
+ "pro_tip": "Before quoting a retrofit, check Mitsubishi's product lifecycle notices; buying a discontinued CPU spare at high price is common and avoidable.",
+ "quiz": [
+  {
+   "q": "Which platform supports multi-CPU racks with motion and safety CPUs?",
+   "options": [
+    "FX3G",
+    "FX5U",
+    "iQ-R",
+    "FX3U"
+   ],
+   "answer": 2,
+   "why": "iQ-R supports several CPU types on one base."
+  },
+  {
+   "q": "In GX Works3, latch ranges are set in:",
+   "options": [
+    "Ladder",
+    "CPU parameters",
+    "HMI",
+    "GOT settings"
+   ],
+   "answer": 1,
+   "why": "Device latch ranges are CPU parameter settings."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "phase-out",
+   "meaning": "A product being withdrawn from sale, with limited future support."
+  },
+  {
+   "term": "SLMP",
+   "meaning": "Seamless Message Protocol: Mitsubishi's Ethernet messaging protocol, based on MC protocol."
+  },
+  {
+   "term": "CC-Link IE Field Basic",
+   "meaning": "Software-based CC-Link Ethernet protocol for small systems."
+  },
+  {
+   "term": "multi-CPU",
+   "meaning": "Several CPU modules sharing one base and data."
+  },
+  {
+   "term": "CC-Link IE TSN",
+   "meaning": "CC-Link Ethernet using time-sensitive networking for deterministic traffic."
+  },
+  {
+   "term": "labels",
+   "meaning": "Named variables in GX Works3 used instead of raw device addresses."
+  },
+  {
+   "term": "BFM",
+   "meaning": "Buffer memory in Mitsubishi special modules, accessed by FROM/TO or direct addressing."
+  },
+  {
+   "term": "latch",
+   "meaning": "Mitsubishi term for retaining device values through power loss."
+  }
+ ],
+ "try_today": "List three machines with Mitsubishi PLCs and note series, software and whether the series is still current.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 57,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi FX, FX5, Q and iQ-R with GX Works2/GX Works3 setup"
+}

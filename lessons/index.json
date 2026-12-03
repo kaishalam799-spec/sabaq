@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:00+05:30",
+ "updated": "2026-12-03T08:04+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -2161,6 +2161,134 @@
      "lang": "Hindi",
      "title": "फ़ंक्शन ब्लॉक और दोबारा इस्तेमाल होने वाला PLC कोड",
      "file": "lessons/056/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "of": 90,
+   "track": "Mitsubishi PLC",
+   "topic": "Mitsubishi FX, FX5, Q and iQ-R with GX Works2/GX Works3 setup",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Mitsubishi platform selection and GX Works setup",
+     "file": "lessons/057/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Mitsubishi प्लेटफ़ॉर्म चयन और GX Works सेटअप",
+     "file": "lessons/057/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Mitsubishi PLC families and software",
+     "file": "lessons/057/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Mitsubishi PLC परिवार और सॉफ़्टवेयर",
+     "file": "lessons/057/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "of": 90,
+   "track": "Mitsubishi PLC",
+   "topic": "Mitsubishi devices X, Y, M, D, T, C and data conversion",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Mitsubishi device memory and data conversion",
+     "file": "lessons/058/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Mitsubishi डिवाइस मेमोरी और डेटा कन्वर्ज़न",
+     "file": "lessons/058/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Mitsubishi devices: X, Y, M, D, T, C",
+     "file": "lessons/058/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Mitsubishi डिवाइस: X, Y, M, D, T, C",
+     "file": "lessons/058/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "of": 90,
+   "track": "Mitsubishi PLC",
+   "topic": "Mitsubishi analog and high-speed counter setup, HMI and VFD links",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Mitsubishi analog, HSC and device link integration",
+     "file": "lessons/059/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Mitsubishi एनालॉग, HSC और डिवाइस लिंक इंटीग्रेशन",
+     "file": "lessons/059/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Mitsubishi analog, high-speed counters, HMI and VFD links",
+     "file": "lessons/059/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Mitsubishi एनालॉग, हाई-स्पीड काउंटर, HMI और VFD लिंक",
+     "file": "lessons/059/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "of": 90,
+   "track": "Mitsubishi PLC",
+   "topic": "Mitsubishi diagnostics, upload/download, backup and restore",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Mitsubishi fault diagnosis and lifecycle backup",
+     "file": "lessons/060/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Mitsubishi फ़ॉल्ट डायग्नोसिस और लाइफ़साइकिल बैकअप",
+     "file": "lessons/060/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Mitsubishi diagnostics, upload, download and backup",
+     "file": "lessons/060/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Mitsubishi डायग्नोस्टिक्स, अपलोड, डाउनलोड और बैकअप",
+     "file": "lessons/060/beginner-Hindi.json"
     }
    ]
   }

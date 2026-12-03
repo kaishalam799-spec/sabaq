@@ -1,0 +1,109 @@
+{
+ "title": "Mitsubishi PLC परिवार और सॉफ़्टवेयर",
+ "summary": "Mitsubishi छोटे FX PLC और बड़े Q व iQ-R PLC बनाता है; पुरानी सीरीज़ GX Works2 से और नई GX Works3 से प्रोग्राम होती हैं।",
+ "why_it_matters": "गलत सॉफ़्टवेयर या केबल चुनने पर प्रोग्राम पढ़ने से पहले ही साइट पर घंटों बर्बाद होते हैं।",
+ "key_points": [
+  "FX3U/FX3G: कॉम्पैक्ट PLC, GX Works2 से प्रोग्राम।",
+  "FX5U/FX5UC (iQ-F): बिल्ट-इन Ethernet वाले नए कॉम्पैक्ट PLC, GX Works3 से प्रोग्राम।",
+  "Q series: बड़ी मशीन के लिए मॉड्यूलर रैक PLC, GX Works2; iQ-R: सबसे नई मॉड्यूलर रेंज, GX Works3।",
+  "नया प्रोजेक्ट: पहले सीरीज़, CPU टाइप और भाषा (लैडर, ST वगैरह) चुनें।"
+ ],
+ "field_example": {
+  "scenario": "पैकिंग मशीन के FX5U पर ऑनलाइन जाना है।",
+  "steps": [
+   "GX Works3 खोलें और FX5U का प्रोजेक्ट बनाएँ या खोलें।",
+   "Ethernet केबल सीधे PLC पोर्ट में लगाएँ।",
+   "Online → Current Connection Destination → Direct Coupled Setting, फिर टेस्ट करें।"
+  ]
+ },
+ "numbers": {
+  "title": "I/O गिनती जाँच",
+  "working": [
+   "मशीन को 30 इनपुट और 20 आउटपुट चाहिए",
+   "FX5U-64MR: 32 इनपुट + 32 आउटपुट = पर्याप्त, स्पेयर के साथ"
+  ],
+  "result": "मॉडल नंबर कुल I/O बताता है: 64 पॉइंट, M = मेन यूनिट, R = रिले आउटपुट।"
+ },
+ "mistakes": [
+  {
+   "mistake": "FX5 प्रोजेक्ट GX Works2 में खोलने की कोशिश",
+   "fix": "FX5 और iQ-R को GX Works3 चाहिए।"
+  },
+  {
+   "mistake": "नए प्रोजेक्ट में गलत CPU टाइप चुनना",
+   "fix": "PLC के सामने के लेबल से सही मॉडल पढ़ें।"
+  }
+ ],
+ "pro_tip": "टूलबैग में USB-to-RS422 प्रोग्रामिंग केबल और Ethernet केबल रखें; इन दोनों से लगभग हर FX और Q PLC तक पहुँच जाते हैं।",
+ "quiz": [
+  {
+   "q": "FX5U किस सॉफ़्टवेयर से प्रोग्राम होता है?",
+   "options": [
+    "GX Developer",
+    "GX Works2",
+    "GX Works3",
+    "FR Configurator2"
+   ],
+   "answer": 2,
+   "why": "FX5 (iQ-F) सिर्फ़ GX Works3 में सपोर्ट है।"
+  },
+  {
+   "q": "FX5U-64MR में R का मतलब:",
+   "options": [
+    "रैक",
+    "रिले आउटपुट",
+    "रिमोट",
+    "RS-485"
+   ],
+   "answer": 1,
+   "why": "R = रिले, T = ट्रांज़िस्टर आउटपुट।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "FX3U",
+   "meaning": "FX3 सीरीज़ का लोकप्रिय Mitsubishi कॉम्पैक्ट PLC।"
+  },
+  {
+   "term": "FX5U",
+   "meaning": "बिल्ट-इन Ethernet और एनालॉग वाला Mitsubishi iQ-F कॉम्पैक्ट PLC।"
+  },
+  {
+   "term": "iQ-F",
+   "meaning": "FX5 कॉम्पैक्ट PLC परिवार का Mitsubishi नाम।"
+  },
+  {
+   "term": "Q series",
+   "meaning": "मध्यम और बड़ी मशीनों के लिए Mitsubishi मॉड्यूलर PLC रेंज।"
+  },
+  {
+   "term": "iQ-R",
+   "meaning": "Mitsubishi की सबसे नई हाई-परफ़ॉर्मेंस मॉड्यूलर PLC रेंज।"
+  },
+  {
+   "term": "GX Works2",
+   "meaning": "FX3, Q और L सीरीज़ PLC के लिए Mitsubishi सॉफ़्टवेयर।"
+  },
+  {
+   "term": "GX Works3",
+   "meaning": "FX5 और iQ-R PLC के लिए Mitsubishi सॉफ़्टवेयर।"
+  }
+ ],
+ "try_today": "किसी Mitsubishi PLC (या उसकी फ़ोटो) का मॉडल लेबल पढ़ें और I/O गिनती व आउटपुट टाइप निकालें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 57,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi FX, FX5, Q and iQ-R with GX Works2/GX Works3 setup"
+}

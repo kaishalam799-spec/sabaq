@@ -1,0 +1,109 @@
+{
+ "title": "Mitsubishi PLC families and software",
+ "summary": "Mitsubishi makes small FX PLCs and larger Q and iQ-R PLCs, programmed with GX Works2 for older series and GX Works3 for the newer ones.",
+ "why_it_matters": "Picking the wrong software or cable wastes hours on site before you can even read the program.",
+ "key_points": [
+  "FX3U/FX3G: compact PLCs, programmed with GX Works2.",
+  "FX5U/FX5UC (iQ-F): newer compact PLCs with built-in Ethernet, programmed with GX Works3.",
+  "Q series: modular rack PLCs for bigger machines, GX Works2; iQ-R: newest modular range, GX Works3.",
+  "New project: choose series, CPU type and language (ladder, ST and so on) first."
+ ],
+ "field_example": {
+  "scenario": "You must go online to an FX5U on a packing machine.",
+  "steps": [
+   "Open GX Works3 and create or open the project for FX5U.",
+   "Connect an Ethernet cable directly to the PLC port.",
+   "Use Online → Current Connection Destination → Direct Coupled Setting, then test."
+  ]
+ },
+ "numbers": {
+  "title": "I/O count check",
+  "working": [
+   "Machine needs 30 inputs and 20 outputs",
+   "FX5U-64MR: 32 inputs + 32 outputs = enough, with spare"
+  ],
+  "result": "The model number tells you total I/O: 64 points, M = main unit, R = relay outputs."
+ },
+ "mistakes": [
+  {
+   "mistake": "Trying to open an FX5 project in GX Works2",
+   "fix": "FX5 and iQ-R need GX Works3."
+  },
+  {
+   "mistake": "Choosing the wrong CPU type in a new project",
+   "fix": "Read the exact model from the PLC front label."
+  }
+ ],
+ "pro_tip": "Keep a USB-to-RS422 programming cable and an Ethernet cable in your toolbag; between them you can reach nearly every FX and Q PLC.",
+ "quiz": [
+  {
+   "q": "Which software programs an FX5U?",
+   "options": [
+    "GX Developer",
+    "GX Works2",
+    "GX Works3",
+    "FR Configurator2"
+   ],
+   "answer": 2,
+   "why": "FX5 (iQ-F) is supported only by GX Works3."
+  },
+  {
+   "q": "In FX5U-64MR, R means:",
+   "options": [
+    "Rack",
+    "Relay outputs",
+    "Remote",
+    "RS-485"
+   ],
+   "answer": 1,
+   "why": "R = relay, T = transistor outputs."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "FX3U",
+   "meaning": "A popular Mitsubishi compact PLC of the FX3 series."
+  },
+  {
+   "term": "FX5U",
+   "meaning": "Mitsubishi iQ-F compact PLC with built-in Ethernet and analog."
+  },
+  {
+   "term": "iQ-F",
+   "meaning": "Mitsubishi name for the FX5 compact PLC family."
+  },
+  {
+   "term": "Q series",
+   "meaning": "Mitsubishi modular PLC range for medium and large machines."
+  },
+  {
+   "term": "iQ-R",
+   "meaning": "Mitsubishi's latest high-performance modular PLC range."
+  },
+  {
+   "term": "GX Works2",
+   "meaning": "Mitsubishi software for FX3, Q and L series PLCs."
+  },
+  {
+   "term": "GX Works3",
+   "meaning": "Mitsubishi software for FX5 and iQ-R PLCs."
+  }
+ ],
+ "try_today": "Read the model label of a Mitsubishi PLC (or a photo) and decode its I/O count and output type.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 57,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi FX, FX5, Q and iQ-R with GX Works2/GX Works3 setup"
+}

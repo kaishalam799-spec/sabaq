@@ -1,0 +1,105 @@
+{
+ "title": "Mitsubishi diagnostics, upload, download and backup",
+ "summary": "Read the PLC's error code, upload (read) the program safely, download (write) changes carefully, and always keep a dated backup including data values.",
+ "why_it_matters": "A lost program or recipe can stop a plant for days; a good backup brings it back in minutes.",
+ "key_points": [
+  "ERR LED on means a fault; read the error code in GX Works (Diagnostics → PLC/Module Diagnostics).",
+  "'Read from PLC' uploads the program, parameters, comments and device data to your PC.",
+  "'Write to PLC' downloads; most changes need the PLC in STOP, which stops the machine.",
+  "Back up device memory (D values) too, because recipes and settings live there."
+ ],
+ "field_example": {
+  "scenario": "A machine's PLC shows ERR after a power cut and will not run.",
+  "steps": [
+   "Connect and open PLC diagnostics; note the error code and message.",
+   "If it says battery error or memory lost, restore from the latest backup.",
+   "Replace the battery and save a new backup."
+  ]
+ },
+ "numbers": {
+  "title": "Backup schedule",
+  "working": [
+   "12 machines, monthly backup, 10 minutes each",
+   "12 × 10 = 120 minutes per month"
+  ],
+  "result": "Two hours a month protects against days of lost production."
+ },
+ "mistakes": [
+  {
+   "mistake": "Writing an old program from your laptop over a newer PLC program",
+   "fix": "Always read and compare (Verify) before writing."
+  },
+  {
+   "mistake": "Backing up only the program, not device data",
+   "fix": "Tick device memory and file registers when reading."
+  }
+ ],
+ "pro_tip": "Name backups with machine, date and reason, like PACK3_2026-12-03_before_speed_change; you will thank yourself later.",
+ "quiz": [
+  {
+   "q": "Before writing to a PLC you should first:",
+   "options": [
+    "Switch off power",
+    "Read and verify against the PLC",
+    "Delete the old program",
+    "Force all outputs"
+   ],
+   "answer": 1,
+   "why": "Verify shows differences so you do not overwrite newer work."
+  },
+  {
+   "q": "Where are recipes usually stored?",
+   "options": [
+    "Program only",
+    "Device memory (D registers)",
+    "HMI screens",
+    "Parameters only"
+   ],
+   "answer": 1,
+   "why": "Recipe numbers are data held in D registers."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ERR LED",
+   "meaning": "Front LED that lights or flashes when the PLC has an error."
+  },
+  {
+   "term": "upload",
+   "meaning": "Copying the program from the PLC to a PC (Read from PLC)."
+  },
+  {
+   "term": "download",
+   "meaning": "Sending a program from the PC to the PLC (Write to PLC)."
+  },
+  {
+   "term": "STOP",
+   "meaning": "PLC mode where the program does not run and outputs turn off."
+  },
+  {
+   "term": "device memory",
+   "meaning": "Current values of D, M and other devices."
+  },
+  {
+   "term": "Verify",
+   "meaning": "Compare the PC project with the PLC contents."
+  }
+ ],
+ "try_today": "Write a backup naming rule and list what to include for one machine.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 60,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Mitsubishi PLC",
+ "topic": "Mitsubishi diagnostics, upload/download, backup and restore"
+}

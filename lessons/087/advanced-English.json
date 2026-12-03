@@ -1,0 +1,113 @@
+{
+ "title": "Quantifying safety functions: PL, SIL and validation",
+ "summary": "Determine PLr or SIL target, then verify the design using category, MTTFD, DCavg, CCF and PFHD calculations (often in SISTEMA), and validate the implemented safety function per ISO 13849-2.",
+ "why_it_matters": "A safety function is only proven when the numbers and the validation evidence show it meets the target; audits and accident investigations check exactly this.",
+ "key_points": [
+  "ISO 13849-1:2023: PL from category (B, 1–4), MTTFD per channel, DCavg and CCF score ≥ 65 for Cat 2–4.",
+  "Use B10D for electromechanical parts: MTTFD = B10D ÷ (0.1 × nop), nop = operations per year.",
+  "PFHD ranges: PL d is 10⁻⁷ to below 10⁻⁶ per hour; PL e is 10⁻⁸ to below 10⁻⁷; SIL 2 ≈ PL d, SIL 3 ≈ PL e.",
+  "Validation (ISO 13849-2): fault injection tests, review of software, documentation of fault exclusions; repeat after changes."
+ ],
+ "field_example": {
+  "scenario": "A guard interlock with two contactors is claimed as PL d.",
+  "steps": [
+   "Calculate nop from cycles per day and the B10D of switch and contactors.",
+   "Enter blocks in SISTEMA with DC from EDM and cross-monitoring.",
+   "Confirm PL d is reached and record fault-injection test results."
+  ]
+ },
+ "numbers": {
+  "title": "MTTFD of a contactor",
+  "working": [
+   "B10D = 1,300,000; 2 operations per hour × 16 h × 250 days = 8000 ops/year",
+   "MTTFD = 1,300,000 ÷ (0.1 × 8000) = 1625 years → capped at 100 years (high)"
+  ],
+  "result": "At this duty, the contactor is not the limiting factor; high-cycle uses change that quickly."
+ },
+ "mistakes": [
+  {
+   "mistake": "Ignoring CCF measures in Cat 3/4",
+   "fix": "Score CCF (separation, diversity, EMC, environment) and reach ≥ 65 points."
+  },
+  {
+   "mistake": "Calculating PL but never fault-testing the build",
+   "fix": "Inject faults (open, short, welded contact) and document results."
+  }
+ ],
+ "pro_tip": "Keep the safety calculation, risk assessment and validation records together per machine; they are the evidence when anything happens.",
+ "quiz": [
+  {
+   "q": "MTTFD for electromechanical parts is derived from:",
+   "options": [
+    "Purchase price",
+    "B10D and operations per year",
+    "IP rating",
+    "Coil voltage"
+   ],
+   "answer": 1,
+   "why": "Wear-based reliability depends on cycles."
+  },
+  {
+   "q": "SIL 3 corresponds roughly to:",
+   "options": [
+    "PL b",
+    "PL c",
+    "PL d",
+    "PL e"
+   ],
+   "answer": 3,
+   "why": "Their PFHD ranges match."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "MTTFD",
+   "meaning": "Mean time to dangerous failure of a channel."
+  },
+  {
+   "term": "DCavg",
+   "meaning": "Average diagnostic coverage: share of dangerous faults detected."
+  },
+  {
+   "term": "CCF",
+   "meaning": "Common cause failure affecting both channels at once."
+  },
+  {
+   "term": "PFHD",
+   "meaning": "Probability of dangerous failure per hour."
+  },
+  {
+   "term": "SISTEMA",
+   "meaning": "Free IFA software for ISO 13849 calculations."
+  },
+  {
+   "term": "B10D",
+   "meaning": "Cycles until 10% of components fail dangerously."
+  },
+  {
+   "term": "fault exclusions",
+   "meaning": "Justified decisions that certain faults cannot occur."
+  },
+  {
+   "term": "ISO 13849-2",
+   "meaning": "Validation part of the ISO 13849 standard."
+  }
+ ],
+ "try_today": "Calculate MTTFD for one safety contactor from its B10D and your machine's cycles.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 87,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Safety & Standards",
+ "topic": "Machine risk assessment, ISO 13849-1 PL and IEC 62061 SIL"
+}

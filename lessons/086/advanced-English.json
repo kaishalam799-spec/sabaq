@@ -1,0 +1,113 @@
+{
+ "title": "Safety circuit architectures and safety PLC design",
+ "summary": "Design safety functions with stop categories, redundant architectures, diagnostics and EDM, and implement them in safety relays or safety PLCs with validated logic, fault exclusions and proof testing.",
+ "why_it_matters": "The architecture and diagnostics, not just certified parts, decide whether a safety function actually achieves its required performance level.",
+ "key_points": [
+  "Stop categories (IEC 60204-1): 0 immediate power removal, 1 controlled stop then removal, 2 controlled stop with power maintained.",
+  "Category 3/4 architectures: two channels, cross-monitoring and EDM; detect short circuits with test pulses (OSSD).",
+  "Series-wired dry-contact interlocks can mask faults; use individually monitored or OSSD devices for high PL.",
+  "Safety PLC: separate safety program, certified function blocks, F-I/O, PROFIsafe/CIP Safety; lock and checksum the safety program."
+ ],
+ "field_example": {
+  "scenario": "A press line E-stop must use Cat 1 stop so servo axes brake under control.",
+  "steps": [
+   "Trigger SS1 in drives on E-stop, monitored by safety PLC.",
+   "Remove torque (STO) after a timed or monitored stop.",
+   "Validate stop times and record them in the safety report."
+  ]
+ },
+ "numbers": {
+  "title": "Fault masking in series interlocks",
+  "working": [
+   "Six doors with dry-contact switches in series on one safety relay",
+   "Opening doors 1 and 2 then closing one can hide a short on another; ISO TR 24119 limits PL to about c or d"
+  ],
+  "result": "For PL e, use OSSD-coded or individually monitored switches."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using STO as the only stop for gravity-loaded axes",
+   "fix": "Add safe brake control and test brakes; STO removes holding torque."
+  },
+  {
+   "mistake": "Editing the safety program without re-validation",
+   "fix": "Treat any change as a modification requiring validation and records."
+  }
+ ],
+ "pro_tip": "Keep the safety program small and readable; complex logic belongs in the standard program, with only the safety decision in the safety task.",
+ "quiz": [
+  {
+   "q": "Stop category 1 means:",
+   "options": [
+    "Immediate power removal",
+    "Controlled stop then power removal",
+    "Power kept on",
+    "No stop"
+   ],
+   "answer": 1,
+   "why": "Cat 1 brakes under control first."
+  },
+  {
+   "q": "OSSD outputs use test pulses to:",
+   "options": [
+    "Save power",
+    "Detect cross-shorts and wiring faults",
+    "Speed up scan",
+    "Drive motors"
+   ],
+   "answer": 1,
+   "why": "Pulses reveal shorts between channels or to 24 V."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Stop categories",
+   "meaning": "IEC 60204-1 classes for how a stop removes power."
+  },
+  {
+   "term": "Category 3/4",
+   "meaning": "ISO 13849 architectures with redundancy and fault detection."
+  },
+  {
+   "term": "OSSD",
+   "meaning": "Output signal switching device: pulsed safety outputs."
+  },
+  {
+   "term": "SS1",
+   "meaning": "Safe stop 1: controlled stop followed by STO."
+  },
+  {
+   "term": "STO",
+   "meaning": "Safe torque off: removes motor torque safely."
+  },
+  {
+   "term": "F-I/O",
+   "meaning": "Siemens fail-safe I/O modules."
+  },
+  {
+   "term": "ISO TR 24119",
+   "meaning": "Report on fault masking with series-connected interlocks."
+  },
+  {
+   "term": "proof testing",
+   "meaning": "Periodic tests that reveal hidden faults in safety functions."
+  }
+ ],
+ "try_today": "List the stop category and architecture of every safety function on one machine.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 86,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Safety & Standards",
+ "topic": "Emergency stop circuits, safety relays, guard interlocking and safety PLCs"
+}

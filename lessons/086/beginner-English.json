@@ -1,0 +1,105 @@
+{
+ "title": "E-stops, safety relays, guard interlocks and safety PLCs",
+ "summary": "Emergency stops and guard switches are wired through safety relays or a safety PLC, which check the circuit twice and cut power to dangerous motion.",
+ "why_it_matters": "These circuits protect people's lives; a normal PLC or HMI button must never replace them.",
+ "key_points": [
+  "E-stop buttons have NC contacts that open when pressed, and latch until twisted or pulled to release.",
+  "A safety relay monitors two channels; if one fails or they disagree, it will not reset.",
+  "Guard interlock switches stop the machine when a door opens; coded switches resist cheating.",
+  "A safety PLC does the same job for many devices, with certified safety logic."
+ ],
+ "field_example": {
+  "scenario": "A machine will not reset after the E-stop is released.",
+  "steps": [
+   "Check all E-stops in the circuit are released.",
+   "Look at the safety relay LEDs: which channel is open?",
+   "Check the reset button and contactor feedback (EDM) loop."
+  ]
+ },
+ "numbers": {
+  "title": "Two-channel check",
+  "working": [
+   "Channel 1 closed, channel 2 open → mismatch",
+   "Safety relay sees a fault and blocks reset"
+  ],
+  "result": "This is how a stuck or broken contact is caught before it becomes dangerous."
+ },
+ "mistakes": [
+  {
+   "mistake": "Wiring the E-stop only into a normal PLC input",
+   "fix": "E-stop must act through a safety relay or safety PLC."
+  },
+  {
+   "mistake": "Bridging a guard switch with a wire",
+   "fix": "Never bypass; repair or replace the switch."
+  }
+ ],
+ "pro_tip": "Test every E-stop and guard switch on a schedule and record it; a safety device that is never tested may already be failed.",
+ "quiz": [
+  {
+   "q": "Why do safety relays use two channels?",
+   "options": [
+    "Double speed",
+    "Detect a single fault",
+    "Save wiring",
+    "Use less power"
+   ],
+   "answer": 1,
+   "why": "A disagreement shows one channel has failed."
+  },
+  {
+   "q": "An E-stop contact is normally:",
+   "options": [
+    "Open (NO)",
+    "Closed (NC)",
+    "Analog",
+    "Not wired"
+   ],
+   "answer": 1,
+   "why": "NC opens when pressed and also on wire break."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Emergency stops",
+   "meaning": "Red mushroom buttons that stop a machine in an emergency."
+  },
+  {
+   "term": "safety relays",
+   "meaning": "Certified relays that monitor safety circuits and cut power safely."
+  },
+  {
+   "term": "safety PLC",
+   "meaning": "PLC certified for safety functions with redundant processors."
+  },
+  {
+   "term": "Guard interlock",
+   "meaning": "Switch that stops hazardous motion when a guard opens."
+  },
+  {
+   "term": "coded switches",
+   "meaning": "Interlock switches that work only with their matching actuator."
+  },
+  {
+   "term": "EDM",
+   "meaning": "External device monitoring: checking contactor feedback before reset."
+  }
+ ],
+ "try_today": "Find an E-stop on a machine and trace which safety relay or safety PLC it goes to.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 86,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Safety & Standards",
+ "topic": "Emergency stop circuits, safety relays, guard interlocking and safety PLCs"
+}

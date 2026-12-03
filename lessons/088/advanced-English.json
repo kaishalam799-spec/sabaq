@@ -1,0 +1,109 @@
+{
+ "title": "Structured commissioning, FAT/SAT protocols and handover",
+ "summary": "Run commissioning as a controlled process: verification of installation, pre-commissioning dead/live tests, functional and safety validation, FAT/SAT protocols with defined acceptance criteria, punch lists and complete handover documentation.",
+ "why_it_matters": "Clear protocols prevent disputes, ensure safety functions are proven and make the plant maintainable from day one.",
+ "key_points": [
+  "Per IEC 60204-1 clause 18: protective bonding continuity, insulation resistance (≥ 1 MΩ at 500 V DC), voltage tests where required, residual voltage and functional tests.",
+  "FAT protocol: scope, test cases tied to the functional spec, simulated I/O where needed, pass/fail criteria and signatures.",
+  "SAT adds integration with site utilities, upstream/downstream equipment, performance run (e.g. 72 h at rated output, OEE target).",
+  "Handover pack: as-built drawings, I/O list, program backups, parameter lists, safety validation report, spares and training records."
+ ],
+ "field_example": {
+  "scenario": "A line SAT fails the 72-hour run on availability.",
+  "steps": [
+   "Classify all stops by cause from the event log.",
+   "Separate vendor-caused from site-caused stops per the agreed rules.",
+   "Close punch-list items and repeat the run."
+  ]
+ },
+ "numbers": {
+  "title": "Performance run acceptance",
+  "working": [
+   "72 h run; agreed availability ≥ 95%",
+   "Vendor-caused downtime 4.5 h → availability = (72 − 4.5) ÷ 72 = 93.75%"
+  ],
+  "result": "Below 95%: SAT not passed; fix and rerun per contract."
+ },
+ "mistakes": [
+  {
+   "mistake": "FAT test cases written after the machine is built",
+   "fix": "Write them from the functional spec before build and agree early."
+  },
+  {
+   "mistake": "Handover without final program backups",
+   "fix": "Archive verified final versions and record checksums."
+  }
+ ],
+ "pro_tip": "Run a 'cold commissioning' with simulated I/O at FAT; every logic bug fixed there costs a fraction of fixing it on site.",
+ "quiz": [
+  {
+   "q": "Typical minimum insulation resistance per IEC 60204-1:",
+   "options": [
+    "0.1 MΩ",
+    "1 MΩ",
+    "100 MΩ",
+    "1 GΩ"
+   ],
+   "answer": 1,
+   "why": "Not less than 1 MΩ at 500 V DC."
+  },
+  {
+   "q": "A punch list is:",
+   "options": [
+    "Cable type",
+    "List of open defects to close before acceptance",
+    "Program file",
+    "Safety relay"
+   ],
+   "answer": 1,
+   "why": "It tracks remaining items to fix."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "pre-commissioning",
+   "meaning": "Checks and tests before the system is energised and run."
+  },
+  {
+   "term": "protective bonding",
+   "meaning": "Connections of exposed metal parts to the protective earth."
+  },
+  {
+   "term": "functional spec",
+   "meaning": "Document describing exactly how the system should work."
+  },
+  {
+   "term": "performance run",
+   "meaning": "Extended production run to prove output and availability."
+  },
+  {
+   "term": "punch lists",
+   "meaning": "Lists of outstanding defects and tasks."
+  },
+  {
+   "term": "as-built drawings",
+   "meaning": "Drawings updated to match what was actually installed."
+  },
+  {
+   "term": "cold commissioning",
+   "meaning": "Testing control logic without live process, often with simulation."
+  }
+ ],
+ "try_today": "Draft five FAT test cases from one paragraph of a machine's functional description.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 88,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Commissioning",
+ "topic": "Panel commissioning tests, FAT and SAT"
+}

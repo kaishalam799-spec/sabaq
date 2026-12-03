@@ -1,0 +1,117 @@
+{
+ "title": "ROS 2 architecture for production robots",
+ "summary": "Build production ROS 2 systems on DDS QoS, lifecycle nodes, composition, TF2 frames and Nav2, with ros2_control for hardware, and bridge safely to PLCs and fleet systems.",
+ "why_it_matters": "Research-grade ROS setups fail in factories; production needs deterministic startup, correct QoS, monitoring and a clean boundary to safety and PLC systems.",
+ "key_points": [
+  "DDS QoS: reliable vs best-effort, history depth, durability; sensor data usually best-effort, commands and maps reliable/transient-local.",
+  "Lifecycle (managed) nodes give controlled configure/activate/deactivate; composition runs nodes in one process to cut latency.",
+  "TF2 maintains frames map → odom → base_link → sensors; wrong static transforms break perception and planning.",
+  "ros2_control abstracts hardware interfaces; safety stays in certified hardware/PLC, ROS commands only within safety envelopes."
+ ],
+ "field_example": {
+  "scenario": "A robot's Nav2 stack works in the lab but drops maps and goals on the factory Wi-Fi.",
+  "steps": [
+   "Check QoS: map topic should be reliable and transient-local.",
+   "Configure DDS discovery (e.g. discovery server) instead of multicast over Wi-Fi.",
+   "Keep heavy topics (point clouds) on the robot, send only summaries off-board."
+  ]
+ },
+ "numbers": {
+  "title": "Point cloud bandwidth",
+  "working": [
+   "3D LiDAR 300,000 points/s × 16 bytes = 4.8 MB/s ≈ 38 Mbit/s",
+   "Two such sensors streamed over Wi-Fi ≈ 77 Mbit/s"
+  ],
+  "result": "Process point clouds on-board; stream only downsampled data or results."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using ROS nodes as the safety function",
+   "fix": "Keep E-stop and protective stops in certified safety hardware."
+  },
+  {
+   "mistake": "QoS mismatch between publisher and subscriber",
+   "fix": "Check with ros2 topic info -v and align reliability and durability."
+  }
+ ],
+ "pro_tip": "Treat ROS packages like PLC code: pin versions, containerise builds and keep launch and parameter files in version control.",
+ "quiz": [
+  {
+   "q": "Which QoS suits a map that late subscribers must receive?",
+   "options": [
+    "Best-effort, volatile",
+    "Reliable, transient-local",
+    "Best-effort, keep last 1",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Transient-local keeps the last message for late joiners."
+  },
+  {
+   "q": "Standard frame chain for a mobile robot:",
+   "options": [
+    "base_link → map → odom",
+    "map → odom → base_link",
+    "odom → laser → map",
+    "map → laser → odom"
+   ],
+   "answer": 1,
+   "why": "REP 105 defines map → odom → base_link."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "DDS",
+   "meaning": "Data Distribution Service: the middleware under ROS 2."
+  },
+  {
+   "term": "QoS",
+   "meaning": "Quality of service settings for message delivery."
+  },
+  {
+   "term": "Lifecycle",
+   "meaning": "ROS 2 managed node states: unconfigured, inactive, active, finalized."
+  },
+  {
+   "term": "composition",
+   "meaning": "Running several nodes in one process for efficiency."
+  },
+  {
+   "term": "TF2",
+   "meaning": "ROS 2 library tracking coordinate frames over time."
+  },
+  {
+   "term": "Nav2",
+   "meaning": "ROS 2 navigation stack."
+  },
+  {
+   "term": "ros2_control",
+   "meaning": "Framework linking controllers to robot hardware."
+  },
+  {
+   "term": "transient-local",
+   "meaning": "QoS durability that keeps recent messages for late subscribers."
+  },
+  {
+   "term": "REP 105",
+   "meaning": "ROS convention for mobile robot coordinate frames."
+  }
+ ],
+ "try_today": "Sketch the TF tree for a mobile robot with LiDAR, camera and IMU.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 85,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "ROS 2 basics for autonomous robots"
+}

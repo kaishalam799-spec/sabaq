@@ -1,0 +1,109 @@
+{
+ "title": "Machine risk assessment, PL and SIL",
+ "summary": "A risk assessment finds every hazard on a machine and decides how much protection is needed, expressed as a Performance Level (PL) in ISO 13849-1 or a SIL in IEC 62061.",
+ "why_it_matters": "Without a risk assessment you cannot know whether a safety circuit is good enough, and the law in many countries requires one.",
+ "key_points": [
+  "ISO 12100: identify hazards, estimate risk, reduce risk by design, guarding, then information and training.",
+  "Risk graph uses severity (S), frequency of exposure (F) and possibility of avoidance (P) to give a required PL (PLr).",
+  "PL goes from a (lowest) to e (highest); SIL 1 to 3 in IEC 62061 cover similar ground.",
+  "The finished safety function must reach a PL equal to or higher than PLr."
+ ],
+ "field_example": {
+  "scenario": "Operators reach into a press to remove parts several times an hour.",
+  "steps": [
+   "Severity: serious injury (S2); frequent exposure (F2); hard to avoid (P2).",
+   "Risk graph gives PLr = e.",
+   "Use a Type 4 light curtain and a safety PLC designed for PL e."
+  ]
+ },
+ "numbers": {
+  "title": "Reading the risk graph",
+  "working": [
+   "S1 (minor injury), F2 (frequent), P1 (avoidable)",
+   "Risk graph result: PLr = b"
+  ],
+  "result": "A minor hazard needs a simpler safety function than the press case (PL e)."
+ },
+ "mistakes": [
+  {
+   "mistake": "Choosing safety parts before doing the risk assessment",
+   "fix": "Assess first, then design to the required PL."
+  },
+  {
+   "mistake": "Assessing only normal operation",
+   "fix": "Include setup, cleaning, maintenance and fault finding."
+  }
+ ],
+ "pro_tip": "Walk the machine with operators and maintenance staff during the assessment; they know the hazards designers miss.",
+ "quiz": [
+  {
+   "q": "Highest Performance Level in ISO 13849-1:",
+   "options": [
+    "a",
+    "c",
+    "e",
+    "SIL 4"
+   ],
+   "answer": 2,
+   "why": "PL ranges from a to e."
+  },
+  {
+   "q": "Which standard gives the general risk assessment method?",
+   "options": [
+    "ISO 12100",
+    "IEC 61131-3",
+    "ISO 9001",
+    "IEC 60947"
+   ],
+   "answer": 0,
+   "why": "ISO 12100 covers risk assessment and reduction."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "risk assessment",
+   "meaning": "Process of finding hazards and judging how much protection is needed."
+  },
+  {
+   "term": "Performance Level",
+   "meaning": "ISO 13849-1 measure (a–e) of a safety function's reliability."
+  },
+  {
+   "term": "ISO 13849-1",
+   "meaning": "Standard for safety-related parts of machine control systems."
+  },
+  {
+   "term": "SIL",
+   "meaning": "Safety integrity level (1–3 for machinery) in IEC 62061."
+  },
+  {
+   "term": "IEC 62061",
+   "meaning": "Machinery safety standard for safety-related control systems."
+  },
+  {
+   "term": "ISO 12100",
+   "meaning": "Basic standard for machine risk assessment and reduction."
+  },
+  {
+   "term": "PLr",
+   "meaning": "Required performance level from the risk assessment."
+  }
+ ],
+ "try_today": "Pick one hazard on a machine and estimate S, F and P for it.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 87,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Safety & Standards",
+ "topic": "Machine risk assessment, ISO 13849-1 PL and IEC 62061 SIL"
+}

@@ -1,0 +1,117 @@
+{
+ "title": "प्रोडक्शन रोबोट के लिए ROS 2 आर्किटेक्चर",
+ "summary": "प्रोडक्शन ROS 2 सिस्टम DDS QoS, Lifecycle nodes, composition, TF2 फ़्रेम और Nav2 पर, हार्डवेयर के लिए ros2_control के साथ बनाएँ, और PLC व फ़्लीट सिस्टम से सुरक्षित जोड़ें।",
+ "why_it_matters": "रिसर्च वाले ROS सेटअप फ़ैक्ट्री में फ़ेल होते हैं; प्रोडक्शन को तय स्टार्टअप, सही QoS, निगरानी और सेफ़्टी व PLC से साफ़ सीमा चाहिए।",
+ "key_points": [
+  "DDS QoS: reliable बनाम best-effort, हिस्ट्री गहराई, ड्यूरेबिलिटी; सेंसर डेटा आमतौर पर best-effort, कमांड और नक्शे reliable/transient-local।",
+  "Lifecycle (managed) nodes नियंत्रित configure/activate/deactivate देते हैं; composition nodes को एक प्रोसेस में चलाकर देरी घटाता है।",
+  "TF2 फ़्रेम map → odom → base_link → सेंसर रखता है; गलत स्टैटिक ट्रांसफ़ॉर्म पर्सेप्शन और प्लानिंग तोड़ते हैं।",
+  "ros2_control हार्डवेयर इंटरफ़ेस अलग करता है; सेफ़्टी प्रमाणित हार्डवेयर/PLC में रहे, ROS सिर्फ़ सेफ़्टी सीमा के अंदर कमांड दे।"
+ ],
+ "field_example": {
+  "scenario": "रोबोट का Nav2 स्टैक लैब में चलता है पर फ़ैक्ट्री Wi-Fi पर नक्शे और लक्ष्य गिरा देता है।",
+  "steps": [
+   "QoS जाँचें: map topic reliable और transient-local हो।",
+   "Wi-Fi पर मल्टीकास्ट की जगह DDS डिस्कवरी (जैसे डिस्कवरी सर्वर) कॉन्फ़िगर करें।",
+   "भारी topics (पॉइंट क्लाउड) रोबोट पर रखें, बाहर सिर्फ़ सार भेजें।"
+  ]
+ },
+ "numbers": {
+  "title": "पॉइंट क्लाउड बैंडविड्थ",
+  "working": [
+   "3D LiDAR 3,00,000 पॉइंट/s × 16 बाइट = 4.8 MB/s ≈ 38 Mbit/s",
+   "ऐसे दो सेंसर Wi-Fi पर ≈ 77 Mbit/s"
+  ],
+  "result": "पॉइंट क्लाउड रोबोट पर प्रोसेस करें; सिर्फ़ घटा डेटा या नतीजे भेजें।"
+ },
+ "mistakes": [
+  {
+   "mistake": "ROS nodes को सेफ़्टी फ़ंक्शन बनाना",
+   "fix": "E-stop और सुरक्षात्मक स्टॉप प्रमाणित सेफ़्टी हार्डवेयर में रखें।"
+  },
+  {
+   "mistake": "पब्लिशर और सब्सक्राइबर में QoS मेल न खाना",
+   "fix": "ros2 topic info -v से जाँचें और reliability व durability मिलाएँ।"
+  }
+ ],
+ "pro_tip": "ROS पैकेज को PLC कोड जैसा मानें: वर्ज़न पिन करें, बिल्ड कंटेनर में करें, और लॉन्च व पैरामीटर फ़ाइलें वर्ज़न कंट्रोल में रखें।",
+ "quiz": [
+  {
+   "q": "देर से जुड़े सब्सक्राइबर को भी मिलने वाले नक्शे के लिए QoS?",
+   "options": [
+    "Best-effort, volatile",
+    "Reliable, transient-local",
+    "Best-effort, keep last 1",
+    "कोई नहीं"
+   ],
+   "answer": 1,
+   "why": "Transient-local देर से आने वालों के लिए आखिरी मैसेज रखता है।"
+  },
+  {
+   "q": "मोबाइल रोबोट की मानक फ़्रेम श्रृंखला:",
+   "options": [
+    "base_link → map → odom",
+    "map → odom → base_link",
+    "odom → laser → map",
+    "map → laser → odom"
+   ],
+   "answer": 1,
+   "why": "REP 105 map → odom → base_link तय करता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "DDS",
+   "meaning": "Data Distribution Service: ROS 2 के नीचे का मिडलवेयर।"
+  },
+  {
+   "term": "QoS",
+   "meaning": "मैसेज डिलीवरी की quality of service सेटिंग।"
+  },
+  {
+   "term": "Lifecycle",
+   "meaning": "ROS 2 managed node स्टेट: unconfigured, inactive, active, finalized।"
+  },
+  {
+   "term": "composition",
+   "meaning": "कुशलता के लिए कई nodes एक प्रोसेस में चलाना।"
+  },
+  {
+   "term": "TF2",
+   "meaning": "समय के साथ निर्देशांक फ़्रेम ट्रैक करने वाली ROS 2 लाइब्रेरी।"
+  },
+  {
+   "term": "Nav2",
+   "meaning": "ROS 2 नेविगेशन स्टैक।"
+  },
+  {
+   "term": "ros2_control",
+   "meaning": "कंट्रोलर को रोबोट हार्डवेयर से जोड़ने वाला फ़्रेमवर्क।"
+  },
+  {
+   "term": "transient-local",
+   "meaning": "देर से आए सब्सक्राइबर के लिए हाल के मैसेज रखने वाली QoS ड्यूरेबिलिटी।"
+  },
+  {
+   "term": "REP 105",
+   "meaning": "मोबाइल रोबोट निर्देशांक फ़्रेम की ROS परंपरा।"
+  }
+ ],
+ "try_today": "LiDAR, कैमरा और IMU वाले मोबाइल रोबोट का TF ट्री स्केच करें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 85,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Autonomous Systems",
+ "topic": "ROS 2 basics for autonomous robots"
+}

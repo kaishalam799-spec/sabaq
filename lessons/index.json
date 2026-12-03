@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:25+05:30",
+ "updated": "2026-12-03T08:29+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -3057,6 +3057,134 @@
      "lang": "Hindi",
      "title": "पाथ प्लानिंग और बाधा से बचाव",
      "file": "lessons/084/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 85,
+   "of": 90,
+   "track": "Autonomous Systems",
+   "topic": "ROS 2 basics for autonomous robots",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "ROS 2 architecture for production robots",
+     "file": "lessons/085/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "प्रोडक्शन रोबोट के लिए ROS 2 आर्किटेक्चर",
+     "file": "lessons/085/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "ROS 2 basics for autonomous robots",
+     "file": "lessons/085/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "ऑटोनॉमस रोबोट के लिए ROS 2 की शुरुआत",
+     "file": "lessons/085/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 86,
+   "of": 90,
+   "track": "Safety & Standards",
+   "topic": "Emergency stop circuits, safety relays, guard interlocking and safety PLCs",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Safety circuit architectures and safety PLC design",
+     "file": "lessons/086/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "सेफ़्टी सर्किट आर्किटेक्चर और सेफ़्टी PLC डिज़ाइन",
+     "file": "lessons/086/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "E-stops, safety relays, guard interlocks and safety PLCs",
+     "file": "lessons/086/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "E-stop, सेफ़्टी रिले, गार्ड इंटरलॉक और सेफ़्टी PLC",
+     "file": "lessons/086/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 87,
+   "of": 90,
+   "track": "Safety & Standards",
+   "topic": "Machine risk assessment, ISO 13849-1 PL and IEC 62061 SIL",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Quantifying safety functions: PL, SIL and validation",
+     "file": "lessons/087/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "सेफ़्टी फ़ंक्शन का परिमाण: PL, SIL और वैलिडेशन",
+     "file": "lessons/087/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Machine risk assessment, PL and SIL",
+     "file": "lessons/087/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "मशीन रिस्क असेसमेंट, PL और SIL",
+     "file": "lessons/087/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 88,
+   "of": 90,
+   "track": "Commissioning",
+   "topic": "Panel commissioning tests, FAT and SAT",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Structured commissioning, FAT/SAT protocols and handover",
+     "file": "lessons/088/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "व्यवस्थित कमीशनिंग, FAT/SAT प्रोटोकॉल और हैंडओवर",
+     "file": "lessons/088/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Panel commissioning tests, FAT and SAT",
+     "file": "lessons/088/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "पैनल कमीशनिंग टेस्ट, FAT और SAT",
+     "file": "lessons/088/beginner-Hindi.json"
     }
    ]
   }

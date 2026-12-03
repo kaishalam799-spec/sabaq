@@ -9,6 +9,11 @@
   "meaning": "ट्रांसफ़ॉर्मर का impedance प्रतिशत में। यही ट्रांसफ़ॉर्मर का अधिकतम फ़ॉल्ट करंट तय करता है।",
   "lesson": 20
  },
+ "/cmd_vel": {
+  "term": "/cmd_vel",
+  "meaning": "मोबाइल बेस को स्पीड कमांड ले जाने वाला आम topic।",
+  "lesson": 85
+ },
  "0-10 v": {
   "term": "0-10 V",
   "meaning": "स्पीड कमांड के लिए आम एनालॉग वोल्टेज रेंज।",
@@ -148,6 +153,11 @@
   "term": "action qualifiers",
   "meaning": "SFC के अक्षर जो तय करते हैं एक्शन कैसे और कब चले।",
   "lesson": 55
+ },
+ "actions": {
+  "term": "actions",
+  "meaning": "फ़ीडबैक और नतीजे वाले लंबे लक्ष्य।",
+  "lesson": 85
  },
  "active front end": {
   "term": "Active front end",
@@ -314,6 +324,11 @@
   "meaning": "कमिशनिंग के बाद असल में लगी चीज़ों से मेल खाने वाला ड्रॉइंग रिविज़न।",
   "lesson": 21
  },
+ "as-built drawings": {
+  "term": "as-built drawings",
+  "meaning": "असल में लगे सिस्टम से मिलाकर अपडेट ड्रॉइंग।",
+  "lesson": 88
+ },
  "assured operating distance": {
   "term": "assured operating distance",
   "meaning": "दूरी जहाँ टॉलरेंस और तापमान के बावजूद सेंसर स्विच होने की गारंटी है।",
@@ -368,6 +383,11 @@
   "term": "averaging",
   "meaning": "रीडिंग स्मूद करने के लिए कई सैंपल का औसत।",
   "lesson": 59
+ },
+ "b10d": {
+  "term": "B10D",
+  "meaning": "साइकिल जिन पर 10% पुर्ज़े ख़तरनाक रूप से फ़ेल हों।",
+  "lesson": 87
  },
  "back emf": {
   "term": "back EMF",
@@ -729,6 +749,11 @@
   "meaning": "पैनल और फ़िक्स्ड उपकरण जैसे डिस्ट्रीब्यूशन-लेवल माप के लिए मीटर की सुरक्षा कैटेगरी।",
   "lesson": 8
  },
+ "category 3/4": {
+  "term": "Category 3/4",
+  "meaning": "रिडंडेंसी और फ़ॉल्ट पहचान वाले ISO 13849 आर्किटेक्चर।",
+  "lesson": 86
+ },
  "cathode": {
   "term": "cathode",
   "meaning": "Diode का धारी वाला हिस्सा, जहाँ से चलते समय करंट बाहर निकलता है।",
@@ -753,6 +778,11 @@
   "term": "CC-Link IE TSN",
   "meaning": "डिटरमिनिस्टिक ट्रैफ़िक के लिए time-sensitive networking वाला CC-Link Ethernet।",
   "lesson": 57
+ },
+ "ccf": {
+  "term": "CCF",
+  "meaning": "दोनों चैनल एक साथ प्रभावित करने वाला common cause failure।",
+  "lesson": 87
  },
  "ce marking": {
   "term": "CE marking",
@@ -884,6 +914,11 @@
   "meaning": "लोगों के पास काम करने को बने कोलैबोरेटिव रोबोट।",
   "lesson": 74
  },
+ "coded switches": {
+  "term": "coded switches",
+  "meaning": "सिर्फ़ अपने मेल वाले एक्चुएटर से चलने वाले इंटरलॉक स्विच।",
+  "lesson": 86
+ },
  "codesys": {
   "term": "CODESYS",
   "meaning": "IEC 61131-3 PLC प्रोग्रामिंग वातावरण, जो Raspberry Pi समेत कई हार्डवेयर पर चलता है।",
@@ -904,10 +939,20 @@
   "meaning": "लैडर सिंबल जो बिट लिखते हैं, आमतौर पर rung के दाईं ओर।",
   "lesson": 49
  },
+ "cold commissioning": {
+  "term": "cold commissioning",
+  "meaning": "बिना लाइव प्रोसेस, अक्सर सिमुलेशन से कंट्रोल लॉजिक टेस्ट करना।",
+  "lesson": 88
+ },
  "cold-junction compensation": {
   "term": "cold-junction compensation",
   "meaning": "थर्मोकपल के टर्मिनल कनेक्शन के तापमान की भरपाई।",
   "lesson": 37
+ },
+ "commissioning": {
+  "term": "commissioning",
+  "meaning": "नए सिस्टम को टेस्ट करके चालू करना ताकि डिज़ाइन जैसा चले।",
+  "lesson": 88
  },
  "common dc bus": {
   "term": "common DC bus",
@@ -948,6 +993,11 @@
   "term": "compliance units",
   "meaning": "डालते समय छोटी गड़बड़ सीध सहने वाले उपकरण।",
   "lesson": 78
+ },
+ "composition": {
+  "term": "composition",
+  "meaning": "कुशलता के लिए कई nodes एक प्रोसेस में चलाना।",
+  "lesson": 85
  },
  "configurations": {
   "term": "configurations",
@@ -1184,10 +1234,20 @@
   "meaning": "Rectification के बाद DC सप्लाई पर बचा छोटा AC उतार-चढ़ाव। ज़्यादा ripple एनालॉग सिग्नल और इलेक्ट्रॉनिक्स को परेशान करता है।",
   "lesson": 3
  },
+ "dcavg": {
+  "term": "DCavg",
+  "meaning": "औसत डायग्नोस्टिक कवरेज: पकड़े गए ख़तरनाक फ़ॉल्ट का हिस्सा।",
+  "lesson": 87
+ },
  "dcs": {
   "term": "DCS",
   "meaning": "पोज़िशन और स्पीड निगरानी के लिए FANUC Dual Check Safety।",
   "lesson": 79
+ },
+ "dds": {
+  "term": "DDS",
+  "meaning": "Data Distribution Service: ROS 2 के नीचे का मिडलवेयर।",
+  "lesson": 85
  },
  "de-energize-to-stop": {
   "term": "de-energize-to-stop",
@@ -1459,6 +1519,11 @@
   "meaning": "वह स्कैन पकड़ना जिसमें सिग्नल 0 से 1 या 1 से 0 होता है।",
   "lesson": 49
  },
+ "edm": {
+  "term": "EDM",
+  "meaning": "External device monitoring: रीसेट से पहले कॉन्टैक्टर फ़ीडबैक जाँचना।",
+  "lesson": 86
+ },
  "ekf/ukf": {
   "term": "EKF/UKF",
   "meaning": "नॉनलीनियर स्टेट अनुमान के लिए extended और unscented Kalman फ़िल्टर।",
@@ -1513,6 +1578,11 @@
   "term": "EMC filter",
   "meaning": "अक्सर VFD में लगा फ़िल्टर, जो सप्लाई नेटवर्क में वापस जाने वाला नॉइज़ घटाता है।",
   "lesson": 17
+ },
+ "emergency stops": {
+  "term": "Emergency stops",
+  "meaning": "आपात स्थिति में मशीन रोकने वाले लाल मशरूम बटन।",
+  "lesson": 86
  },
  "emi": {
   "term": "EMI",
@@ -1679,6 +1749,11 @@
   "meaning": "रोबोट के सापेक्ष सेंसर की पोज़िशन और ओरिएंटेशन।",
   "lesson": 82
  },
+ "f-i/o": {
+  "term": "F-I/O",
+  "meaning": "Siemens फ़ेल-सेफ़ I/O मॉड्यूल।",
+  "lesson": 86
+ },
  "fa transparent": {
   "term": "FA transparent",
   "meaning": "प्रोग्रामिंग ट्रैफ़िक को PLC तक पहुँचाने वाला GOT फ़ीचर।",
@@ -1693,6 +1768,11 @@
   "term": "factor-graph",
   "meaning": "कई बाधाओं से पोज़ का अनुमान लगाने वाला ग्राफ़ ऑप्टिमाइज़ेशन तरीका।",
   "lesson": 82
+ },
+ "factory acceptance test": {
+  "term": "Factory Acceptance Test",
+  "meaning": "बनाने वाले के यहाँ ग्राहक का उपकरण टेस्ट।",
+  "lesson": 88
  },
  "factory i/o": {
   "term": "Factory I/O",
@@ -1736,13 +1816,18 @@
  },
  "fat": {
   "term": "FAT",
-  "meaning": "Factory Acceptance Test: शिपमेंट से पहले बिल्डर की जगह पर मशीन की जाँच।",
-  "lesson": 22
+  "meaning": "Factory Acceptance Test का छोटा नाम।",
+  "lesson": 88
  },
  "fault codes": {
   "term": "fault codes",
   "meaning": "ड्राइव के छोटे कोड जो ट्रिप की वजह बताते हैं।",
   "lesson": 44
+ },
+ "fault exclusions": {
+  "term": "fault exclusions",
+  "meaning": "उचित ठहराए फ़ैसले कि कुछ फ़ॉल्ट नहीं हो सकते।",
+  "lesson": 87
  },
  "fault levels": {
   "term": "fault levels",
@@ -1979,6 +2064,11 @@
   "meaning": "जुड़े फ़ंक्शन बॉक्स वाली ग्राफ़िकल भाषा।",
   "lesson": 55
  },
+ "functional spec": {
+  "term": "functional spec",
+  "meaning": "सिस्टम ठीक कैसे काम करे, बताने वाला दस्तावेज़।",
+  "lesson": 88
+ },
  "fuse": {
   "term": "fuse",
   "meaning": "पतले एलिमेंट वाला डिवाइस जो ज़्यादा करंट पर पिघलकर सर्किट तोड़ देता है। चलने के बाद इसे बदलना पड़ता है।",
@@ -2063,6 +2153,11 @@
   "term": "GT Designer3",
   "meaning": "GOT स्क्रीन बनाने का Mitsubishi सॉफ़्टवेयर।",
   "lesson": 66
+ },
+ "guard interlock": {
+  "term": "Guard interlock",
+  "meaning": "गार्ड खुलने पर ख़तरनाक गति रोकने वाला स्विच।",
+  "lesson": 86
  },
  "gx simulator": {
   "term": "GX Simulator",
@@ -2323,6 +2418,11 @@
   "term": "IEC 61439",
   "meaning": "लो-वोल्टेज स्विचगियर और कंट्रोलगियर असेंबली का स्टैंडर्ड, तापमान वृद्धि जाँच सहित।",
   "lesson": 21
+ },
+ "iec 62061": {
+  "term": "IEC 62061",
+  "meaning": "सेफ़्टी कंट्रोल सिस्टम का मशीनरी सुरक्षा मानक।",
+  "lesson": 87
  },
  "iec 62443": {
   "term": "IEC 62443",
@@ -2634,10 +2734,25 @@
   "meaning": "इंडस्ट्रियल रोबोट और रोबोट सिस्टम का सुरक्षा मानक।",
   "lesson": 80
  },
+ "iso 12100": {
+  "term": "ISO 12100",
+  "meaning": "मशीन रिस्क असेसमेंट और कमी का मूल मानक।",
+  "lesson": 87
+ },
  "iso 13849": {
   "term": "ISO 13849",
   "meaning": "मशीन कंट्रोल सिस्टम के सुरक्षा हिस्सों का मानक।",
   "lesson": 52
+ },
+ "iso 13849-1": {
+  "term": "ISO 13849-1",
+  "meaning": "मशीन कंट्रोल सिस्टम के सेफ़्टी हिस्सों का मानक।",
+  "lesson": 87
+ },
+ "iso 13849-2": {
+  "term": "ISO 13849-2",
+  "meaning": "ISO 13849 मानक का वैलिडेशन भाग।",
+  "lesson": 87
  },
  "iso 13855": {
   "term": "ISO 13855",
@@ -2648,6 +2763,11 @@
   "term": "ISO 3691-4",
   "meaning": "ड्राइवरलेस इंडस्ट्रियल ट्रक का सेफ़्टी मानक।",
   "lesson": 81
+ },
+ "iso tr 24119": {
+  "term": "ISO TR 24119",
+  "meaning": "सीरीज़ इंटरलॉक में फ़ॉल्ट छिपने पर रिपोर्ट।",
+  "lesson": 86
  },
  "iso/iec 15416": {
   "term": "ISO/IEC 15416",
@@ -2808,6 +2928,11 @@
   "term": "LiDAR",
   "meaning": "चारों ओर दूरी मापने वाला लेज़र सेंसर।",
   "lesson": 81
+ },
+ "lifecycle": {
+  "term": "Lifecycle",
+  "meaning": "ROS 2 managed node स्टेट: unconfigured, inactive, active, finalized।",
+  "lesson": 85
  },
  "lifelong mapping": {
   "term": "lifelong mapping",
@@ -3134,6 +3259,11 @@
   "meaning": "Maximum Torque Per Ampere: प्रति करंट सबसे ज़्यादा टॉर्क के लिए id और iq चुनना।",
   "lesson": 32
  },
+ "mttfd": {
+  "term": "MTTFD",
+  "meaning": "किसी चैनल का ख़तरनाक फ़ेल्योर तक औसत समय।",
+  "lesson": 87
+ },
  "multi-cpu": {
   "term": "multi-CPU",
   "meaning": "एक बेस और डेटा साझा करने वाले कई CPU मॉड्यूल।",
@@ -3174,6 +3304,11 @@
   "meaning": "नेटवर्क एड्रेस ट्रांसलेशन, अंदरूनी एड्रेस को बाहरी से जोड़ना।",
   "lesson": 61
  },
+ "nav2": {
+  "term": "Nav2",
+  "meaning": "ROS 2 नेविगेशन स्टैक।",
+  "lesson": 85
+ },
  "nc": {
   "term": "NC",
   "meaning": "Normally closed: आराम में बंद कॉन्टैक्ट, जो डिवाइस चलने पर खुलता है।",
@@ -3213,6 +3348,11 @@
   "term": "NO/NC",
   "meaning": "Normally Open या Normally Closed: कुछ डिटेक्ट न होने पर आउटपुट OFF रहता है या ON। बदले जाने वाले सेंसर का फ़ंक्शन भी यही होना चाहिए।",
   "lesson": 36
+ },
+ "nodes": {
+  "term": "nodes",
+  "meaning": "ROS में अलग प्रोग्राम जो हर एक एक काम करता है।",
+  "lesson": 85
  },
  "normally closed": {
   "term": "normally closed",
@@ -3354,6 +3494,11 @@
   "meaning": "वैल्यू का सेटपॉइंट के ऊपर-नीचे बार-बार झूलना।",
   "lesson": 71
  },
+ "ossd": {
+  "term": "OSSD",
+  "meaning": "Output signal switching device: पल्स वाले सेफ़्टी आउटपुट।",
+  "lesson": 86
+ },
  "ota": {
   "term": "OTA",
   "meaning": "नेटवर्क से Over-The-Air firmware अपडेट। इंडस्ट्रियल डिवाइस में यह signed और fail-safe होना चाहिए।",
@@ -3459,10 +3604,25 @@
   "meaning": "असली स्पीड बनाम आदर्श स्पीड।",
   "lesson": 68
  },
+ "performance level": {
+  "term": "Performance Level",
+  "meaning": "सेफ़्टी फ़ंक्शन की विश्वसनीयता का ISO 13849-1 माप (a–e)।",
+  "lesson": 87
+ },
+ "performance run": {
+  "term": "performance run",
+  "meaning": "आउटपुट और availability साबित करने को लंबा प्रोडक्शन रन।",
+  "lesson": 88
+ },
  "pf": {
   "term": "PF",
   "meaning": "Power factor, असली पावर और apparent पावर का अनुपात। हर थ्री-फ़ेज़ पावर गणना में आता है।",
   "lesson": 4
+ },
+ "pfhd": {
+  "term": "PFHD",
+  "meaning": "प्रति घंटा ख़तरनाक फ़ेल्योर की संभावना।",
+  "lesson": 87
  },
  "pfl": {
   "term": "PFL",
@@ -3478,6 +3638,11 @@
   "term": "phase loss",
   "meaning": "एक सप्लाई फ़ेज़ का चले जाना, जिससे मोटर जल्दी गरम होती है।",
   "lesson": 30
+ },
+ "phase rotation": {
+  "term": "phase rotation",
+  "meaning": "तीन फ़ेज़ का क्रम, जो मोटर दिशा तय करता है।",
+  "lesson": 88
  },
  "phase sequence": {
   "term": "Phase sequence",
@@ -3548,6 +3713,11 @@
   "term": "PLCSIM",
   "meaning": "Siemens PLC सिमुलेशन सॉफ़्टवेयर।",
   "lesson": 54
+ },
+ "plr": {
+  "term": "PLr",
+  "meaning": "रिस्क असेसमेंट से ज़रूरी परफ़ॉर्मेंस लेवल।",
+  "lesson": 87
  },
  "pls/plf": {
   "term": "PLS/PLF",
@@ -3719,6 +3889,11 @@
   "meaning": "Mitsubishi पैरामीटर क्लियर: पैरामीटर फ़ैक्ट्री वैल्यू पर लौटाता है।",
   "lesson": 46
  },
+ "pre-commissioning": {
+  "term": "pre-commissioning",
+  "meaning": "सिस्टम को बिजली देकर चलाने से पहले की जाँच और टेस्ट।",
+  "lesson": 88
+ },
  "preset": {
   "term": "preset",
   "meaning": "लक्ष्य समय या गिनती।",
@@ -3773,6 +3948,11 @@
   "term": "PRONETA",
   "meaning": "PROFINET नेटवर्क विश्लेषण और कमीशनिंग का मुफ़्त Siemens टूल।",
   "lesson": 64
+ },
+ "proof testing": {
+  "term": "proof testing",
+  "meaning": "सेफ़्टी फ़ंक्शन में छिपे फ़ॉल्ट दिखाने वाले समय-समय के टेस्ट।",
+  "lesson": 86
  },
  "proportional band": {
   "term": "proportional band",
@@ -3843,6 +4023,11 @@
   "term": "pulley",
   "meaning": "कन्वेयर बेल्ट चलाने या गाइड करने वाला ड्रम।",
   "lesson": 69
+ },
+ "punch lists": {
+  "term": "punch lists",
+  "meaning": "बची कमियों और कामों की सूची।",
+  "lesson": 88
  },
  "pwm": {
   "term": "PWM",
@@ -4049,6 +4234,11 @@
   "meaning": "स्थिर टूल पर तय TCP, जबकि रोबोट पार्ट घुमाता है।",
   "lesson": 75
  },
+ "rep 105": {
+  "term": "REP 105",
+  "meaning": "मोबाइल रोबोट निर्देशांक फ़्रेम की ROS परंपरा।",
+  "lesson": 85
+ },
  "repeatability": {
   "term": "Repeatability",
   "meaning": "रोबोट उसी सिखाए बिंदु पर कितना पास लौटता है।",
@@ -4134,6 +4324,21 @@
   "meaning": "ड्यूटी साइकिल पर root-mean-square टॉर्क; गर्मी के लिए निरंतर रेटिंग से तुलना होती है।",
   "lesson": 31
  },
+ "ros 2": {
+  "term": "ROS 2",
+  "meaning": "Robot Operating System 2: ओपन-सोर्स रोबोट सॉफ़्टवेयर फ़्रेमवर्क।",
+  "lesson": 85
+ },
+ "ros2_control": {
+  "term": "ros2_control",
+  "meaning": "कंट्रोलर को रोबोट हार्डवेयर से जोड़ने वाला फ़्रेमवर्क।",
+  "lesson": 85
+ },
+ "rosbag": {
+  "term": "rosbag",
+  "meaning": "ROS डेटा रिकॉर्ड और दोबारा चलाने का टूल।",
+  "lesson": 85
+ },
  "rosbags": {
   "term": "rosbags",
   "meaning": "सेंसर और मैसेज डेटा रिकॉर्ड करने वाली ROS लॉग फ़ाइलें।",
@@ -4199,6 +4404,11 @@
   "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
   "lesson": 48
  },
+ "rviz": {
+  "term": "RViz",
+  "meaning": "ROS डेटा का 3D विज़ुअलाइज़ेशन टूल।",
+  "lesson": 85
+ },
  "rwr/rww": {
   "term": "RWr/RWw",
   "meaning": "CC-Link रिमोट रजिस्टर रीड और राइट वर्ड एरिया।",
@@ -4229,6 +4439,16 @@
   "meaning": "धीमा करने और रोकने वाले प्रमाणित लेज़र सेंसर।",
   "lesson": 81
  },
+ "safety plc": {
+  "term": "safety PLC",
+  "meaning": "दोहरे प्रोसेसर वाला, सेफ़्टी फ़ंक्शन के लिए प्रमाणित PLC।",
+  "lesson": 86
+ },
+ "safety relays": {
+  "term": "safety relays",
+  "meaning": "सेफ़्टी सर्किट देखकर बिजली सुरक्षित काटने वाले प्रमाणित रिले।",
+  "lesson": 86
+ },
  "safety-rated monitored stop": {
   "term": "safety-rated monitored stop",
   "meaning": "इंसान के प्रवेश पर रोबोट रुका और निगरानी में रहता है।",
@@ -4248,6 +4468,11 @@
   "term": "SAR ADCs",
   "meaning": "Successive-approximation ADC, तेज़ और माइक्रोकंट्रोलर व मल्टी-चैनल PLC कार्ड में आम।",
   "lesson": 13
+ },
+ "sat": {
+  "term": "SAT",
+  "meaning": "Site Acceptance Test का छोटा नाम।",
+  "lesson": 88
  },
  "saturate": {
   "term": "saturate",
@@ -4369,6 +4594,11 @@
   "meaning": "गुणक जो बताता है गियरबॉक्स या मोटर ड्यूटी के लिए कितना अतिरिक्त लोड ले सकता है।",
   "lesson": 33
  },
+ "services": {
+  "term": "services",
+  "meaning": "nodes के बीच रिक्वेस्ट/रिस्पॉन्स कॉल।",
+  "lesson": 85
+ },
  "servo drive": {
   "term": "servo drive",
   "meaning": "एम्प्लीफ़ायर जो servo motor को पावर देता है और पोज़िशन-स्पीड लूप बंद करता है।",
@@ -4434,6 +4664,11 @@
   "meaning": "OPC UA सुरक्षा मोड जिसमें मैसेज साइन और एन्क्रिप्ट होते हैं।",
   "lesson": 65
  },
+ "sil": {
+  "term": "SIL",
+  "meaning": "IEC 62061 में Safety integrity level (मशीनरी के लिए 1–3)।",
+  "lesson": 87
+ },
  "silkscreen": {
   "term": "silkscreen",
   "meaning": "PCB पर छपा टेक्स्ट और आकार जो पार्ट की जगह और designator दिखाता है।",
@@ -4483,6 +4718,16 @@
   "term": "sinking",
   "meaning": "ऐसा इनपुट या आउटपुट जिसमें करंट अंदर की ओर 0 V तक बहता है। PNP सेंसर के साथ sinking PLC इनपुट लगता है।",
   "lesson": 36
+ },
+ "sistema": {
+  "term": "SISTEMA",
+  "meaning": "ISO 13849 गणना के लिए मुफ़्त IFA सॉफ़्टवेयर।",
+  "lesson": 87
+ },
+ "site acceptance test": {
+  "term": "Site Acceptance Test",
+  "meaning": "इंस्टॉलेशन के बाद ग्राहक साइट पर टेस्ट।",
+  "lesson": 88
  },
  "slam": {
   "term": "SLAM",
@@ -4604,6 +4849,11 @@
   "meaning": "छड़ों और सिरे की रिंग से बना रोटर, सरल और बहुत मज़बूत।",
   "lesson": 27
  },
+ "ss1": {
+  "term": "SS1",
+  "meaning": "Safe stop 1: नियंत्रित स्टॉप के बाद STO।",
+  "lesson": 86
+ },
  "ssi": {
   "term": "SSI",
   "meaning": "Absolute encoder पोज़िशन पढ़ने का Synchronous Serial Interface।",
@@ -4708,6 +4958,11 @@
   "term": "STM32",
   "meaning": "STMicroelectronics का 32-bit ARM माइक्रोकंट्रोलर परिवार, प्रोफ़ेशनल प्रोडक्ट और मोटर कंट्रोलर में।",
   "lesson": 14
+ },
+ "sto": {
+  "term": "STO",
+  "meaning": "Safe torque off: मोटर टॉर्क सुरक्षित हटाता है।",
+  "lesson": 86
  },
  "stop": {
   "term": "STOP",
@@ -4909,6 +5164,11 @@
   "meaning": "डिवाइस tolerance और रेफ़रेंस अनिश्चितता का अनुपात।",
   "lesson": 40
  },
+ "tf2": {
+  "term": "TF2",
+  "meaning": "समय के साथ निर्देशांक फ़्रेम ट्रैक करने वाली ROS 2 लाइब्रेरी।",
+  "lesson": 85
+ },
  "thdi": {
   "term": "THDi",
   "meaning": "करंट का total harmonic distortion, मूल करंट के प्रतिशत में। VFD और SMPS इसे बनाते हैं।",
@@ -5063,6 +5323,11 @@
   "term": "Tracking",
   "meaning": "कन्वेयर पर हर प्रोडक्ट की पोज़िशन पर नज़र रखना।",
   "lesson": 69
+ },
+ "transient-local": {
+  "term": "transient-local",
+  "meaning": "देर से आए सब्सक्राइबर के लिए हाल के मैसेज रखने वाली QoS ड्यूरेबिलिटी।",
+  "lesson": 85
  },
  "transistor": {
   "term": "transistor",

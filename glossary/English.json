@@ -9,6 +9,11 @@
   "meaning": "Transformer impedance in percent. It sets the maximum fault current the transformer can deliver.",
   "lesson": 20
  },
+ "/cmd_vel": {
+  "term": "/cmd_vel",
+  "meaning": "Common topic carrying speed commands to a mobile base.",
+  "lesson": 85
+ },
  "0-10 v": {
   "term": "0-10 V",
   "meaning": "A common analog voltage signal range for speed commands.",
@@ -148,6 +153,11 @@
   "term": "action qualifiers",
   "meaning": "Letters in SFC that define how and when an action runs.",
   "lesson": 55
+ },
+ "actions": {
+  "term": "actions",
+  "meaning": "Long-running goals with feedback and result.",
+  "lesson": 85
  },
  "active front end": {
   "term": "Active front end",
@@ -314,6 +324,11 @@
   "meaning": "The drawing revision that matches what was actually installed after commissioning.",
   "lesson": 21
  },
+ "as-built drawings": {
+  "term": "as-built drawings",
+  "meaning": "Drawings updated to match what was actually installed.",
+  "lesson": 88
+ },
  "assured operating distance": {
   "term": "assured operating distance",
   "meaning": "Distance where the sensor is guaranteed to switch across tolerances and temperature.",
@@ -368,6 +383,11 @@
   "term": "averaging",
   "meaning": "Taking the mean of several samples to smooth a reading.",
   "lesson": 59
+ },
+ "b10d": {
+  "term": "B10D",
+  "meaning": "Cycles until 10% of components fail dangerously.",
+  "lesson": 87
  },
  "back emf": {
   "term": "back EMF",
@@ -734,6 +754,11 @@
   "meaning": "Meter safety category for distribution-level measurements such as panels and fixed equipment.",
   "lesson": 8
  },
+ "category 3/4": {
+  "term": "Category 3/4",
+  "meaning": "ISO 13849 architectures with redundancy and fault detection.",
+  "lesson": 86
+ },
  "cathode": {
   "term": "cathode",
   "meaning": "The side of a diode marked with a stripe, where current leaves when it conducts.",
@@ -758,6 +783,11 @@
   "term": "CC-Link IE TSN",
   "meaning": "CC-Link Ethernet using time-sensitive networking for deterministic traffic.",
   "lesson": 57
+ },
+ "ccf": {
+  "term": "CCF",
+  "meaning": "Common cause failure affecting both channels at once.",
+  "lesson": 87
  },
  "ce marking": {
   "term": "CE marking",
@@ -889,6 +919,11 @@
   "meaning": "Collaborative robots designed to work near people.",
   "lesson": 74
  },
+ "coded switches": {
+  "term": "coded switches",
+  "meaning": "Interlock switches that work only with their matching actuator.",
+  "lesson": 86
+ },
  "codesys": {
   "term": "CODESYS",
   "meaning": "An IEC 61131-3 PLC programming environment that runs on many hardware platforms, including Raspberry Pi.",
@@ -909,10 +944,20 @@
   "meaning": "Ladder symbols that write a bit, usually at the right of a rung.",
   "lesson": 49
  },
+ "cold commissioning": {
+  "term": "cold commissioning",
+  "meaning": "Testing control logic without live process, often with simulation.",
+  "lesson": 88
+ },
  "cold-junction compensation": {
   "term": "cold-junction compensation",
   "meaning": "Correction for the temperature at the thermocouple's terminal connection.",
   "lesson": 37
+ },
+ "commissioning": {
+  "term": "commissioning",
+  "meaning": "Testing and starting up a new system so it works as designed.",
+  "lesson": 88
  },
  "common dc bus": {
   "term": "common DC bus",
@@ -953,6 +998,11 @@
   "term": "compliance units",
   "meaning": "Devices that allow small misalignment during insertion.",
   "lesson": 78
+ },
+ "composition": {
+  "term": "composition",
+  "meaning": "Running several nodes in one process for efficiency.",
+  "lesson": 85
  },
  "configurations": {
   "term": "configurations",
@@ -1194,10 +1244,20 @@
   "meaning": "The small AC variation left on a DC supply after rectification. Too much ripple disturbs analog signals and electronics.",
   "lesson": 3
  },
+ "dcavg": {
+  "term": "DCavg",
+  "meaning": "Average diagnostic coverage: share of dangerous faults detected.",
+  "lesson": 87
+ },
  "dcs": {
   "term": "DCS",
   "meaning": "FANUC Dual Check Safety for position and speed monitoring.",
   "lesson": 79
+ },
+ "dds": {
+  "term": "DDS",
+  "meaning": "Data Distribution Service: the middleware under ROS 2.",
+  "lesson": 85
  },
  "de-energize-to-stop": {
   "term": "de-energize-to-stop",
@@ -1474,6 +1534,11 @@
   "meaning": "Detecting the scan where a signal changes from 0 to 1 or 1 to 0.",
   "lesson": 49
  },
+ "edm": {
+  "term": "EDM",
+  "meaning": "External device monitoring: checking contactor feedback before reset.",
+  "lesson": 86
+ },
  "ekf/ukf": {
   "term": "EKF/UKF",
   "meaning": "Extended and unscented Kalman filters for nonlinear state estimation.",
@@ -1528,6 +1593,11 @@
   "term": "EMC filter",
   "meaning": "A filter, often built into VFDs, that reduces noise sent back into the supply network.",
   "lesson": 17
+ },
+ "emergency stops": {
+  "term": "Emergency stops",
+  "meaning": "Red mushroom buttons that stop a machine in an emergency.",
+  "lesson": 86
  },
  "emi": {
   "term": "EMI",
@@ -1694,6 +1764,11 @@
   "meaning": "Position and orientation of a sensor relative to the robot.",
   "lesson": 82
  },
+ "f-i/o": {
+  "term": "F-I/O",
+  "meaning": "Siemens fail-safe I/O modules.",
+  "lesson": 86
+ },
  "fa transparent": {
   "term": "FA transparent",
   "meaning": "GOT feature passing programming traffic through to the PLC.",
@@ -1708,6 +1783,11 @@
   "term": "factor-graph",
   "meaning": "Graph optimisation method that estimates poses from many constraints.",
   "lesson": 82
+ },
+ "factory acceptance test": {
+  "term": "Factory Acceptance Test",
+  "meaning": "Customer test of equipment at the builder's site.",
+  "lesson": 88
  },
  "factory i/o": {
   "term": "Factory I/O",
@@ -1751,13 +1831,18 @@
  },
  "fat": {
   "term": "FAT",
-  "meaning": "Factory Acceptance Test: testing the machine at the builder's site before shipment.",
-  "lesson": 22
+  "meaning": "Short for Factory Acceptance Test.",
+  "lesson": 88
  },
  "fault codes": {
   "term": "fault codes",
   "meaning": "Short codes shown by a drive to describe why it tripped.",
   "lesson": 44
+ },
+ "fault exclusions": {
+  "term": "fault exclusions",
+  "meaning": "Justified decisions that certain faults cannot occur.",
+  "lesson": 87
  },
  "fault levels": {
   "term": "fault levels",
@@ -1999,6 +2084,11 @@
   "meaning": "A graphical language of connected function boxes.",
   "lesson": 55
  },
+ "functional spec": {
+  "term": "functional spec",
+  "meaning": "Document describing exactly how the system should work.",
+  "lesson": 88
+ },
  "fuse": {
   "term": "fuse",
   "meaning": "A device with a thin element that melts and breaks the circuit on excess current. It must be replaced after operating.",
@@ -2083,6 +2173,11 @@
   "term": "GT Designer3",
   "meaning": "Mitsubishi software for creating GOT screens.",
   "lesson": 66
+ },
+ "guard interlock": {
+  "term": "Guard interlock",
+  "meaning": "Switch that stops hazardous motion when a guard opens.",
+  "lesson": 86
  },
  "gx simulator": {
   "term": "GX Simulator",
@@ -2343,6 +2438,11 @@
   "term": "IEC 61439",
   "meaning": "Standard for low-voltage switchgear and controlgear assemblies, including temperature rise verification.",
   "lesson": 21
+ },
+ "iec 62061": {
+  "term": "IEC 62061",
+  "meaning": "Machinery safety standard for safety-related control systems.",
+  "lesson": 87
  },
  "iec 62443": {
   "term": "IEC 62443",
@@ -2654,10 +2754,25 @@
   "meaning": "Safety standard for industrial robots and robot systems.",
   "lesson": 80
  },
+ "iso 12100": {
+  "term": "ISO 12100",
+  "meaning": "Basic standard for machine risk assessment and reduction.",
+  "lesson": 87
+ },
  "iso 13849": {
   "term": "ISO 13849",
   "meaning": "Standard for safety-related parts of machine control systems.",
   "lesson": 52
+ },
+ "iso 13849-1": {
+  "term": "ISO 13849-1",
+  "meaning": "Standard for safety-related parts of machine control systems.",
+  "lesson": 87
+ },
+ "iso 13849-2": {
+  "term": "ISO 13849-2",
+  "meaning": "Validation part of the ISO 13849 standard.",
+  "lesson": 87
  },
  "iso 13855": {
   "term": "ISO 13855",
@@ -2668,6 +2783,11 @@
   "term": "ISO 3691-4",
   "meaning": "Safety standard for driverless industrial trucks.",
   "lesson": 81
+ },
+ "iso tr 24119": {
+  "term": "ISO TR 24119",
+  "meaning": "Report on fault masking with series-connected interlocks.",
+  "lesson": 86
  },
  "iso/iec 15416": {
   "term": "ISO/IEC 15416",
@@ -2828,6 +2948,11 @@
   "term": "LiDAR",
   "meaning": "Laser sensor that measures distances all around.",
   "lesson": 81
+ },
+ "lifecycle": {
+  "term": "Lifecycle",
+  "meaning": "ROS 2 managed node states: unconfigured, inactive, active, finalized.",
+  "lesson": 85
  },
  "lifelong mapping": {
   "term": "lifelong mapping",
@@ -3154,6 +3279,11 @@
   "meaning": "Maximum Torque Per Ampere: choosing id and iq for the most torque per current.",
   "lesson": 32
  },
+ "mttfd": {
+  "term": "MTTFD",
+  "meaning": "Mean time to dangerous failure of a channel.",
+  "lesson": 87
+ },
  "multi-cpu": {
   "term": "multi-CPU",
   "meaning": "Several CPU modules sharing one base and data.",
@@ -3199,6 +3329,11 @@
   "meaning": "Network address translation, mapping internal addresses to external ones.",
   "lesson": 61
  },
+ "nav2": {
+  "term": "Nav2",
+  "meaning": "ROS 2 navigation stack.",
+  "lesson": 85
+ },
  "nc": {
   "term": "NC",
   "meaning": "Normally closed: a contact that is closed at rest and opens when the device operates.",
@@ -3238,6 +3373,11 @@
   "term": "NO/NC",
   "meaning": "Normally Open or Normally Closed: whether the output is OFF or ON when nothing is detected. A replacement sensor must have the same function.",
   "lesson": 36
+ },
+ "nodes": {
+  "term": "nodes",
+  "meaning": "Separate programs in ROS that each do one job.",
+  "lesson": 85
  },
  "normally closed": {
   "term": "normally closed",
@@ -3379,6 +3519,11 @@
   "meaning": "The value swinging repeatedly above and below the setpoint.",
   "lesson": 71
  },
+ "ossd": {
+  "term": "OSSD",
+  "meaning": "Output signal switching device: pulsed safety outputs.",
+  "lesson": 86
+ },
  "ota": {
   "term": "OTA",
   "meaning": "Over-The-Air firmware update via network. It must be signed and fail-safe in industrial devices.",
@@ -3484,10 +3629,25 @@
   "meaning": "Actual speed compared with ideal speed.",
   "lesson": 68
  },
+ "performance level": {
+  "term": "Performance Level",
+  "meaning": "ISO 13849-1 measure (a–e) of a safety function's reliability.",
+  "lesson": 87
+ },
+ "performance run": {
+  "term": "performance run",
+  "meaning": "Extended production run to prove output and availability.",
+  "lesson": 88
+ },
  "pf": {
   "term": "PF",
   "meaning": "Power factor, the ratio of real power to apparent power. It appears in every three-phase power calculation.",
   "lesson": 4
+ },
+ "pfhd": {
+  "term": "PFHD",
+  "meaning": "Probability of dangerous failure per hour.",
+  "lesson": 87
  },
  "pfl": {
   "term": "PFL",
@@ -3498,6 +3658,11 @@
   "term": "phase current",
   "meaning": "Current in each motor winding; in delta it is line current ÷ √3.",
   "lesson": 28
+ },
+ "phase rotation": {
+  "term": "phase rotation",
+  "meaning": "Order of the three phases, which sets motor direction.",
+  "lesson": 88
  },
  "phase sequence": {
   "term": "Phase sequence",
@@ -3568,6 +3733,11 @@
   "term": "PLCSIM",
   "meaning": "Siemens PLC simulation software.",
   "lesson": 54
+ },
+ "plr": {
+  "term": "PLr",
+  "meaning": "Required performance level from the risk assessment.",
+  "lesson": 87
  },
  "pls/plf": {
   "term": "PLS/PLF",
@@ -3739,6 +3909,11 @@
   "meaning": "Mitsubishi parameter clear: resets parameters to factory values.",
   "lesson": 46
  },
+ "pre-commissioning": {
+  "term": "pre-commissioning",
+  "meaning": "Checks and tests before the system is energised and run.",
+  "lesson": 88
+ },
  "preset": {
   "term": "preset",
   "meaning": "The target time or count.",
@@ -3793,6 +3968,11 @@
   "term": "PRONETA",
   "meaning": "Free Siemens tool for PROFINET network analysis and commissioning.",
   "lesson": 64
+ },
+ "proof testing": {
+  "term": "proof testing",
+  "meaning": "Periodic tests that reveal hidden faults in safety functions.",
+  "lesson": 86
  },
  "proportional band": {
   "term": "proportional band",
@@ -3863,6 +4043,11 @@
   "term": "pulley",
   "meaning": "The drum that drives or guides a conveyor belt.",
   "lesson": 69
+ },
+ "punch lists": {
+  "term": "punch lists",
+  "meaning": "Lists of outstanding defects and tasks.",
+  "lesson": 88
  },
  "pwm": {
   "term": "PWM",
@@ -4074,6 +4259,11 @@
   "meaning": "TCP defined on a fixed tool while the robot moves the part.",
   "lesson": 75
  },
+ "rep 105": {
+  "term": "REP 105",
+  "meaning": "ROS convention for mobile robot coordinate frames.",
+  "lesson": 85
+ },
  "repeatability": {
   "term": "Repeatability",
   "meaning": "How closely a robot returns to the same taught point.",
@@ -4159,6 +4349,21 @@
   "meaning": "Root-mean-square torque over a duty cycle; compared with continuous rating for heating.",
   "lesson": 31
  },
+ "ros 2": {
+  "term": "ROS 2",
+  "meaning": "Robot Operating System 2: open-source robot software framework.",
+  "lesson": 85
+ },
+ "ros2_control": {
+  "term": "ros2_control",
+  "meaning": "Framework linking controllers to robot hardware.",
+  "lesson": 85
+ },
+ "rosbag": {
+  "term": "rosbag",
+  "meaning": "Tool to record and replay ROS data.",
+  "lesson": 85
+ },
  "rosbags": {
   "term": "rosbags",
   "meaning": "ROS log files recording sensor and message data.",
@@ -4224,6 +4429,11 @@
   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom.",
   "lesson": 48
  },
+ "rviz": {
+  "term": "RViz",
+  "meaning": "3D visualisation tool for ROS data.",
+  "lesson": 85
+ },
  "rwr/rww": {
   "term": "RWr/RWw",
   "meaning": "CC-Link remote register read and write word areas.",
@@ -4254,6 +4464,16 @@
   "meaning": "Certified laser sensors that trigger slow-down and stop.",
   "lesson": 81
  },
+ "safety plc": {
+  "term": "safety PLC",
+  "meaning": "PLC certified for safety functions with redundant processors.",
+  "lesson": 86
+ },
+ "safety relays": {
+  "term": "safety relays",
+  "meaning": "Certified relays that monitor safety circuits and cut power safely.",
+  "lesson": 86
+ },
  "safety-rated monitored stop": {
   "term": "safety-rated monitored stop",
   "meaning": "Robot stops and stays monitored while a person enters.",
@@ -4273,6 +4493,11 @@
   "term": "SAR ADCs",
   "meaning": "Successive-approximation ADCs, fast and common in microcontrollers and multi-channel PLC cards.",
   "lesson": 13
+ },
+ "sat": {
+  "term": "SAT",
+  "meaning": "Short for Site Acceptance Test.",
+  "lesson": 88
  },
  "saturate": {
   "term": "saturate",
@@ -4404,6 +4629,11 @@
   "meaning": "A multiplier showing how much extra load a gearbox or motor can take for the duty.",
   "lesson": 33
  },
+ "services": {
+  "term": "services",
+  "meaning": "Request/response calls between nodes.",
+  "lesson": 85
+ },
  "servo drive": {
   "term": "servo drive",
   "meaning": "The amplifier that powers a servo motor and closes the position and speed loops.",
@@ -4469,6 +4699,11 @@
   "meaning": "OPC UA security mode where messages are signed and encrypted.",
   "lesson": 65
  },
+ "sil": {
+  "term": "SIL",
+  "meaning": "Safety integrity level (1–3 for machinery) in IEC 62061.",
+  "lesson": 87
+ },
  "silkscreen": {
   "term": "silkscreen",
   "meaning": "The printed text and outlines on a PCB showing part positions and designators.",
@@ -4518,6 +4753,16 @@
   "term": "sinking",
   "meaning": "An input or output that lets current flow into it towards 0 V. A sinking PLC input is used with PNP sensors.",
   "lesson": 36
+ },
+ "sistema": {
+  "term": "SISTEMA",
+  "meaning": "Free IFA software for ISO 13849 calculations.",
+  "lesson": 87
+ },
+ "site acceptance test": {
+  "term": "Site Acceptance Test",
+  "meaning": "Tests at the customer site after installation.",
+  "lesson": 88
  },
  "slam": {
   "term": "SLAM",
@@ -4639,6 +4884,11 @@
   "meaning": "A rotor made of bars shorted by end rings, simple and very robust.",
   "lesson": 27
  },
+ "ss1": {
+  "term": "SS1",
+  "meaning": "Safe stop 1: controlled stop followed by STO.",
+  "lesson": 86
+ },
  "ssi": {
   "term": "SSI",
   "meaning": "Synchronous Serial Interface for reading absolute encoder positions.",
@@ -4743,6 +4993,11 @@
   "term": "STM32",
   "meaning": "A family of 32-bit ARM microcontrollers from STMicroelectronics, used in professional products and motor controllers.",
   "lesson": 14
+ },
+ "sto": {
+  "term": "STO",
+  "meaning": "Safe torque off: removes motor torque safely.",
+  "lesson": 86
  },
  "stop": {
   "term": "STOP",
@@ -4954,6 +5209,11 @@
   "meaning": "Ratio of device tolerance to reference uncertainty.",
   "lesson": 40
  },
+ "tf2": {
+  "term": "TF2",
+  "meaning": "ROS 2 library tracking coordinate frames over time.",
+  "lesson": 85
+ },
  "thdi": {
   "term": "THDi",
   "meaning": "Total harmonic distortion of current, the harmonic current as a percentage of the fundamental. VFDs and SMPS create it.",
@@ -5118,6 +5378,11 @@
   "term": "Tracking",
   "meaning": "Following each product's position along a conveyor.",
   "lesson": 69
+ },
+ "transient-local": {
+  "term": "transient-local",
+  "meaning": "QoS durability that keeps recent messages for late subscribers.",
+  "lesson": 85
  },
  "transistor": {
   "term": "transistor",

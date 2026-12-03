@@ -1,0 +1,109 @@
+{
+ "title": "Panel commissioning tests, FAT and SAT",
+ "summary": "Before a machine runs, its panel is tested step by step: wiring and insulation checks, power-up, I/O checks, then a Factory Acceptance Test (FAT) at the builder and a Site Acceptance Test (SAT) at the customer.",
+ "why_it_matters": "Careful testing finds wiring and program faults safely before they damage equipment or hurt someone.",
+ "key_points": [
+  "Dead tests first: continuity, earth continuity and insulation resistance with power off.",
+  "Live tests: power up in stages, check voltages, then each input and output (I/O check).",
+  "FAT: the customer checks the machine at the builder's works against an agreed test list.",
+  "SAT: the same tests and production trials at site after installation."
+ ],
+ "field_example": {
+  "scenario": "A new panel arrives at site for commissioning.",
+  "steps": [
+   "Check incoming supply voltage and phase rotation before closing the main switch.",
+   "Power control circuits first, then motors one by one.",
+   "Tick each I/O point on the I/O list as tested."
+  ]
+ },
+ "numbers": {
+  "title": "Insulation resistance",
+  "working": [
+   "Megger test at 500 V DC on a 415 V circuit",
+   "Reading 50 MΩ; minimum usually 1 MΩ (IEC 60204-1)"
+  ],
+  "result": "50 MΩ is well above the minimum, so insulation is good."
+ },
+ "mistakes": [
+  {
+   "mistake": "Meggering with electronics connected",
+   "fix": "Disconnect drives, PLCs and surge devices first."
+  },
+  {
+   "mistake": "Skipping the I/O check to save time",
+   "fix": "Test every point; wiring errors hide until a fault day."
+  }
+ ],
+ "pro_tip": "Bring a printed I/O list and mark each point; the signed list is your proof the panel was tested.",
+ "quiz": [
+  {
+   "q": "Which test is done with power off?",
+   "options": [
+    "I/O check",
+    "Insulation resistance",
+    "Motor rotation",
+    "Production trial"
+   ],
+   "answer": 1,
+   "why": "Insulation tests are dead tests."
+  },
+  {
+   "q": "FAT is carried out at:",
+   "options": [
+    "Customer site",
+    "Builder's factory",
+    "Supplier of cables",
+    "Government office"
+   ],
+   "answer": 1,
+   "why": "Factory Acceptance Test is at the builder's works."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "commissioning",
+   "meaning": "Testing and starting up a new system so it works as designed."
+  },
+  {
+   "term": "Factory Acceptance Test",
+   "meaning": "Customer test of equipment at the builder's site."
+  },
+  {
+   "term": "FAT",
+   "meaning": "Short for Factory Acceptance Test."
+  },
+  {
+   "term": "Site Acceptance Test",
+   "meaning": "Tests at the customer site after installation."
+  },
+  {
+   "term": "SAT",
+   "meaning": "Short for Site Acceptance Test."
+  },
+  {
+   "term": "insulation resistance",
+   "meaning": "Resistance between conductors and earth; shows insulation health."
+  },
+  {
+   "term": "phase rotation",
+   "meaning": "Order of the three phases, which sets motor direction."
+  }
+ ],
+ "try_today": "Write the first ten steps you would follow to power up a new panel safely.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 88,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Commissioning",
+ "topic": "Panel commissioning tests, FAT and SAT"
+}

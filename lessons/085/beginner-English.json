@@ -1,0 +1,113 @@
+{
+ "title": "ROS 2 basics for autonomous robots",
+ "summary": "ROS 2 is free robot software where small programs called nodes share data through topics, services and actions, so sensors, maps and motion can work together.",
+ "why_it_matters": "Most AMRs, research robots and many new industrial robots use ROS 2, so engineers meet it more and more.",
+ "key_points": [
+  "Node: one program doing one job, like reading the LiDAR or driving the motors.",
+  "Topic: a named data stream, like /scan or /cmd_vel; nodes publish to it or subscribe to it.",
+  "Service: a quick request and answer; action: a long task with progress, like 'go to goal'.",
+  "Tools: ros2 topic list, ros2 topic echo, RViz for 3D viewing and rosbag for recording."
+ ],
+ "field_example": {
+  "scenario": "A ROS 2 robot does not move when given a goal.",
+  "steps": [
+   "Run ros2 topic list and check /cmd_vel exists.",
+   "Run ros2 topic echo /cmd_vel to see if speed commands are sent.",
+   "If commands are sent, check the motor driver node and E-stop."
+  ]
+ },
+ "numbers": {
+  "title": "LiDAR data rate",
+  "working": [
+   "Scan of 1440 points at 10 Hz, 4 bytes per range",
+   "1440 × 4 × 10 = 57,600 bytes/s ≈ 58 kB/s"
+  ],
+  "result": "Easy for Ethernet, but many cameras on Wi-Fi can overload the network."
+ },
+ "mistakes": [
+  {
+   "mistake": "Different ROS_DOMAIN_ID on robot and laptop",
+   "fix": "Use the same domain ID to see each other's topics."
+  },
+  {
+   "mistake": "Mixing ROS 2 versions on one system",
+   "fix": "Use one distribution (e.g. Humble or Jazzy) everywhere."
+  }
+ ],
+ "pro_tip": "Learn ros2 topic echo and RViz first; they answer most 'why is it not working' questions.",
+ "quiz": [
+  {
+   "q": "In ROS 2, a stream of LiDAR data is a:",
+   "options": [
+    "Service",
+    "Topic",
+    "Parameter",
+    "Launch file"
+   ],
+   "answer": 1,
+   "why": "Continuous data is published on topics."
+  },
+  {
+   "q": "'Go to this goal and report progress' is best as a:",
+   "options": [
+    "Topic",
+    "Service",
+    "Action",
+    "Parameter"
+   ],
+   "answer": 2,
+   "why": "Actions handle long tasks with feedback."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "ROS 2",
+   "meaning": "Robot Operating System 2: open-source robot software framework."
+  },
+  {
+   "term": "nodes",
+   "meaning": "Separate programs in ROS that each do one job."
+  },
+  {
+   "term": "topics",
+   "meaning": "Named data streams nodes publish and subscribe to."
+  },
+  {
+   "term": "services",
+   "meaning": "Request/response calls between nodes."
+  },
+  {
+   "term": "actions",
+   "meaning": "Long-running goals with feedback and result."
+  },
+  {
+   "term": "RViz",
+   "meaning": "3D visualisation tool for ROS data."
+  },
+  {
+   "term": "rosbag",
+   "meaning": "Tool to record and replay ROS data."
+  },
+  {
+   "term": "/cmd_vel",
+   "meaning": "Common topic carrying speed commands to a mobile base."
+  }
+ ],
+ "try_today": "Watch a short ROS 2 tutorial and note the commands used to list and echo topics.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 85,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "ROS 2 basics for autonomous robots"
+}

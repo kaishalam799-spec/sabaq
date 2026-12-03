@@ -1,0 +1,105 @@
+{
+ "title": "Conveyor types, speed, detection and tracking",
+ "summary": "Conveyors move product on belts, rollers or chains; you calculate belt speed from motor and pulley data, detect product with sensors and track each item along the line.",
+ "why_it_matters": "Almost every factory has conveyors, and most line problems are about speed matching and losing track of products.",
+ "key_points": [
+  "Types: flat belt, modular plastic belt, powered roller, chain and slat conveyors.",
+  "Belt speed = pulley circumference × pulley RPM.",
+  "Photoelectric sensors detect products; an encoder on the drive measures how far the belt moved.",
+  "Tracking: the PLC remembers each product's position so a reject gate fires at the right moment."
+ ],
+ "field_example": {
+  "scenario": "A vision camera finds a bad bottle; it must be pushed off 1.2 m downstream.",
+  "steps": [
+   "When the camera flags it, store the encoder count.",
+   "Add the counts for 1.2 m to get the eject position.",
+   "Fire the pusher when the encoder reaches that count."
+  ]
+ },
+ "numbers": {
+  "title": "Belt speed",
+  "working": [
+   "Motor 1440 RPM, gearbox 20:1 → pulley 72 RPM",
+   "Pulley diameter 0.2 m → circumference 0.628 m → speed = 0.628 × 72 = 45 m/min"
+  ],
+  "result": "45 m/min is 0.75 m/s, a typical packaging line speed."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using a timer to track products on a VFD-driven belt",
+   "fix": "Use an encoder; timers fail when speed changes."
+  },
+  {
+   "mistake": "Sensor aimed at a product gap that is too small",
+   "fix": "Ensure gaps are larger than the sensor's response distance."
+  }
+ ],
+ "pro_tip": "Mount a cheap encoder wheel on the belt itself, not the motor, if the belt slips.",
+ "quiz": [
+  {
+   "q": "Belt speed depends on:",
+   "options": [
+    "Motor colour",
+    "Pulley diameter and RPM",
+    "Sensor type",
+    "PLC brand"
+   ],
+   "answer": 1,
+   "why": "Speed = circumference × RPM."
+  },
+  {
+   "q": "Best way to track product on a variable-speed belt?",
+   "options": [
+    "Timer",
+    "Encoder counts",
+    "Counter only",
+    "HMI clock"
+   ],
+   "answer": 1,
+   "why": "Encoders measure actual distance."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Conveyors",
+   "meaning": "Machines that move products along a path."
+  },
+  {
+   "term": "pulley",
+   "meaning": "The drum that drives or guides a conveyor belt."
+  },
+  {
+   "term": "gearbox",
+   "meaning": "Reduces motor speed and increases torque."
+  },
+  {
+   "term": "Tracking",
+   "meaning": "Following each product's position along a conveyor."
+  },
+  {
+   "term": "reject gate",
+   "meaning": "A device that removes faulty products from the line."
+  },
+  {
+   "term": "Photoelectric sensors",
+   "meaning": "Light-beam sensors that detect objects."
+  }
+ ],
+ "try_today": "Calculate the belt speed of a conveyor you can see, from motor RPM, gear ratio and pulley size.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 69,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Conveyor Automation",
+ "topic": "Conveyor types, speed calculation, product detection, tracking and sync"
+}

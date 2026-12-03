@@ -1,0 +1,105 @@
+{
+ "title": "Conveyor zones, accumulation, jams and modes",
+ "summary": "Long conveyors are split into zones that start and stop on their own, let products queue without pushing, detect jams, and run in auto, manual and maintenance modes with interlocks.",
+ "why_it_matters": "Good zone control stops product damage and pile-ups, and clear modes keep people safe during maintenance.",
+ "key_points": [
+  "Each zone has a motor and a sensor; a zone runs only if the next zone has space.",
+  "Zero-pressure accumulation: products queue with gaps so they do not push each other.",
+  "Jam detection: a sensor blocked longer than expected raises a jam alarm and stops upstream zones.",
+  "Modes: auto (sequence), manual (jog single zones), maintenance (with guards and LOTO rules)."
+ ],
+ "field_example": {
+  "scenario": "Boxes crash into each other at the end of a line when the packer stops.",
+  "steps": [
+   "Split the last 6 m into three zones with sensors.",
+   "Run each zone only when the zone ahead is clear.",
+   "Stop the infeed when all zones are full."
+  ]
+ },
+ "numbers": {
+  "title": "Jam time setting",
+  "working": [
+   "Box length 0.4 m, belt speed 0.5 m/s → normal block time 0.8 s",
+   "Jam timer = 0.8 × 2.5 ≈ 2 s"
+  ],
+  "result": "A sensor blocked over 2 s while the zone runs means a jam."
+ },
+ "mistakes": [
+  {
+   "mistake": "Jam timer shorter than the longest product",
+   "fix": "Base it on the longest product at the slowest speed."
+  },
+  {
+   "mistake": "Manual jog that ignores downstream interlocks",
+   "fix": "Keep crash interlocks active in manual mode too."
+  }
+ ],
+ "pro_tip": "Show each zone as a box on the HMI with colours for running, full and jammed; operators find problems in seconds.",
+ "quiz": [
+  {
+   "q": "A zone should run when:",
+   "options": [
+    "Always",
+    "The next zone has space",
+    "The operator presses jog",
+    "Its sensor is blocked"
+   ],
+   "answer": 1,
+   "why": "Running into a full zone causes collisions."
+  },
+  {
+   "q": "Zero-pressure accumulation means:",
+   "options": [
+    "No air used",
+    "Products queue without pushing each other",
+    "No motors",
+    "Belt stopped"
+   ],
+   "answer": 1,
+   "why": "Zones keep gaps so there is no line pressure."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "zones",
+   "meaning": "Separately controlled sections of a conveyor."
+  },
+  {
+   "term": "Zero-pressure accumulation",
+   "meaning": "Queueing products with gaps so they do not touch or push."
+  },
+  {
+   "term": "Jam detection",
+   "meaning": "Logic that finds stuck products using sensor timing."
+  },
+  {
+   "term": "jog",
+   "meaning": "Short manual movement while a button is held."
+  },
+  {
+   "term": "LOTO",
+   "meaning": "Lockout/tagout: isolating and locking energy before work."
+  },
+  {
+   "term": "infeed",
+   "meaning": "The conveyor section where products enter."
+  }
+ ],
+ "try_today": "Sketch a three-zone conveyor and write the run condition for each zone.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 70,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Conveyor Automation",
+ "topic": "Conveyor zone control, accumulation, jam detection, interlocks and modes"
+}

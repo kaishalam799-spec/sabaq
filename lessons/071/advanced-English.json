@@ -1,0 +1,117 @@
+{
+ "title": "PID structure, tuning methods and loop problems",
+ "summary": "Understand PID forms and scaling, tune with model-based methods such as lambda or SIMC from a bump test, and fix the real causes of poor loops: valves, sensors and windup.",
+ "why_it_matters": "Most poorly performing loops are caused by mechanics or bad tuning practice, and fixing them saves energy and quality.",
+ "key_points": [
+  "Know the vendor form: ideal, series or parallel; gain vs proportional band (PB = 100/Kc); repeats/min vs minutes/repeat.",
+  "Bump test: step output 5–10%, read process gain K, dead time θ and time constant τ.",
+  "Lambda/SIMC for self-regulating loops: Kc = τ ÷ (K × (λ + θ)), Ti = τ; choose λ ≥ θ for robustness.",
+  "Anti-windup, derivative on PV, setpoint ramping and bumpless transfer between manual and auto are essential."
+ ],
+ "field_example": {
+  "scenario": "A temperature loop overshoots 8 °C after every batch start.",
+  "steps": [
+   "Check integral windup while heater was saturated at 100%.",
+   "Enable anti-windup clamping and setpoint ramp.",
+   "Re-tune using a bump test with lambda = 2 × dead time."
+  ]
+ },
+ "numbers": {
+  "title": "Lambda tuning from a bump test",
+  "working": [
+   "Output step 10% → PV rises 5 °C: K = 0.5 °C/%; θ = 20 s; τ = 120 s",
+   "λ = 60 s → Kc = 120 ÷ (0.5 × (60 + 20)) = 3 %/°C; Ti = 120 s"
+  ],
+  "result": "Gives a smooth first-order response settling in about 4λ ≈ 4 minutes."
+ },
+ "mistakes": [
+  {
+   "mistake": "Tuning around a sticky valve",
+   "fix": "Check valve stiction with small output steps first; repair the valve."
+  },
+  {
+   "mistake": "Derivative on error with setpoint steps",
+   "fix": "Use derivative on PV to avoid output kicks."
+  }
+ ],
+ "pro_tip": "Before touching tuning, put the loop in manual, step the output and watch; if the process does not respond cleanly, no tuning will fix it.",
+ "quiz": [
+  {
+   "q": "Proportional band of 50% equals gain of:",
+   "options": [
+    "0.5",
+    "2",
+    "50",
+    "5"
+   ],
+   "answer": 1,
+   "why": "Kc = 100 ÷ PB = 100 ÷ 50 = 2."
+  },
+  {
+   "q": "Integral windup happens when:",
+   "options": [
+    "Output saturates while error persists",
+    "Gain too low",
+    "Sensor fast",
+    "Setpoint constant"
+   ],
+   "answer": 0,
+   "why": "The integral keeps growing while the output cannot move."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "proportional band",
+   "meaning": "PV range in % that moves output 0–100%; inverse of gain."
+  },
+  {
+   "term": "Bump test",
+   "meaning": "An open-loop output step to measure process dynamics."
+  },
+  {
+   "term": "dead time",
+   "meaning": "Delay before the process begins responding to a change."
+  },
+  {
+   "term": "time constant",
+   "meaning": "Time to reach 63% of the final change after dead time."
+  },
+  {
+   "term": "Lambda",
+   "meaning": "Tuning method that sets a desired closed-loop time constant."
+  },
+  {
+   "term": "SIMC",
+   "meaning": "Skogestad's simple internal model control tuning rules."
+  },
+  {
+   "term": "Anti-windup",
+   "meaning": "Stops integral growth when the output is saturated."
+  },
+  {
+   "term": "bumpless transfer",
+   "meaning": "Switching modes without a jump in output."
+  },
+  {
+   "term": "stiction",
+   "meaning": "Static friction that makes a valve stick then jump."
+  }
+ ],
+ "try_today": "Do a paper bump-test analysis from a trend: estimate K, θ and τ for one loop.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 71,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Control & Motion",
+ "topic": "Open-loop vs closed-loop control, PID and PID tuning"
+}

@@ -1,0 +1,105 @@
+{
+ "title": "Zone control logic, accumulation and mode design",
+ "summary": "Implement zone logic as reusable FBs with slug or train release, jam and starved/blocked states, and design operating modes with safety functions per ISO 13849 rather than in the zone logic.",
+ "why_it_matters": "A well-structured zone FB scales to hundreds of zones, gives clear diagnostics and keeps throughput high without collisions.",
+ "key_points": [
+  "Singulation (one item per zone) vs train/slug release (release whole queue together) for higher throughput.",
+  "Zone FB states: Empty, Arriving, Occupied, Releasing, Jammed, Faulted; transitions on sensor edges and timers.",
+  "Motor-driven roller (24 V MDR) cards often include ZPA logic; integrate them via I/O or fieldbus status.",
+  "Modes: auto, semi-auto, manual and maintenance; safety stops via safety relays or safety PLC, with restart requiring reset."
+ ],
+ "field_example": {
+  "scenario": "A 40-zone MDR line delivers only 18 cartons per minute, below the 25 target.",
+  "steps": [
+   "Measure zone cycle: singulated release with 0.8 s gaps.",
+   "Switch to slug release when downstream calls for product.",
+   "Retune sensor positions to shorten zone transfer time."
+  ]
+ },
+ "numbers": {
+  "title": "Throughput by release mode",
+  "working": [
+   "Singulation: zone transfer 2.4 s per carton → 60 ÷ 2.4 = 25/min max at best, 18/min with gaps",
+   "Slug release of 5 cartons in 4 s → 75 cartons/min burst capacity"
+  ],
+  "result": "Slug release lifts average throughput when downstream can accept bursts."
+ },
+ "mistakes": [
+  {
+   "mistake": "Global jam reset that restarts all zones at once",
+   "fix": "Reset per zone and restart from downstream to upstream."
+  },
+  {
+   "mistake": "Safety guard switch wired only into the PLC zone logic",
+   "fix": "Route guard switches through the safety circuit with proper category."
+  }
+ ],
+ "pro_tip": "Restart a stopped accumulation line from the discharge end backwards; it prevents the inrush of every motor and avoids fresh collisions.",
+ "quiz": [
+  {
+   "q": "Slug release improves throughput because:",
+   "options": [
+    "Zones run slower",
+    "Groups move together without gaps",
+    "Sensors removed",
+    "Motors smaller"
+   ],
+   "answer": 1,
+   "why": "Moving the queue as a train eliminates per-item gaps."
+  },
+  {
+   "q": "Where should guard-door stops be implemented?",
+   "options": [
+    "Zone FB",
+    "HMI",
+    "Safety circuit / safety PLC",
+    "SCADA"
+   ],
+   "answer": 2,
+   "why": "Safety functions need safety-rated components."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Singulation",
+   "meaning": "Releasing products one at a time with gaps."
+  },
+  {
+   "term": "slug",
+   "meaning": "A group of accumulated products released together."
+  },
+  {
+   "term": "MDR",
+   "meaning": "Motor-driven roller: a roller with a built-in 24 V motor."
+  },
+  {
+   "term": "ZPA",
+   "meaning": "Zero-pressure accumulation."
+  },
+  {
+   "term": "semi-auto",
+   "meaning": "Mode where the operator starts each cycle but the machine runs the steps."
+  },
+  {
+   "term": "inrush",
+   "meaning": "High current when many motors start at once."
+  }
+ ],
+ "try_today": "Write the state list and transitions for one zone FB, including jam and faulted states.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 70,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Conveyor Automation",
+ "topic": "Conveyor zone control, accumulation, jam detection, interlocks and modes"
+}

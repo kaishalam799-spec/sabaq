@@ -1,0 +1,109 @@
+{
+ "title": "Conveyor drive sizing, tracking and synchronisation",
+ "summary": "Size conveyor drives from load, friction and incline, implement encoder-based shift-register or FIFO tracking, and synchronise transfers with speed ratios or electronic gearing.",
+ "why_it_matters": "Undersized drives, slipping tracking and poorly matched transfers cause jams, mis-rejects and product damage at high speed.",
+ "key_points": [
+  "Belt pull F = μ × m × g × cos θ + m × g × sin θ (plus acceleration); torque = F × pulley radius ÷ gearbox efficiency.",
+  "Tracking: shift register per pitch or a FIFO of encoder positions; update on registration sensors to correct slip.",
+  "Transfers between conveyors: follower speed slightly higher (2–5%) to keep gaps; servo infeeds use electronic gearing.",
+  "Use HSC with hardware compare for eject outputs; at 2 m/s every 1 ms scan jitter is 2 mm of error."
+ ],
+ "field_example": {
+  "scenario": "An inclined 15° belt trips the drive on overload when fully loaded after a stop.",
+  "steps": [
+   "Calculate pull with incline and breakaway friction.",
+   "Confirm motor and drive sized for 150% starting torque.",
+   "Add S-curve start and check holding brake on the incline."
+  ]
+ },
+ "numbers": {
+  "title": "Incline conveyor torque",
+  "working": [
+   "Load 300 kg, μ = 0.3, 15°: F = 0.3×300×9.81×0.966 + 300×9.81×0.259 ≈ 853 + 762 = 1615 N",
+   "Pulley radius 0.1 m, gearbox η 0.9 → T = 1615 × 0.1 ÷ 0.9 ≈ 179 N·m at the pulley"
+  ],
+  "result": "Choose gearmotor with this torque plus 30–50% margin for start and wear."
+ },
+ "mistakes": [
+  {
+   "mistake": "Tracking without re-sync sensors on long belts",
+   "fix": "Add registration sensors to correct accumulated slip."
+  },
+  {
+   "mistake": "Ignoring incline holding when power fails",
+   "fix": "Use brake motors or backstops on inclined conveyors."
+  }
+ ],
+ "pro_tip": "Log 'expected vs actual' arrival at each tracking sensor; a growing error shows belt slip or wrong encoder scaling before rejects go wrong.",
+ "quiz": [
+  {
+   "q": "Why run a downstream conveyor slightly faster?",
+   "options": [
+    "Save energy",
+    "Open gaps between products",
+    "Reduce noise",
+    "Avoid encoder use"
+   ],
+   "answer": 1,
+   "why": "Higher speed pulls products apart, keeping gaps."
+  },
+  {
+   "q": "At 2 m/s, 5 ms jitter means:",
+   "options": [
+    "1 mm",
+    "10 mm",
+    "0.4 mm",
+    "50 mm"
+   ],
+   "answer": 1,
+   "why": "2 mm/ms × 5 ms = 10 mm."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Belt pull",
+   "meaning": "Force needed at the drive pulley to move the loaded belt."
+  },
+  {
+   "term": "shift register",
+   "meaning": "Data array shifted one place per pitch to track products."
+  },
+  {
+   "term": "FIFO",
+   "meaning": "First in, first out queue."
+  },
+  {
+   "term": "registration sensors",
+   "meaning": "Sensors that confirm actual product position to correct tracking."
+  },
+  {
+   "term": "electronic gearing",
+   "meaning": "One axis follows another at a set ratio using position control."
+  },
+  {
+   "term": "backstops",
+   "meaning": "Mechanical devices preventing reverse running on inclines."
+  },
+  {
+   "term": "breakaway friction",
+   "meaning": "Higher friction that must be overcome to start moving."
+  }
+ ],
+ "try_today": "Calculate belt pull and pulley torque for one conveyor using its load and dimensions.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 69,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Conveyor Automation",
+ "topic": "Conveyor types, speed calculation, product detection, tracking and sync"
+}

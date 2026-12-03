@@ -1,0 +1,113 @@
+{
+ "title": "Servo positioning, homing, gearing and camming",
+ "summary": "A servo moves to exact positions after finding a home reference, and can follow another axis at a fixed ratio (gearing) or along a shaped profile (camming).",
+ "why_it_matters": "Packaging, cutting, labelling and pick-and-place machines all depend on accurate servo moves.",
+ "key_points": [
+  "Homing finds a zero point using a home sensor and often the encoder's index pulse.",
+  "Absolute move: go to position 250 mm. Relative move: go 50 mm further from where you are.",
+  "Electronic gearing: a slave axis follows a master at a ratio, like 1:2.",
+  "Electronic cam: the slave follows a curve, for example a flying knife matching belt speed during the cut."
+ ],
+ "field_example": {
+  "scenario": "A label applicator servo must place labels 300 mm apart on a moving belt.",
+  "steps": [
+   "Home the applicator axis at power-up.",
+   "Gear the applicator roll to the belt encoder at the correct ratio.",
+   "Trigger each label from a product sensor with a position offset."
+  ]
+ },
+ "numbers": {
+  "title": "Servo pulses per millimetre",
+  "working": [
+   "Ball screw lead 10 mm per revolution, encoder resolution set to 10,000 pulses/rev",
+   "10,000 ÷ 10 = 1000 pulses per mm"
+  ],
+  "result": "One pulse moves 0.001 mm, so the axis can position very finely."
+ },
+ "mistakes": [
+  {
+   "mistake": "Running moves before homing",
+   "fix": "Block auto mode until the axis is homed."
+  },
+  {
+   "mistake": "Wrong electronic gear ratio after a mechanical change",
+   "fix": "Recalculate units after changing pulleys or screws."
+  }
+ ],
+ "pro_tip": "Use software travel limits as well as hardware limit switches; the software limit stops the axis earlier and more gently.",
+ "quiz": [
+  {
+   "q": "Why home an axis?",
+   "options": [
+    "To cool it",
+    "To set a known zero position",
+    "To reduce speed",
+    "To test the brake"
+   ],
+   "answer": 1,
+   "why": "Positions only make sense from a known reference."
+  },
+  {
+   "q": "A relative move of +50 mm from 120 mm ends at:",
+   "options": [
+    "50",
+    "70",
+    "170",
+    "120"
+   ],
+   "answer": 2,
+   "why": "120 + 50 = 170 mm."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Homing",
+   "meaning": "Finding a reference zero position for an axis."
+  },
+  {
+   "term": "index pulse",
+   "meaning": "One pulse per encoder revolution used for precise homing."
+  },
+  {
+   "term": "Absolute move",
+   "meaning": "Move to a fixed target position."
+  },
+  {
+   "term": "Relative move",
+   "meaning": "Move a distance from the current position."
+  },
+  {
+   "term": "Electronic gearing",
+   "meaning": "Slave axis following master at a fixed ratio."
+  },
+  {
+   "term": "Electronic cam",
+   "meaning": "Slave axis following master along a defined profile."
+  },
+  {
+   "term": "flying knife",
+   "meaning": "Cutter that moves with the material while cutting."
+  },
+  {
+   "term": "Ball screw",
+   "meaning": "Screw converting rotation into precise linear motion."
+  }
+ ],
+ "try_today": "Calculate pulses per mm for a belt axis with 60 mm per revolution and 6000 pulses per revolution.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 72,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Control & Motion",
+ "topic": "Servo positioning, homing, electronic gearing and camming"
+}

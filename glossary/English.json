@@ -79,10 +79,20 @@
   "meaning": "An encoder that reports a unique position value even after power loss.",
   "lesson": 38
  },
+ "absolute encoders": {
+  "term": "Absolute encoders",
+  "meaning": "Encoders that keep position through power loss.",
+  "lesson": 72
+ },
  "absolute maximum ratings": {
   "term": "Absolute Maximum Ratings",
   "meaning": "Limits of voltage, current and temperature that must never be exceeded, even briefly.",
   "lesson": 18
+ },
+ "absolute move": {
+  "term": "Absolute move",
+  "meaning": "Move to a fixed target position.",
+  "lesson": 72
  },
  "absolute multi-turn encoders": {
   "term": "absolute multi-turn encoders",
@@ -214,6 +224,11 @@
   "meaning": "Small heaters in the motor that keep windings dry while it is stopped.",
   "lesson": 30
  },
+ "anti-windup": {
+  "term": "Anti-windup",
+  "meaning": "Stops integral growth when the output is saturated.",
+  "lesson": 71
+ },
  "apfc panel": {
   "term": "APFC panel",
   "meaning": "Automatic Power Factor Correction panel that switches capacitor steps on and off to keep power factor near 1.",
@@ -334,6 +349,11 @@
   "meaning": "A one-way device that stops an incline conveyor running backwards.",
   "lesson": 33
  },
+ "backstops": {
+  "term": "backstops",
+  "meaning": "Mechanical devices preventing reverse running on inclines.",
+  "lesson": 69
+ },
  "backward compatibility": {
   "term": "backward compatibility",
   "meaning": "New versions still work with code written for old ones.",
@@ -373,6 +393,11 @@
   "term": "bearing currents",
   "meaning": "Currents through motor bearings caused by common-mode voltage from drives, leading to fluting damage.",
   "lesson": 16
+ },
+ "belt pull": {
+  "term": "Belt pull",
+  "meaning": "Force needed at the drive pulley to move the loaded belt.",
+  "lesson": 69
  },
  "bf": {
   "term": "BF",
@@ -479,6 +504,11 @@
   "meaning": "A resistor that burns off energy from a slowing motor driven by a VFD.",
   "lesson": 29
  },
+ "breakaway friction": {
+  "term": "breakaway friction",
+  "meaning": "Higher friction that must be overcome to start moving.",
+  "lesson": 69
+ },
  "breakaway torque": {
   "term": "breakaway torque",
   "meaning": "Torque needed to start a load moving from standstill.",
@@ -523,6 +553,16 @@
   "term": "buffer memory",
   "meaning": "Memory inside a special module that the PLC reads or writes.",
   "lesson": 59
+ },
+ "bump test": {
+  "term": "Bump test",
+  "meaning": "An open-loop output step to measure process dynamics.",
+  "lesson": 71
+ },
+ "bumpless transfer": {
+  "term": "bumpless transfer",
+  "meaning": "Switching modes without a jump in output.",
+  "lesson": 71
  },
  "burden": {
   "term": "burden",
@@ -719,6 +759,11 @@
   "meaning": "Changeover where resistors keep the motor connected, avoiding transients.",
   "lesson": 28
  },
+ "closed-loop": {
+  "term": "Closed-loop",
+  "meaning": "Control that measures the result and corrects it.",
+  "lesson": 71
+ },
  "closed-loop steppers": {
   "term": "Closed-loop steppers",
   "meaning": "Stepper systems with encoder feedback that correct lost steps.",
@@ -823,6 +868,11 @@
   "term": "control transformer",
   "meaning": "A transformer that provides isolated, lower voltage for control circuits, e.g. 415 V to 230 V or 110 V.",
   "lesson": 20
+ },
+ "conveyors": {
+  "term": "Conveyors",
+  "meaning": "Machines that move products along a path.",
+  "lesson": 69
  },
  "coordination study": {
   "term": "coordination study",
@@ -1259,10 +1309,20 @@
   "meaning": "Flowmeter type using a magnetic field to measure conductive liquid flow.",
   "lesson": 39
  },
+ "electronic cam": {
+  "term": "Electronic cam",
+  "meaning": "Slave axis following master along a defined profile.",
+  "lesson": 72
+ },
  "electronic circuit breakers": {
   "term": "electronic circuit breakers",
   "meaning": "24 V DC protection modules that limit and trip branch currents selectively.",
   "lesson": 26
+ },
+ "electronic gearing": {
+  "term": "Electronic gearing",
+  "meaning": "Slave axis following master at a fixed ratio.",
+  "lesson": 72
  },
  "electronic thermal": {
   "term": "Electronic thermal",
@@ -1323,6 +1383,11 @@
   "term": "ERR LED",
   "meaning": "Front LED that lights or flashes when the PLC has an error.",
   "lesson": 60
+ },
+ "error": {
+  "term": "error",
+  "meaning": "Difference between setpoint and process value.",
+  "lesson": 71
  },
  "error budget": {
   "term": "error budget",
@@ -1504,6 +1569,11 @@
   "meaning": "Small printed sleeves or crimped tubes on wire ends. Printed ones carry the wire number.",
   "lesson": 21
  },
+ "fft": {
+  "term": "FFT",
+  "meaning": "Fast Fourier transform: shows signal frequencies.",
+  "lesson": 72
+ },
  "field weakening": {
   "term": "Field weakening",
   "meaning": "Reducing flux with negative id to run above base speed.",
@@ -1518,6 +1588,11 @@
   "term": "Fieldbus",
   "meaning": "A digital network such as PROFINET, CC-Link or Modbus between PLC and devices.",
   "lesson": 43
+ },
+ "fifo": {
+  "term": "FIFO",
+  "meaning": "First in, first out queue.",
+  "lesson": 69
  },
  "file protection": {
   "term": "file protection",
@@ -1564,6 +1639,11 @@
   "meaning": "A diode across an inductive load that gives the coil current a path when switched off, preventing high voltage spikes.",
   "lesson": 10
  },
+ "flying knife": {
+  "term": "flying knife",
+  "meaning": "Cutter that moves with the material while cutting.",
+  "lesson": 72
+ },
  "flying start": {
   "term": "Flying start",
   "meaning": "Starting a drive into an already spinning motor by finding its speed first.",
@@ -1573,6 +1653,11 @@
   "term": "follower",
   "meaning": "A drive that copies the master's speed, often with a ratio.",
   "lesson": 45
+ },
+ "following error": {
+  "term": "following error",
+  "meaning": "Difference between commanded and actual position.",
+  "lesson": 72
  },
  "forces": {
   "term": "forces",
@@ -1825,9 +1910,9 @@
   "lesson": 26
  },
  "homing": {
-  "term": "homing",
-  "meaning": "Returning a machine to a known start position.",
-  "lesson": 52
+  "term": "Homing",
+  "meaning": "Finding a reference zero position for an axis.",
+  "lesson": 72
  },
  "hsc": {
   "term": "HSC",
@@ -1989,6 +2074,11 @@
   "meaning": "An encoder that outputs pulses as the shaft turns; position is found by counting.",
   "lesson": 38
  },
+ "index pulse": {
+  "term": "index pulse",
+  "meaning": "One pulse per encoder revolution used for precise homing.",
+  "lesson": 72
+ },
  "index registers": {
   "term": "Index registers",
   "meaning": "Registers whose value offsets another device address.",
@@ -2023,6 +2113,11 @@
   "term": "inertia ratio",
   "meaning": "Load inertia divided by motor rotor inertia; affects tuning stability.",
   "lesson": 31
+ },
+ "infeed": {
+  "term": "infeed",
+  "meaning": "The conveyor section where products enter.",
+  "lesson": 70
  },
  "inout": {
   "term": "InOut",
@@ -2234,6 +2329,11 @@
   "meaning": "A CAN-based protocol for trucks, tractors and heavy equipment.",
   "lesson": 15
  },
+ "jam detection": {
+  "term": "Jam detection",
+  "meaning": "Logic that finds stuck products using sensor timing.",
+  "lesson": 70
+ },
  "jerk": {
   "term": "jerk",
   "meaning": "Rate of change of acceleration; high jerk shakes products and mechanics.",
@@ -2246,8 +2346,8 @@
  },
  "jog": {
   "term": "jog",
-  "meaning": "Moving an axis or actuator manually in small steps.",
-  "lesson": 52
+  "meaning": "Short manual movement while a button is held.",
+  "lesson": 70
  },
  "k4m0": {
   "term": "K4M0",
@@ -2273,6 +2373,11 @@
   "term": "ladder logic",
   "meaning": "A PLC language drawn like relay circuits, with rungs between two rails.",
   "lesson": 49
+ },
+ "lambda": {
+  "term": "Lambda",
+  "meaning": "Tuning method that sets a desired closed-loop time constant.",
+  "lesson": 71
  },
  "latch": {
   "term": "latch",
@@ -2444,6 +2549,21 @@
   "meaning": "MELSEC Communication protocol for reading and writing PLC devices.",
   "lesson": 63
  },
+ "mc_camin": {
+  "term": "MC_CamIn",
+  "meaning": "PLCopen block to start cam following.",
+  "lesson": 72
+ },
+ "mc_gearin": {
+  "term": "MC_GearIn",
+  "meaning": "PLCopen block to start electronic gearing.",
+  "lesson": 72
+ },
+ "mc_home": {
+  "term": "MC_Home",
+  "meaning": "PLCopen block to home an axis.",
+  "lesson": 72
+ },
  "mcb": {
   "term": "MCB",
   "meaning": "Miniature Circuit Breaker that trips on overload or short circuit. It needs a high fault current to trip quickly.",
@@ -2458,6 +2578,11 @@
   "term": "MCCB",
   "meaning": "Moulded Case Circuit Breaker, a larger breaker with higher ratings and often adjustable trip settings.",
   "lesson": 23
+ },
+ "mdr": {
+  "term": "MDR",
+  "meaning": "Motor-driven roller: a roller with a built-in 24 V motor.",
+  "lesson": 70
  },
  "measurement uncertainty": {
   "term": "measurement uncertainty",
@@ -2644,6 +2769,11 @@
   "meaning": "A contact that passes power only when its bit is 1.",
   "lesson": 49
  },
+ "notch filters": {
+  "term": "notch filters",
+  "meaning": "Filters that cut gain at one resonance frequency.",
+  "lesson": 72
+ },
  "npn": {
   "term": "NPN",
   "meaning": "A sensor output type that switches the load to 0 V. It is common on Japanese machines and older equipment.",
@@ -2734,10 +2864,20 @@
   "meaning": "Changeover where the motor is briefly disconnected between star and delta.",
   "lesson": 28
  },
+ "open-loop": {
+  "term": "Open-loop",
+  "meaning": "Control without measuring the result.",
+  "lesson": 71
+ },
  "optocoupler": {
   "term": "optocoupler",
   "meaning": "A component that passes a signal using light, electrically isolating two circuits.",
   "lesson": 14
+ },
+ "oscillation": {
+  "term": "oscillation",
+  "meaning": "The value swinging repeatedly above and below the setpoint.",
+  "lesson": 71
  },
  "ota": {
   "term": "OTA",
@@ -2858,6 +2998,16 @@
   "term": "phase-out",
   "meaning": "A product being withdrawn from sale, with limited future support.",
   "lesson": 57
+ },
+ "photoelectric sensors": {
+  "term": "Photoelectric sensors",
+  "meaning": "Light-beam sensors that detect objects.",
+  "lesson": 69
+ },
+ "pid": {
+  "term": "PID",
+  "meaning": "Proportional-Integral-Derivative controller.",
+  "lesson": 71
  },
  "ping": {
   "term": "Ping",
@@ -3044,6 +3194,11 @@
   "meaning": "The memory copy of inputs and outputs that a PLC updates once per cycle. Logic reads and writes the image, so data stays consistent through the scan.",
   "lesson": 48
  },
+ "process value": {
+  "term": "process value",
+  "meaning": "The measured value being controlled, also PV.",
+  "lesson": 71
+ },
  "profibus dp": {
   "term": "PROFIBUS DP",
   "meaning": "Serial fieldbus for fast I/O, widely used with Siemens PLCs.",
@@ -3063,6 +3218,11 @@
   "term": "PRONETA",
   "meaning": "Free Siemens tool for PROFINET network analysis and commissioning.",
   "lesson": 64
+ },
+ "proportional band": {
+  "term": "proportional band",
+  "meaning": "PV range in % that moves output 0–100%; inverse of gain.",
+  "lesson": 71
  },
  "prospective short-circuit current": {
   "term": "prospective short-circuit current",
@@ -3118,6 +3278,11 @@
   "term": "pull-up resistors",
   "meaning": "Resistors that hold I2C lines high when no device pulls them low. Without them I2C does not work.",
   "lesson": 15
+ },
+ "pulley": {
+  "term": "pulley",
+  "meaning": "The drum that drives or guides a conveyor belt.",
+  "lesson": 69
  },
  "pwm": {
   "term": "PWM",
@@ -3258,6 +3423,21 @@
   "term": "registration marks",
   "meaning": "Printed marks used to line up cutting or printing.",
   "lesson": 53
+ },
+ "registration sensors": {
+  "term": "registration sensors",
+  "meaning": "Sensors that confirm actual product position to correct tracking.",
+  "lesson": 69
+ },
+ "reject gate": {
+  "term": "reject gate",
+  "meaning": "A device that removes faulty products from the line.",
+  "lesson": 69
+ },
+ "relative move": {
+  "term": "Relative move",
+  "meaning": "Move a distance from the current position.",
+  "lesson": 72
  },
  "relay": {
   "term": "relay",
@@ -3524,6 +3704,11 @@
   "meaning": "Safety Extra-Low Voltage, a circuit kept safe to touch by isolation from mains.",
   "lesson": 18
  },
+ "semi-auto": {
+  "term": "semi-auto",
+  "meaning": "Mode where the operator starts each cycle but the machine runs the steps.",
+  "lesson": 70
+ },
  "sensor trim": {
   "term": "sensor trim",
   "meaning": "Correcting the digital measurement (PV) inside a transmitter against a reference.",
@@ -3599,6 +3784,11 @@
   "meaning": "Cable with twisted wire pairs and a metal screen to reduce noise.",
   "lesson": 38
  },
+ "shift register": {
+  "term": "shift register",
+  "meaning": "Data array shifted one place per pitch to track products.",
+  "lesson": 69
+ },
  "shoot-through": {
   "term": "shoot-through",
   "meaning": "A fault where both switches of one bridge leg conduct at the same time, causing a short circuit.",
@@ -3624,6 +3814,11 @@
   "meaning": "The printed text and outlines on a PCB showing part positions and designators.",
   "lesson": 18
  },
+ "simc": {
+  "term": "SIMC",
+  "meaning": "Skogestad's simple internal model control tuning rules.",
+  "lesson": 71
+ },
  "sinad": {
   "term": "SINAD",
   "meaning": "Signal-to-noise-and-distortion ratio in dB, measured on an ADC with a sine input.",
@@ -3638,6 +3833,11 @@
   "term": "Single-phase",
   "meaning": "A supply with one live wire and a neutral, 230 V in India. It powers homes, offices and small equipment.",
   "lesson": 4
+ },
+ "singulation": {
+  "term": "Singulation",
+  "meaning": "Releasing products one at a time with gaps.",
+  "lesson": 70
  },
  "sink (npn)": {
   "term": "sink (NPN)",
@@ -3678,6 +3878,11 @@
   "term": "SLMP",
   "meaning": "Seamless Message Protocol, the modern version of MC protocol.",
   "lesson": 63
+ },
+ "slug": {
+  "term": "slug",
+  "meaning": "A group of accumulated products released together.",
+  "lesson": 70
  },
  "smps": {
   "term": "SMPS",
@@ -3828,6 +4033,11 @@
   "term": "STF",
   "meaning": "Mitsubishi control terminal for forward run.",
   "lesson": 42
+ },
+ "stiction": {
+  "term": "stiction",
+  "meaning": "Static friction that makes a valve stick then jump.",
+  "lesson": 71
  },
  "stm32": {
   "term": "STM32",
@@ -4149,6 +4359,11 @@
   "meaning": "Linking a measurement to national standards through an unbroken calibration chain.",
   "lesson": 40
  },
+ "tracking": {
+  "term": "Tracking",
+  "meaning": "Following each product's position along a conveyor.",
+  "lesson": 69
+ },
  "transistor": {
   "term": "transistor",
   "meaning": "A semiconductor device that amplifies or switches current. It is the basic building block of all electronics.",
@@ -4403,6 +4618,21 @@
   "term": "zero-cross",
   "meaning": "An SSR type that turns on only when the AC voltage passes through zero. It reduces electrical noise when switching heaters.",
   "lesson": 25
+ },
+ "zero-pressure accumulation": {
+  "term": "Zero-pressure accumulation",
+  "meaning": "Queueing products with gaps so they do not touch or push.",
+  "lesson": 70
+ },
+ "zones": {
+  "term": "zones",
+  "meaning": "Separately controlled sections of a conveyor.",
+  "lesson": 70
+ },
+ "zpa": {
+  "term": "ZPA",
+  "meaning": "Zero-pressure accumulation.",
+  "lesson": 70
  },
  "zs": {
   "term": "Zs",

@@ -1,0 +1,117 @@
+{
+ "title": "Servo motion control: homing, gearing, cams and tuning",
+ "summary": "Implement PLCopen motion blocks for homing, positioning, gearing and camming, choose absolute encoders where homing is costly, and tune position, velocity and current loops for stiffness without resonance.",
+ "why_it_matters": "Motion performance decides machine speed and quality; poor homing or tuning causes crashes, scrap and noise.",
+ "key_points": [
+  "PLCopen blocks: MC_Power, MC_Home, MC_MoveAbsolute, MC_GearIn, MC_CamIn; check Busy, Done, Error and Active outputs.",
+  "Absolute encoders (multi-turn) remove homing after power loss; still verify position against a reference sensor.",
+  "Cam tables: use polynomial (5th order) segments to keep acceleration and jerk continuous; check torque at peak.",
+  "Tuning: current loop (factory), velocity loop gain and integral, position loop gain; use auto-tune then notch filters for resonance; inertia ratio below about 10:1."
+ ],
+ "field_example": {
+  "scenario": "A rotary knife servo vibrates audibly at high line speeds.",
+  "steps": [
+   "Run machine analyser / FFT to find the resonance frequency.",
+   "Set a notch filter at that frequency.",
+   "Retune velocity loop gain and confirm following error falls."
+  ]
+ },
+ "numbers": {
+  "title": "Inertia ratio",
+  "working": [
+   "Load inertia reflected through 5:1 gearbox: 0.05 kg·m² ÷ 5² = 0.002 kg·m²",
+   "Motor rotor 0.0004 kg·m² → ratio = 0.002 ÷ 0.0004 = 5:1"
+  ],
+  "result": "5:1 is comfortable; above about 10:1 tuning becomes difficult."
+ },
+ "mistakes": [
+  {
+   "mistake": "Starting a new move block while previous is still Busy without buffer mode",
+   "fix": "Use buffer/blending modes or wait for Done."
+  },
+  {
+   "mistake": "Linear cam segments with infinite acceleration",
+   "fix": "Use polynomial or modified sine profiles."
+  }
+ ],
+ "pro_tip": "Trend following error during every commissioning move; it reveals mechanical binding, poor tuning and undersized motors early.",
+ "quiz": [
+  {
+   "q": "Why prefer 5th-order polynomial cam segments?",
+   "options": [
+    "Shorter code",
+    "Continuous acceleration and limited jerk",
+    "No master needed",
+    "Lower resolution"
+   ],
+   "answer": 1,
+   "why": "Smooth acceleration avoids shocks and vibration."
+  },
+  {
+   "q": "Reflected load inertia through a 4:1 gearbox is divided by:",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "2"
+   ],
+   "answer": 2,
+   "why": "Inertia reflects by the square of the ratio."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "PLCopen",
+   "meaning": "Organisation defining standard motion control function blocks."
+  },
+  {
+   "term": "MC_Home",
+   "meaning": "PLCopen block to home an axis."
+  },
+  {
+   "term": "MC_GearIn",
+   "meaning": "PLCopen block to start electronic gearing."
+  },
+  {
+   "term": "MC_CamIn",
+   "meaning": "PLCopen block to start cam following."
+  },
+  {
+   "term": "Absolute encoders",
+   "meaning": "Encoders that keep position through power loss."
+  },
+  {
+   "term": "notch filters",
+   "meaning": "Filters that cut gain at one resonance frequency."
+  },
+  {
+   "term": "inertia ratio",
+   "meaning": "Load inertia divided by motor inertia."
+  },
+  {
+   "term": "following error",
+   "meaning": "Difference between commanded and actual position."
+  },
+  {
+   "term": "FFT",
+   "meaning": "Fast Fourier transform: shows signal frequencies."
+  }
+ ],
+ "try_today": "Calculate reflected inertia and inertia ratio for one servo axis you know.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 72,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Control & Motion",
+ "topic": "Servo positioning, homing, electronic gearing and camming"
+}

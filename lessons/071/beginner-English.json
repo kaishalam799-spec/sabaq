@@ -1,0 +1,105 @@
+{
+ "title": "Open-loop vs closed-loop control and PID",
+ "summary": "Open-loop control sends a command without checking the result, while closed-loop control measures the result and corrects it, most often with a PID controller.",
+ "why_it_matters": "Temperatures, pressures, levels and speeds stay steady only when a well-tuned closed loop controls them.",
+ "key_points": [
+  "Open loop: a fan set to 30 Hz runs at about that speed, whatever the room temperature.",
+  "Closed loop: a sensor measures the process value (PV) and compares it with the setpoint (SP).",
+  "PID: P reacts to the current error, I removes leftover error over time, D reacts to how fast the error changes.",
+  "Too much P or I causes oscillation; too little makes the loop slow."
+ ],
+ "field_example": {
+  "scenario": "Water pressure in a booster system swings up and down every few seconds.",
+  "steps": [
+   "Watch PV and output on a trend.",
+   "Reduce P gain and increase integral time a little.",
+   "Check pressure settles without swinging after a change."
+  ]
+ },
+ "numbers": {
+  "title": "Error and P action",
+  "working": [
+   "SP = 4.0 bar, PV = 3.5 bar → error = 0.5 bar",
+   "P gain 20 %/bar → P output change = 0.5 × 20 = 10% more pump speed"
+  ],
+  "result": "The pump speeds up 10% to push pressure back towards 4 bar."
+ },
+ "mistakes": [
+  {
+   "mistake": "Tuning with large changes on a running process",
+   "fix": "Change one term at a time in small steps."
+  },
+  {
+   "mistake": "Using D on a noisy flow signal",
+   "fix": "Set D to zero or filter the signal first."
+  }
+ ],
+ "pro_tip": "Always trend SP, PV and output together while tuning; you cannot tune what you cannot see.",
+ "quiz": [
+  {
+   "q": "Which term removes steady-state error?",
+   "options": [
+    "P",
+    "I",
+    "D",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Integral keeps adding while any error remains."
+  },
+  {
+   "q": "A closed loop needs:",
+   "options": [
+    "Only a motor",
+    "A measurement of the result",
+    "A timer",
+    "An HMI"
+   ],
+   "answer": 1,
+   "why": "Feedback is what closes the loop."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Open-loop",
+   "meaning": "Control without measuring the result."
+  },
+  {
+   "term": "Closed-loop",
+   "meaning": "Control that measures the result and corrects it."
+  },
+  {
+   "term": "PID",
+   "meaning": "Proportional-Integral-Derivative controller."
+  },
+  {
+   "term": "process value",
+   "meaning": "The measured value being controlled, also PV."
+  },
+  {
+   "term": "oscillation",
+   "meaning": "The value swinging repeatedly above and below the setpoint."
+  },
+  {
+   "term": "error",
+   "meaning": "Difference between setpoint and process value."
+  }
+ ],
+ "try_today": "List three loops in your plant and whether each is open or closed loop.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 71,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Control & Motion",
+ "topic": "Open-loop vs closed-loop control, PID and PID tuning"
+}

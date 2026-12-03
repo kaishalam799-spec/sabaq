@@ -79,10 +79,20 @@
   "meaning": "पावर जाने के बाद भी अनोखा पोज़िशन मान बताने वाला encoder।",
   "lesson": 38
  },
+ "absolute encoders": {
+  "term": "Absolute encoders",
+  "meaning": "बिजली जाने पर भी पोज़िशन रखने वाले एनकोडर।",
+  "lesson": 72
+ },
  "absolute maximum ratings": {
   "term": "Absolute Maximum Ratings",
   "meaning": "वोल्टेज, करंट और तापमान की वे सीमाएँ जिन्हें थोड़ी देर भी पार नहीं करना चाहिए।",
   "lesson": 18
+ },
+ "absolute move": {
+  "term": "Absolute move",
+  "meaning": "तय लक्ष्य पोज़िशन पर जाना।",
+  "lesson": 72
  },
  "absolute multi-turn encoders": {
   "term": "absolute multi-turn encoders",
@@ -214,6 +224,11 @@
   "meaning": "मोटर में छोटे हीटर जो बंद रहने पर वाइंडिंग सूखी रखते हैं।",
   "lesson": 30
  },
+ "anti-windup": {
+  "term": "Anti-windup",
+  "meaning": "आउटपुट सैचुरेट होने पर इंटीग्रल बढ़ना रोकता है।",
+  "lesson": 71
+ },
  "apfc panel": {
   "term": "APFC panel",
   "meaning": "Automatic Power Factor Correction पैनल, जो power factor को 1 के पास रखने के लिए कैपेसिटर स्टेप चालू-बंद करता है।",
@@ -334,6 +349,11 @@
   "meaning": "एक-दिशा डिवाइस जो ढलान वाले कन्वेयर को उल्टा चलने से रोकता है।",
   "lesson": 33
  },
+ "backstops": {
+  "term": "backstops",
+  "meaning": "ढलान पर उल्टा चलना रोकने वाले मैकेनिकल उपकरण।",
+  "lesson": 69
+ },
  "backward compatibility": {
   "term": "backward compatibility",
   "meaning": "नया वर्ज़न पुराने के लिए लिखे कोड के साथ भी चले।",
@@ -373,6 +393,11 @@
   "term": "bearing currents",
   "meaning": "ड्राइव के common-mode वोल्टेज से मोटर बेयरिंग में बहने वाला करंट, जो fluting नुकसान करता है।",
   "lesson": 16
+ },
+ "belt pull": {
+  "term": "Belt pull",
+  "meaning": "भरी बेल्ट चलाने को ड्राइव pulley पर ज़रूरी बल।",
+  "lesson": 69
  },
  "bf": {
   "term": "BF",
@@ -479,6 +504,11 @@
   "meaning": "VFD से चलती धीमी होती मोटर की ऊर्जा जलाने वाला रेज़िस्टर।",
   "lesson": 29
  },
+ "breakaway friction": {
+  "term": "breakaway friction",
+  "meaning": "चलना शुरू करने के लिए पार करना पड़ने वाला ज़्यादा घर्षण।",
+  "lesson": 69
+ },
  "breakaway torque": {
   "term": "breakaway torque",
   "meaning": "रुके लोड को चलाना शुरू करने के लिए ज़रूरी टॉर्क।",
@@ -523,6 +553,16 @@
   "term": "buffer memory",
   "meaning": "खास मॉड्यूल के अंदर की मेमोरी जिसे PLC पढ़ता या लिखता है।",
   "lesson": 59
+ },
+ "bump test": {
+  "term": "Bump test",
+  "meaning": "प्रोसेस डायनामिक्स मापने के लिए ओपन-लूप आउटपुट स्टेप।",
+  "lesson": 71
+ },
+ "bumpless transfer": {
+  "term": "bumpless transfer",
+  "meaning": "आउटपुट में उछाल के बिना मोड बदलना।",
+  "lesson": 71
  },
  "burden": {
   "term": "burden",
@@ -718,6 +758,11 @@
   "term": "closed transition",
   "meaning": "बदलाव जिसमें रेज़िस्टर मोटर को जोड़े रखते हैं, ट्रांज़िएंट नहीं आते।",
   "lesson": 28
+ },
+ "closed-loop": {
+  "term": "Closed-loop",
+  "meaning": "नतीजा मापकर सुधारने वाला कंट्रोल।",
+  "lesson": 71
  },
  "closed-loop steppers": {
   "term": "Closed-loop steppers",
@@ -1254,10 +1299,20 @@
   "meaning": "चुंबकीय क्षेत्र से चालक तरल का फ़्लो मापने वाला फ़्लोमीटर टाइप।",
   "lesson": 39
  },
+ "electronic cam": {
+  "term": "Electronic cam",
+  "meaning": "स्लेव एक्सिस का मास्टर को तय प्रोफ़ाइल पर फ़ॉलो करना।",
+  "lesson": 72
+ },
  "electronic circuit breakers": {
   "term": "electronic circuit breakers",
   "meaning": "24 V DC प्रोटेक्शन मॉड्यूल जो ब्रांच करंट सीमित करते और selective ट्रिप करते हैं।",
   "lesson": 26
+ },
+ "electronic gearing": {
+  "term": "Electronic gearing",
+  "meaning": "स्लेव एक्सिस का मास्टर को तय रेशियो पर फ़ॉलो करना।",
+  "lesson": 72
  },
  "electronic thermal": {
   "term": "Electronic thermal",
@@ -1318,6 +1373,11 @@
   "term": "ERR LED",
   "meaning": "PLC में एरर होने पर जलने या ब्लिंक होने वाली LED।",
   "lesson": 60
+ },
+ "error": {
+  "term": "error",
+  "meaning": "सेटपॉइंट और प्रोसेस वैल्यू का अंतर।",
+  "lesson": 71
  },
  "error budget": {
   "term": "error budget",
@@ -1499,6 +1559,11 @@
   "meaning": "तार के सिरों पर छोटी छपी स्लीव या क्रिम्प ट्यूब। छपी वाली पर वायर नंबर होता है।",
   "lesson": 21
  },
+ "fft": {
+  "term": "FFT",
+  "meaning": "Fast Fourier transform: सिग्नल की फ़्रीक्वेंसी दिखाता है।",
+  "lesson": 72
+ },
  "field weakening": {
   "term": "Field weakening",
   "meaning": "बेस स्पीड से ऊपर चलाने के लिए नेगेटिव id से फ़्लक्स घटाना।",
@@ -1513,6 +1578,11 @@
   "term": "Fieldbus",
   "meaning": "PLC और डिवाइस के बीच PROFINET, CC-Link या Modbus जैसा डिजिटल नेटवर्क।",
   "lesson": 43
+ },
+ "fifo": {
+  "term": "FIFO",
+  "meaning": "First in, first out कतार।",
+  "lesson": 69
  },
  "file protection": {
   "term": "file protection",
@@ -1559,6 +1629,11 @@
   "meaning": "Inductive लोड के आर-पार लगा diode, जो स्विच ऑफ़ पर कॉइल करंट को रास्ता देकर हाई वोल्टेज स्पाइक रोकता है।",
   "lesson": 10
  },
+ "flying knife": {
+  "term": "flying knife",
+  "meaning": "काटते समय सामग्री के साथ चलने वाला कटर।",
+  "lesson": 72
+ },
  "flying start": {
   "term": "Flying start",
   "meaning": "पहले से घूमती मोटर की स्पीड पहचानकर ड्राइव स्टार्ट करना।",
@@ -1568,6 +1643,11 @@
   "term": "follower",
   "meaning": "मास्टर की स्पीड, अक्सर रेशियो के साथ, कॉपी करने वाली ड्राइव।",
   "lesson": 45
+ },
+ "following error": {
+  "term": "following error",
+  "meaning": "कमांड और असली पोज़िशन का अंतर।",
+  "lesson": 72
  },
  "forces": {
   "term": "forces",
@@ -1663,6 +1743,11 @@
   "term": "Gateways",
   "meaning": "Modbus TCP को Modbus RTU में बदलने वाले डिवाइस।",
   "lesson": 62
+ },
+ "gearbox": {
+  "term": "gearbox",
+  "meaning": "मोटर स्पीड घटाकर टॉर्क बढ़ाता है।",
+  "lesson": 69
  },
  "generator": {
   "term": "generator",
@@ -1810,9 +1895,9 @@
   "lesson": 26
  },
  "homing": {
-  "term": "homing",
-  "meaning": "मशीन को ज्ञात शुरुआती पोज़िशन पर लौटाना।",
-  "lesson": 52
+  "term": "Homing",
+  "meaning": "एक्सिस का रेफ़रेंस शून्य पोज़िशन ढूँढना।",
+  "lesson": 72
  },
  "hsc": {
   "term": "HSC",
@@ -1974,6 +2059,11 @@
   "meaning": "शाफ़्ट घूमने पर पल्स देने वाला encoder; पोज़िशन गिनकर मिलती है।",
   "lesson": 38
  },
+ "index pulse": {
+  "term": "index pulse",
+  "meaning": "सटीक होमिंग के लिए एनकोडर के हर चक्कर में एक पल्स।",
+  "lesson": 72
+ },
  "index registers": {
   "term": "Index registers",
   "meaning": "ऐसे रजिस्टर जिनकी वैल्यू दूसरे डिवाइस एड्रेस को खिसकाती है।",
@@ -2008,6 +2098,11 @@
   "term": "inertia ratio",
   "meaning": "लोड inertia ÷ मोटर रोटर inertia; ट्यूनिंग स्थिरता पर असर डालता है।",
   "lesson": 31
+ },
+ "infeed": {
+  "term": "infeed",
+  "meaning": "कन्वेयर का वह हिस्सा जहाँ प्रोडक्ट आते हैं।",
+  "lesson": 70
  },
  "inout": {
   "term": "InOut",
@@ -2219,6 +2314,11 @@
   "meaning": "ट्रक, ट्रैक्टर और भारी उपकरण के लिए CAN आधारित प्रोटोकॉल।",
   "lesson": 15
  },
+ "jam detection": {
+  "term": "Jam detection",
+  "meaning": "सेंसर टाइमिंग से अटके प्रोडक्ट पकड़ने वाला लॉजिक।",
+  "lesson": 70
+ },
  "jerk": {
   "term": "jerk",
   "meaning": "एक्सेलरेशन बदलने की दर; ज़्यादा jerk से प्रोडक्ट और मशीन हिलते हैं।",
@@ -2231,8 +2331,8 @@
  },
  "jog": {
   "term": "jog",
-  "meaning": "एक्सिस या एक्चुएटर को हाथ से छोटे-छोटे स्टेप में चलाना।",
-  "lesson": 52
+  "meaning": "बटन दबाए रखने तक छोटी मैनुअल गति।",
+  "lesson": 70
  },
  "k4m0": {
   "term": "K4M0",
@@ -2258,6 +2358,11 @@
   "term": "ladder logic",
   "meaning": "रिले सर्किट जैसी बनी PLC भाषा, दो रेल के बीच rung के साथ।",
   "lesson": 49
+ },
+ "lambda": {
+  "term": "Lambda",
+  "meaning": "चाहा गया क्लोज़्ड-लूप टाइम कॉन्स्टेंट तय करने वाला ट्यूनिंग तरीका।",
+  "lesson": 71
  },
  "latch": {
   "term": "latch",
@@ -2429,6 +2534,21 @@
   "meaning": "PLC डिवाइस पढ़ने-लिखने का MELSEC Communication प्रोटोकॉल।",
   "lesson": 63
  },
+ "mc_camin": {
+  "term": "MC_CamIn",
+  "meaning": "कैम फ़ॉलोइंग शुरू करने वाला PLCopen ब्लॉक।",
+  "lesson": 72
+ },
+ "mc_gearin": {
+  "term": "MC_GearIn",
+  "meaning": "इलेक्ट्रॉनिक गियरिंग शुरू करने वाला PLCopen ब्लॉक।",
+  "lesson": 72
+ },
+ "mc_home": {
+  "term": "MC_Home",
+  "meaning": "एक्सिस होम करने वाला PLCopen ब्लॉक।",
+  "lesson": 72
+ },
  "mcb": {
   "term": "MCB",
   "meaning": "Miniature Circuit Breaker, जो ओवरलोड या शॉर्ट सर्किट पर ट्रिप होता है। जल्दी ट्रिप के लिए इसे बड़ा फ़ॉल्ट करंट चाहिए।",
@@ -2443,6 +2563,11 @@
   "term": "MCCB",
   "meaning": "Moulded Case Circuit Breaker, ऊँची रेटिंग वाला बड़ा ब्रेकर, अक्सर ट्रिप सेटिंग बदलने योग्य।",
   "lesson": 23
+ },
+ "mdr": {
+  "term": "MDR",
+  "meaning": "Motor-driven roller: बिल्ट-इन 24 V मोटर वाला रोलर।",
+  "lesson": 70
  },
  "measurement uncertainty": {
   "term": "measurement uncertainty",
@@ -2629,6 +2754,11 @@
   "meaning": "कॉन्टैक्ट जो बिट 1 होने पर ही पावर पास करता है।",
   "lesson": 49
  },
+ "notch filters": {
+  "term": "notch filters",
+  "meaning": "एक रेज़ोनेंस फ़्रीक्वेंसी पर गेन काटने वाले फ़िल्टर।",
+  "lesson": 72
+ },
  "npn": {
   "term": "NPN",
   "meaning": "सेंसर आउटपुट का प्रकार जो लोड को 0 V से जोड़ता है। जापानी और पुरानी मशीनों पर यह आम है।",
@@ -2719,10 +2849,20 @@
   "meaning": "बदलाव जिसमें स्टार और डेल्टा के बीच मोटर थोड़ी देर कटी रहती है।",
   "lesson": 28
  },
+ "open-loop": {
+  "term": "Open-loop",
+  "meaning": "नतीजा मापे बिना कंट्रोल।",
+  "lesson": 71
+ },
  "optocoupler": {
   "term": "optocoupler",
   "meaning": "ऐसा पार्ट जो रोशनी से सिग्नल भेजकर दो सर्किट को बिजली से अलग रखता है।",
   "lesson": 14
+ },
+ "oscillation": {
+  "term": "oscillation",
+  "meaning": "वैल्यू का सेटपॉइंट के ऊपर-नीचे बार-बार झूलना।",
+  "lesson": 71
  },
  "ota": {
   "term": "OTA",
@@ -2848,6 +2988,16 @@
   "term": "phase-out",
   "meaning": "बिक्री से हटाया जा रहा प्रोडक्ट, सीमित भविष्य सपोर्ट के साथ।",
   "lesson": 57
+ },
+ "photoelectric sensors": {
+  "term": "Photoelectric sensors",
+  "meaning": "रोशनी की किरण से वस्तु पहचानने वाले सेंसर।",
+  "lesson": 69
+ },
+ "pid": {
+  "term": "PID",
+  "meaning": "Proportional-Integral-Derivative कंट्रोलर।",
+  "lesson": 71
  },
  "ping": {
   "term": "Ping",
@@ -3034,6 +3184,11 @@
   "meaning": "इनपुट और आउटपुट की मेमोरी कॉपी जिसे PLC हर cycle में एक बार अपडेट करता है। लॉजिक इसी image को पढ़ता-लिखता है, ताकि scan भर डेटा एक जैसा रहे।",
   "lesson": 48
  },
+ "process value": {
+  "term": "process value",
+  "meaning": "नियंत्रित की जा रही मापी वैल्यू, PV भी।",
+  "lesson": 71
+ },
  "profibus dp": {
   "term": "PROFIBUS DP",
   "meaning": "तेज़ I/O के लिए सीरियल फ़ील्डबस, Siemens PLC के साथ आम।",
@@ -3053,6 +3208,11 @@
   "term": "PRONETA",
   "meaning": "PROFINET नेटवर्क विश्लेषण और कमीशनिंग का मुफ़्त Siemens टूल।",
   "lesson": 64
+ },
+ "proportional band": {
+  "term": "proportional band",
+  "meaning": "% में PV रेंज जो आउटपुट 0–100% चलाती है; गेन का उल्टा।",
+  "lesson": 71
  },
  "prospective short-circuit current": {
   "term": "prospective short-circuit current",
@@ -3108,6 +3268,11 @@
   "term": "pull-up resistors",
   "meaning": "रेज़िस्टर जो कोई डिवाइस नीचे न खींचे तो I2C लाइनों को हाई रखते हैं। इनके बिना I2C नहीं चलता।",
   "lesson": 15
+ },
+ "pulley": {
+  "term": "pulley",
+  "meaning": "कन्वेयर बेल्ट चलाने या गाइड करने वाला ड्रम।",
+  "lesson": 69
  },
  "pwm": {
   "term": "PWM",
@@ -3243,6 +3408,21 @@
   "term": "registration marks",
   "meaning": "कटिंग या प्रिंटिंग मिलाने के लिए छपे निशान।",
   "lesson": 53
+ },
+ "registration sensors": {
+  "term": "registration sensors",
+  "meaning": "ट्रैकिंग सुधारने को असली प्रोडक्ट पोज़िशन पक्की करने वाले सेंसर।",
+  "lesson": 69
+ },
+ "reject gate": {
+  "term": "reject gate",
+  "meaning": "खराब प्रोडक्ट को लाइन से हटाने वाला उपकरण।",
+  "lesson": 69
+ },
+ "relative move": {
+  "term": "Relative move",
+  "meaning": "मौजूदा पोज़िशन से एक दूरी चलना।",
+  "lesson": 72
  },
  "relay": {
   "term": "relay",
@@ -3504,6 +3684,11 @@
   "meaning": "Safety Extra-Low Voltage, मेन से isolation के कारण छूने में सुरक्षित सर्किट।",
   "lesson": 18
  },
+ "semi-auto": {
+  "term": "semi-auto",
+  "meaning": "मोड जिसमें ऑपरेटर हर साइकिल शुरू करता है पर स्टेप मशीन चलाती है।",
+  "lesson": 70
+ },
  "sensorless vector": {
   "term": "sensorless vector",
   "meaning": "Encoder बिना करंट और मोटर मॉडल से फ़्लक्स और टॉर्क का अनुमान लगाने वाला कंट्रोल।",
@@ -3574,6 +3759,11 @@
   "meaning": "मुड़े तार जोड़ों और धातु स्क्रीन वाली केबल जो नॉइज़ घटाती है।",
   "lesson": 38
  },
+ "shift register": {
+  "term": "shift register",
+  "meaning": "प्रोडक्ट ट्रैक करने को हर पिच पर एक जगह खिसकने वाला डेटा array।",
+  "lesson": 69
+ },
  "shoot-through": {
   "term": "shoot-through",
   "meaning": "ऐसा फ़ॉल्ट जिसमें एक ब्रिज leg के दोनों स्विच एक साथ चलकर शॉर्ट सर्किट करते हैं।",
@@ -3599,6 +3789,11 @@
   "meaning": "PCB पर छपा टेक्स्ट और आकार जो पार्ट की जगह और designator दिखाता है।",
   "lesson": 18
  },
+ "simc": {
+  "term": "SIMC",
+  "meaning": "Skogestad के सरल internal model control ट्यूनिंग नियम।",
+  "lesson": 71
+ },
  "sinad": {
   "term": "SINAD",
   "meaning": "Signal-to-noise-and-distortion अनुपात dB में, sine इनपुट से ADC पर नापा जाता है।",
@@ -3613,6 +3808,11 @@
   "term": "Single-phase",
   "meaning": "एक लाइव तार और न्यूट्रल वाली सप्लाई, भारत में 230 V। घर, ऑफ़िस और छोटे उपकरण इसी पर चलते हैं।",
   "lesson": 4
+ },
+ "singulation": {
+  "term": "Singulation",
+  "meaning": "प्रोडक्ट को एक-एक करके गैप के साथ छोड़ना।",
+  "lesson": 70
  },
  "sink (npn)": {
   "term": "sink (NPN)",
@@ -3653,6 +3853,11 @@
   "term": "SLMP",
   "meaning": "Seamless Message Protocol, MC प्रोटोकॉल का आधुनिक रूप।",
   "lesson": 63
+ },
+ "slug": {
+  "term": "slug",
+  "meaning": "साथ छोड़ा जाने वाला जमा प्रोडक्ट का समूह।",
+  "lesson": 70
  },
  "smps": {
   "term": "SMPS",
@@ -3803,6 +4008,11 @@
   "term": "STF",
   "meaning": "फ़ॉरवर्ड रन के लिए Mitsubishi कंट्रोल टर्मिनल।",
   "lesson": 42
+ },
+ "stiction": {
+  "term": "stiction",
+  "meaning": "स्थिर घर्षण जिससे वाल्व अटककर उछलता है।",
+  "lesson": 71
  },
  "stm32": {
   "term": "STM32",
@@ -4104,6 +4314,11 @@
   "meaning": "माप को अटूट कैलिब्रेशन श्रृंखला से राष्ट्रीय स्टैंडर्ड तक जोड़ना।",
   "lesson": 40
  },
+ "tracking": {
+  "term": "Tracking",
+  "meaning": "कन्वेयर पर हर प्रोडक्ट की पोज़िशन पर नज़र रखना।",
+  "lesson": 69
+ },
  "transistor": {
   "term": "transistor",
   "meaning": "करंट को बढ़ाने या स्विच करने वाला सेमीकंडक्टर डिवाइस। सारी इलेक्ट्रॉनिक्स की बुनियादी ईंट।",
@@ -4359,10 +4574,30 @@
   "meaning": "ऐसा SSR जो तभी ON होता है जब AC वोल्टेज शून्य से गुज़रता है। हीटर स्विच करते समय इससे बिजली का नॉइज़ कम होता है।",
   "lesson": 25
  },
+ "zero-pressure accumulation": {
+  "term": "Zero-pressure accumulation",
+  "meaning": "प्रोडक्ट को गैप के साथ कतार में रखना ताकि छुएँ या धकेलें नहीं।",
+  "lesson": 70
+ },
+ "zones": {
+  "term": "zones",
+  "meaning": "कन्वेयर के अलग-अलग नियंत्रित हिस्से।",
+  "lesson": 70
+ },
+ "zpa": {
+  "term": "ZPA",
+  "meaning": "Zero-pressure accumulation।",
+  "lesson": 70
+ },
  "zs": {
   "term": "Zs",
   "meaning": "सर्किट के किसी पॉइंट पर loop tester से नापा गया earth fault loop impedance।",
   "lesson": 6
+ },
+ "कन्वेयर": {
+  "term": "कन्वेयर",
+  "meaning": "प्रोडक्ट को रास्ते पर ले जाने वाली मशीनें।",
+  "lesson": 69
  },
  "गियरबॉक्स": {
   "term": "गियरबॉक्स",

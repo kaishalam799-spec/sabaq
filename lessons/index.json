@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:11+05:30",
+ "updated": "2026-12-03T08:15+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -2545,6 +2545,134 @@
      "lang": "Hindi",
      "title": "SCADA, historian और OEE",
      "file": "lessons/068/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "of": 90,
+   "track": "Conveyor Automation",
+   "topic": "Conveyor types, speed calculation, product detection, tracking and sync",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Conveyor drive sizing, tracking and synchronisation",
+     "file": "lessons/069/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "कन्वेयर ड्राइव साइज़िंग, ट्रैकिंग और सिंक्रोनाइज़ेशन",
+     "file": "lessons/069/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Conveyor types, speed, detection and tracking",
+     "file": "lessons/069/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "कन्वेयर प्रकार, स्पीड, डिटेक्शन और ट्रैकिंग",
+     "file": "lessons/069/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "of": 90,
+   "track": "Conveyor Automation",
+   "topic": "Conveyor zone control, accumulation, jam detection, interlocks and modes",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Zone control logic, accumulation and mode design",
+     "file": "lessons/070/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "ज़ोन कंट्रोल लॉजिक, accumulation और मोड डिज़ाइन",
+     "file": "lessons/070/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Conveyor zones, accumulation, jams and modes",
+     "file": "lessons/070/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "कन्वेयर ज़ोन, accumulation, जाम और मोड",
+     "file": "lessons/070/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "of": 90,
+   "track": "Control & Motion",
+   "topic": "Open-loop vs closed-loop control, PID and PID tuning",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "PID structure, tuning methods and loop problems",
+     "file": "lessons/071/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "PID ढाँचा, ट्यूनिंग तरीके और लूप समस्याएँ",
+     "file": "lessons/071/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Open-loop vs closed-loop control and PID",
+     "file": "lessons/071/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "ओपन-लूप बनाम क्लोज़्ड-लूप कंट्रोल और PID",
+     "file": "lessons/071/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 72,
+   "of": 90,
+   "track": "Control & Motion",
+   "topic": "Servo positioning, homing, electronic gearing and camming",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Servo motion control: homing, gearing, cams and tuning",
+     "file": "lessons/072/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "सर्वो मोशन कंट्रोल: होमिंग, गियरिंग, कैम और ट्यूनिंग",
+     "file": "lessons/072/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Servo positioning, homing, gearing and camming",
+     "file": "lessons/072/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "सर्वो पोज़िशनिंग, होमिंग, गियरिंग और कैमिंग",
+     "file": "lessons/072/beginner-Hindi.json"
     }
    ]
   }

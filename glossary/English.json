@@ -29,6 +29,11 @@
   "meaning": "Clamps that grip the whole cable screen circumference to a grounded plate. They give low impedance at high frequency.",
   "lesson": 6
  },
+ "3e/4e frames": {
+  "term": "3E/4E frames",
+  "meaning": "SLMP message formats used over Ethernet.",
+  "lesson": 63
+ },
  "4-20 ma": {
   "term": "4-20 mA",
   "meaning": "Standard analog current signal where 4 mA is minimum and 20 mA is maximum of a range.",
@@ -128,6 +133,11 @@
   "term": "Active power",
   "meaning": "The real power that does useful work, measured in kW. Motors convert it into mechanical output and heaters into heat.",
   "lesson": 5
+ },
+ "acyclic": {
+  "term": "acyclic",
+  "meaning": "Communication sent on request, not on a fixed cycle.",
+  "lesson": 63
  },
  "adc": {
   "term": "ADC",
@@ -329,6 +339,11 @@
   "meaning": "Currents through motor bearings caused by common-mode voltage from drives, leading to fluting damage.",
   "lesson": 16
  },
+ "bf": {
+  "term": "BF",
+  "meaning": "Bus fault LED showing network communication problems.",
+  "lesson": 64
+ },
  "bfm": {
   "term": "BFM",
   "meaning": "Buffer memory in Mitsubishi special modules, accessed by FROM/TO or direct addressing.",
@@ -363,6 +378,11 @@
   "term": "BJT",
   "meaning": "Bipolar Junction Transistor, controlled by base current. Common as NPN and PNP types in sensors and small drivers.",
   "lesson": 11
+ },
+ "black-channel": {
+  "term": "black-channel",
+  "meaning": "Safety design where the transport is treated as untrusted and errors are caught end-to-end.",
+  "lesson": 64
  },
  "bldc": {
   "term": "BLDC",
@@ -549,10 +569,20 @@
   "meaning": "The side of a diode marked with a stripe, where current leaves when it conducts.",
   "lesson": 10
  },
+ "cc-link": {
+  "term": "CC-Link",
+  "meaning": "Mitsubishi-origin open fieldbus on RS-485 physical layer.",
+  "lesson": 63
+ },
  "cc-link ie field basic": {
   "term": "CC-Link IE Field Basic",
-  "meaning": "Software-based CC-Link Ethernet protocol for small systems.",
-  "lesson": 57
+  "meaning": "Ethernet-based CC-Link for small systems, using standard ports.",
+  "lesson": 63
+ },
+ "cc-link ie safety": {
+  "term": "CC-Link IE Safety",
+  "meaning": "Safety communication over CC-Link IE networks.",
+  "lesson": 63
  },
  "cc-link ie tsn": {
   "term": "CC-Link IE TSN",
@@ -579,6 +609,21 @@
   "meaning": "Inductors used to block high-frequency noise or limit current changes, such as in VFD input or output lines.",
   "lesson": 9
  },
+ "cidr": {
+  "term": "CIDR",
+  "meaning": "Notation like /24 giving the number of network bits in an address.",
+  "lesson": 61
+ },
+ "cip": {
+  "term": "CIP",
+  "meaning": "Common Industrial Protocol, the object model behind EtherNet/IP.",
+  "lesson": 64
+ },
+ "cip safety": {
+  "term": "CIP Safety",
+  "meaning": "Safety protocol for EtherNet/IP.",
+  "lesson": 64
+ },
  "clamp": {
   "term": "clamp",
   "meaning": "Limiting a value to stay between a minimum and maximum.",
@@ -603,6 +648,11 @@
   "term": "clearance",
   "meaning": "The shortest distance between conductors through air, preventing flashover.",
   "lesson": 18
+ },
+ "client": {
+  "term": "client",
+  "meaning": "Device that sends requests (master).",
+  "lesson": 62
  },
  "closed transition": {
   "term": "closed transition",
@@ -794,6 +844,11 @@
   "meaning": "Time to complete one full machine cycle.",
   "lesson": 52
  },
+ "cyclic": {
+  "term": "cyclic",
+  "meaning": "Data exchanged automatically every network cycle.",
+  "lesson": 63
+ },
  "cyclic interrupt": {
   "term": "cyclic interrupt",
   "meaning": "A Siemens organization block such as OB30–OB38 that runs at a fixed period, for example every 5 ms. It is used for PID and time-critical logic.",
@@ -944,10 +999,20 @@
   "meaning": "Current values of D, M and other devices.",
   "lesson": 60
  },
+ "device name": {
+  "term": "device name",
+  "meaning": "Text name that identifies a PROFINET device.",
+  "lesson": 64
+ },
  "device tags": {
   "term": "Device tags",
   "meaning": "Short codes like -K12 or -Q3 that identify each device on drawings and in the panel.",
   "lesson": 19
+ },
+ "dhcp": {
+  "term": "DHCP",
+  "meaning": "Protocol that assigns IP addresses automatically.",
+  "lesson": 61
  },
  "dhscs": {
   "term": "DHSCS",
@@ -1003,6 +1068,11 @@
   "term": "Displacement PF",
   "meaning": "Power factor due only to the phase shift between fundamental voltage and current, written cos φ. Capacitors correct this part.",
   "lesson": 5
+ },
+ "distributed clocks": {
+  "term": "distributed clocks",
+  "meaning": "EtherCAT mechanism aligning all device clocks.",
+  "lesson": 64
  },
  "dmov": {
   "term": "DMOV",
@@ -1194,6 +1264,16 @@
   "meaning": "Siemens' compact distributed I/O system, usually on PROFINET. It offers both sinking and sourcing digital input modules.",
   "lesson": 36
  },
+ "ethercat": {
+  "term": "EtherCAT",
+  "meaning": "High-speed Ethernet fieldbus where data is processed on the fly.",
+  "lesson": 64
+ },
+ "ethernet/ip": {
+  "term": "EtherNet/IP",
+  "meaning": "Industrial Ethernet using CIP, managed by ODVA, common with Rockwell.",
+  "lesson": 64
+ },
  "event history": {
   "term": "event history",
   "meaning": "Timestamped log of errors and operations in Mitsubishi CPUs.",
@@ -1203,6 +1283,11 @@
   "term": "excepted circuits",
   "meaning": "Circuits allowed to stay live after the main disconnect, such as lighting; they must be marked.",
   "lesson": 22
+ },
+ "exceptions": {
+  "term": "exceptions",
+  "meaning": "Error responses from a Modbus server with a code.",
+  "lesson": 62
  },
  "excess gain": {
   "term": "Excess gain",
@@ -1419,6 +1504,11 @@
   "meaning": "Mitsubishi instruction reading data from a module's buffer memory.",
   "lesson": 59
  },
+ "fsoe": {
+  "term": "FSoE",
+  "meaning": "Fail Safe over EtherCAT.",
+  "lesson": 64
+ },
  "full-load current": {
   "term": "full-load current",
   "meaning": "The current the motor draws at rated power, printed on the nameplate.",
@@ -1473,6 +1563,16 @@
   "term": "gate driver",
   "meaning": "An IC that delivers high peak current to charge and discharge a power transistor's gate quickly.",
   "lesson": 11
+ },
+ "gateway": {
+  "term": "gateway",
+  "meaning": "Router address used to reach other subnets.",
+  "lesson": 61
+ },
+ "gateways": {
+  "term": "Gateways",
+  "meaning": "Devices converting Modbus TCP to Modbus RTU.",
+  "lesson": 62
  },
  "gearbox": {
   "term": "gearbox",
@@ -1599,6 +1699,11 @@
   "meaning": "A read/write 16-bit Modbus data value, often listed as 4xxxx in manuals. Setpoints, speed references and parameters usually live in holding registers.",
   "lesson": 1
  },
+ "holding registers": {
+  "term": "holding registers",
+  "meaning": "16-bit read/write values, numbered 4xxxx.",
+  "lesson": 62
+ },
  "holding va": {
   "term": "holding VA",
   "meaning": "The lower power a contactor coil needs once closed.",
@@ -1714,6 +1819,11 @@
   "meaning": "Standard for low-voltage switchgear and controlgear assemblies, including temperature rise verification.",
   "lesson": 21
  },
+ "iec 62443": {
+  "term": "IEC 62443",
+  "meaning": "Standard series for industrial automation cybersecurity.",
+  "lesson": 61
+ },
  "iec 81346": {
   "term": "IEC 81346",
   "meaning": "The standard for reference designation of industrial systems, using function, location and product aspects.",
@@ -1738,6 +1848,11 @@
   "term": "IGBTs",
   "meaning": "Insulated-Gate Bipolar Transistors, high-voltage power switches used in VFDs, servo drives and inverters.",
   "lesson": 16
+ },
+ "igmp snooping": {
+  "term": "IGMP snooping",
+  "meaning": "Switch feature that limits multicast traffic to ports that need it.",
+  "lesson": 64
  },
  "il": {
   "term": "IL",
@@ -1813,6 +1928,11 @@
   "term": "Input modules",
   "meaning": "Cards that convert field signals into data for the CPU.",
   "lesson": 47
+ },
+ "input registers": {
+  "term": "input registers",
+  "meaning": "16-bit read-only values, numbered 3xxxx.",
+  "lesson": 62
  },
  "inrush": {
   "term": "inrush",
@@ -1904,6 +2024,11 @@
   "meaning": "Immediate Output instruction in Rockwell Logix that sends an output value to the module straight away, without waiting for the normal update.",
   "lesson": 48
  },
+ "ip address": {
+  "term": "IP address",
+  "meaning": "A number that identifies a device on an Ethernet/IP network.",
+  "lesson": 61
+ },
  "ipc-2221": {
   "term": "IPC-2221",
   "meaning": "A generic PCB design standard including track width, spacing and via guidance.",
@@ -1923,6 +2048,11 @@
   "term": "Ir",
   "meaning": "Overload current setting of the relay or MPCB, normally the motor full-load current.",
   "lesson": 24
+ },
+ "irt": {
+  "term": "IRT",
+  "meaning": "PROFINET isochronous real-time with reserved bandwidth for motion.",
+  "lesson": 64
  },
  "isa-88": {
   "term": "ISA-88",
@@ -2059,6 +2189,11 @@
   "meaning": "Operating a transistor partly on, as a variable resistor. It produces high heat and stresses the device.",
   "lesson": 11
  },
+ "link refresh": {
+  "term": "link refresh",
+  "meaning": "Time to update all cyclic data between master and stations.",
+  "lesson": 63
+ },
  "live-zero": {
   "term": "live-zero",
   "meaning": "A signal whose zero is above 0, like 4 mA, so a break is detectable.",
@@ -2169,6 +2304,11 @@
   "meaning": "The drive whose speed others follow.",
   "lesson": 45
  },
+ "mc protocol": {
+  "term": "MC protocol",
+  "meaning": "MELSEC Communication protocol for reading and writing PLC devices.",
+  "lesson": 63
+ },
  "mcb": {
   "term": "MCB",
   "meaning": "Miniature Circuit Breaker that trips on overload or short circuit. It needs a high fault current to trip quickly.",
@@ -2204,6 +2344,11 @@
   "meaning": "Plug-in flash memory for FX3 program storage.",
   "lesson": 60
  },
+ "mes": {
+  "term": "MES",
+  "meaning": "Manufacturing execution system tracking production orders and quality.",
+  "lesson": 63
+ },
  "microcontroller": {
   "term": "microcontroller",
   "meaning": "A small computer on one chip with CPU, memory and I/O pins, used inside devices and boards.",
@@ -2223,6 +2368,11 @@
   "term": "Modbus RTU",
   "meaning": "A simple, very common protocol where a master asks numbered questions and devices reply in compact binary messages. It is used on drives, energy meters, temperature controllers and PLCs.",
   "lesson": 1
+ },
+ "modbus tcp": {
+  "term": "Modbus TCP",
+  "meaning": "Modbus protocol carried over Ethernet TCP/IP.",
+  "lesson": 62
  },
  "mode": {
   "term": "MODE",
@@ -2293,6 +2443,11 @@
   "term": "NAMUR NE43",
   "meaning": "Recommendation defining 4-20 mA ranges for valid signal and failure alarm levels.",
   "lesson": 37
+ },
+ "nat": {
+  "term": "NAT",
+  "meaning": "Network address translation, mapping internal addresses to external ones.",
+  "lesson": 61
  },
  "nc": {
   "term": "NC",
@@ -2409,6 +2564,11 @@
   "meaning": "Operational amplifier, a chip with very high gain used with resistors and capacitors to build amplifiers, filters and comparators.",
   "lesson": 12
  },
+ "opc ua": {
+  "term": "OPC UA",
+  "meaning": "Secure, platform-independent industrial data exchange standard.",
+  "lesson": 62
+ },
  "open loop": {
   "term": "open loop",
   "meaning": "Control without feedback; the controller assumes the motor followed the command.",
@@ -2489,6 +2649,11 @@
   "meaning": "Printed Circuit Board, the board with copper tracks that holds and connects electronic parts.",
   "lesson": 18
  },
+ "pdu": {
+  "term": "PDU",
+  "meaning": "Protocol data unit: the function code and data part of a Modbus message.",
+  "lesson": 62
+ },
  "pe": {
   "term": "PE",
   "meaning": "Short for protective earth. Every panel has a PE terminal or bar where all earth wires meet.",
@@ -2533,6 +2698,11 @@
   "term": "phase-out",
   "meaning": "A product being withdrawn from sale, with limited future support.",
   "lesson": 57
+ },
+ "ping": {
+  "term": "Ping",
+  "meaning": "A command that checks if a device answers on the network.",
+  "lesson": 61
  },
  "pins": {
   "term": "pins",
@@ -2593,6 +2763,11 @@
   "term": "poles",
   "meaning": "Magnetic north-south pairs in the winding; more poles mean lower speed.",
   "lesson": 27
+ },
+ "polling": {
+  "term": "polling",
+  "meaning": "A client repeatedly requesting data from servers.",
+  "lesson": 62
  },
  "positive (direct) opening": {
   "term": "positive (direct) opening",
@@ -2703,6 +2878,26 @@
   "term": "process image",
   "meaning": "The memory copy of inputs and outputs that a PLC updates once per cycle. Logic reads and writes the image, so data stays consistent through the scan.",
   "lesson": 48
+ },
+ "profibus dp": {
+  "term": "PROFIBUS DP",
+  "meaning": "Serial fieldbus for fast I/O, widely used with Siemens PLCs.",
+  "lesson": 64
+ },
+ "profinet": {
+  "term": "PROFINET",
+  "meaning": "Industrial Ethernet standard from PI, common with Siemens.",
+  "lesson": 64
+ },
+ "profisafe": {
+  "term": "PROFIsafe",
+  "meaning": "Safety protocol on PROFINET and PROFIBUS.",
+  "lesson": 64
+ },
+ "proneta": {
+  "term": "PRONETA",
+  "meaning": "Free Siemens tool for PROFINET network analysis and commissioning.",
+  "lesson": 64
  },
  "prospective short-circuit current": {
   "term": "prospective short-circuit current",
@@ -2901,8 +3096,8 @@
  },
  "remote i/o": {
   "term": "remote I/O",
-  "meaning": "I/O stations placed near machines, linked to the CPU by a network.",
-  "lesson": 47
+  "meaning": "I/O modules mounted away from the PLC and linked by a network.",
+  "lesson": 63
  },
  "reset": {
   "term": "RESET",
@@ -3004,6 +3199,16 @@
   "meaning": "An electrical standard for sending data over two wires using opposite signals. It works over long cables in noisy factories, which is why Modbus RTU usually runs on it.",
   "lesson": 1
  },
+ "rs232": {
+  "term": "RS232",
+  "meaning": "Point-to-point serial standard for short cables.",
+  "lesson": 61
+ },
+ "rs485": {
+  "term": "RS485",
+  "meaning": "Multi-drop differential serial standard for long cables.",
+  "lesson": 61
+ },
  "rst": {
   "term": "RST",
   "meaning": "Mitsubishi reset instruction.",
@@ -3028,6 +3233,16 @@
   "term": "rung",
   "meaning": "One line of a ladder logic program, with conditions on the left and an action on the right. The PLC solves rungs one after another from top to bottom.",
   "lesson": 48
+ },
+ "rwr/rww": {
+  "term": "RWr/RWw",
+  "meaning": "CC-Link remote register read and write word areas.",
+  "lesson": 63
+ },
+ "rx/ry": {
+  "term": "RX/RY",
+  "meaning": "CC-Link remote input and output bit areas.",
+  "lesson": 63
  },
  "s-curve": {
   "term": "S-curve",
@@ -3143,6 +3358,11 @@
   "term": "series",
   "meaning": "Connected one after another in the same path, so the same current flows through all parts. An ammeter must be in series with the load.",
   "lesson": 2
+ },
+ "server": {
+  "term": "server",
+  "meaning": "Device that answers requests (slave).",
+  "lesson": 62
  },
  "service factor": {
   "term": "service factor",
@@ -3261,8 +3481,8 @@
  },
  "slmp": {
   "term": "SLMP",
-  "meaning": "Seamless Message Protocol: Mitsubishi's Ethernet messaging protocol, based on MC protocol.",
-  "lesson": 57
+  "meaning": "Seamless Message Protocol, the modern version of MC protocol.",
+  "lesson": 63
  },
  "smps": {
   "term": "SMPS",
@@ -3339,6 +3559,11 @@
   "meaning": "Structured Text, a high-level text language.",
   "lesson": 55
  },
+ "stale data": {
+  "term": "stale data",
+  "meaning": "Values that have not been updated recently but still appear valid.",
+  "lesson": 62
+ },
  "stall current": {
   "term": "stall current",
   "meaning": "The current a motor draws when it is powered but not turning. It is the highest current the driver must handle.",
@@ -3363,6 +3588,11 @@
   "term": "state machine",
   "meaning": "A program where exactly one state is active and moves by conditions.",
   "lesson": 52
+ },
+ "station numbers": {
+  "term": "station numbers",
+  "meaning": "Unique addresses for devices on a CC-Link network.",
+  "lesson": 63
  },
  "stator": {
   "term": "stator",
@@ -3439,6 +3669,11 @@
   "meaning": "Mitsubishi up-to-frequency output: on when the motor reaches the set speed.",
   "lesson": 44
  },
+ "subnet mask": {
+  "term": "subnet mask",
+  "meaning": "Shows which part of the IP address is the network part.",
+  "lesson": 61
+ },
  "supply disconnecting device": {
   "term": "supply disconnecting device",
   "meaning": "The main isolator of a machine that cuts all incoming power and can be locked off.",
@@ -3508,6 +3743,11 @@
   "term": "terminal strip",
   "meaning": "A row of terminal blocks on a DIN rail. Field wires and panel wires meet here.",
   "lesson": 21
+ },
+ "termination": {
+  "term": "termination",
+  "meaning": "Resistors at the ends of a bus to stop signal reflections.",
+  "lesson": 61
  },
  "terminator": {
   "term": "terminator",
@@ -3759,6 +3999,11 @@
   "meaning": "Sensors that measure distance using high-frequency sound echoes.",
   "lesson": 35
  },
+ "unit id": {
+  "term": "Unit ID",
+  "meaning": "Byte in Modbus TCP that selects a device behind a gateway.",
+  "lesson": 62
+ },
  "unit load": {
   "term": "unit load",
   "meaning": "The standard input load of one RS-485 receiver. A segment can drive 32 unit loads, so lower-load transceivers allow more devices on one segment.",
@@ -3819,6 +4064,11 @@
   "meaning": "Testing control software against a simulated machine before site.",
   "lesson": 54
  },
+ "vlans": {
+  "term": "VLANs",
+  "meaning": "Virtual LANs that separate traffic on shared switches.",
+  "lesson": 61
+ },
  "voltage": {
   "term": "Voltage",
   "meaning": "The electrical pressure that pushes current, measured in volts (V). In panels you will meet 415 V, 230 V AC and 24 V DC.",
@@ -3853,6 +4103,11 @@
   "term": "Wiegand",
   "meaning": "Battery-free multi-turn counting using magnetic wire pulses.",
   "lesson": 38
+ },
+ "word order": {
+  "term": "word order",
+  "meaning": "Which of two 16-bit registers holds the high part of a 32-bit value.",
+  "lesson": 62
  },
  "worm gearboxes": {
   "term": "Worm gearboxes",

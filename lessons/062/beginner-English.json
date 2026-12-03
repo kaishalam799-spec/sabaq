@@ -1,0 +1,113 @@
+{
+ "title": "Modbus TCP, master/slave and client/server",
+ "summary": "Modbus TCP carries the same Modbus registers over Ethernet, where a client (master) asks and a server (slave) answers.",
+ "why_it_matters": "Energy meters, drives, HMIs and SCADA use Modbus TCP every day because it is simple and supported by almost every brand.",
+ "key_points": [
+  "Client = master: it sends requests. Server = slave: it answers. Only the client starts a conversation.",
+  "Modbus TCP uses port 502 and a Unit ID instead of the RTU slave address.",
+  "Data types: coils (bits you can write), discrete inputs (read-only bits), holding registers (read/write words), input registers (read-only words).",
+  "Common functions: 03 read holding registers, 06 write single register, 16 write multiple registers."
+ ],
+ "field_example": {
+  "scenario": "SCADA must read voltage from a power meter at 192.168.1.50.",
+  "steps": [
+   "Find the voltage register in the meter manual, e.g. 40101.",
+   "In SCADA, add a Modbus TCP device at 192.168.1.50, port 502.",
+   "Read holding register 100 (40101 minus 40001) with function 03."
+  ]
+ },
+ "numbers": {
+  "title": "Register number to address",
+  "working": [
+   "Manual says 40101",
+   "Protocol address = 40101 − 40001 = 100"
+  ],
+  "result": "If values look shifted by one register, try 99 or 101; manuals differ."
+ },
+ "mistakes": [
+  {
+   "mistake": "Two clients writing the same register",
+   "fix": "Let only one master write each value."
+  },
+  {
+   "mistake": "Reading a 32-bit float with the wrong word order",
+   "fix": "Try swapping the two 16-bit words."
+  }
+ ],
+ "pro_tip": "Test a new Modbus device with a free PC tool like Modbus Poll or QModMaster before writing PLC code.",
+ "quiz": [
+  {
+   "q": "Modbus TCP default port:",
+   "options": [
+    "80",
+    "502",
+    "102",
+    "44818"
+   ],
+   "answer": 1,
+   "why": "Port 502 is reserved for Modbus TCP."
+  },
+  {
+   "q": "Who starts a Modbus conversation?",
+   "options": [
+    "Server",
+    "Client",
+    "Either",
+    "Switch"
+   ],
+   "answer": 1,
+   "why": "The client (master) always sends the request."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Modbus TCP",
+   "meaning": "Modbus protocol carried over Ethernet TCP/IP."
+  },
+  {
+   "term": "client",
+   "meaning": "Device that sends requests (master)."
+  },
+  {
+   "term": "server",
+   "meaning": "Device that answers requests (slave)."
+  },
+  {
+   "term": "Unit ID",
+   "meaning": "Byte in Modbus TCP that selects a device behind a gateway."
+  },
+  {
+   "term": "holding registers",
+   "meaning": "16-bit read/write values, numbered 4xxxx."
+  },
+  {
+   "term": "input registers",
+   "meaning": "16-bit read-only values, numbered 3xxxx."
+  },
+  {
+   "term": "coils",
+   "meaning": "Single writable bits, numbered 0xxxx."
+  },
+  {
+   "term": "word order",
+   "meaning": "Which of two 16-bit registers holds the high part of a 32-bit value."
+  }
+ ],
+ "try_today": "Install a free Modbus test tool and read its demo or simulator registers.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 62,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "Modbus TCP, master/slave and client/server"
+}

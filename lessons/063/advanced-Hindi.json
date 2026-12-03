@@ -1,0 +1,113 @@
+{
+ "title": "Mitsubishi नेटवर्किंग: SLMP, CC-Link परिवार और TSN",
+ "summary": "मैसेज-आधारित एक्सेस के लिए SLMP, सस्ते cyclic I/O के लिए CC-Link IE Field Basic, और डिटरमिनिस्टिक मोशन व बड़े I/O के लिए CC-Link IE Field या TSN लें, link refresh ऐप्लिकेशन के हिसाब से साइज़ करें।",
+ "why_it_matters": "गलत CC-Link प्रकार या तो पैसा बर्बाद करता है या सर्वो और सेफ़्टी टाइमिंग पूरी नहीं करता।",
+ "key_points": [
+  "SLMP acyclic रिक्वेस्ट/रिस्पॉन्स है (3E/4E frames, बाइनरी या ASCII); SCADA, MES और थर्ड-पार्टी PC के लिए आदर्श।",
+  "CC-Link IE Field Basic: सॉफ़्टवेयर स्टैक, सामान्य स्विच, cyclic RX/RY/RWr/RWw, लगभग 10 ms-क्लास रिफ़्रेश; मोशन सिंक नहीं।",
+  "CC-Link IE Field (1 Gbps, खास केबल/स्विच) और CC-Link IE TSN मोशन सिंक और CC-Link IE Safety सपोर्ट करते हैं।",
+  "हर स्टेशन का cyclic डेटा RX/RY (बिट) और RWr/RWw (वर्ड) में साइज़ करें; पॉइंट और स्टेशन के साथ link refresh बढ़ता है।"
+ ],
+ "field_example": {
+  "scenario": "SCADA PC को हर सेकंड 15 iQ-R PLC से 2000 D रजिस्टर पढ़ने हैं।",
+  "steps": [
+   "हर PLC पर SLMP बैच रीड (प्रति रिक्वेस्ट 960 वर्ड तक) लें।",
+   "हर CPU के Ethernet पैरामीटर में खास SLMP पोर्ट खोलें।",
+   "CPU कम्युनिकेशन लोड देखें, ज़्यादा हो तो अलग Ethernet मॉड्यूल लगाएँ।"
+  ]
+ },
+ "numbers": {
+  "title": "SLMP रिक्वेस्ट गिनती",
+  "working": [
+   "2000 वर्ड ÷ 960 प्रति रिक्वेस्ट = हर PLC 3 रिक्वेस्ट",
+   "15 PLC × 3 = 45 रिक्वेस्ट/s; हर एक ≈ 10 ms ≈ 0.45 s नेटवर्क समय"
+  ],
+  "result": "1 s अपडेट आराम से; ज़्यादा टैग के लिए ग्रुपिंग या OPC UA चाहिए।"
+ },
+ "mistakes": [
+  {
+   "mistake": "सिंक्रोनाइज़्ड सर्वो एक्सिस के लिए Field Basic",
+   "fix": "मोशन मॉड्यूल के साथ CC-Link IE TSN या Field लें।"
+  },
+  {
+   "mistake": "CC-Link IE Field पर ऑफ़िस के अनमैनेज्ड स्विच",
+   "fix": "स्पेक के अनुसार सर्टिफ़ाइड स्विच और केबल लगाएँ।"
+  }
+ ],
+ "pro_tip": "SLMP पोर्ट पर CPU का 'remote password' या IP फ़िल्टर चालू करें; प्लांट नेटवर्क पर खुला MC प्रोटोकॉल किसी को भी डिवाइस लिखने देता है।",
+ "quiz": [
+  {
+   "q": "Mitsubishi पर सिंक्रोनाइज़्ड मोशन कौन सा नेटवर्क सपोर्ट करता है?",
+   "options": [
+    "SLMP",
+    "CC-Link IE Field Basic",
+    "CC-Link IE TSN",
+    "Modbus TCP"
+   ],
+   "answer": 2,
+   "why": "TSN डिटरमिनिस्टिक, समय-सिंक कम्युनिकेशन देता है।"
+  },
+  {
+   "q": "RWr/RWw में क्या जाता है?",
+   "options": [
+    "बिट",
+    "वर्ड",
+    "सिर्फ़ स्ट्रिंग",
+    "सिर्फ़ अलार्म"
+   ],
+   "answer": 1,
+   "why": "RW एरिया वर्ड डेटा है; RX/RY बिट।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "acyclic",
+   "meaning": "तय साइकिल पर नहीं, माँगने पर भेजा गया कम्युनिकेशन।"
+  },
+  {
+   "term": "3E/4E frames",
+   "meaning": "Ethernet पर इस्तेमाल होने वाले SLMP मैसेज फ़ॉर्मेट।"
+  },
+  {
+   "term": "cyclic",
+   "meaning": "हर नेटवर्क साइकिल में अपने आप बदला जाने वाला डेटा।"
+  },
+  {
+   "term": "RX/RY",
+   "meaning": "CC-Link रिमोट इनपुट और आउटपुट बिट एरिया।"
+  },
+  {
+   "term": "RWr/RWw",
+   "meaning": "CC-Link रिमोट रजिस्टर रीड और राइट वर्ड एरिया।"
+  },
+  {
+   "term": "CC-Link IE Safety",
+   "meaning": "CC-Link IE नेटवर्क पर सेफ़्टी कम्युनिकेशन।"
+  },
+  {
+   "term": "link refresh",
+   "meaning": "मास्टर और स्टेशन के बीच सारा cyclic डेटा अपडेट होने का समय।"
+  },
+  {
+   "term": "MES",
+   "meaning": "प्रोडक्शन ऑर्डर और क्वालिटी ट्रैक करने वाला manufacturing execution system।"
+  }
+ ],
+ "try_today": "किसी Mitsubishi नेटवर्क के स्टेशन और RX/RY/RW साइज़ लिखें और कुल cyclic डेटा का अनुमान लगाएँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 63,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Industrial Communication",
+ "topic": "Mitsubishi MC protocol, CC-Link and CC-Link IE Field Basic"
+}

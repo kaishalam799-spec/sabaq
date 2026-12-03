@@ -1,0 +1,117 @@
+{
+ "title": "Industrial Ethernet comparison and design rules",
+ "summary": "Compare PROFINET RT/IRT, EtherNet/IP with CIP Sync/Motion, and EtherCAT on determinism, topology, diagnostics and safety, and design networks to each protocol's rules.",
+ "why_it_matters": "Each protocol has its own topology, timing and diagnostic tools; mixing their rules leads to jitter, lost connections and hard-to-find faults.",
+ "key_points": [
+  "PROFINET RT ~1–10 ms cycles on standard switches; IRT gives <1 ms with isochronous scheduling and IRT-capable switches.",
+  "EtherNet/IP uses implicit (I/O, RPI-based) and explicit messaging; IGMP snooping matters for multicast; CIP Safety and CIP Motion available.",
+  "EtherCAT processes frames on the fly, distributed clocks give <1 µs sync; line, tree or ring topology, no standard switches inside the segment.",
+  "Safety layers: PROFIsafe, CIP Safety, FSoE (Safety over EtherCAT) run over the black-channel principle."
+ ],
+ "field_example": {
+  "scenario": "EtherNet/IP I/O connections drop when a camera system is added to the same switch.",
+  "steps": [
+   "Check multicast traffic; enable IGMP snooping and querier on managed switches.",
+   "Move cameras to their own VLAN.",
+   "Verify RPI and connection timeouts in the controller."
+  ]
+ },
+ "numbers": {
+  "title": "EtherNet/IP connection timeout",
+  "working": [
+   "RPI = 10 ms, timeout multiplier = 4",
+   "Connection fault after 4 × 10 = 40 ms without packets"
+  ],
+  "result": "Network bursts longer than 40 ms will fault I/O; size switches and VLANs accordingly."
+ },
+ "mistakes": [
+  {
+   "mistake": "Unmanaged switches with multicast EtherNet/IP I/O",
+   "fix": "Use managed switches with IGMP snooping, or unicast connections."
+  },
+  {
+   "mistake": "Inserting a normal switch in the middle of an EtherCAT line",
+   "fix": "Keep EtherCAT segments pure; use EtherCAT junctions."
+  }
+ ],
+ "pro_tip": "Use each protocol's diagnostic tool (PRONETA, RSLinx/FactoryTalk Linx diagnostics, EtherCAT master diagnostics) before reaching for Wireshark.",
+ "quiz": [
+  {
+   "q": "Which network uses distributed clocks for sub-microsecond sync?",
+   "options": [
+    "PROFIBUS",
+    "EtherNet/IP",
+    "EtherCAT",
+    "Modbus TCP"
+   ],
+   "answer": 2,
+   "why": "EtherCAT distributed clocks synchronise all slaves."
+  },
+  {
+   "q": "Safety over a standard network relies on:",
+   "options": [
+    "Special cables",
+    "Black-channel principle",
+    "Higher voltage",
+    "Fibre only"
+   ],
+   "answer": 1,
+   "why": "Safety protocols detect errors end-to-end regardless of the channel."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IRT",
+   "meaning": "PROFINET isochronous real-time with reserved bandwidth for motion."
+  },
+  {
+   "term": "RPI",
+   "meaning": "Requested packet interval for EtherNet/IP cyclic I/O."
+  },
+  {
+   "term": "IGMP snooping",
+   "meaning": "Switch feature that limits multicast traffic to ports that need it."
+  },
+  {
+   "term": "distributed clocks",
+   "meaning": "EtherCAT mechanism aligning all device clocks."
+  },
+  {
+   "term": "PROFIsafe",
+   "meaning": "Safety protocol on PROFINET and PROFIBUS."
+  },
+  {
+   "term": "CIP Safety",
+   "meaning": "Safety protocol for EtherNet/IP."
+  },
+  {
+   "term": "FSoE",
+   "meaning": "Fail Safe over EtherCAT."
+  },
+  {
+   "term": "black-channel",
+   "meaning": "Safety design where the transport is treated as untrusted and errors are caught end-to-end."
+  },
+  {
+   "term": "PRONETA",
+   "meaning": "Free Siemens tool for PROFINET network analysis and commissioning."
+  }
+ ],
+ "try_today": "Compare cycle time, topology and safety layer of the networks used in your plant in a small table.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 64,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT"
+}

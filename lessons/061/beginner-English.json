@@ -1,0 +1,105 @@
+{
+ "title": "RS232, RS485 and Ethernet IP addresses",
+ "summary": "RS232 links two devices over short distances, RS485 links many devices over long distances, and Ethernet devices need an IP address and subnet mask to talk.",
+ "why_it_matters": "Most 'no communication' faults are a wrong cable type, wrong port setting or wrong IP address.",
+ "key_points": [
+  "RS232: one-to-one, up to about 15 m, uses TX, RX and GND.",
+  "RS485: up to 32 devices on two wires (A/B), up to 1200 m, needs 120 Ω termination at both ends.",
+  "Ethernet IP address like 192.168.1.10; subnet mask 255.255.255.0 means the first three numbers must match.",
+  "Every device on the network needs a unique IP address."
+ ],
+ "field_example": {
+  "scenario": "A laptop cannot connect to a PLC at 192.168.3.39.",
+  "steps": [
+   "Set the laptop to 192.168.3.100 with mask 255.255.255.0.",
+   "Ping 192.168.3.39 from the command prompt.",
+   "If ping works, connect with the PLC software."
+  ]
+ },
+ "numbers": {
+  "title": "Same network check",
+  "working": [
+   "PLC 192.168.1.10, laptop 192.168.2.20, mask 255.255.255.0",
+   "First three parts: 192.168.1 vs 192.168.2 → different networks"
+  ],
+  "result": "Change the laptop to 192.168.1.x so they can talk directly."
+ },
+ "mistakes": [
+  {
+   "mistake": "No termination resistors on a long RS485 line",
+   "fix": "Fit 120 Ω across A/B at the two far ends only."
+  },
+  {
+   "mistake": "Giving two devices the same IP address",
+   "fix": "Keep an IP list for the machine and check before assigning."
+  }
+ ],
+ "pro_tip": "Write the PLC's IP address on a label inside the panel door; it saves the next person an hour.",
+ "quiz": [
+  {
+   "q": "Which link can connect many devices on two wires?",
+   "options": [
+    "RS232",
+    "RS485",
+    "USB",
+    "VGA"
+   ],
+   "answer": 1,
+   "why": "RS485 is multi-drop on a twisted pair."
+  },
+  {
+   "q": "With mask 255.255.255.0, can 10.0.0.5 talk directly to 10.0.0.200?",
+   "options": [
+    "Yes",
+    "No",
+    "Only with RS485",
+    "Only via Wi-Fi"
+   ],
+   "answer": 0,
+   "why": "The first three parts 10.0.0 match."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "RS232",
+   "meaning": "Point-to-point serial standard for short cables."
+  },
+  {
+   "term": "RS485",
+   "meaning": "Multi-drop differential serial standard for long cables."
+  },
+  {
+   "term": "termination",
+   "meaning": "Resistors at the ends of a bus to stop signal reflections."
+  },
+  {
+   "term": "IP address",
+   "meaning": "A number that identifies a device on an Ethernet/IP network."
+  },
+  {
+   "term": "subnet mask",
+   "meaning": "Shows which part of the IP address is the network part."
+  },
+  {
+   "term": "Ping",
+   "meaning": "A command that checks if a device answers on the network."
+  }
+ ],
+ "try_today": "Find your phone or laptop's IP address and subnet mask in network settings.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 61,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "RS232 vs RS485 serial, and Ethernet IP address and subnet mask"
+}

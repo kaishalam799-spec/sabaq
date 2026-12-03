@@ -1,0 +1,113 @@
+{
+ "title": "Mitsubishi networking: SLMP, CC-Link family and TSN",
+ "summary": "Use SLMP for message-based access, CC-Link IE Field Basic for low-cost cyclic I/O, and CC-Link IE Field or TSN for deterministic motion and large I/O, sizing link refresh to the application.",
+ "why_it_matters": "Choosing the wrong CC-Link variant either wastes money or fails to meet servo and safety timing.",
+ "key_points": [
+  "SLMP is acyclic request/response (3E/4E frames, binary or ASCII); ideal for SCADA, MES and third-party PCs.",
+  "CC-Link IE Field Basic: software stack, standard switches, cyclic RX/RY/RWr/RWw, about 10 ms-class refresh; no motion sync.",
+  "CC-Link IE Field (1 Gbps, dedicated cables/switches) and CC-Link IE TSN support motion sync and CC-Link IE Safety.",
+  "Size cyclic data in RX/RY (bits) and RWr/RWw (words) per station; link refresh time grows with points and stations."
+ ],
+ "field_example": {
+  "scenario": "A SCADA PC must read 2000 D registers from 15 iQ-R PLCs every second.",
+  "steps": [
+   "Use SLMP batch read (up to 960 words per request) per PLC.",
+   "Open dedicated SLMP ports in each CPU's Ethernet parameters.",
+   "Check CPU communication load and add a dedicated Ethernet module if high."
+  ]
+ },
+ "numbers": {
+  "title": "SLMP request count",
+  "working": [
+   "2000 words ÷ 960 per request = 3 requests per PLC",
+   "15 PLCs × 3 = 45 requests/s; at ≈ 10 ms each ≈ 0.45 s of network time"
+  ],
+  "result": "1 s update is comfortable; larger tag counts need grouping or OPC UA."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using Field Basic for synchronised servo axes",
+   "fix": "Use CC-Link IE TSN or Field with motion modules."
+  },
+  {
+   "mistake": "Unmanaged office switches on CC-Link IE Field",
+   "fix": "Use certified switches and cables as the spec requires."
+  }
+ ],
+ "pro_tip": "Enable the CPU's 'remote password' or IP filter on SLMP ports; open MC protocol on a plant network lets anyone write devices.",
+ "quiz": [
+  {
+   "q": "Which network supports synchronised motion on Mitsubishi?",
+   "options": [
+    "SLMP",
+    "CC-Link IE Field Basic",
+    "CC-Link IE TSN",
+    "Modbus TCP"
+   ],
+   "answer": 2,
+   "why": "TSN provides deterministic, time-synchronised communication."
+  },
+  {
+   "q": "RWr/RWw carry:",
+   "options": [
+    "Bits",
+    "Words",
+    "Strings only",
+    "Alarms only"
+   ],
+   "answer": 1,
+   "why": "RW areas are word data; RX/RY are bits."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "acyclic",
+   "meaning": "Communication sent on request, not on a fixed cycle."
+  },
+  {
+   "term": "3E/4E frames",
+   "meaning": "SLMP message formats used over Ethernet."
+  },
+  {
+   "term": "cyclic",
+   "meaning": "Data exchanged automatically every network cycle."
+  },
+  {
+   "term": "RX/RY",
+   "meaning": "CC-Link remote input and output bit areas."
+  },
+  {
+   "term": "RWr/RWw",
+   "meaning": "CC-Link remote register read and write word areas."
+  },
+  {
+   "term": "CC-Link IE Safety",
+   "meaning": "Safety communication over CC-Link IE networks."
+  },
+  {
+   "term": "link refresh",
+   "meaning": "Time to update all cyclic data between master and stations."
+  },
+  {
+   "term": "MES",
+   "meaning": "Manufacturing execution system tracking production orders and quality."
+  }
+ ],
+ "try_today": "For one Mitsubishi network, list stations and RX/RY/RW sizes and estimate total cyclic data.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 63,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "Mitsubishi MC protocol, CC-Link and CC-Link IE Field Basic"
+}

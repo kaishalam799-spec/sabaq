@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:04+05:30",
+ "updated": "2026-12-03T08:08+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -2289,6 +2289,134 @@
      "lang": "Hindi",
      "title": "Mitsubishi डायग्नोस्टिक्स, अपलोड, डाउनलोड और बैकअप",
      "file": "lessons/060/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "of": 90,
+   "track": "Industrial Communication",
+   "topic": "RS232 vs RS485 serial, and Ethernet IP address and subnet mask",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Serial physical layers and industrial IP design",
+     "file": "lessons/061/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "सीरियल फ़िज़िकल लेयर और इंडस्ट्रियल IP डिज़ाइन",
+     "file": "lessons/061/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "RS232, RS485 and Ethernet IP addresses",
+     "file": "lessons/061/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "RS232, RS485 और Ethernet IP एड्रेस",
+     "file": "lessons/061/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "of": 90,
+   "track": "Industrial Communication",
+   "topic": "Modbus TCP, master/slave and client/server",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Modbus TCP integration at scale",
+     "file": "lessons/062/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "बड़े स्तर पर Modbus TCP इंटीग्रेशन",
+     "file": "lessons/062/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Modbus TCP, master/slave and client/server",
+     "file": "lessons/062/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "Modbus TCP, master/slave और client/server",
+     "file": "lessons/062/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "of": 90,
+   "track": "Industrial Communication",
+   "topic": "Mitsubishi MC protocol, CC-Link and CC-Link IE Field Basic",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Mitsubishi networking: SLMP, CC-Link family and TSN",
+     "file": "lessons/063/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "Mitsubishi नेटवर्किंग: SLMP, CC-Link परिवार और TSN",
+     "file": "lessons/063/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "MC protocol, CC-Link and CC-Link IE Field Basic",
+     "file": "lessons/063/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "MC प्रोटोकॉल, CC-Link और CC-Link IE Field Basic",
+     "file": "lessons/063/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 64,
+   "of": 90,
+   "track": "Industrial Communication",
+   "topic": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Industrial Ethernet comparison and design rules",
+     "file": "lessons/064/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "इंडस्ट्रियल Ethernet तुलना और डिज़ाइन नियम",
+     "file": "lessons/064/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT",
+     "file": "lessons/064/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "PROFINET, PROFIBUS, EtherNet/IP और EtherCAT",
+     "file": "lessons/064/beginner-Hindi.json"
     }
    ]
   }

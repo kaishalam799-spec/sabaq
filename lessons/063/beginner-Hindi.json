@@ -1,0 +1,105 @@
+{
+ "title": "MC प्रोटोकॉल, CC-Link और CC-Link IE Field Basic",
+ "summary": "Mitsubishi डिवाइस Ethernet या सीरियल पर MC protocol से बात करते हैं, और CC-Link नेटवर्क PLC को remote I/O, ड्राइव और सर्वो से जोड़ते हैं।",
+ "why_it_matters": "Mitsubishi वाले प्लांट में HMI, SCADA और रिमोट I/O अक्सर Modbus की जगह इन्हें इस्तेमाल करते हैं।",
+ "key_points": [
+  "MC protocol (और उसका नया रूप SLMP) PC या HMI को D100 जैसे PLC डिवाइस सीधे पढ़ने-लिखने देता है।",
+  "CC-Link (पुराना): RS-485 पर फ़ील्डबस, station numbers के साथ, 64 स्टेशन तक।",
+  "CC-Link IE Field Basic: सामान्य Ethernet पर चलता है, GX Works3 में सेट होता है, छोटे FX5 सिस्टम के लिए अच्छा।",
+  "हर स्टेशन का अलग नंबर और सही 'occupied stations' संख्या चाहिए।"
+ ],
+ "field_example": {
+  "scenario": "FX5U को CC-Link IE Field Basic पर दो रिमोट I/O ब्लॉक चलाने हैं।",
+  "steps": [
+   "हर I/O ब्लॉक को अलग IP एड्रेस दें।",
+   "GX Works3 में CC-Link IEF Basic कॉन्फ़िगरेशन में जोड़ें।",
+   "पैरामीटर लिखें, रीसेट करें और लिंक स्टेटस LED देखें।"
+  ]
+ },
+ "numbers": {
+  "title": "CC-Link केबल लंबाई और स्पीड",
+  "working": [
+   "10 Mbps पर CC-Link: कुल लगभग 100 m",
+   "156 kbps पर: 1200 m तक"
+  ],
+  "result": "लंबी CC-Link लाइन धीमी चलानी पड़ती है।"
+ },
+ "mistakes": [
+  {
+   "mistake": "CC-Link पर टर्मिनेटिंग रेज़िस्टर भूलना",
+   "fix": "दोनों सिरे के स्टेशन पर दिए रेज़िस्टर लगाएँ।"
+  },
+  {
+   "mistake": "दो CC-Link डिवाइस पर एक ही स्टेशन नंबर",
+   "fix": "रोटरी स्विच से अलग-अलग स्टेशन नंबर रखें।"
+  }
+ ],
+ "pro_tip": "सिर्फ़ पीली CC-Link सर्टिफ़ाइड केबल लगाएँ; साधारण ट्विस्टेड पेयर तेज़ स्पीड पर एरर देती है।",
+ "quiz": [
+  {
+   "q": "Ethernet पर HMI को PLC का D100 पढ़ने देने वाला प्रोटोकॉल?",
+   "options": [
+    "MC protocol / SLMP",
+    "HTTP",
+    "FTP",
+    "SMTP"
+   ],
+   "answer": 0,
+   "why": "MC protocol Mitsubishi का डिवाइस-एक्सेस प्रोटोकॉल है।"
+  },
+  {
+   "q": "CC-Link IE Field Basic किस पर चलता है?",
+   "options": [
+    "RS-232",
+    "सामान्य Ethernet",
+    "CAN",
+    "USB"
+   ],
+   "answer": 1,
+   "why": "यह सामान्य Ethernet हार्डवेयर इस्तेमाल करता है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "MC protocol",
+   "meaning": "PLC डिवाइस पढ़ने-लिखने का MELSEC Communication प्रोटोकॉल।"
+  },
+  {
+   "term": "SLMP",
+   "meaning": "Seamless Message Protocol, MC प्रोटोकॉल का आधुनिक रूप।"
+  },
+  {
+   "term": "CC-Link",
+   "meaning": "RS-485 फ़िज़िकल लेयर पर Mitsubishi से शुरू हुआ ओपन फ़ील्डबस।"
+  },
+  {
+   "term": "CC-Link IE Field Basic",
+   "meaning": "सामान्य पोर्ट वाला, छोटे सिस्टम के लिए Ethernet-आधारित CC-Link।"
+  },
+  {
+   "term": "remote I/O",
+   "meaning": "PLC से दूर लगे और नेटवर्क से जुड़े I/O मॉड्यूल।"
+  },
+  {
+   "term": "station numbers",
+   "meaning": "CC-Link नेटवर्क पर डिवाइस के अलग-अलग एड्रेस।"
+  }
+ ],
+ "try_today": "किसी Mitsubishi नेटवर्क डिवाइस पर स्टेशन नंबर स्विच या IP सेटिंग ढूँढें।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 63,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Industrial Communication",
+ "topic": "Mitsubishi MC protocol, CC-Link and CC-Link IE Field Basic"
+}

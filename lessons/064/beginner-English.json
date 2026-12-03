@@ -1,0 +1,109 @@
+{
+ "title": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT",
+ "summary": "These are the big industrial networks: PROFIBUS is an older serial fieldbus, while PROFINET, EtherNet/IP and EtherCAT run on Ethernet cables and connect PLCs to I/O, drives and robots.",
+ "why_it_matters": "Every PLC brand prefers one network, so you will meet all of them when machines from different suppliers come together.",
+ "key_points": [
+  "PROFIBUS DP: Siemens-led, RS-485 purple cable, station addresses 1–125, needs termination.",
+  "PROFINET: Siemens-led Ethernet network; devices are found by device name, not just IP.",
+  "EtherNet/IP: Rockwell-led Ethernet network using CIP; common in Allen-Bradley plants.",
+  "EtherCAT: Beckhoff-led, very fast, frames pass through every device in a line; great for motion."
+ ],
+ "field_example": {
+  "scenario": "A replacement PROFINET I/O module does not come online after swapping.",
+  "steps": [
+   "Check that the new module has the same device name as the old one.",
+   "Assign the name in TIA Portal (Online → Assign device name).",
+   "Confirm the BF (bus fault) LED goes off."
+  ]
+ },
+ "numbers": {
+  "title": "Network speed",
+  "working": [
+   "PROFIBUS DP: up to 12 Mbps",
+   "PROFINET, EtherNet/IP, EtherCAT: 100 Mbps (some 1 Gbps)"
+  ],
+  "result": "Ethernet-based networks are faster and use standard cables and connectors."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using office patch cables in a machine",
+   "fix": "Use industrial shielded cables and M12 or RJ45 industrial connectors."
+  },
+  {
+   "mistake": "Forgetting to set the device name after replacing PROFINET parts",
+   "fix": "Assign the name or enable automatic device replacement."
+  }
+ ],
+ "pro_tip": "Learn to read the BF and SF LEDs; bus fault and system fault LEDs point straight to the problem area.",
+ "quiz": [
+  {
+   "q": "Which network finds devices by device name?",
+   "options": [
+    "PROFIBUS",
+    "PROFINET",
+    "Modbus RTU",
+    "RS232"
+   ],
+   "answer": 1,
+   "why": "PROFINET IO uses device names assigned by the engineer."
+  },
+  {
+   "q": "Which network is popular in Allen-Bradley plants?",
+   "options": [
+    "EtherCAT",
+    "EtherNet/IP",
+    "PROFIBUS",
+    "CC-Link"
+   ],
+   "answer": 1,
+   "why": "EtherNet/IP is Rockwell's main network."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "PROFIBUS DP",
+   "meaning": "Serial fieldbus for fast I/O, widely used with Siemens PLCs."
+  },
+  {
+   "term": "PROFINET",
+   "meaning": "Industrial Ethernet standard from PI, common with Siemens."
+  },
+  {
+   "term": "EtherNet/IP",
+   "meaning": "Industrial Ethernet using CIP, managed by ODVA, common with Rockwell."
+  },
+  {
+   "term": "CIP",
+   "meaning": "Common Industrial Protocol, the object model behind EtherNet/IP."
+  },
+  {
+   "term": "EtherCAT",
+   "meaning": "High-speed Ethernet fieldbus where data is processed on the fly."
+  },
+  {
+   "term": "device name",
+   "meaning": "Text name that identifies a PROFINET device."
+  },
+  {
+   "term": "BF",
+   "meaning": "Bus fault LED showing network communication problems."
+  }
+ ],
+ "try_today": "Find out which network each PLC brand in your plant uses and list them.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 64,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT"
+}

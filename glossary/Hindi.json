@@ -29,6 +29,11 @@
   "meaning": "ऐसे क्लैम्प जो केबल स्क्रीन को पूरी गोलाई में ग्राउंडेड प्लेट से पकड़ते हैं। हाई फ़्रीक्वेंसी पर कम impedance देते हैं।",
   "lesson": 6
  },
+ "3e/4e frames": {
+  "term": "3E/4E frames",
+  "meaning": "Ethernet पर इस्तेमाल होने वाले SLMP मैसेज फ़ॉर्मेट।",
+  "lesson": 63
+ },
  "4-20 ma": {
   "term": "4-20 mA",
   "meaning": "स्टैंडर्ड एनालॉग करंट सिग्नल जिसमें 4 mA रेंज का न्यूनतम और 20 mA अधिकतम है।",
@@ -128,6 +133,11 @@
   "term": "Active power",
   "meaning": "असली पावर जो उपयोगी काम करती है, kW में। मोटर इसे यांत्रिक काम में और हीटर गर्मी में बदलते हैं।",
   "lesson": 5
+ },
+ "acyclic": {
+  "term": "acyclic",
+  "meaning": "तय साइकिल पर नहीं, माँगने पर भेजा गया कम्युनिकेशन।",
+  "lesson": 63
  },
  "adc": {
   "term": "ADC",
@@ -329,6 +339,11 @@
   "meaning": "ड्राइव के common-mode वोल्टेज से मोटर बेयरिंग में बहने वाला करंट, जो fluting नुकसान करता है।",
   "lesson": 16
  },
+ "bf": {
+  "term": "BF",
+  "meaning": "नेटवर्क कम्युनिकेशन समस्या दिखाने वाली बस फ़ॉल्ट LED।",
+  "lesson": 64
+ },
  "bfm": {
   "term": "BFM",
   "meaning": "Mitsubishi खास मॉड्यूल की बफ़र मेमोरी, FROM/TO या सीधे एड्रेस से पहुँच।",
@@ -363,6 +378,11 @@
   "term": "BJT",
   "meaning": "Bipolar Junction Transistor, base करंट से कंट्रोल होता है। सेंसर और छोटे ड्राइवर में NPN और PNP रूप में आम।",
   "lesson": 11
+ },
+ "black-channel": {
+  "term": "black-channel",
+  "meaning": "सेफ़्टी डिज़ाइन जिसमें ट्रांसपोर्ट अविश्वसनीय माना जाता है और गलती एंड-टू-एंड पकड़ी जाती है।",
+  "lesson": 64
  },
  "bldc": {
   "term": "BLDC",
@@ -549,10 +569,20 @@
   "meaning": "Diode का धारी वाला हिस्सा, जहाँ से चलते समय करंट बाहर निकलता है।",
   "lesson": 10
  },
+ "cc-link": {
+  "term": "CC-Link",
+  "meaning": "RS-485 फ़िज़िकल लेयर पर Mitsubishi से शुरू हुआ ओपन फ़ील्डबस।",
+  "lesson": 63
+ },
  "cc-link ie field basic": {
   "term": "CC-Link IE Field Basic",
-  "meaning": "छोटे सिस्टम के लिए सॉफ़्टवेयर-आधारित CC-Link Ethernet प्रोटोकॉल।",
-  "lesson": 57
+  "meaning": "सामान्य पोर्ट वाला, छोटे सिस्टम के लिए Ethernet-आधारित CC-Link।",
+  "lesson": 63
+ },
+ "cc-link ie safety": {
+  "term": "CC-Link IE Safety",
+  "meaning": "CC-Link IE नेटवर्क पर सेफ़्टी कम्युनिकेशन।",
+  "lesson": 63
  },
  "cc-link ie tsn": {
   "term": "CC-Link IE TSN",
@@ -579,6 +609,21 @@
   "meaning": "हाई-फ़्रीक्वेंसी नॉइज़ रोकने या करंट बदलाव सीमित करने वाले inductor, जैसे VFD की इनपुट या आउटपुट लाइन में।",
   "lesson": 9
  },
+ "cidr": {
+  "term": "CIDR",
+  "meaning": "/24 जैसा नोटेशन जो एड्रेस में नेटवर्क बिट की संख्या बताता है।",
+  "lesson": 61
+ },
+ "cip": {
+  "term": "CIP",
+  "meaning": "Common Industrial Protocol, EtherNet/IP के पीछे का ऑब्जेक्ट मॉडल।",
+  "lesson": 64
+ },
+ "cip safety": {
+  "term": "CIP Safety",
+  "meaning": "EtherNet/IP का सेफ़्टी प्रोटोकॉल।",
+  "lesson": 64
+ },
  "clamp": {
   "term": "clamp",
   "meaning": "वैल्यू को न्यूनतम और अधिकतम के बीच रखना।",
@@ -603,6 +648,11 @@
   "term": "clearance",
   "meaning": "हवा के रास्ते तारों के बीच सबसे छोटी दूरी, flashover रोकने के लिए।",
   "lesson": 18
+ },
+ "client": {
+  "term": "client",
+  "meaning": "रिक्वेस्ट भेजने वाला डिवाइस (मास्टर)।",
+  "lesson": 62
  },
  "closed transition": {
   "term": "closed transition",
@@ -794,6 +844,11 @@
   "meaning": "मशीन का एक पूरा चक्र पूरा होने का समय।",
   "lesson": 52
  },
+ "cyclic": {
+  "term": "cyclic",
+  "meaning": "हर नेटवर्क साइकिल में अपने आप बदला जाने वाला डेटा।",
+  "lesson": 63
+ },
  "cyclic interrupt": {
   "term": "cyclic interrupt",
   "meaning": "Siemens का OB30–OB38 जैसा block जो तय अंतराल पर, जैसे हर 5 ms, चलता है। PID और समय-संवेदनशील लॉजिक के लिए इस्तेमाल होता है।",
@@ -939,10 +994,20 @@
   "meaning": "D, M और दूसरे डिवाइस की मौजूदा वैल्यू।",
   "lesson": 60
  },
+ "device name": {
+  "term": "device name",
+  "meaning": "PROFINET डिवाइस को पहचानने वाला टेक्स्ट नाम।",
+  "lesson": 64
+ },
  "device tags": {
   "term": "Device tags",
   "meaning": "-K12 या -Q3 जैसे छोटे कोड जो ड्रॉइंग और पैनल में हर डिवाइस को पहचानते हैं।",
   "lesson": 19
+ },
+ "dhcp": {
+  "term": "DHCP",
+  "meaning": "IP एड्रेस अपने आप देने वाला प्रोटोकॉल।",
+  "lesson": 61
  },
  "dhscs": {
   "term": "DHSCS",
@@ -998,6 +1063,11 @@
   "term": "Displacement PF",
   "meaning": "सिर्फ़ मूल वोल्टेज और करंट के phase shift से आने वाला power factor, cos φ। कैपेसिटर यही हिस्सा ठीक करते हैं।",
   "lesson": 5
+ },
+ "distributed clocks": {
+  "term": "distributed clocks",
+  "meaning": "सब डिवाइस की घड़ी मिलाने वाला EtherCAT तरीका।",
+  "lesson": 64
  },
  "dmov": {
   "term": "DMOV",
@@ -1189,6 +1259,16 @@
   "meaning": "Siemens का कॉम्पैक्ट distributed I/O सिस्टम, आमतौर पर PROFINET पर। इसमें sinking और sourcing दोनों तरह के डिजिटल इनपुट मॉड्यूल मिलते हैं।",
   "lesson": 36
  },
+ "ethercat": {
+  "term": "EtherCAT",
+  "meaning": "तेज़ Ethernet फ़ील्डबस जिसमें डेटा चलते-चलते प्रोसेस होता है।",
+  "lesson": 64
+ },
+ "ethernet/ip": {
+  "term": "EtherNet/IP",
+  "meaning": "ODVA द्वारा संचालित, CIP वाला इंडस्ट्रियल Ethernet, Rockwell के साथ आम।",
+  "lesson": 64
+ },
  "event history": {
   "term": "event history",
   "meaning": "Mitsubishi CPU में एरर और ऑपरेशन का समय-सहित लॉग।",
@@ -1198,6 +1278,11 @@
   "term": "excepted circuits",
   "meaning": "मेन डिस्कनेक्ट के बाद भी चालू रहने की अनुमति वाले सर्किट, जैसे लाइटिंग; इन्हें मार्क करना ज़रूरी है।",
   "lesson": 22
+ },
+ "exceptions": {
+  "term": "exceptions",
+  "meaning": "कोड के साथ Modbus सर्वर का एरर जवाब।",
+  "lesson": 62
  },
  "excess gain": {
   "term": "Excess gain",
@@ -1409,6 +1494,11 @@
   "meaning": "मॉड्यूल की बफ़र मेमोरी से डेटा पढ़ने वाला Mitsubishi इंस्ट्रक्शन।",
   "lesson": 59
  },
+ "fsoe": {
+  "term": "FSoE",
+  "meaning": "Fail Safe over EtherCAT।",
+  "lesson": 64
+ },
  "full-load current": {
   "term": "full-load current",
   "meaning": "रेटेड पावर पर मोटर का करंट, नेमप्लेट पर छपा होता है।",
@@ -1463,6 +1553,16 @@
   "term": "gate driver",
   "meaning": "ऐसा IC जो पावर transistor के gate को जल्दी चार्ज और डिस्चार्ज करने के लिए ऊँचा peak करंट देता है।",
   "lesson": 11
+ },
+ "gateway": {
+  "term": "gateway",
+  "meaning": "दूसरे subnet तक पहुँचने का राउटर एड्रेस।",
+  "lesson": 61
+ },
+ "gateways": {
+  "term": "Gateways",
+  "meaning": "Modbus TCP को Modbus RTU में बदलने वाले डिवाइस।",
+  "lesson": 62
  },
  "generator": {
   "term": "generator",
@@ -1584,6 +1684,11 @@
   "meaning": "पढ़ने-लिखने वाला 16-bit Modbus डेटा मान, मैनुअल में अक्सर 4xxxx लिखा होता है। सेटपॉइंट, स्पीड रेफ़रेंस और पैरामीटर आमतौर पर holding register में होते हैं।",
   "lesson": 1
  },
+ "holding registers": {
+  "term": "holding registers",
+  "meaning": "16-बिट पढ़/लिख वैल्यू, 4xxxx नंबर।",
+  "lesson": 62
+ },
  "holding va": {
   "term": "holding VA",
   "meaning": "बंद हो जाने के बाद contactor कॉइल को चाहिए कम पावर।",
@@ -1699,6 +1804,11 @@
   "meaning": "लो-वोल्टेज स्विचगियर और कंट्रोलगियर असेंबली का स्टैंडर्ड, तापमान वृद्धि जाँच सहित।",
   "lesson": 21
  },
+ "iec 62443": {
+  "term": "IEC 62443",
+  "meaning": "इंडस्ट्रियल ऑटोमेशन साइबर सुरक्षा की मानक सीरीज़।",
+  "lesson": 61
+ },
  "iec 81346": {
   "term": "IEC 81346",
   "meaning": "इंडस्ट्रियल सिस्टम के reference designation का स्टैंडर्ड, फ़ंक्शन, जगह और प्रोडक्ट पहलुओं के साथ।",
@@ -1723,6 +1833,11 @@
   "term": "IGBTs",
   "meaning": "Insulated-Gate Bipolar Transistor, VFD, सर्वो ड्राइव और इन्वर्टर में लगने वाले हाई-वोल्टेज पावर स्विच।",
   "lesson": 16
+ },
+ "igmp snooping": {
+  "term": "IGMP snooping",
+  "meaning": "मल्टीकास्ट ट्रैफ़िक को सिर्फ़ ज़रूरी पोर्ट तक सीमित करने वाला स्विच फ़ीचर।",
+  "lesson": 64
  },
  "il": {
   "term": "IL",
@@ -1798,6 +1913,11 @@
   "term": "Input modules",
   "meaning": "फ़ील्ड सिग्नल को CPU के डेटा में बदलने वाले कार्ड।",
   "lesson": 47
+ },
+ "input registers": {
+  "term": "input registers",
+  "meaning": "16-बिट सिर्फ़ पढ़ने वाली वैल्यू, 3xxxx नंबर।",
+  "lesson": 62
  },
  "inrush": {
   "term": "inrush",
@@ -1889,6 +2009,11 @@
   "meaning": "Rockwell Logix का Immediate Output निर्देश, जो आउटपुट वैल्यू सामान्य अपडेट का इंतज़ार किए बिना तुरंत मॉड्यूल को भेजता है।",
   "lesson": 48
  },
+ "ip address": {
+  "term": "IP address",
+  "meaning": "Ethernet/IP नेटवर्क पर डिवाइस की पहचान का नंबर।",
+  "lesson": 61
+ },
  "ipc-2221": {
   "term": "IPC-2221",
   "meaning": "सामान्य PCB डिज़ाइन स्टैंडर्ड, जिसमें ट्रैक चौड़ाई, दूरी और via की गाइडेंस है।",
@@ -1908,6 +2033,11 @@
   "term": "Ir",
   "meaning": "Relay या MPCB की ओवरलोड करंट सेटिंग, आमतौर पर मोटर का full-load current।",
   "lesson": 24
+ },
+ "irt": {
+  "term": "IRT",
+  "meaning": "मोशन के लिए आरक्षित बैंडविड्थ वाला PROFINET आइसोक्रोनस रियल-टाइम।",
+  "lesson": 64
  },
  "isa-88": {
   "term": "ISA-88",
@@ -2044,6 +2174,11 @@
   "meaning": "Transistor को आधा ON, एक बदलते रेज़िस्टर की तरह चलाना। इसमें ज़्यादा गर्मी और तनाव होता है।",
   "lesson": 11
  },
+ "link refresh": {
+  "term": "link refresh",
+  "meaning": "मास्टर और स्टेशन के बीच सारा cyclic डेटा अपडेट होने का समय।",
+  "lesson": 63
+ },
  "live-zero": {
   "term": "live-zero",
   "meaning": "ऐसा सिग्नल जिसका शून्य 0 से ऊपर हो, जैसे 4 mA, ताकि टूटना पकड़ा जा सके।",
@@ -2154,6 +2289,11 @@
   "meaning": "वह ड्राइव जिसकी स्पीड बाकी फ़ॉलो करती हैं।",
   "lesson": 45
  },
+ "mc protocol": {
+  "term": "MC protocol",
+  "meaning": "PLC डिवाइस पढ़ने-लिखने का MELSEC Communication प्रोटोकॉल।",
+  "lesson": 63
+ },
  "mcb": {
   "term": "MCB",
   "meaning": "Miniature Circuit Breaker, जो ओवरलोड या शॉर्ट सर्किट पर ट्रिप होता है। जल्दी ट्रिप के लिए इसे बड़ा फ़ॉल्ट करंट चाहिए।",
@@ -2189,6 +2329,11 @@
   "meaning": "FX3 प्रोग्राम रखने वाली प्लग-इन फ़्लैश मेमोरी।",
   "lesson": 60
  },
+ "mes": {
+  "term": "MES",
+  "meaning": "प्रोडक्शन ऑर्डर और क्वालिटी ट्रैक करने वाला manufacturing execution system।",
+  "lesson": 63
+ },
  "microcontroller": {
   "term": "Microcontroller",
   "meaning": "एक चिप पर छोटा कंप्यूटर, जिसमें CPU, मेमोरी और I/O पिन होते हैं, उपकरणों और बोर्ड के अंदर लगता है।",
@@ -2208,6 +2353,11 @@
   "term": "Modbus RTU",
   "meaning": "एक आसान और बहुत आम प्रोटोकॉल, जिसमें master नंबर वाले सवाल पूछता है और डिवाइस छोटे बाइनरी संदेशों में जवाब देते हैं। ड्राइव, energy meter, टेम्परेचर कंट्रोलर और PLC में इसका खूब इस्तेमाल होता है।",
   "lesson": 1
+ },
+ "modbus tcp": {
+  "term": "Modbus TCP",
+  "meaning": "Ethernet TCP/IP पर चलने वाला Modbus प्रोटोकॉल।",
+  "lesson": 62
  },
  "mode": {
   "term": "MODE",
@@ -2278,6 +2428,11 @@
   "term": "NAMUR NE43",
   "meaning": "सिफ़ारिश जो वैध सिग्नल और खराबी अलार्म के लिए 4-20 mA रेंज तय करती है।",
   "lesson": 37
+ },
+ "nat": {
+  "term": "NAT",
+  "meaning": "नेटवर्क एड्रेस ट्रांसलेशन, अंदरूनी एड्रेस को बाहरी से जोड़ना।",
+  "lesson": 61
  },
  "nc": {
   "term": "NC",
@@ -2394,6 +2549,11 @@
   "meaning": "Operational amplifier, बहुत ऊँचे gain वाली चिप, जिससे रेज़िस्टर और कैपेसिटर के साथ एम्पलीफ़ायर, फ़िल्टर और comparator बनते हैं।",
   "lesson": 12
  },
+ "opc ua": {
+  "term": "OPC UA",
+  "meaning": "सुरक्षित, प्लेटफ़ॉर्म-स्वतंत्र इंडस्ट्रियल डेटा एक्सचेंज मानक।",
+  "lesson": 62
+ },
  "open loop": {
   "term": "open loop",
   "meaning": "बिना फ़ीडबैक कंट्रोल; कंट्रोलर मान लेता है कि मोटर ने कमांड मानी।",
@@ -2474,6 +2634,11 @@
   "meaning": "Printed Circuit Board, तांबे की लाइनों वाला बोर्ड जो इलेक्ट्रॉनिक पार्ट को पकड़ता और जोड़ता है।",
   "lesson": 18
  },
+ "pdu": {
+  "term": "PDU",
+  "meaning": "Protocol data unit: Modbus मैसेज का फ़ंक्शन कोड और डेटा हिस्सा।",
+  "lesson": 62
+ },
  "pe": {
   "term": "PE",
   "meaning": "Protective earth का छोटा नाम। हर पैनल में PE टर्मिनल या बार होता है जहाँ सारे अर्थ तार मिलते हैं।",
@@ -2523,6 +2688,11 @@
   "term": "phase-out",
   "meaning": "बिक्री से हटाया जा रहा प्रोडक्ट, सीमित भविष्य सपोर्ट के साथ।",
   "lesson": 57
+ },
+ "ping": {
+  "term": "Ping",
+  "meaning": "नेटवर्क पर डिवाइस जवाब देता है या नहीं, जाँचने वाला कमांड।",
+  "lesson": 61
  },
  "pins": {
   "term": "pins",
@@ -2583,6 +2753,11 @@
   "term": "poles",
   "meaning": "वाइंडिंग में चुंबकीय नॉर्थ-साउथ जोड़े; ज़्यादा poles मतलब कम स्पीड।",
   "lesson": 27
+ },
+ "polling": {
+  "term": "polling",
+  "meaning": "क्लाइंट का सर्वर से बार-बार डेटा माँगना।",
+  "lesson": 62
  },
  "positive (direct) opening": {
   "term": "positive (direct) opening",
@@ -2693,6 +2868,26 @@
   "term": "process image",
   "meaning": "इनपुट और आउटपुट की मेमोरी कॉपी जिसे PLC हर cycle में एक बार अपडेट करता है। लॉजिक इसी image को पढ़ता-लिखता है, ताकि scan भर डेटा एक जैसा रहे।",
   "lesson": 48
+ },
+ "profibus dp": {
+  "term": "PROFIBUS DP",
+  "meaning": "तेज़ I/O के लिए सीरियल फ़ील्डबस, Siemens PLC के साथ आम।",
+  "lesson": 64
+ },
+ "profinet": {
+  "term": "PROFINET",
+  "meaning": "PI का इंडस्ट्रियल Ethernet मानक, Siemens के साथ आम।",
+  "lesson": 64
+ },
+ "profisafe": {
+  "term": "PROFIsafe",
+  "meaning": "PROFINET और PROFIBUS पर सेफ़्टी प्रोटोकॉल।",
+  "lesson": 64
+ },
+ "proneta": {
+  "term": "PRONETA",
+  "meaning": "PROFINET नेटवर्क विश्लेषण और कमीशनिंग का मुफ़्त Siemens टूल।",
+  "lesson": 64
  },
  "prospective short-circuit current": {
   "term": "prospective short-circuit current",
@@ -2886,8 +3081,8 @@
  },
  "remote i/o": {
   "term": "remote I/O",
-  "meaning": "मशीन के पास लगे I/O स्टेशन, जो नेटवर्क से CPU से जुड़े हैं।",
-  "lesson": 47
+  "meaning": "PLC से दूर लगे और नेटवर्क से जुड़े I/O मॉड्यूल।",
+  "lesson": 63
  },
  "reset": {
   "term": "RESET",
@@ -2989,6 +3184,16 @@
   "meaning": "दो तारों पर उलटे सिग्नल भेजकर डेटा भेजने का इलेक्ट्रिकल स्टैंडर्ड। यह शोर वाली फ़ैक्टरी में लंबी केबल पर भी चलता है, इसलिए Modbus RTU अक्सर इसी पर चलता है।",
   "lesson": 1
  },
+ "rs232": {
+  "term": "RS232",
+  "meaning": "छोटी केबल के लिए पॉइंट-टू-पॉइंट सीरियल मानक।",
+  "lesson": 61
+ },
+ "rs485": {
+  "term": "RS485",
+  "meaning": "लंबी केबल के लिए मल्टी-ड्रॉप डिफ़रेंशियल सीरियल मानक।",
+  "lesson": 61
+ },
  "rst": {
   "term": "RST",
   "meaning": "Mitsubishi रीसेट इंस्ट्रक्शन।",
@@ -3013,6 +3218,16 @@
   "term": "rung",
   "meaning": "Ladder logic प्रोग्राम की एक लाइन, जिसमें बाईं ओर शर्तें और दाईं ओर काम होता है। PLC इन्हें ऊपर से नीचे एक-एक करके चलाता है।",
   "lesson": 48
+ },
+ "rwr/rww": {
+  "term": "RWr/RWw",
+  "meaning": "CC-Link रिमोट रजिस्टर रीड और राइट वर्ड एरिया।",
+  "lesson": 63
+ },
+ "rx/ry": {
+  "term": "RX/RY",
+  "meaning": "CC-Link रिमोट इनपुट और आउटपुट बिट एरिया।",
+  "lesson": 63
  },
  "s-curve": {
   "term": "S-curve",
@@ -3118,6 +3333,11 @@
   "term": "series",
   "meaning": "एक के बाद एक एक ही रास्ते में जुड़ा होना, ताकि सब में एक जैसा करंट बहे। एमीटर हमेशा लोड के series में लगता है।",
   "lesson": 2
+ },
+ "server": {
+  "term": "server",
+  "meaning": "रिक्वेस्ट का जवाब देने वाला डिवाइस (स्लेव)।",
+  "lesson": 62
  },
  "service factor": {
   "term": "service factor",
@@ -3236,8 +3456,8 @@
  },
  "slmp": {
   "term": "SLMP",
-  "meaning": "Seamless Message Protocol: MC प्रोटोकॉल पर आधारित Mitsubishi Ethernet मैसेजिंग प्रोटोकॉल।",
-  "lesson": 57
+  "meaning": "Seamless Message Protocol, MC प्रोटोकॉल का आधुनिक रूप।",
+  "lesson": 63
  },
  "smps": {
   "term": "SMPS",
@@ -3314,6 +3534,11 @@
   "meaning": "Structured Text, हाई-लेवल टेक्स्ट भाषा।",
   "lesson": 55
  },
+ "stale data": {
+  "term": "stale data",
+  "meaning": "हाल में अपडेट न हुई पर सही दिखती वैल्यू।",
+  "lesson": 62
+ },
  "stall current": {
   "term": "stall current",
   "meaning": "पावर मिलने पर भी न घूमती मोटर का करंट। ड्राइवर को संभालना पड़ने वाला सबसे बड़ा करंट यही है।",
@@ -3338,6 +3563,11 @@
   "term": "state machine",
   "meaning": "प्रोग्राम जिसमें ठीक एक स्टेट सक्रिय रहती है और शर्तों से आगे बढ़ती है।",
   "lesson": 52
+ },
+ "station numbers": {
+  "term": "station numbers",
+  "meaning": "CC-Link नेटवर्क पर डिवाइस के अलग-अलग एड्रेस।",
+  "lesson": 63
  },
  "stator": {
   "term": "Stator",
@@ -3414,6 +3644,11 @@
   "meaning": "Mitsubishi up-to-frequency आउटपुट: मोटर सेट स्पीड पर पहुँचने पर ऑन।",
   "lesson": 44
  },
+ "subnet mask": {
+  "term": "subnet mask",
+  "meaning": "बताता है IP एड्रेस का कौन सा हिस्सा नेटवर्क है।",
+  "lesson": 61
+ },
  "supply disconnecting device": {
   "term": "supply disconnecting device",
   "meaning": "मशीन का मेन isolator जो सारी आने वाली पावर काटता है और OFF में ताला लग सकता है।",
@@ -3473,6 +3708,11 @@
   "term": "terminal strip",
   "meaning": "DIN रेल पर टर्मिनल ब्लॉक की कतार, जहाँ फ़ील्ड और पैनल के तार मिलते हैं।",
   "lesson": 21
+ },
+ "termination": {
+  "term": "termination",
+  "meaning": "सिग्नल रिफ़्लेक्शन रोकने के लिए बस के सिरों पर रेज़िस्टर।",
+  "lesson": 61
  },
  "terminator": {
   "term": "terminator",
@@ -3714,6 +3954,11 @@
   "meaning": "ऊँची फ़्रीक्वेंसी की आवाज़ की गूँज से दूरी मापने वाले सेंसर।",
   "lesson": 35
  },
+ "unit id": {
+  "term": "Unit ID",
+  "meaning": "Modbus TCP का बाइट जो गेटवे के पीछे का डिवाइस चुनता है।",
+  "lesson": 62
+ },
  "unit load": {
   "term": "unit load",
   "meaning": "एक RS-485 रिसीवर का मानक इनपुट लोड। एक सेगमेंट 32 unit load चला सकता है, इसलिए कम लोड वाले ट्रांसीवर से ज़्यादा डिवाइस लगते हैं।",
@@ -3774,6 +4019,11 @@
   "meaning": "साइट से पहले सिम्युलेटेड मशीन पर कंट्रोल सॉफ़्टवेयर टेस्ट करना।",
   "lesson": 54
  },
+ "vlans": {
+  "term": "VLANs",
+  "meaning": "साझा स्विच पर ट्रैफ़िक अलग करने वाले वर्चुअल LAN।",
+  "lesson": 61
+ },
  "voltage": {
   "term": "Voltage",
   "meaning": "बिजली का दबाव जो करंट को धकेलता है, वोल्ट (V) में नापा जाता है। पैनल में 415 V, 230 V AC और 24 V DC मिलते हैं।",
@@ -3808,6 +4058,11 @@
   "term": "Wiegand",
   "meaning": "चुंबकीय तार पल्स से बिना बैटरी मल्टी-टर्न गिनती।",
   "lesson": 38
+ },
+ "word order": {
+  "term": "word order",
+  "meaning": "32-बिट वैल्यू का ऊँचा हिस्सा दो में से किस 16-बिट रजिस्टर में है।",
+  "lesson": 62
  },
  "worm gearboxes": {
   "term": "Worm gearboxes",

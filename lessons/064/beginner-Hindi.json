@@ -1,0 +1,109 @@
+{
+ "title": "PROFINET, PROFIBUS, EtherNet/IP और EtherCAT",
+ "summary": "ये बड़े इंडस्ट्रियल नेटवर्क हैं: PROFIBUS पुराना सीरियल फ़ील्डबस है, जबकि PROFINET, EtherNet/IP और EtherCAT Ethernet केबल पर चलकर PLC को I/O, ड्राइव और रोबोट से जोड़ते हैं।",
+ "why_it_matters": "हर PLC ब्रांड एक नेटवर्क पसंद करता है, इसलिए अलग सप्लायर की मशीनें साथ आने पर सब मिलेंगे।",
+ "key_points": [
+  "PROFIBUS DP: Siemens-प्रधान, RS-485 बैंगनी केबल, स्टेशन एड्रेस 1–125, termination चाहिए।",
+  "PROFINET: Siemens-प्रधान Ethernet नेटवर्क; डिवाइस device name से पहचाने जाते हैं, सिर्फ़ IP से नहीं।",
+  "EtherNet/IP: Rockwell-प्रधान Ethernet नेटवर्क, CIP इस्तेमाल करता है; Allen-Bradley प्लांट में आम।",
+  "EtherCAT: Beckhoff-प्रधान, बहुत तेज़, फ़्रेम लाइन के हर डिवाइस से गुज़रता है; मोशन के लिए बढ़िया।"
+ ],
+ "field_example": {
+  "scenario": "बदला हुआ PROFINET I/O मॉड्यूल ऑनलाइन नहीं आता।",
+  "steps": [
+   "जाँचें कि नए मॉड्यूल का device name पुराने जैसा है।",
+   "TIA Portal में नाम दें (Online → Assign device name)।",
+   "पक्का करें कि BF (बस फ़ॉल्ट) LED बंद हो गई।"
+  ]
+ },
+ "numbers": {
+  "title": "नेटवर्क स्पीड",
+  "working": [
+   "PROFIBUS DP: 12 Mbps तक",
+   "PROFINET, EtherNet/IP, EtherCAT: 100 Mbps (कुछ 1 Gbps)"
+  ],
+  "result": "Ethernet नेटवर्क तेज़ हैं और सामान्य केबल-कनेक्टर इस्तेमाल करते हैं।"
+ },
+ "mistakes": [
+  {
+   "mistake": "मशीन में ऑफ़िस पैच केबल लगाना",
+   "fix": "इंडस्ट्रियल शील्डेड केबल और M12 या इंडस्ट्रियल RJ45 कनेक्टर लें।"
+  },
+  {
+   "mistake": "PROFINET पार्ट बदलकर device name देना भूलना",
+   "fix": "नाम दें या ऑटोमैटिक डिवाइस रिप्लेसमेंट चालू करें।"
+  }
+ ],
+ "pro_tip": "BF और SF LED पढ़ना सीखें; बस फ़ॉल्ट और सिस्टम फ़ॉल्ट LED सीधे समस्या वाली जगह दिखाती हैं।",
+ "quiz": [
+  {
+   "q": "कौन सा नेटवर्क डिवाइस को device name से पहचानता है?",
+   "options": [
+    "PROFIBUS",
+    "PROFINET",
+    "Modbus RTU",
+    "RS232"
+   ],
+   "answer": 1,
+   "why": "PROFINET IO इंजीनियर के दिए device name इस्तेमाल करता है।"
+  },
+  {
+   "q": "Allen-Bradley प्लांट में कौन सा नेटवर्क आम है?",
+   "options": [
+    "EtherCAT",
+    "EtherNet/IP",
+    "PROFIBUS",
+    "CC-Link"
+   ],
+   "answer": 1,
+   "why": "EtherNet/IP Rockwell का मुख्य नेटवर्क है।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "PROFIBUS DP",
+   "meaning": "तेज़ I/O के लिए सीरियल फ़ील्डबस, Siemens PLC के साथ आम।"
+  },
+  {
+   "term": "PROFINET",
+   "meaning": "PI का इंडस्ट्रियल Ethernet मानक, Siemens के साथ आम।"
+  },
+  {
+   "term": "EtherNet/IP",
+   "meaning": "ODVA द्वारा संचालित, CIP वाला इंडस्ट्रियल Ethernet, Rockwell के साथ आम।"
+  },
+  {
+   "term": "CIP",
+   "meaning": "Common Industrial Protocol, EtherNet/IP के पीछे का ऑब्जेक्ट मॉडल।"
+  },
+  {
+   "term": "EtherCAT",
+   "meaning": "तेज़ Ethernet फ़ील्डबस जिसमें डेटा चलते-चलते प्रोसेस होता है।"
+  },
+  {
+   "term": "device name",
+   "meaning": "PROFINET डिवाइस को पहचानने वाला टेक्स्ट नाम।"
+  },
+  {
+   "term": "BF",
+   "meaning": "नेटवर्क कम्युनिकेशन समस्या दिखाने वाली बस फ़ॉल्ट LED।"
+  }
+ ],
+ "try_today": "पता करें आपके प्लांट में हर PLC ब्रांड कौन सा नेटवर्क इस्तेमाल करता है और सूची बनाएँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 64,
+ "level": "beginner",
+ "lang": "Hindi",
+ "track": "Industrial Communication",
+ "topic": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT"
+}

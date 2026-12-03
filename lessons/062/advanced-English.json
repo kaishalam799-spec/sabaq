@@ -1,0 +1,113 @@
+{
+ "title": "Modbus TCP integration at scale",
+ "summary": "Design Modbus TCP polling with connection limits, block reads, timeouts and data typing in mind, and bridge RTU devices through gateways without hiding errors.",
+ "why_it_matters": "Badly planned polling overloads small servers, hides stale data and makes SCADA values lag or freeze silently.",
+ "key_points": [
+  "Many devices allow only 2–8 TCP connections; share one connection per client and close idle ones.",
+  "Read contiguous blocks (up to 125 registers per FC03) instead of single registers to cut transaction count.",
+  "Handle exceptions (01 illegal function, 02 illegal address, 0B gateway target failed) and flag stale data with timestamps.",
+  "Gateways map Unit ID to RTU slave address; serial speed, not Ethernet, limits throughput."
+ ],
+ "field_example": {
+  "scenario": "SCADA reading 60 meters via 4 gateways shows values updating every 20 s.",
+  "steps": [
+   "Replace single-register reads with one 40-register block per meter.",
+   "Raise RTU baud to 19.2 kbps where meters allow.",
+   "Set per-gateway poll groups so serial lines run in parallel."
+  ]
+ },
+ "numbers": {
+  "title": "RTU behind gateway throughput",
+  "working": [
+   "9600 baud, 40 registers: request 8 B + response 85 B ≈ 93 B × 11 bits = 1023 bits ≈ 107 ms + 20 ms turnaround",
+   "15 meters per line × 127 ms ≈ 1.9 s per poll cycle"
+  ],
+  "result": "Block reads and parallel lines give about 2 s updates instead of 20 s."
+ },
+ "mistakes": [
+  {
+   "mistake": "Polling every tag at 100 ms regardless of need",
+   "fix": "Use poll classes: 250 ms control, 1 s status, 10 s energy totals."
+  },
+  {
+   "mistake": "Showing last value without stale indication on comms loss",
+   "fix": "Mark bad quality and alarm after timeout × retries."
+  }
+ ],
+ "pro_tip": "Modbus has no security; keep it inside the OT zone and use a firewall or OPC UA gateway for anything crossing to IT.",
+ "quiz": [
+  {
+   "q": "Max registers in one FC03 read?",
+   "options": [
+    "16",
+    "64",
+    "125",
+    "1000"
+   ],
+   "answer": 2,
+   "why": "The PDU size limits FC03 to 125 registers."
+  },
+  {
+   "q": "Exception 0B means:",
+   "options": [
+    "Illegal address",
+    "Gateway target device failed to respond",
+    "Busy",
+    "Illegal function"
+   ],
+   "answer": 1,
+   "why": "0B is gateway target failed to respond."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "polling",
+   "meaning": "A client repeatedly requesting data from servers."
+  },
+  {
+   "term": "FC03",
+   "meaning": "Modbus function code 3: read holding registers."
+  },
+  {
+   "term": "exceptions",
+   "meaning": "Error responses from a Modbus server with a code."
+  },
+  {
+   "term": "stale data",
+   "meaning": "Values that have not been updated recently but still appear valid."
+  },
+  {
+   "term": "Gateways",
+   "meaning": "Devices converting Modbus TCP to Modbus RTU."
+  },
+  {
+   "term": "turnaround",
+   "meaning": "Time a device takes between receiving a request and starting its reply."
+  },
+  {
+   "term": "PDU",
+   "meaning": "Protocol data unit: the function code and data part of a Modbus message."
+  },
+  {
+   "term": "OPC UA",
+   "meaning": "Secure, platform-independent industrial data exchange standard."
+  }
+ ],
+ "try_today": "Calculate poll-cycle time for one RS-485 line behind a gateway on your site.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 62,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "Modbus TCP, master/slave and client/server"
+}

@@ -1,0 +1,117 @@
+{
+ "title": "इंडस्ट्रियल Ethernet तुलना और डिज़ाइन नियम",
+ "summary": "PROFINET RT/IRT, CIP Sync/Motion वाले EtherNet/IP और EtherCAT की डिटरमिनिज़्म, टोपोलॉजी, डायग्नोस्टिक्स और सेफ़्टी पर तुलना करें, और हर प्रोटोकॉल के नियमों से नेटवर्क डिज़ाइन करें।",
+ "why_it_matters": "हर प्रोटोकॉल की अपनी टोपोलॉजी, टाइमिंग और डायग्नोस्टिक टूल हैं; नियम मिलाने से जिटर, टूटे कनेक्शन और मुश्किल फ़ॉल्ट आते हैं।",
+ "key_points": [
+  "PROFINET RT सामान्य स्विच पर ~1–10 ms साइकिल; IRT आइसोक्रोनस शेड्यूलिंग और IRT स्विच से <1 ms देता है।",
+  "EtherNet/IP में implicit (I/O, RPI-आधारित) और explicit मैसेजिंग; मल्टीकास्ट के लिए IGMP snooping ज़रूरी; CIP Safety और CIP Motion उपलब्ध।",
+  "EtherCAT फ़्रेम चलते-चलते प्रोसेस करता है, distributed clocks <1 µs सिंक देते हैं; लाइन, ट्री या रिंग, सेगमेंट में सामान्य स्विच नहीं।",
+  "सेफ़्टी लेयर: PROFIsafe, CIP Safety, FSoE (Safety over EtherCAT) black-channel सिद्धांत पर चलती हैं।"
+ ],
+ "field_example": {
+  "scenario": "उसी स्विच पर कैमरा सिस्टम जोड़ने पर EtherNet/IP I/O कनेक्शन टूटते हैं।",
+  "steps": [
+   "मल्टीकास्ट ट्रैफ़िक देखें; मैनेज्ड स्विच पर IGMP snooping और querier चालू करें।",
+   "कैमरों को अलग VLAN में डालें।",
+   "कंट्रोलर में RPI और कनेक्शन टाइमआउट जाँचें।"
+  ]
+ },
+ "numbers": {
+  "title": "EtherNet/IP कनेक्शन टाइमआउट",
+  "working": [
+   "RPI = 10 ms, टाइमआउट मल्टीप्लायर = 4",
+   "4 × 10 = 40 ms तक पैकेट न आए तो कनेक्शन फ़ॉल्ट"
+  ],
+  "result": "40 ms से लंबे नेटवर्क झटके I/O फ़ॉल्ट करेंगे; स्विच और VLAN उसी हिसाब से रखें।"
+ },
+ "mistakes": [
+  {
+   "mistake": "मल्टीकास्ट EtherNet/IP I/O के साथ अनमैनेज्ड स्विच",
+   "fix": "IGMP snooping वाले मैनेज्ड स्विच या यूनिकास्ट कनेक्शन लें।"
+  },
+  {
+   "mistake": "EtherCAT लाइन के बीच सामान्य स्विच लगाना",
+   "fix": "EtherCAT सेगमेंट शुद्ध रखें; EtherCAT जंक्शन लगाएँ।"
+  }
+ ],
+ "pro_tip": "Wireshark से पहले हर प्रोटोकॉल का डायग्नोस्टिक टूल (PRONETA, RSLinx/FactoryTalk Linx, EtherCAT मास्टर डायग्नोस्टिक्स) इस्तेमाल करें।",
+ "quiz": [
+  {
+   "q": "सब-माइक्रोसेकंड सिंक के लिए distributed clocks कौन इस्तेमाल करता है?",
+   "options": [
+    "PROFIBUS",
+    "EtherNet/IP",
+    "EtherCAT",
+    "Modbus TCP"
+   ],
+   "answer": 2,
+   "why": "EtherCAT distributed clocks सब स्लेव को सिंक करते हैं।"
+  },
+  {
+   "q": "सामान्य नेटवर्क पर सेफ़्टी किस पर निर्भर है?",
+   "options": [
+    "खास केबल",
+    "Black-channel सिद्धांत",
+    "ज़्यादा वोल्टेज",
+    "सिर्फ़ फ़ाइबर"
+   ],
+   "answer": 1,
+   "why": "सेफ़्टी प्रोटोकॉल चैनल कुछ भी हो, एंड-टू-एंड गलती पकड़ते हैं।"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "IRT",
+   "meaning": "मोशन के लिए आरक्षित बैंडविड्थ वाला PROFINET आइसोक्रोनस रियल-टाइम।"
+  },
+  {
+   "term": "RPI",
+   "meaning": "EtherNet/IP cyclic I/O का requested packet interval।"
+  },
+  {
+   "term": "IGMP snooping",
+   "meaning": "मल्टीकास्ट ट्रैफ़िक को सिर्फ़ ज़रूरी पोर्ट तक सीमित करने वाला स्विच फ़ीचर।"
+  },
+  {
+   "term": "distributed clocks",
+   "meaning": "सब डिवाइस की घड़ी मिलाने वाला EtherCAT तरीका।"
+  },
+  {
+   "term": "PROFIsafe",
+   "meaning": "PROFINET और PROFIBUS पर सेफ़्टी प्रोटोकॉल।"
+  },
+  {
+   "term": "CIP Safety",
+   "meaning": "EtherNet/IP का सेफ़्टी प्रोटोकॉल।"
+  },
+  {
+   "term": "FSoE",
+   "meaning": "Fail Safe over EtherCAT।"
+  },
+  {
+   "term": "black-channel",
+   "meaning": "सेफ़्टी डिज़ाइन जिसमें ट्रांसपोर्ट अविश्वसनीय माना जाता है और गलती एंड-टू-एंड पकड़ी जाती है।"
+  },
+  {
+   "term": "PRONETA",
+   "meaning": "PROFINET नेटवर्क विश्लेषण और कमीशनिंग का मुफ़्त Siemens टूल।"
+  }
+ ],
+ "try_today": "अपने प्लांट के नेटवर्क की साइकिल टाइम, टोपोलॉजी और सेफ़्टी लेयर की छोटी तुलना टेबल बनाएँ।",
+ "labels": {
+  "why": "यह क्यों ज़रूरी है",
+  "points": "मुख्य बातें",
+  "floor": "शॉप फ़्लोर पर",
+  "numbers": "झटपट गणना",
+  "mistakes": "इनसे बचें",
+  "tip": "प्रो टिप",
+  "quiz": "खुद को जाँचें",
+  "terms": "शब्दावली",
+  "today": "आज करके देखें"
+ },
+ "lesson": 64,
+ "level": "advanced",
+ "lang": "Hindi",
+ "track": "Industrial Communication",
+ "topic": "PROFINET, PROFIBUS, EtherNet/IP and EtherCAT"
+}

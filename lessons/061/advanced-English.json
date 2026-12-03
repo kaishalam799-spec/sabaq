@@ -1,0 +1,117 @@
+{
+ "title": "Serial physical layers and industrial IP design",
+ "summary": "Design RS-485 for topology, biasing, termination and grounding, and plan IP addressing with subnets, gateways and VLANs so machine networks stay isolated and maintainable.",
+ "why_it_matters": "Poor serial layout and flat IP networks cause intermittent errors, broadcast storms and security exposure across the plant.",
+ "key_points": [
+  "RS-485 must be daisy-chained, not star; stubs under about 0.3 m; fail-safe bias resistors hold the idle state.",
+  "Use a third wire for signal common (0 V) between RS-485 nodes; shields earthed at one point to limit ground-loop currents.",
+  "CIDR: /24 = 255.255.255.0 gives 254 hosts; use /24 per machine or cell and route between them through a gateway.",
+  "Separate OT from IT with VLANs and a firewall (IEC 62443 zones and conduits); avoid DHCP for control devices."
+ ],
+ "field_example": {
+  "scenario": "Ten Modbus RTU meters show random CRC errors on a 400 m RS-485 run.",
+  "steps": [
+   "Check topology: a star from a junction box; rewire as daisy chain.",
+   "Fit 120 Ω at both ends and check bias on the master.",
+   "Add a 0 V common conductor and re-test error counters."
+  ]
+ },
+ "numbers": {
+  "title": "Subnet sizing",
+  "working": [
+   "Cell needs 40 devices with growth to 80",
+   "/26 gives 62 hosts (too small); /25 gives 126 hosts → choose 192.168.10.0/25"
+  ],
+  "result": "Plan subnets with at least 50% spare to avoid renumbering later."
+ },
+ "mistakes": [
+  {
+   "mistake": "Same 192.168.1.0/24 on every machine, then connecting them",
+   "fix": "Use NAT on machine routers or a plant IP plan with unique subnets."
+  },
+  {
+   "mistake": "Terminating RS-485 at every node",
+   "fix": "Only the two physical ends; extra terminators overload drivers."
+  }
+ ],
+ "pro_tip": "Ask OEMs for NAT-capable machine routers; identical machines can keep identical internal IPs and still join the plant network.",
+ "quiz": [
+  {
+   "q": "Correct RS-485 topology?",
+   "options": [
+    "Star",
+    "Ring",
+    "Daisy chain with short stubs",
+    "Any"
+   ],
+   "answer": 2,
+   "why": "A linear bus avoids reflections from long branches."
+  },
+  {
+   "q": "How many usable hosts in a /24?",
+   "options": [
+    "24",
+    "128",
+    "254",
+    "256"
+   ],
+   "answer": 2,
+   "why": "256 addresses minus network and broadcast."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "RS-485",
+   "meaning": "Differential multi-drop serial standard (TIA-485)."
+  },
+  {
+   "term": "fail-safe bias",
+   "meaning": "Resistors that hold the RS-485 line in a defined idle state."
+  },
+  {
+   "term": "CIDR",
+   "meaning": "Notation like /24 giving the number of network bits in an address."
+  },
+  {
+   "term": "gateway",
+   "meaning": "Router address used to reach other subnets."
+  },
+  {
+   "term": "VLANs",
+   "meaning": "Virtual LANs that separate traffic on shared switches."
+  },
+  {
+   "term": "IEC 62443",
+   "meaning": "Standard series for industrial automation cybersecurity."
+  },
+  {
+   "term": "DHCP",
+   "meaning": "Protocol that assigns IP addresses automatically."
+  },
+  {
+   "term": "NAT",
+   "meaning": "Network address translation, mapping internal addresses to external ones."
+  },
+  {
+   "term": "CRC",
+   "meaning": "Cyclic redundancy check used to detect corrupted frames."
+  }
+ ],
+ "try_today": "Draw the IP plan for one production cell with subnet, gateway and device addresses.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 61,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "RS232 vs RS485 serial, and Ethernet IP address and subnet mask"
+}

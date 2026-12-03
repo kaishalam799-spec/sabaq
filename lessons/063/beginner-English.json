@@ -1,0 +1,105 @@
+{
+ "title": "MC protocol, CC-Link and CC-Link IE Field Basic",
+ "summary": "Mitsubishi devices talk using MC protocol over Ethernet or serial, and CC-Link networks connect PLCs to remote I/O, drives and servos.",
+ "why_it_matters": "On Mitsubishi-based plants, HMIs, SCADA and remote I/O often use these instead of Modbus.",
+ "key_points": [
+  "MC protocol (and its newer form SLMP) lets a PC or HMI read and write PLC devices like D100 directly.",
+  "CC-Link (older): RS-485-based fieldbus with station numbers, up to 64 stations.",
+  "CC-Link IE Field Basic: runs over normal Ethernet, set up in GX Works3, good for small FX5 systems.",
+  "Each station needs a unique number and the right number of occupied stations."
+ ],
+ "field_example": {
+  "scenario": "An FX5U must control two remote I/O blocks over CC-Link IE Field Basic.",
+  "steps": [
+   "Give each I/O block a unique IP address.",
+   "In GX Works3, add them in the CC-Link IEF Basic configuration.",
+   "Write parameters, reset, and check the link status LEDs."
+  ]
+ },
+ "numbers": {
+  "title": "CC-Link cable length and speed",
+  "working": [
+   "CC-Link at 10 Mbps: max about 100 m total",
+   "At 156 kbps: up to 1200 m"
+  ],
+  "result": "Longer CC-Link lines must run slower."
+ },
+ "mistakes": [
+  {
+   "mistake": "Forgetting terminating resistors on CC-Link",
+   "fix": "Fit the resistors supplied at both end stations."
+  },
+  {
+   "mistake": "Same station number on two CC-Link devices",
+   "fix": "Set unique station numbers with the rotary switches."
+  }
+ ],
+ "pro_tip": "Use only the yellow CC-Link certified cable; ordinary twisted pair causes errors at high speed.",
+ "quiz": [
+  {
+   "q": "Which protocol lets an HMI read PLC device D100 over Ethernet?",
+   "options": [
+    "MC protocol / SLMP",
+    "HTTP",
+    "FTP",
+    "SMTP"
+   ],
+   "answer": 0,
+   "why": "MC protocol is Mitsubishi's device-access protocol."
+  },
+  {
+   "q": "CC-Link IE Field Basic runs on:",
+   "options": [
+    "RS-232",
+    "Standard Ethernet",
+    "CAN",
+    "USB"
+   ],
+   "answer": 1,
+   "why": "It uses standard Ethernet hardware."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "MC protocol",
+   "meaning": "MELSEC Communication protocol for reading and writing PLC devices."
+  },
+  {
+   "term": "SLMP",
+   "meaning": "Seamless Message Protocol, the modern version of MC protocol."
+  },
+  {
+   "term": "CC-Link",
+   "meaning": "Mitsubishi-origin open fieldbus on RS-485 physical layer."
+  },
+  {
+   "term": "CC-Link IE Field Basic",
+   "meaning": "Ethernet-based CC-Link for small systems, using standard ports."
+  },
+  {
+   "term": "remote I/O",
+   "meaning": "I/O modules mounted away from the PLC and linked by a network."
+  },
+  {
+   "term": "station numbers",
+   "meaning": "Unique addresses for devices on a CC-Link network."
+  }
+ ],
+ "try_today": "Look at a Mitsubishi network device and find its station number switches or IP setting.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 63,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Industrial Communication",
+ "topic": "Mitsubishi MC protocol, CC-Link and CC-Link IE Field Basic"
+}

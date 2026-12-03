@@ -1,0 +1,113 @@
+{
+ "title": "Mobile robot fleets: navigation, safety and integration",
+ "summary": "Choose navigation technology and vehicle type by load and layout, design safety per ISO 3691-4 with field switching, size fleets by simulation, and integrate via VDA 5050 or vendor APIs with PLCs and WMS.",
+ "why_it_matters": "Fleet projects fail on traffic, charging and integration more than on vehicles; good design keeps throughput and safety in balance.",
+ "key_points": [
+  "Navigation: magnetic tape/QR (fixed), reflector laser (accurate, ±5–10 mm), natural-feature SLAM (flexible, needs stable features).",
+  "Safety: ISO 3691-4 for driverless trucks; scanner fields switch by speed and direction; PL d typical for personnel detection.",
+  "Fleet sizing: model travel, queues, docking, charging (opportunity vs swap) and traffic deadlocks in simulation.",
+  "Integration: VDA 5050 standard JSON over MQTT between fleet manager and vehicles; PLC/WMS links for calls, doors and lifts."
+ ],
+ "field_example": {
+  "scenario": "A 12-AMR fleet reaches only 70% of planned deliveries due to congestion at a narrow aisle.",
+  "steps": [
+   "Analyse fleet logs for wait times by zone.",
+   "Make the aisle one-way with a traffic zone limit of one robot.",
+   "Move a charging station away from the busiest intersection."
+  ]
+ },
+ "numbers": {
+  "title": "Battery opportunity charging",
+  "working": [
+   "Robot uses 400 W average; battery 2.4 kWh usable → 6 h runtime",
+   "Charger 2 kW: 10 min charge per hour adds 0.33 kWh vs 0.4 kWh used"
+  ],
+  "result": "Slight deficit: add 2 min charging per hour or a full charge per shift."
+ },
+ "mistakes": [
+  {
+   "mistake": "Assuming SLAM works in a hall of identical racks",
+   "fix": "Add reflectors or fiducials where features repeat or change."
+  },
+  {
+   "mistake": "Fast speeds in mixed traffic without field switching",
+   "fix": "Configure scanner fields for speed and turning, and validate stopping distance."
+  }
+ ],
+ "pro_tip": "Pilot with 2–3 robots on the hardest route first; traffic and integration issues appear long before the full fleet arrives.",
+ "quiz": [
+  {
+   "q": "Which standard covers safety of driverless industrial trucks?",
+   "options": [
+    "ISO 10218",
+    "ISO 3691-4",
+    "IEC 61131-3",
+    "ISO 9001"
+   ],
+   "answer": 1,
+   "why": "ISO 3691-4 covers driverless trucks and their systems."
+  },
+  {
+   "q": "VDA 5050 defines:",
+   "options": [
+    "Battery chemistry",
+    "Communication between fleet manager and vehicles",
+    "Scanner safety",
+    "Floor quality"
+   ],
+   "answer": 1,
+   "why": "It standardises order and state messages."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SLAM",
+   "meaning": "Simultaneous localisation and mapping."
+  },
+  {
+   "term": "ISO 3691-4",
+   "meaning": "Safety standard for driverless industrial trucks."
+  },
+  {
+   "term": "field switching",
+   "meaning": "Changing scanner protective fields with speed or direction."
+  },
+  {
+   "term": "VDA 5050",
+   "meaning": "German standard interface between mobile robots and fleet control."
+  },
+  {
+   "term": "WMS",
+   "meaning": "Warehouse management system."
+  },
+  {
+   "term": "opportunity",
+   "meaning": "Charging in short breaks during work rather than in long sessions."
+  },
+  {
+   "term": "fiducials",
+   "meaning": "Artificial markers used to aid localisation."
+  },
+  {
+   "term": "deadlocks",
+   "meaning": "Situations where vehicles block each other and none can move."
+  }
+ ],
+ "try_today": "Calculate battery balance for one mobile robot from power use and charging time.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 81,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "AGVs vs AMRs: how mobile robots move material"
+}

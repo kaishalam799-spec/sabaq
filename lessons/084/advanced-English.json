@@ -1,0 +1,113 @@
+{
+ "title": "Planning stacks: global search, local control and behaviour",
+ "summary": "Combine graph or sampling-based global planners with local controllers such as DWB, TEB or MPC, layered costmaps and behaviour trees, tuned for vehicle kinematics and safety-scanner fields.",
+ "why_it_matters": "Planning decides throughput and how humans perceive robots; poor tuning causes hesitation, oscillation and scanner-triggered stops.",
+ "key_points": [
+  "Global: A*/Dijkstra on grids, Smac Hybrid-A* for car-like or large robots, lattice planners for kinematic feasibility.",
+  "Local: DWB (dynamic window), Regulated Pure Pursuit, TEB or MPC controllers; respect velocity and acceleration limits.",
+  "Layered costmaps: static, obstacle, inflation, keep-out and speed-limit zones; voxel layers for 3D sensors.",
+  "Behaviour trees (Nav2) define recovery: clear costmap, back up, wait, re-plan; keep speed so the safety scanner rarely trips."
+ ],
+ "field_example": {
+  "scenario": "Robots oscillate left-right in narrow doorways and trigger scanner slow-downs.",
+  "steps": [
+   "Reduce inflation radius and raise cost scaling for smoother centring.",
+   "Add speed-limit zones at doorways matched to scanner fields.",
+   "Switch to Regulated Pure Pursuit for smoother tracking."
+  ]
+ },
+ "numbers": {
+  "title": "Stopping distance vs speed",
+  "working": [
+   "Speed 1.5 m/s, deceleration 1.0 m/s², system latency 0.2 s",
+   "d = 1.5 × 0.2 + 1.5² ÷ (2 × 1.0) = 0.3 + 1.125 ≈ 1.43 m"
+  ],
+  "result": "Protective field must exceed about 1.5 m plus margin at this speed; slow down where aisles are short."
+ },
+ "mistakes": [
+  {
+   "mistake": "Planner speeds higher than safety field design",
+   "fix": "Cap planner speed per zone to match validated scanner fields."
+  },
+  {
+   "mistake": "Recovery behaviours that spin in place near people",
+   "fix": "Use wait-and-retry and human-aware behaviours in shared zones."
+  }
+ ],
+ "pro_tip": "Log every recovery behaviour with location; clusters on the map show exactly where layout or tuning needs work.",
+ "quiz": [
+  {
+   "q": "Which planner suits car-like vehicles with turning limits?",
+   "options": [
+    "Grid A*",
+    "Hybrid-A*",
+    "Random walk",
+    "Bug algorithm"
+   ],
+   "answer": 1,
+   "why": "Hybrid-A* respects kinematic constraints."
+  },
+  {
+   "q": "Behaviour trees are used in Nav2 to:",
+   "options": [
+    "Draw maps",
+    "Organise navigation and recovery logic",
+    "Charge robots",
+    "Encrypt data"
+   ],
+   "answer": 1,
+   "why": "They structure navigation tasks and fallbacks."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Dijkstra",
+   "meaning": "Shortest-path algorithm exploring all directions evenly."
+  },
+  {
+   "term": "Hybrid-A*",
+   "meaning": "Planner that respects vehicle turning constraints."
+  },
+  {
+   "term": "DWB",
+   "meaning": "Dynamic Window-based local planner in ROS 2."
+  },
+  {
+   "term": "TEB",
+   "meaning": "Timed Elastic Band local planner."
+  },
+  {
+   "term": "MPC",
+   "meaning": "Model predictive control: optimises future motion over a horizon."
+  },
+  {
+   "term": "Regulated Pure Pursuit",
+   "meaning": "Path-following controller that slows in tight spots."
+  },
+  {
+   "term": "Behaviour trees",
+   "meaning": "Tree structures defining task logic and fallbacks."
+  },
+  {
+   "term": "keep-out",
+   "meaning": "Map zones where robots must not drive."
+  }
+ ],
+ "try_today": "Calculate stopping distance for your robot at two speeds and compare with scanner field length.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 84,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "Path planning and obstacle avoidance"
+}

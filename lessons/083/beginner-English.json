@@ -1,0 +1,105 @@
+{
+ "title": "SLAM and localisation: where am I?",
+ "summary": "SLAM lets a robot build a map while working out where it is on that map; later, localisation matches live sensor data to the saved map.",
+ "why_it_matters": "A robot that does not know where it is cannot deliver anything, so mapping and localisation problems stop the whole fleet.",
+ "key_points": [
+  "Mapping: drive the robot slowly around the area once to build a map.",
+  "Localisation: the robot compares its LiDAR scan with the map to find its position.",
+  "Odometry alone drifts over time; matching to the map corrects the drift.",
+  "Big layout changes (new racks, moved walls) mean the map must be updated."
+ ],
+ "field_example": {
+  "scenario": "After a weekend, racks were moved and AMRs report 'localisation lost'.",
+  "steps": [
+   "Drive one robot through the changed area in mapping mode.",
+   "Update the map and send it to all robots.",
+   "Test a few routes before restarting the fleet."
+  ]
+ },
+ "numbers": {
+  "title": "Odometry drift",
+  "working": [
+   "Odometry error about 1% of distance travelled",
+   "After 50 m without correction: 0.01 × 50 = 0.5 m error"
+  ],
+  "result": "Without map matching, the robot would miss a docking station after one long trip."
+ },
+ "mistakes": [
+  {
+   "mistake": "Mapping when the area is full of moving people and forklifts",
+   "fix": "Map during quiet hours so the map shows fixed features."
+  },
+  {
+   "mistake": "Not updating the map after layout changes",
+   "fix": "Make map updates part of the layout change procedure."
+  }
+ ],
+ "pro_tip": "Keep some fixed features like pillars and walls visible to the LiDAR; open, empty halls are hard to localise in.",
+ "quiz": [
+  {
+   "q": "SLAM stands for:",
+   "options": [
+    "Simple Laser And Motor",
+    "Simultaneous Localisation And Mapping",
+    "Safe Logic And Monitoring",
+    "Speed Limit And Motion"
+   ],
+   "answer": 1,
+   "why": "It builds a map and localises at the same time."
+  },
+  {
+   "q": "Why does odometry alone fail over long distances?",
+   "options": [
+    "Battery",
+    "Error accumulates (drift)",
+    "Wi-Fi",
+    "Speed"
+   ],
+   "answer": 1,
+   "why": "Small wheel errors add up."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "SLAM",
+   "meaning": "Simultaneous localisation and mapping."
+  },
+  {
+   "term": "localisation",
+   "meaning": "Finding the robot's position on a known map."
+  },
+  {
+   "term": "Mapping",
+   "meaning": "Building a map of the environment."
+  },
+  {
+   "term": "drift",
+   "meaning": "Error that slowly grows over time or distance."
+  },
+  {
+   "term": "Odometry",
+   "meaning": "Position estimate from wheel rotation."
+  },
+  {
+   "term": "docking station",
+   "meaning": "Place where a robot charges or exchanges loads."
+  }
+ ],
+ "try_today": "List the fixed features (walls, pillars) a robot could use to localise in one area of your plant.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 83,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "SLAM and localization: how a robot knows where it is"
+}

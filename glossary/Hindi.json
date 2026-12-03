@@ -64,6 +64,11 @@
   "meaning": "8 डेटा बिट, even parity और 1 stop बिट वाला सीरियल फ़ॉर्मेट, जो Modbus का डिफ़ॉल्ट है। कई डिवाइस 8N1 पर आते हैं, जो 'जवाब नहीं' वाली गलती का आम कारण है।",
   "lesson": 1
  },
+ "a*": {
+  "term": "A*",
+  "meaning": "सबसे छोटे रास्ते के लिए आम ग्राफ़ सर्च एल्गोरिद्म।",
+  "lesson": 84
+ },
  "a/b channels": {
   "term": "A/B channels",
   "meaning": "90° के अंतर वाले दो एनकोडर सिग्नल जो दिशा बताते हैं।",
@@ -179,6 +184,11 @@
   "meaning": "American Gear Manufacturers Association, गियर रेटिंग और service factor स्टैंडर्ड जारी करता है।",
   "lesson": 33
  },
+ "agvs": {
+  "term": "AGVs",
+  "meaning": "तय गाइड पाथ पर चलने वाले automated guided vehicles।",
+  "lesson": 81
+ },
  "alarms": {
   "term": "Alarms",
   "meaning": "ऑपरेटर को असामान्य स्थिति बताने वाले मैसेज।",
@@ -199,6 +209,16 @@
   "meaning": "फ़्रीक्वेंसी या करंट के लिए Mitsubishi एनालॉग/पल्स मॉनिटर आउटपुट।",
   "lesson": 44
  },
+ "amcl": {
+  "term": "AMCL",
+  "meaning": "Adaptive Monte Carlo Localisation, particle filter तरीका।",
+  "lesson": 83
+ },
+ "amrs": {
+  "term": "AMRs",
+  "meaning": "नक्शे और सेंसर से चलने वाले autonomous mobile robots।",
+  "lesson": 81
+ },
  "analog channels": {
   "term": "analog channels",
   "meaning": "बदलते वोल्टेज या करंट सिग्नल संभालने वाले इनपुट या आउटपुट।",
@@ -218,6 +238,11 @@
   "term": "analog output",
   "meaning": "PLC आउटपुट जो बदलता 0-10 V या 4-20 mA सिग्नल देता है।",
   "lesson": 44
+ },
+ "angular resolution": {
+  "term": "angular resolution",
+  "meaning": "पास-पास के लेज़र मापों के बीच का कोण।",
+  "lesson": 82
  },
  "anode": {
   "term": "anode",
@@ -424,6 +449,11 @@
   "meaning": "ड्राइव के common-mode वोल्टेज से मोटर बेयरिंग में बहने वाला करंट, जो fluting नुकसान करता है।",
   "lesson": 16
  },
+ "behaviour trees": {
+  "term": "Behaviour trees",
+  "meaning": "काम का लॉजिक और विकल्प तय करने वाली ट्री संरचना।",
+  "lesson": 84
+ },
  "belt pull": {
   "term": "Belt pull",
   "meaning": "भरी बेल्ट चलाने को ड्राइव pulley पर ज़रूरी बल।",
@@ -443,6 +473,11 @@
   "term": "bias and gain",
   "meaning": "पैरामीटर जो न्यूनतम और अधिकतम एनालॉग सिग्नल पर फ़्रीक्वेंसी तय करते हैं।",
   "lesson": 43
+ },
+ "bias drift": {
+  "term": "bias drift",
+  "meaning": "समय के साथ IMU की शून्य रीडिंग का धीरे बदलना।",
+  "lesson": 82
  },
  "bimetal": {
   "term": "bimetal",
@@ -974,6 +1009,11 @@
   "meaning": "स्टील के अलावा धातुओं पर सेंसिंग दूरी का गुणक।",
   "lesson": 34
  },
+ "costmap": {
+  "term": "Costmap",
+  "meaning": "प्लानिंग के लिए कीमत वाले ग्रिड का नक्शा।",
+  "lesson": 84
+ },
  "counts": {
   "term": "counts",
   "meaning": "एनालॉग इनपुट कार्ड किसी सिग्नल के लिए जो रॉ नंबर देता है।",
@@ -983,6 +1023,11 @@
   "term": "Coupling paths",
   "meaning": "नॉइज़ के स्रोत से शिकार तक जाने के रास्ते: conductive, capacitive, inductive या radiated।",
   "lesson": 17
+ },
+ "covariance": {
+  "term": "covariance",
+  "meaning": "अनुमान में अनिश्चितता और संबंध का माप।",
+  "lesson": 82
  },
  "cpu": {
   "term": "CPU",
@@ -1159,6 +1204,11 @@
   "meaning": "नई वैल्यू रिपोर्ट होने से पहले ज़रूरी न्यूनतम बदलाव।",
   "lesson": 65
  },
+ "deadlocks": {
+  "term": "deadlocks",
+  "meaning": "ऐसी स्थिति जिसमें वाहन एक-दूसरे को रोकें और कोई न चल सके।",
+  "lesson": 81
+ },
  "deceleration": {
   "term": "deceleration",
   "meaning": "मोटर को चलती स्पीड से रोकने तक धीरे-धीरे धीमा करना।",
@@ -1178,6 +1228,11 @@
   "term": "Denavit–Hartenberg",
   "meaning": "रोबोट लिंक ज्यामिति का चार-पैरामीटर वाला मानक मॉडल।",
   "lesson": 76
+ },
+ "depth cameras": {
+  "term": "depth cameras",
+  "meaning": "हर पिक्सेल की दूरी मापने वाले कैमरे।",
+  "lesson": 82
  },
  "derating": {
   "term": "derating",
@@ -1254,6 +1309,11 @@
   "meaning": "PLC के ऑन/ऑफ़ आउटपुट, यहाँ स्टार्ट और दिशा के लिए।",
   "lesson": 44
  },
+ "dijkstra": {
+  "term": "Dijkstra",
+  "meaning": "हर दिशा में बराबर खोजने वाला सबसे छोटे रास्ते का एल्गोरिद्म।",
+  "lesson": 84
+ },
  "din rail": {
   "term": "DIN rail",
   "meaning": "35 mm की स्टैंडर्ड धातु रेल जिस पर ब्रेकर, टर्मिनल और छोटे डिवाइस लगते हैं।",
@@ -1309,6 +1369,11 @@
   "meaning": "Ball screw व्यास (mm) × स्पीड (rpm), गेंद रीसर्कुलेशन बचाने के लिए सीमित।",
   "lesson": 33
  },
+ "docking station": {
+  "term": "docking station",
+  "meaning": "वह जगह जहाँ रोबोट चार्ज होता या लोड बदलता है।",
+  "lesson": 83
+ },
  "dol": {
   "term": "DOL",
   "meaning": "Direct On Line स्टार्टिंग: मोटर को एक साथ पूरा वोल्टेज। छोटी मोटरों के लिए।",
@@ -1328,6 +1393,11 @@
   "term": "dress-pack",
   "meaning": "रोबोट आर्म पर लगी केबल और होज़।",
   "lesson": 74
+ },
+ "drift": {
+  "term": "drift",
+  "meaning": "समय या दूरी के साथ धीरे बढ़ती गलती।",
+  "lesson": 83
  },
  "droop": {
   "term": "droop",
@@ -1353,6 +1423,11 @@
   "term": "dv/dt",
   "meaning": "ड्राइव आउटपुट पर वोल्टेज बदलने की दर। ऊँचा dv/dt मोटर इंसुलेशन पर तनाव और EMI बनाता है।",
   "lesson": 16
+ },
+ "dwb": {
+  "term": "DWB",
+  "meaning": "ROS 2 का Dynamic Window-आधारित लोकल प्लानर।",
+  "lesson": 84
  },
  "dyn11": {
   "term": "Dyn11",
@@ -1383,6 +1458,11 @@
   "term": "Edge detection",
   "meaning": "वह स्कैन पकड़ना जिसमें सिग्नल 0 से 1 या 1 से 0 होता है।",
   "lesson": 49
+ },
+ "ekf/ukf": {
+  "term": "EKF/UKF",
+  "meaning": "नॉनलीनियर स्टेट अनुमान के लिए extended और unscented Kalman फ़िल्टर।",
+  "lesson": 82
  },
  "electric grippers": {
   "term": "Electric grippers",
@@ -1594,6 +1674,11 @@
   "meaning": "थर्मोकपल से मिलती धातु की केबल जो सिग्नल इंस्ट्रूमेंट तक ले जाती है।",
   "lesson": 37
  },
+ "extrinsics": {
+  "term": "extrinsics",
+  "meaning": "रोबोट के सापेक्ष सेंसर की पोज़िशन और ओरिएंटेशन।",
+  "lesson": 82
+ },
  "fa transparent": {
   "term": "FA transparent",
   "meaning": "प्रोग्रामिंग ट्रैफ़िक को PLC तक पहुँचाने वाला GOT फ़ीचर।",
@@ -1603,6 +1688,11 @@
   "term": "faceplates",
   "meaning": "डिवाइस की स्थिति और कंट्रोल दिखाने वाले स्टैंडर्ड HMI पॉप-अप।",
   "lesson": 56
+ },
+ "factor-graph": {
+  "term": "factor-graph",
+  "meaning": "कई बाधाओं से पोज़ का अनुमान लगाने वाला ग्राफ़ ऑप्टिमाइज़ेशन तरीका।",
+  "lesson": 82
  },
  "factory i/o": {
   "term": "Factory I/O",
@@ -1709,10 +1799,20 @@
   "meaning": "Fast Fourier transform: सिग्नल की फ़्रीक्वेंसी दिखाता है।",
   "lesson": 72
  },
+ "fiducials": {
+  "term": "fiducials",
+  "meaning": "लोकलाइज़ेशन में मदद करने वाले कृत्रिम निशान।",
+  "lesson": 81
+ },
  "field of view": {
   "term": "field of view",
   "meaning": "कैमरा जितना हिस्सा देख सकता है।",
   "lesson": 73
+ },
+ "field switching": {
+  "term": "field switching",
+  "meaning": "स्पीड या दिशा से स्कैनर सुरक्षात्मक फ़ील्ड बदलना।",
+  "lesson": 81
  },
  "field weakening": {
   "term": "Field weakening",
@@ -1758,6 +1858,11 @@
   "term": "flash",
   "meaning": "बिना बिजली के डेटा रखने वाली मेमोरी।",
   "lesson": 47
+ },
+ "fleet manager": {
+  "term": "fleet manager",
+  "meaning": "मोबाइल रोबोट को काम भेजने और समन्वय करने वाला सॉफ़्टवेयर।",
+  "lesson": 81
  },
  "floating point": {
   "term": "floating point",
@@ -1939,6 +2044,11 @@
   "meaning": "जनरल पर्पस फ़्यूज़ टाइप जो केबल को ओवरलोड और शॉर्ट सर्किट से बचाता है।",
   "lesson": 23
  },
+ "global planner": {
+  "term": "Global planner",
+  "meaning": "नक्शे पर पूरा रास्ता ढूँढता है।",
+  "lesson": 84
+ },
  "got": {
   "term": "GOT",
   "meaning": "Graphic Operation Terminal: Mitsubishi HMI रेंज।",
@@ -2109,6 +2219,11 @@
   "meaning": "10–30 V पर High Threshold Logic encoder आउटपुट, नॉइज़ सहने वाला पर धीमा।",
   "lesson": 38
  },
+ "hybrid-a*": {
+  "term": "Hybrid-A*",
+  "meaning": "वाहन की मोड़ सीमा मानने वाला प्लानर।",
+  "lesson": 84
+ },
  "hysteresis": {
   "term": "hysteresis",
   "meaning": "स्विच-ऑन और स्विच-ऑफ़ स्तर का अंतर, जो चटर रोकता है।",
@@ -2123,6 +2238,11 @@
   "term": "I2C",
   "meaning": "Inter-Integrated Circuit, दो तारों की बस जो सेंसर और डिस्प्ले जैसी कई address वाली चिप जोड़ती है।",
   "lesson": 15
+ },
+ "icp": {
+  "term": "ICP",
+  "meaning": "पॉइंट सेट मिलाने का iterative closest point एल्गोरिद्म।",
+  "lesson": 83
  },
  "ics": {
   "term": "Ics",
@@ -2249,6 +2369,11 @@
   "meaning": "Instruction List, असेंबलर जैसी भाषा जो अब हटाई जा रही है।",
   "lesson": 55
  },
+ "imu": {
+  "term": "IMU",
+  "meaning": "Inertial measurement unit: एक्सेलेरोमीटर और जाइरोस्कोप।",
+  "lesson": 82
+ },
  "inching": {
   "term": "Inching",
   "meaning": "पोज़िशनिंग के लिए मोटर को छोटे झटकों में चलाना; jogging भी कहते हैं।",
@@ -2308,6 +2433,11 @@
   "term": "infeed",
   "meaning": "कन्वेयर का वह हिस्सा जहाँ प्रोडक्ट आते हैं।",
   "lesson": 70
+ },
+ "inflation": {
+  "term": "inflation",
+  "meaning": "दूरी रखने को बाधा के चारों ओर जोड़ी अतिरिक्त कीमत।",
+  "lesson": 84
  },
  "inout": {
   "term": "InOut",
@@ -2419,6 +2549,11 @@
   "meaning": "घटनाएँ जो मुख्य प्रोग्राम रोककर तुरंत छोटा खास रूटीन चलाती हैं।",
   "lesson": 53
  },
+ "intrinsics": {
+  "term": "intrinsics",
+  "meaning": "फ़ोकल लंबाई और विकृति जैसे कैमरा के अंदरूनी पैरामीटर।",
+  "lesson": 82
+ },
  "inverse kinematics": {
   "term": "Inverse kinematics",
   "meaning": "चाही टूल पोज़ के लिए जॉइंट कोण निकालना।",
@@ -2509,6 +2644,11 @@
   "meaning": "सुरक्षात्मक उपकरणों की सुरक्षा दूरी निकालने का मानक।",
   "lesson": 80
  },
+ "iso 3691-4": {
+  "term": "ISO 3691-4",
+  "meaning": "ड्राइवरलेस इंडस्ट्रियल ट्रक का सेफ़्टी मानक।",
+  "lesson": 81
+ },
  "iso/iec 15416": {
   "term": "ISO/IEC 15416",
   "meaning": "1D बारकोड प्रिंट क्वालिटी ग्रेडिंग का मानक।",
@@ -2594,6 +2734,11 @@
   "meaning": "M0 से शुरू 16 लगातार M बिट, एक वर्ड की तरह।",
   "lesson": 58
  },
+ "keep-out": {
+  "term": "keep-out",
+  "meaning": "नक्शे के ज़ोन जहाँ रोबोट को नहीं जाना।",
+  "lesson": 84
+ },
  "kinematics": {
   "term": "kinematics",
   "meaning": "बलों के बिना गति की ज्यामिति।",
@@ -2659,6 +2804,16 @@
   "meaning": "दोबारा इस्तेमाल होने वाले ब्लॉक और डेटा टाइप का प्रबंधित सेट।",
   "lesson": 56
  },
+ "lidar": {
+  "term": "LiDAR",
+  "meaning": "चारों ओर दूरी मापने वाला लेज़र सेंसर।",
+  "lesson": 81
+ },
+ "lifelong mapping": {
+  "term": "lifelong mapping",
+  "meaning": "माहौल बदलने के साथ नक्शा लगातार अपडेट करना।",
+  "lesson": 83
+ },
  "light curtains": {
   "term": "light curtains",
   "meaning": "रोशनी की किरणों वाले सेफ़्टी सेंसर जो टूटने पर मशीन रोकते हैं।",
@@ -2709,6 +2864,16 @@
   "meaning": "flange से CoG ऑफ़सेट बनाम अनुमत payload दिखाने वाला चार्ट।",
   "lesson": 74
  },
+ "local planner": {
+  "term": "Local planner",
+  "meaning": "रोबोट को रियल टाइम में बाधाओं के चारों ओर मोड़ता है।",
+  "lesson": 84
+ },
+ "localisation": {
+  "term": "localisation",
+  "meaning": "ज्ञात नक्शे पर रोबोट की पोज़िशन ढूँढना।",
+  "lesson": 83
+ },
  "lock out": {
   "term": "lock out",
   "meaning": "आइसोलेटर को OFF में ताला लगाना ताकि काम के दौरान कोई सप्लाई चालू न करे।",
@@ -2748,6 +2913,11 @@
   "term": "Loop calibrator",
   "meaning": "हाथ का टूल जो टेस्टिंग के लिए 4-20 mA सिग्नल मापता या बनाता है।",
   "lesson": 37
+ },
+ "loop closures": {
+  "term": "loop closures",
+  "meaning": "पहचान कि रोबोट किसी ज्ञात जगह लौट आया।",
+  "lesson": 83
  },
  "loto": {
   "term": "LOTO",
@@ -2798,6 +2968,11 @@
   "term": "management-of-change",
   "meaning": "बदलाव की समीक्षा और रिकॉर्ड की औपचारिक प्रक्रिया।",
   "lesson": 54
+ },
+ "mapping": {
+  "term": "Mapping",
+  "meaning": "माहौल का नक्शा बनाना।",
+  "lesson": 83
  },
  "marshalling": {
   "term": "Marshalling",
@@ -2939,6 +3114,11 @@
   "meaning": "वैल्यू को दूसरी जगह कॉपी करने वाला इंस्ट्रक्शन।",
   "lesson": 51
  },
+ "mpc": {
+  "term": "MPC",
+  "meaning": "Model predictive control: आगे की गति को एक क्षितिज पर ऑप्टिमाइज़ करता है।",
+  "lesson": 84
+ },
  "mpcb": {
   "term": "MPCB",
   "meaning": "Motor Protection Circuit Breaker, जो मोटर के लिए short-circuit और overload सुरक्षा एक साथ देता है।",
@@ -3079,6 +3259,11 @@
   "meaning": "बेस-8 नंबरिंग, सिर्फ़ 0–7 अंक।",
   "lesson": 58
  },
+ "odometry": {
+  "term": "odometry",
+  "meaning": "पहिये के घूमने से गति का अनुमान।",
+  "lesson": 82
+ },
  "oee": {
   "term": "OEE",
   "meaning": "Overall Equipment Effectiveness: असली उत्पादक समय का माप।",
@@ -3154,6 +3339,11 @@
   "meaning": "नतीजा मापे बिना कंट्रोल।",
   "lesson": 71
  },
+ "opportunity": {
+  "term": "opportunity",
+  "meaning": "लंबे सत्र की जगह काम के छोटे ब्रेक में चार्ज करना।",
+  "lesson": 81
+ },
  "optocoupler": {
   "term": "optocoupler",
   "meaning": "ऐसा पार्ट जो रोशनी से सिग्नल भेजकर दो सर्किट को बिजली से अलग रखता है।",
@@ -3228,6 +3418,11 @@
   "term": "Park",
   "meaning": "रोटर कोण से alpha-beta मानों को d-q frame में घुमाने वाला ट्रांसफ़ॉर्म।",
   "lesson": 32
+ },
+ "particle filter": {
+  "term": "particle filter",
+  "meaning": "कई भार वाले अनुमानों से पोज़िशन का अनुमान।",
+  "lesson": 83
  },
  "path-recovery": {
   "term": "path-recovery",
@@ -3413,6 +3608,11 @@
   "term": "Pose",
   "meaning": "किसी फ़्रेम की पोज़िशन और ओरिएंटेशन।",
   "lesson": 75
+ },
+ "pose-graph": {
+  "term": "pose-graph",
+  "meaning": "मापी बाधाओं से जुड़े रोबोट पोज़ का ग्राफ़।",
+  "lesson": 83
  },
  "position registers": {
   "term": "position registers",
@@ -3614,6 +3814,11 @@
   "meaning": "वाइंडिंग में लगा थर्मिस्टर जिसका रेज़िस्टेंस तय तापमान पर तेज़ी से बढ़ता है; सीधी वाइंडिंग सुरक्षा के लिए।",
   "lesson": 24
  },
+ "ptp": {
+  "term": "PTP",
+  "meaning": "घड़ी सिंक के लिए Precision Time Protocol (IEEE 1588)।",
+  "lesson": 82
+ },
  "pu": {
   "term": "PU",
   "meaning": "Parameter Unit: ड्राइव का अपना कीपैड, कमांड सोर्स के रूप में।",
@@ -3709,6 +3914,11 @@
   "meaning": "पूरी तरह ON होने पर MOSFET का रेज़िस्टेंस। कम वैल्यू का मतलब ज़्यादा करंट पर कम गर्मी।",
   "lesson": 11
  },
+ "re-plan": {
+  "term": "re-plan",
+  "meaning": "मौजूदा रास्ता बंद हो तो नया रास्ता निकालना।",
+  "lesson": 84
+ },
  "reactive power": {
   "term": "Reactive power",
   "meaning": "वह पावर जो उपयोगी काम किए बिना चुंबकीय या विद्युत क्षेत्र बनाती और छोड़ती है, kVAR में। मोटर और ट्रांसफ़ॉर्मर को चलने के लिए इसकी ज़रूरत होती है।",
@@ -3769,6 +3979,11 @@
   "meaning": "तेज़ स्विचिंग ड्राइव के साथ केबल impedance मेल न खाने से मोटर टर्मिनल पर वोल्टेज का दोगुना होना।",
   "lesson": 16
  },
+ "reflectors": {
+  "term": "reflectors",
+  "meaning": "लेज़र नेविगेशन के लिए दीवार पर लगे परावर्तक निशान।",
+  "lesson": 81
+ },
  "regenerative braking": {
   "term": "Regenerative braking",
   "meaning": "ऊर्जा मेन सप्लाई में लौटाने वाली ब्रेकिंग।",
@@ -3788,6 +4003,11 @@
   "term": "registration sensors",
   "meaning": "ट्रैकिंग सुधारने को असली प्रोडक्ट पोज़िशन पक्की करने वाले सेंसर।",
   "lesson": 69
+ },
+ "regulated pure pursuit": {
+  "term": "Regulated Pure Pursuit",
+  "meaning": "तंग जगह में धीमा होने वाला पाथ-फ़ॉलोइंग कंट्रोलर।",
+  "lesson": 84
  },
  "reject gate": {
   "term": "reject gate",
@@ -3914,6 +4134,11 @@
   "meaning": "ड्यूटी साइकिल पर root-mean-square टॉर्क; गर्मी के लिए निरंतर रेटिंग से तुलना होती है।",
   "lesson": 31
  },
+ "rosbags": {
+  "term": "rosbags",
+  "meaning": "सेंसर और मैसेज डेटा रिकॉर्ड करने वाली ROS लॉग फ़ाइलें।",
+  "lesson": 82
+ },
  "rotor": {
   "term": "Rotor",
   "meaning": "शाफ़्ट से जुड़ा घूमने वाला अंदरूनी हिस्सा।",
@@ -3999,6 +4224,11 @@
   "meaning": "अनिश्चितता और डायनेमिक लोड के लिए जोड़ा गुणक।",
   "lesson": 78
  },
+ "safety laser scanners": {
+  "term": "safety laser scanners",
+  "meaning": "धीमा करने और रोकने वाले प्रमाणित लेज़र सेंसर।",
+  "lesson": 81
+ },
  "safety-rated monitored stop": {
   "term": "safety-rated monitored stop",
   "meaning": "इंसान के प्रवेश पर रोबोट रुका और निगरानी में रहता है।",
@@ -4038,6 +4268,11 @@
   "term": "scaling",
   "meaning": "PLC में mA या काउंट जैसे कच्चे मान को इंजीनियरिंग यूनिट में बदलना।",
   "lesson": 40
+ },
+ "scan matching": {
+  "term": "scan matching",
+  "meaning": "गति का अनुमान लगाने को दो लेज़र स्कैन मिलाना।",
+  "lesson": 83
  },
  "scan time": {
   "term": "scan time",
@@ -4098,6 +4333,11 @@
   "term": "semi-auto",
   "meaning": "मोड जिसमें ऑपरेटर हर साइकिल शुरू करता है पर स्टेप मशीन चलाती है।",
   "lesson": 70
+ },
+ "sensor fusion": {
+  "term": "Sensor fusion",
+  "meaning": "बेहतर अनुमान के लिए कई सेंसर जोड़ना।",
+  "lesson": 82
  },
  "sensorless vector": {
   "term": "sensorless vector",
@@ -4243,6 +4483,16 @@
   "term": "sinking",
   "meaning": "ऐसा इनपुट या आउटपुट जिसमें करंट अंदर की ओर 0 V तक बहता है। PNP सेंसर के साथ sinking PLC इनपुट लगता है।",
   "lesson": 36
+ },
+ "slam": {
+  "term": "SLAM",
+  "meaning": "Simultaneous localisation and mapping।",
+  "lesson": 83
+ },
+ "slam_toolbox": {
+  "term": "slam_toolbox",
+  "meaning": "2D SLAM और lifelong mapping का ROS 2 पैकेज।",
+  "lesson": 83
  },
  "slave": {
   "term": "slave",
@@ -4598,6 +4848,11 @@
   "term": "teach-in",
   "meaning": "सेंसर को टारगेट और बैकग्राउंड दिखाकर उसका थ्रेशोल्ड सेट करना।",
   "lesson": 35
+ },
+ "teb": {
+  "term": "TEB",
+  "meaning": "Timed Elastic Band लोकल प्लानर।",
+  "lesson": 84
  },
  "tefc": {
   "term": "TEFC",
@@ -4989,6 +5244,11 @@
   "meaning": "पूरा ON होने पर IGBT के आर-पार वोल्टेज। यही conduction लॉस तय करता है।",
   "lesson": 16
  },
+ "vda 5050": {
+  "term": "VDA 5050",
+  "meaning": "मोबाइल रोबोट और फ़्लीट कंट्रोल के बीच जर्मन मानक इंटरफ़ेस।",
+  "lesson": 81
+ },
  "verify": {
   "term": "Verify",
   "meaning": "PC प्रोजेक्ट को PLC सामग्री से मिलाना।",
@@ -5058,6 +5318,11 @@
   "term": "Wireshark",
   "meaning": "नेटवर्क ट्रैफ़िक पकड़ने और देखने का मुफ़्त टूल।",
   "lesson": 65
+ },
+ "wms": {
+  "term": "WMS",
+  "meaning": "Warehouse management system।",
+  "lesson": 81
  },
  "word order": {
   "term": "word order",

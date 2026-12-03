@@ -1,0 +1,113 @@
+{
+ "title": "Perception stack: sensor models, calibration and fusion",
+ "summary": "Build perception from characterised sensors with known noise, calibrate intrinsics and extrinsics, time-synchronise data, and fuse with Kalman-family filters or factor graphs.",
+ "why_it_matters": "Fusion only works when sensor errors, timing and mounting are known; most localisation faults trace back to calibration or timestamps.",
+ "key_points": [
+  "Each sensor has a noise model: LiDAR range ±2–3 cm, IMU bias drift, wheel odometry slip error growing with distance.",
+  "Calibrate camera intrinsics (focal length, distortion) and extrinsics (sensor-to-base transforms); errors of 1° become 17 cm at 10 m.",
+  "Hardware or PTP time sync; a 20 ms timestamp offset at 1.5 m/s is a 3 cm position error.",
+  "EKF/UKF fuse odometry and IMU for smooth motion; factor-graph optimisation used in modern SLAM back-ends."
+ ],
+ "field_example": {
+  "scenario": "An AMR's map shows doubled walls after turns.",
+  "steps": [
+   "Check LiDAR-to-base extrinsic yaw; a small error doubles walls on rotation.",
+   "Check timestamp alignment of LiDAR and odometry.",
+   "Recalibrate, then remap and compare."
+  ]
+ },
+ "numbers": {
+  "title": "Effect of extrinsic yaw error",
+  "working": [
+   "Yaw error 1° = 0.0175 rad",
+   "At 10 m range: lateral error ≈ 10 × 0.0175 = 0.175 m"
+  ],
+  "result": "Small mounting errors cause large map errors at range; calibrate after any bump."
+ },
+ "mistakes": [
+  {
+   "mistake": "Fusing sensors with default covariance values",
+   "fix": "Measure noise and set covariances from data."
+  },
+  {
+   "mistake": "Software timestamps on arrival instead of capture time",
+   "fix": "Use hardware timestamps or PTP-synchronised clocks."
+  }
+ ],
+ "pro_tip": "Record raw sensor logs (rosbags) when problems occur; replaying them lets you test fixes without the robot.",
+ "quiz": [
+  {
+   "q": "A 1° yaw error in LiDAR mounting at 5 m gives about:",
+   "options": [
+    "0.9 cm",
+    "8.7 cm",
+    "50 cm",
+    "1 m"
+   ],
+   "answer": 1,
+   "why": "5 × 0.0175 ≈ 0.087 m."
+  },
+  {
+   "q": "Extrinsic calibration finds:",
+   "options": [
+    "Lens distortion",
+    "Sensor position and orientation on the robot",
+    "Battery level",
+    "Map scale"
+   ],
+   "answer": 1,
+   "why": "Extrinsics are the sensor-to-body transform."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "intrinsics",
+   "meaning": "Internal camera parameters like focal length and distortion."
+  },
+  {
+   "term": "extrinsics",
+   "meaning": "Position and orientation of a sensor relative to the robot."
+  },
+  {
+   "term": "bias drift",
+   "meaning": "Slow change of an IMU's zero reading over time."
+  },
+  {
+   "term": "PTP",
+   "meaning": "Precision Time Protocol (IEEE 1588) for clock synchronisation."
+  },
+  {
+   "term": "EKF/UKF",
+   "meaning": "Extended and unscented Kalman filters for nonlinear state estimation."
+  },
+  {
+   "term": "factor-graph",
+   "meaning": "Graph optimisation method that estimates poses from many constraints."
+  },
+  {
+   "term": "covariance",
+   "meaning": "Measure of uncertainty and correlation in estimates."
+  },
+  {
+   "term": "rosbags",
+   "meaning": "ROS log files recording sensor and message data."
+  }
+ ],
+ "try_today": "Estimate position error from a 30 ms timestamp offset at your robot's top speed.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 82,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "Robot perception: LiDAR, cameras, IMU and sensor fusion"
+}

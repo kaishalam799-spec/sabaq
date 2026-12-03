@@ -1,0 +1,105 @@
+{
+ "title": "Path planning and obstacle avoidance",
+ "summary": "A mobile robot plans a route on its map (global plan), then adjusts its steering moment by moment to avoid obstacles (local plan), slowing or stopping when needed.",
+ "why_it_matters": "Smooth, predictable paths keep robots fast and keep people comfortable working near them.",
+ "key_points": [
+  "Global planner: finds the best route on the map from start to goal, like A* search.",
+  "Local planner: follows the route and steers around new obstacles seen by sensors.",
+  "Costmap: map with 'cost' around walls and obstacles so the robot keeps a safe distance.",
+  "If no path exists, the robot waits, re-plans or asks for help."
+ ],
+ "field_example": {
+  "scenario": "A pallet is left in an aisle and robots keep stopping in front of it.",
+  "steps": [
+   "Check if the aisle is wide enough to pass around the pallet.",
+   "If not, robots should re-plan via another aisle.",
+   "Set a no-parking zone rule for that aisle."
+  ]
+ },
+ "numbers": {
+  "title": "Aisle width needed",
+  "working": [
+   "Robot width 0.7 m + safety clearance 0.3 m each side",
+   "Needed width = 0.7 + 0.3 + 0.3 = 1.3 m"
+  ],
+  "result": "A 1.2 m gap beside an obstacle is too narrow; the robot must take another route."
+ },
+ "mistakes": [
+  {
+   "mistake": "Very small inflation around obstacles",
+   "fix": "Keep enough clearance so robots do not cut corners near people."
+  },
+  {
+   "mistake": "Blocking alternative routes with storage",
+   "fix": "Keep at least two routes to busy destinations."
+  }
+ ],
+ "pro_tip": "Paint robot routes on the floor; people then naturally keep them clear and robots run faster.",
+ "quiz": [
+  {
+   "q": "Which planner reacts to a person stepping in front?",
+   "options": [
+    "Global",
+    "Local",
+    "Fleet",
+    "Map editor"
+   ],
+   "answer": 1,
+   "why": "The local planner handles live obstacles."
+  },
+  {
+   "q": "A costmap is used to:",
+   "options": [
+    "Show prices",
+    "Keep safe distance from obstacles",
+    "Charge batteries",
+    "Store jobs"
+   ],
+   "answer": 1,
+   "why": "Cost rises near obstacles so paths keep away."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Global planner",
+   "meaning": "Finds a full route on the map."
+  },
+  {
+   "term": "Local planner",
+   "meaning": "Steers the robot in real time around obstacles."
+  },
+  {
+   "term": "A*",
+   "meaning": "A common graph search algorithm for shortest paths."
+  },
+  {
+   "term": "Costmap",
+   "meaning": "Grid map with cost values used for planning."
+  },
+  {
+   "term": "inflation",
+   "meaning": "Extra cost added around obstacles to keep distance."
+  },
+  {
+   "term": "re-plan",
+   "meaning": "Compute a new route when the current one is blocked."
+  }
+ ],
+ "try_today": "Measure an aisle width and check whether a robot plus clearance would fit.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 84,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "Path planning and obstacle avoidance"
+}

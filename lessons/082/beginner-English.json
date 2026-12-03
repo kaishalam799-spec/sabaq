@@ -1,0 +1,105 @@
+{
+ "title": "Robot perception: LiDAR, cameras, IMU, sensor fusion",
+ "summary": "Mobile robots sense the world with LiDAR for distance, cameras for images, an IMU for motion and wheel encoders for travel, and combine them with sensor fusion.",
+ "why_it_matters": "When a robot gets lost or stops for no reason, the cause is usually a sensor that is dirty, blocked or badly mounted.",
+ "key_points": [
+  "LiDAR: spins a laser to measure distances all around; good in the dark, bad with glass and black surfaces.",
+  "Cameras: see colour and shapes; depth cameras also give distance; need light.",
+  "IMU: measures acceleration and rotation; wheel encoders measure distance travelled (odometry).",
+  "Sensor fusion: combines sensors so one sensor's weakness is covered by another."
+ ],
+ "field_example": {
+  "scenario": "An AMR keeps stopping near a glass partition.",
+  "steps": [
+   "Check LiDAR scan view: glass gives missing or wrong points.",
+   "Add tape or a frosted strip on the glass at LiDAR height.",
+   "Re-map the area and test again."
+  ]
+ },
+ "numbers": {
+  "title": "LiDAR point spacing",
+  "working": [
+   "Angular resolution 0.25°; target at 10 m",
+   "Spacing ≈ 10 × 0.25 × π ÷ 180 ≈ 0.044 m = 4.4 cm"
+  ],
+  "result": "Objects thinner than about 4 cm at 10 m may be missed."
+ },
+ "mistakes": [
+  {
+   "mistake": "Cleaning LiDAR windows with rough cloth",
+   "fix": "Use a soft lens cloth; scratches scatter the laser."
+  },
+  {
+   "mistake": "Mounting the IMU on a vibrating bracket",
+   "fix": "Mount it rigidly near the robot's centre."
+  }
+ ],
+ "pro_tip": "Add sensor window cleaning to the daily checklist; dirty sensors are the top cause of AMR stops.",
+ "quiz": [
+  {
+   "q": "Which sensor struggles with glass?",
+   "options": [
+    "IMU",
+    "LiDAR",
+    "Wheel encoder",
+    "Bumper"
+   ],
+   "answer": 1,
+   "why": "Laser light passes through or reflects off glass."
+  },
+  {
+   "q": "Odometry comes from:",
+   "options": [
+    "Camera colour",
+    "Wheel encoders",
+    "Wi-Fi",
+    "Battery"
+   ],
+   "answer": 1,
+   "why": "Wheel rotation gives distance travelled."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "LiDAR",
+   "meaning": "Light detection and ranging: laser distance scanner."
+  },
+  {
+   "term": "depth cameras",
+   "meaning": "Cameras that measure distance to each pixel."
+  },
+  {
+   "term": "IMU",
+   "meaning": "Inertial measurement unit: accelerometers and gyroscopes."
+  },
+  {
+   "term": "odometry",
+   "meaning": "Estimating movement from wheel rotation."
+  },
+  {
+   "term": "Sensor fusion",
+   "meaning": "Combining several sensors for a better estimate."
+  },
+  {
+   "term": "angular resolution",
+   "meaning": "Angle between neighbouring laser measurements."
+  }
+ ],
+ "try_today": "Find the LiDAR, camera and bumpers on a mobile robot (or picture) and note what each is for.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 82,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "Robot perception: LiDAR, cameras, IMU and sensor fusion"
+}

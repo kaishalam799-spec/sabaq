@@ -1,0 +1,113 @@
+{
+ "title": "SLAM algorithms, map quality and localisation robustness",
+ "summary": "Understand front-end scan matching and back-end graph optimisation with loop closure, localise with particle filters (AMCL) or scan-to-map matching, and manage map quality and changing environments.",
+ "why_it_matters": "Fleet reliability depends on localisation confidence; knowing how SLAM fails lets you design environments and monitoring that keep it high.",
+ "key_points": [
+  "Front-end: scan matching (ICP, correlative) estimates motion; back-end: pose-graph optimisation with loop closures removes drift.",
+  "Common 2D packages: Cartographer, slam_toolbox (ROS 2); 3D: LIO-SAM, FAST-LIO with IMU fusion.",
+  "AMCL particle filter localisation: tune particle count, laser model and odometry noise; monitor covariance as a health signal.",
+  "Dynamic environments: use lifelong mapping or semantic filtering, and reflectors in feature-poor or highly variable zones."
+ ],
+ "field_example": {
+  "scenario": "Robots lose position in a long, uniform corridor.",
+  "steps": [
+   "Check localisation covariance growing along the corridor axis.",
+   "Add reflectors or distinctive features every 10–15 m.",
+   "Increase IMU/odometry weighting and retest."
+  ]
+ },
+ "numbers": {
+  "title": "Map grid size",
+  "working": [
+   "Area 200 m × 100 m at 5 cm resolution",
+   "Cells = (200 ÷ 0.05) × (100 ÷ 0.05) = 4000 × 2000 = 8 million"
+  ],
+  "result": "About 8 MB at 1 byte per cell; fine for modern robots, but large maps need tiling for 3D."
+ },
+ "mistakes": [
+  {
+   "mistake": "Accepting a map with bad loop closures",
+   "fix": "Inspect for doubled walls and re-run with constraints."
+  },
+  {
+   "mistake": "No monitoring of localisation confidence",
+   "fix": "Alarm when covariance or match score crosses a threshold."
+  }
+ ],
+ "pro_tip": "Plot localisation score along every route weekly; falling scores show where the environment changed before robots get lost.",
+ "quiz": [
+  {
+   "q": "Loop closure in SLAM:",
+   "options": [
+    "Closes doors",
+    "Recognises a revisited place to correct drift",
+    "Ends the mission",
+    "Charges battery"
+   ],
+   "answer": 1,
+   "why": "It adds a constraint that corrects accumulated error."
+  },
+  {
+   "q": "AMCL uses:",
+   "options": [
+    "Particle filter",
+    "PID",
+    "Neural net only",
+    "GPS"
+   ],
+   "answer": 0,
+   "why": "Adaptive Monte Carlo Localisation is a particle filter."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "scan matching",
+   "meaning": "Aligning two laser scans to estimate motion."
+  },
+  {
+   "term": "ICP",
+   "meaning": "Iterative closest point algorithm for aligning point sets."
+  },
+  {
+   "term": "pose-graph",
+   "meaning": "Graph of robot poses linked by measured constraints."
+  },
+  {
+   "term": "loop closures",
+   "meaning": "Detections that the robot returned to a known place."
+  },
+  {
+   "term": "AMCL",
+   "meaning": "Adaptive Monte Carlo Localisation, a particle filter method."
+  },
+  {
+   "term": "particle filter",
+   "meaning": "Estimates position with many weighted guesses."
+  },
+  {
+   "term": "slam_toolbox",
+   "meaning": "ROS 2 package for 2D SLAM and lifelong mapping."
+  },
+  {
+   "term": "lifelong mapping",
+   "meaning": "Continuously updating a map as the environment changes."
+  }
+ ],
+ "try_today": "Calculate map memory for your facility at 5 cm and 2.5 cm resolution.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 83,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "SLAM and localization: how a robot knows where it is"
+}

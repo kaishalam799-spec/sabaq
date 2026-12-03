@@ -64,6 +64,11 @@
   "meaning": "Serial format with 8 data bits, even parity and 1 stop bit, the Modbus default. Many devices ship as 8N1 instead, a common cause of no-response faults.",
   "lesson": 1
  },
+ "a*": {
+  "term": "A*",
+  "meaning": "A common graph search algorithm for shortest paths.",
+  "lesson": 84
+ },
  "a/b channels": {
   "term": "A/B channels",
   "meaning": "Two encoder signals offset by 90° that show direction.",
@@ -179,6 +184,11 @@
   "meaning": "American Gear Manufacturers Association, which publishes gear rating and service factor standards.",
   "lesson": 33
  },
+ "agvs": {
+  "term": "AGVs",
+  "meaning": "Automated guided vehicles following fixed guide paths.",
+  "lesson": 81
+ },
  "alarms": {
   "term": "Alarms",
   "meaning": "Messages that tell operators about abnormal conditions.",
@@ -199,6 +209,16 @@
   "meaning": "Mitsubishi analog/pulse monitor outputs for frequency or current.",
   "lesson": 44
  },
+ "amcl": {
+  "term": "AMCL",
+  "meaning": "Adaptive Monte Carlo Localisation, a particle filter method.",
+  "lesson": 83
+ },
+ "amrs": {
+  "term": "AMRs",
+  "meaning": "Autonomous mobile robots that navigate with maps and sensors.",
+  "lesson": 81
+ },
  "analog channels": {
   "term": "analog channels",
   "meaning": "Inputs or outputs that handle varying voltage or current signals.",
@@ -218,6 +238,11 @@
   "term": "analog output",
   "meaning": "A PLC output giving a variable 0-10 V or 4-20 mA signal.",
   "lesson": 44
+ },
+ "angular resolution": {
+  "term": "angular resolution",
+  "meaning": "Angle between neighbouring laser measurements.",
+  "lesson": 82
  },
  "anode": {
   "term": "anode",
@@ -424,6 +449,11 @@
   "meaning": "Currents through motor bearings caused by common-mode voltage from drives, leading to fluting damage.",
   "lesson": 16
  },
+ "behaviour trees": {
+  "term": "Behaviour trees",
+  "meaning": "Tree structures defining task logic and fallbacks.",
+  "lesson": 84
+ },
  "belt pull": {
   "term": "Belt pull",
   "meaning": "Force needed at the drive pulley to move the loaded belt.",
@@ -443,6 +473,11 @@
   "term": "bias and gain",
   "meaning": "Parameters that set the frequency at minimum and maximum analog signal.",
   "lesson": 43
+ },
+ "bias drift": {
+  "term": "bias drift",
+  "meaning": "Slow change of an IMU's zero reading over time.",
+  "lesson": 82
  },
  "bimetal": {
   "term": "bimetal",
@@ -984,6 +1019,11 @@
   "meaning": "Multiplier for sensing range on metals other than steel.",
   "lesson": 34
  },
+ "costmap": {
+  "term": "Costmap",
+  "meaning": "Grid map with cost values used for planning.",
+  "lesson": 84
+ },
  "counts": {
   "term": "counts",
   "meaning": "The raw number an analog input card gives for a signal.",
@@ -993,6 +1033,11 @@
   "term": "Coupling paths",
   "meaning": "The ways noise travels from source to victim: conductive, capacitive, inductive or radiated.",
   "lesson": 17
+ },
+ "covariance": {
+  "term": "covariance",
+  "meaning": "Measure of uncertainty and correlation in estimates.",
+  "lesson": 82
  },
  "cpu": {
   "term": "CPU",
@@ -1169,6 +1214,11 @@
   "meaning": "Minimum change needed before a new value is reported.",
   "lesson": 65
  },
+ "deadlocks": {
+  "term": "deadlocks",
+  "meaning": "Situations where vehicles block each other and none can move.",
+  "lesson": 81
+ },
  "deceleration": {
   "term": "deceleration",
   "meaning": "Ramping the motor down from running speed to stop.",
@@ -1188,6 +1238,11 @@
   "term": "Denavit–Hartenberg",
   "meaning": "Standard four-parameter way to model robot link geometry.",
   "lesson": 76
+ },
+ "depth cameras": {
+  "term": "depth cameras",
+  "meaning": "Cameras that measure distance to each pixel.",
+  "lesson": 82
  },
  "derating": {
   "term": "derating",
@@ -1269,6 +1324,11 @@
   "meaning": "PLC on/off outputs, used here for start and direction.",
   "lesson": 44
  },
+ "dijkstra": {
+  "term": "Dijkstra",
+  "meaning": "Shortest-path algorithm exploring all directions evenly.",
+  "lesson": 84
+ },
  "din rail": {
   "term": "DIN rail",
   "meaning": "A standard 35 mm metal rail on which breakers, terminals and small devices are mounted.",
@@ -1324,6 +1384,11 @@
   "meaning": "Ball screw diameter (mm) times speed (rpm), limited to protect the ball recirculation.",
   "lesson": 33
  },
+ "docking station": {
+  "term": "docking station",
+  "meaning": "Place where a robot charges or exchanges loads.",
+  "lesson": 83
+ },
  "dol": {
   "term": "DOL",
   "meaning": "Direct On Line starting: the motor gets full voltage at once. Used for small motors.",
@@ -1343,6 +1408,11 @@
   "term": "dress-pack",
   "meaning": "Cables and hoses routed along the robot arm.",
   "lesson": 74
+ },
+ "drift": {
+  "term": "drift",
+  "meaning": "Error that slowly grows over time or distance.",
+  "lesson": 83
  },
  "droop": {
   "term": "droop",
@@ -1368,6 +1438,11 @@
   "term": "dv/dt",
   "meaning": "Rate of voltage change at the drive output. High dv/dt stresses motor insulation and causes EMI.",
   "lesson": 16
+ },
+ "dwb": {
+  "term": "DWB",
+  "meaning": "Dynamic Window-based local planner in ROS 2.",
+  "lesson": 84
  },
  "dyn11": {
   "term": "Dyn11",
@@ -1398,6 +1473,11 @@
   "term": "Edge detection",
   "meaning": "Detecting the scan where a signal changes from 0 to 1 or 1 to 0.",
   "lesson": 49
+ },
+ "ekf/ukf": {
+  "term": "EKF/UKF",
+  "meaning": "Extended and unscented Kalman filters for nonlinear state estimation.",
+  "lesson": 82
  },
  "electric grippers": {
   "term": "Electric grippers",
@@ -1609,6 +1689,11 @@
   "meaning": "Cable made of thermocouple-matched alloy used to carry the signal to the instrument.",
   "lesson": 37
  },
+ "extrinsics": {
+  "term": "extrinsics",
+  "meaning": "Position and orientation of a sensor relative to the robot.",
+  "lesson": 82
+ },
  "fa transparent": {
   "term": "FA transparent",
   "meaning": "GOT feature passing programming traffic through to the PLC.",
@@ -1618,6 +1703,11 @@
   "term": "faceplates",
   "meaning": "Standard HMI pop-ups showing a device's status and controls.",
   "lesson": 56
+ },
+ "factor-graph": {
+  "term": "factor-graph",
+  "meaning": "Graph optimisation method that estimates poses from many constraints.",
+  "lesson": 82
  },
  "factory i/o": {
   "term": "Factory I/O",
@@ -1724,10 +1814,20 @@
   "meaning": "Fast Fourier transform: shows signal frequencies.",
   "lesson": 72
  },
+ "fiducials": {
+  "term": "fiducials",
+  "meaning": "Artificial markers used to aid localisation.",
+  "lesson": 81
+ },
  "field of view": {
   "term": "field of view",
   "meaning": "The area the camera can see.",
   "lesson": 73
+ },
+ "field switching": {
+  "term": "field switching",
+  "meaning": "Changing scanner protective fields with speed or direction.",
+  "lesson": 81
  },
  "field weakening": {
   "term": "Field weakening",
@@ -1773,6 +1873,11 @@
   "term": "flash",
   "meaning": "Memory that keeps data without power.",
   "lesson": 47
+ },
+ "fleet manager": {
+  "term": "fleet manager",
+  "meaning": "Software that dispatches and coordinates mobile robots.",
+  "lesson": 81
  },
  "floating point": {
   "term": "floating point",
@@ -1959,6 +2064,11 @@
   "meaning": "A general-purpose fuse type that protects cables against overload and short circuit.",
   "lesson": 23
  },
+ "global planner": {
+  "term": "Global planner",
+  "meaning": "Finds a full route on the map.",
+  "lesson": 84
+ },
  "got": {
   "term": "GOT",
   "meaning": "Graphic Operation Terminal: Mitsubishi HMI range.",
@@ -2129,6 +2239,11 @@
   "meaning": "High Threshold Logic encoder output at 10–30 V, noise-tolerant but slower.",
   "lesson": 38
  },
+ "hybrid-a*": {
+  "term": "Hybrid-A*",
+  "meaning": "Planner that respects vehicle turning constraints.",
+  "lesson": 84
+ },
  "hysteresis": {
   "term": "hysteresis",
   "meaning": "Difference between switch-on and switch-off levels, preventing chatter.",
@@ -2143,6 +2258,11 @@
   "term": "I2C",
   "meaning": "Inter-Integrated Circuit, a two-wire bus connecting many addressed chips such as sensors and displays.",
   "lesson": 15
+ },
+ "icp": {
+  "term": "ICP",
+  "meaning": "Iterative closest point algorithm for aligning point sets.",
+  "lesson": 83
  },
  "ics": {
   "term": "Ics",
@@ -2269,6 +2389,11 @@
   "meaning": "Instruction List, an assembler-like language now deprecated.",
   "lesson": 55
  },
+ "imu": {
+  "term": "IMU",
+  "meaning": "Inertial measurement unit: accelerometers and gyroscopes.",
+  "lesson": 82
+ },
  "inching": {
   "term": "Inching",
   "meaning": "Short bursts of motor running for positioning; also called jogging.",
@@ -2328,6 +2453,11 @@
   "term": "infeed",
   "meaning": "The conveyor section where products enter.",
   "lesson": 70
+ },
+ "inflation": {
+  "term": "inflation",
+  "meaning": "Extra cost added around obstacles to keep distance.",
+  "lesson": 84
  },
  "inout": {
   "term": "InOut",
@@ -2439,6 +2569,11 @@
   "meaning": "Events that pause the main program to run a short special routine at once.",
   "lesson": 53
  },
+ "intrinsics": {
+  "term": "intrinsics",
+  "meaning": "Internal camera parameters like focal length and distortion.",
+  "lesson": 82
+ },
  "inverse kinematics": {
   "term": "Inverse kinematics",
   "meaning": "Calculating joint angles for a desired tool pose.",
@@ -2529,6 +2664,11 @@
   "meaning": "Standard for calculating safety distances of protective devices.",
   "lesson": 80
  },
+ "iso 3691-4": {
+  "term": "ISO 3691-4",
+  "meaning": "Safety standard for driverless industrial trucks.",
+  "lesson": 81
+ },
  "iso/iec 15416": {
   "term": "ISO/IEC 15416",
   "meaning": "Standard for 1D barcode print quality grading.",
@@ -2614,6 +2754,11 @@
   "meaning": "16 consecutive M bits starting at M0 treated as one word.",
   "lesson": 58
  },
+ "keep-out": {
+  "term": "keep-out",
+  "meaning": "Map zones where robots must not drive.",
+  "lesson": 84
+ },
  "kinematics": {
   "term": "kinematics",
   "meaning": "The geometry of motion without forces.",
@@ -2679,6 +2824,16 @@
   "meaning": "A managed set of reusable blocks and data types.",
   "lesson": 56
  },
+ "lidar": {
+  "term": "LiDAR",
+  "meaning": "Laser sensor that measures distances all around.",
+  "lesson": 81
+ },
+ "lifelong mapping": {
+  "term": "lifelong mapping",
+  "meaning": "Continuously updating a map as the environment changes.",
+  "lesson": 83
+ },
  "light curtains": {
   "term": "light curtains",
   "meaning": "Safety sensors with light beams that stop machines when broken.",
@@ -2729,6 +2884,16 @@
   "meaning": "Chart showing allowed payload versus CoG offset from the flange.",
   "lesson": 74
  },
+ "local planner": {
+  "term": "Local planner",
+  "meaning": "Steers the robot in real time around obstacles.",
+  "lesson": 84
+ },
+ "localisation": {
+  "term": "localisation",
+  "meaning": "Finding the robot's position on a known map.",
+  "lesson": 83
+ },
  "lock out": {
   "term": "lock out",
   "meaning": "Locking the isolator off so nobody can switch the supply on during work.",
@@ -2768,6 +2933,11 @@
   "term": "loop calibrator",
   "meaning": "A handheld tool that measures or generates 4-20 mA signals for testing.",
   "lesson": 37
+ },
+ "loop closures": {
+  "term": "loop closures",
+  "meaning": "Detections that the robot returned to a known place.",
+  "lesson": 83
  },
  "loto": {
   "term": "LOTO",
@@ -2818,6 +2988,11 @@
   "term": "management-of-change",
   "meaning": "A formal process for reviewing and recording changes.",
   "lesson": 54
+ },
+ "mapping": {
+  "term": "Mapping",
+  "meaning": "Building a map of the environment.",
+  "lesson": 83
  },
  "marshalling": {
   "term": "marshalling",
@@ -2958,6 +3133,11 @@
   "term": "MOV",
   "meaning": "Instruction that copies a value to another location.",
   "lesson": 51
+ },
+ "mpc": {
+  "term": "MPC",
+  "meaning": "Model predictive control: optimises future motion over a horizon.",
+  "lesson": 84
  },
  "mpcb": {
   "term": "MPCB",
@@ -3104,6 +3284,11 @@
   "meaning": "Base-8 numbering, digits 0–7 only.",
   "lesson": 58
  },
+ "odometry": {
+  "term": "odometry",
+  "meaning": "Estimating movement from wheel rotation.",
+  "lesson": 82
+ },
  "oee": {
   "term": "OEE",
   "meaning": "Overall Equipment Effectiveness: a measure of real productive time.",
@@ -3179,6 +3364,11 @@
   "meaning": "Control without measuring the result.",
   "lesson": 71
  },
+ "opportunity": {
+  "term": "opportunity",
+  "meaning": "Charging in short breaks during work rather than in long sessions.",
+  "lesson": 81
+ },
  "optocoupler": {
   "term": "optocoupler",
   "meaning": "A component that passes a signal using light, electrically isolating two circuits.",
@@ -3253,6 +3443,11 @@
   "term": "Park",
   "meaning": "Transform rotating alpha-beta values into the d-q frame using rotor angle.",
   "lesson": 32
+ },
+ "particle filter": {
+  "term": "particle filter",
+  "meaning": "Estimates position with many weighted guesses.",
+  "lesson": 83
  },
  "path-recovery": {
   "term": "path-recovery",
@@ -3433,6 +3628,11 @@
   "term": "Pose",
   "meaning": "Position plus orientation of a frame.",
   "lesson": 75
+ },
+ "pose-graph": {
+  "term": "pose-graph",
+  "meaning": "Graph of robot poses linked by measured constraints.",
+  "lesson": 83
  },
  "position registers": {
   "term": "position registers",
@@ -3634,6 +3834,11 @@
   "meaning": "Thermistor embedded in the winding whose resistance jumps at a set temperature, used for direct winding protection.",
   "lesson": 24
  },
+ "ptp": {
+  "term": "PTP",
+  "meaning": "Precision Time Protocol (IEEE 1588) for clock synchronisation.",
+  "lesson": 82
+ },
  "pu": {
   "term": "PU",
   "meaning": "Parameter Unit: the drive's own keypad, used as the command source.",
@@ -3734,6 +3939,11 @@
   "meaning": "The resistance of a MOSFET when fully on. Lower values mean less heat at high current.",
   "lesson": 11
  },
+ "re-plan": {
+  "term": "re-plan",
+  "meaning": "Compute a new route when the current one is blocked.",
+  "lesson": 84
+ },
  "reactive power": {
   "term": "Reactive power",
   "meaning": "Power that builds and releases magnetic or electric fields without doing useful work, measured in kVAR. Motors and transformers need it to operate.",
@@ -3794,6 +4004,11 @@
   "meaning": "Voltage doubling at motor terminals due to cable impedance mismatch with fast-switching drives.",
   "lesson": 16
  },
+ "reflectors": {
+  "term": "reflectors",
+  "meaning": "Reflective targets on walls used for laser navigation.",
+  "lesson": 81
+ },
  "regenerative braking": {
   "term": "Regenerative braking",
   "meaning": "Braking that returns energy to the mains supply.",
@@ -3813,6 +4028,11 @@
   "term": "registration sensors",
   "meaning": "Sensors that confirm actual product position to correct tracking.",
   "lesson": 69
+ },
+ "regulated pure pursuit": {
+  "term": "Regulated Pure Pursuit",
+  "meaning": "Path-following controller that slows in tight spots.",
+  "lesson": 84
  },
  "reject gate": {
   "term": "reject gate",
@@ -3939,6 +4159,11 @@
   "meaning": "Root-mean-square torque over a duty cycle; compared with continuous rating for heating.",
   "lesson": 31
  },
+ "rosbags": {
+  "term": "rosbags",
+  "meaning": "ROS log files recording sensor and message data.",
+  "lesson": 82
+ },
  "rotor": {
   "term": "rotor",
   "meaning": "The rotating inner part connected to the shaft.",
@@ -4024,6 +4249,11 @@
   "meaning": "Multipliers added to cover uncertainty and dynamic loads.",
   "lesson": 78
  },
+ "safety laser scanners": {
+  "term": "safety laser scanners",
+  "meaning": "Certified laser sensors that trigger slow-down and stop.",
+  "lesson": 81
+ },
  "safety-rated monitored stop": {
   "term": "safety-rated monitored stop",
   "meaning": "Robot stops and stays monitored while a person enters.",
@@ -4063,6 +4293,11 @@
   "term": "scaling",
   "meaning": "Converting raw signal values, such as mA or counts, into engineering units in the PLC.",
   "lesson": 40
+ },
+ "scan matching": {
+  "term": "scan matching",
+  "meaning": "Aligning two laser scans to estimate motion.",
+  "lesson": 83
  },
  "scan time": {
   "term": "scan time",
@@ -4128,6 +4363,11 @@
   "term": "semi-auto",
   "meaning": "Mode where the operator starts each cycle but the machine runs the steps.",
   "lesson": 70
+ },
+ "sensor fusion": {
+  "term": "Sensor fusion",
+  "meaning": "Combining several sensors for a better estimate.",
+  "lesson": 82
  },
  "sensor trim": {
   "term": "sensor trim",
@@ -4278,6 +4518,16 @@
   "term": "sinking",
   "meaning": "An input or output that lets current flow into it towards 0 V. A sinking PLC input is used with PNP sensors.",
   "lesson": 36
+ },
+ "slam": {
+  "term": "SLAM",
+  "meaning": "Simultaneous localisation and mapping.",
+  "lesson": 83
+ },
+ "slam_toolbox": {
+  "term": "slam_toolbox",
+  "meaning": "ROS 2 package for 2D SLAM and lifelong mapping.",
+  "lesson": 83
  },
  "slave": {
   "term": "slave",
@@ -4638,6 +4888,11 @@
   "term": "teach-in",
   "meaning": "Setting a sensor's threshold by showing it the target and background.",
   "lesson": 35
+ },
+ "teb": {
+  "term": "TEB",
+  "meaning": "Timed Elastic Band local planner.",
+  "lesson": 84
  },
  "tefc": {
   "term": "TEFC",
@@ -5044,6 +5299,11 @@
   "meaning": "The voltage across an IGBT when fully on. It sets conduction losses.",
   "lesson": 16
  },
+ "vda 5050": {
+  "term": "VDA 5050",
+  "meaning": "German standard interface between mobile robots and fleet control.",
+  "lesson": 81
+ },
  "verify": {
   "term": "Verify",
   "meaning": "Compare the PC project with the PLC contents.",
@@ -5113,6 +5373,11 @@
   "term": "Wireshark",
   "meaning": "Free tool to capture and inspect network traffic.",
   "lesson": 65
+ },
+ "wms": {
+  "term": "WMS",
+  "meaning": "Warehouse management system.",
+  "lesson": 81
  },
  "word order": {
   "term": "word order",

@@ -1,0 +1,105 @@
+{
+ "title": "AGVs vs AMRs: robots that move material",
+ "summary": "AGVs follow fixed paths like magnetic tape or reflectors, while AMRs build a map and plan their own routes around obstacles.",
+ "why_it_matters": "Mobile robots are replacing forklifts and trolleys in factories and warehouses, and technicians must keep them running.",
+ "key_points": [
+  "AGV: follows a guide path (tape, wire, QR codes or reflectors); stops and waits if blocked.",
+  "AMR: uses LiDAR and cameras to map and navigate, and drives around obstacles.",
+  "Both use safety laser scanners to slow down and stop near people.",
+  "A fleet manager assigns jobs, manages traffic and sends robots to charge."
+ ],
+ "field_example": {
+  "scenario": "A plant wants to move bins from the store to five assembly lines.",
+  "steps": [
+   "Map the routes and note busy walkways.",
+   "Choose AMRs if layouts change often; AGVs if routes are fixed.",
+   "Add call buttons or PLC signals at each line for pickups."
+  ]
+ },
+ "numbers": {
+  "title": "How many robots?",
+  "working": [
+   "Round trip 300 m at 1 m/s = 300 s + 120 s loading = 7 min per trip",
+   "Need 40 trips per hour → 40 × 7 = 280 min of work per hour → 280 ÷ 60 ≈ 4.7"
+  ],
+  "result": "Plan 5 robots, plus one more for charging time and peaks."
+ },
+ "mistakes": [
+  {
+   "mistake": "Leaving pallets in robot paths",
+   "fix": "Mark floor zones and keep them clear."
+  },
+  {
+   "mistake": "Ignoring Wi-Fi coverage",
+   "fix": "Survey Wi-Fi along all routes before installation."
+  }
+ ],
+ "pro_tip": "Keep the floor clean and flat; dust on reflectors and bumps confuse navigation more than anything else.",
+ "quiz": [
+  {
+   "q": "Which robot can drive around an obstacle?",
+   "options": [
+    "Tape-guided AGV",
+    "AMR",
+    "Conveyor",
+    "Forklift"
+   ],
+   "answer": 1,
+   "why": "AMRs plan new routes in real time."
+  },
+  {
+   "q": "What assigns jobs to many mobile robots?",
+   "options": [
+    "HMI",
+    "Fleet manager",
+    "PLC timer",
+    "Charger"
+   ],
+   "answer": 1,
+   "why": "The fleet manager coordinates the fleet."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "AGVs",
+   "meaning": "Automated guided vehicles following fixed guide paths."
+  },
+  {
+   "term": "AMRs",
+   "meaning": "Autonomous mobile robots that navigate with maps and sensors."
+  },
+  {
+   "term": "LiDAR",
+   "meaning": "Laser sensor that measures distances all around."
+  },
+  {
+   "term": "safety laser scanners",
+   "meaning": "Certified laser sensors that trigger slow-down and stop."
+  },
+  {
+   "term": "fleet manager",
+   "meaning": "Software that dispatches and coordinates mobile robots."
+  },
+  {
+   "term": "reflectors",
+   "meaning": "Reflective targets on walls used for laser navigation."
+  }
+ ],
+ "try_today": "Estimate the trips per hour for one material route in your plant.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 81,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Autonomous Systems",
+ "topic": "AGVs vs AMRs: how mobile robots move material"
+}

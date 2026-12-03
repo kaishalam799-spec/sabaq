@@ -1,0 +1,105 @@
+{
+ "title": "Robot kinematics: forward and inverse",
+ "summary": "Forward kinematics works out where the tool is from the joint angles; inverse kinematics works out the joint angles needed to put the tool at a target.",
+ "why_it_matters": "Understanding kinematics explains why some positions are unreachable, why robots choose odd arm poses and why singularity alarms occur.",
+ "key_points": [
+  "Forward kinematics: joint angles in → tool position out. Always one answer.",
+  "Inverse kinematics: target position in → joint angles out. There can be several answers or none.",
+  "A 6-axis robot can often reach the same point with elbow up or elbow down (different configurations).",
+  "Singularity: a pose where two axes line up and the robot loses a direction of motion."
+ ],
+ "field_example": {
+  "scenario": "A robot stops with a singularity alarm during a straight-line move.",
+  "steps": [
+   "Notice the wrist axes J4 and J6 are lining up (J5 near 0°).",
+   "Re-teach the path with a small tool tilt.",
+   "Or use a joint move for that part of the path."
+  ]
+ },
+ "numbers": {
+  "title": "Two-link arm (forward)",
+  "working": [
+   "Link 1 = 400 mm at 0°, link 2 = 300 mm at 90° relative",
+   "Tip X = 400 + 300 × cos 90° = 400 mm; Y = 0 + 300 × sin 90° = 300 mm"
+  ],
+  "result": "The tip is at (400, 300) mm; the reverse calculation is inverse kinematics."
+ },
+ "mistakes": [
+  {
+   "mistake": "Teaching points at the edge of reach",
+   "fix": "Keep work inside the comfortable middle of the envelope."
+  },
+  {
+   "mistake": "Ignoring configuration flags when copying points",
+   "fix": "Check elbow and wrist configuration so the robot does not flip."
+  }
+ ],
+ "pro_tip": "If a linear move fails, try the same target with a joint move first; it shows whether the problem is reach or the path.",
+ "quiz": [
+  {
+   "q": "Joint angles to tool position is:",
+   "options": [
+    "Inverse kinematics",
+    "Forward kinematics",
+    "Dynamics",
+    "Calibration"
+   ],
+   "answer": 1,
+   "why": "Forward kinematics calculates tool pose from joints."
+  },
+  {
+   "q": "A singularity happens when:",
+   "options": [
+    "Battery is low",
+    "Axes line up and a direction is lost",
+    "Speed is too slow",
+    "Payload is light"
+   ],
+   "answer": 1,
+   "why": "Aligned axes make some motions impossible."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "kinematics",
+   "meaning": "The geometry of motion without forces."
+  },
+  {
+   "term": "Forward kinematics",
+   "meaning": "Calculating tool pose from joint angles."
+  },
+  {
+   "term": "Inverse kinematics",
+   "meaning": "Calculating joint angles for a desired tool pose."
+  },
+  {
+   "term": "configurations",
+   "meaning": "Different arm poses giving the same tool position."
+  },
+  {
+   "term": "Singularity",
+   "meaning": "A pose where the robot loses one or more directions of motion."
+  },
+  {
+   "term": "envelope",
+   "meaning": "The space the robot can reach."
+  }
+ ],
+ "try_today": "Calculate the tip position of a two-link arm with links 500 and 300 mm at 30° and 60°.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 76,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot kinematics: forward vs inverse kinematics"
+}

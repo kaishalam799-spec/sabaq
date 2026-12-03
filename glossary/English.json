@@ -74,6 +74,11 @@
   "meaning": "PackML state after an abnormal stop that needs clearing and reset.",
   "lesson": 52
  },
+ "absolute accuracy": {
+  "term": "absolute accuracy",
+  "meaning": "How closely a robot reaches a calculated coordinate.",
+  "lesson": 74
+ },
  "absolute encoder": {
   "term": "absolute encoder",
   "meaning": "An encoder that reports a unique position value even after power loss.",
@@ -264,6 +269,11 @@
   "meaning": "A rule that chemical ageing rate roughly doubles per 10 °C rise. It is used to estimate electrolytic capacitor life.",
   "lesson": 9
  },
+ "articulated": {
+  "term": "Articulated",
+  "meaning": "Robot with rotary joints like a human arm, usually 6 axes.",
+  "lesson": 74
+ },
  "as found": {
   "term": "as found",
   "meaning": "Readings taken before any adjustment during calibration.",
@@ -283,6 +293,11 @@
   "term": "assured operating distance",
   "meaning": "Distance where the sensor is guaranteed to switch across tolerances and temperature.",
   "lesson": 34
+ },
+ "atex": {
+  "term": "ATEX",
+  "meaning": "EU rules for equipment in explosive atmospheres.",
+  "lesson": 74
  },
  "au": {
   "term": "AU",
@@ -339,6 +354,11 @@
   "meaning": "Photoelectric method using triangulation to ignore objects beyond a set distance.",
   "lesson": 35
  },
+ "backlight": {
+  "term": "backlight",
+  "meaning": "Light placed behind the object to show its outline.",
+  "lesson": 73
+ },
  "backplate": {
   "term": "backplate",
   "meaning": "The metal mounting plate inside a panel. Bonded well, it acts as the EMC reference plane.",
@@ -373,6 +393,11 @@
   "term": "barrier",
   "meaning": "Intrinsic safety device limiting energy into hazardous areas; adds loop resistance.",
   "lesson": 37
+ },
+ "base frame": {
+  "term": "base frame",
+  "meaning": "Frame at the robot's mounting base.",
+  "lesson": 75
  },
  "base screens": {
   "term": "Base screens",
@@ -639,6 +664,11 @@
   "meaning": "The PWM switching frequency of a drive, typically 2–16 kHz.",
   "lesson": 16
  },
+ "cartesian": {
+  "term": "Cartesian",
+  "meaning": "Robot moving along straight X, Y, Z axes.",
+  "lesson": 74
+ },
  "case": {
   "term": "CASE",
   "meaning": "ST statement selecting code by an integer value, ideal for states.",
@@ -678,6 +708,11 @@
   "term": "CE marking",
   "meaning": "European conformity mark; machine electrics normally use IEC 60204-1 to show compliance.",
   "lesson": 22
+ },
+ "centre-of-gravity": {
+  "term": "centre-of-gravity",
+  "meaning": "Point where the mass of a load acts.",
+  "lesson": 74
  },
  "certificates": {
   "term": "certificates",
@@ -784,6 +819,11 @@
   "meaning": "Output switched off so the motor freewheels to rest.",
   "lesson": 42
  },
+ "cobots": {
+  "term": "cobots",
+  "meaning": "Collaborative robots designed to work near people.",
+  "lesson": 74
+ },
  "codesys": {
   "term": "CODESYS",
   "meaning": "An IEC 61131-3 PLC programming environment that runs on many hardware platforms, including Raspberry Pi.",
@@ -844,6 +884,11 @@
   "meaning": "Target count at which the counter triggers an action.",
   "lesson": 53
  },
+ "configurations": {
+  "term": "configurations",
+  "meaning": "Different arm poses giving the same tool position.",
+  "lesson": 76
+ },
  "contactor": {
   "term": "contactor",
   "meaning": "An electrically operated switch that turns the motor on and off.",
@@ -873,6 +918,11 @@
   "term": "Conveyors",
   "meaning": "Machines that move products along a path.",
   "lesson": 69
+ },
+ "coordinate frames": {
+  "term": "coordinate frames",
+  "meaning": "Reference systems with an origin and X, Y, Z directions.",
+  "lesson": 75
  },
  "coordination study": {
   "term": "coordination study",
@@ -1089,6 +1139,11 @@
   "meaning": "A connection where the three windings form a triangle. Each winding then gets the full line-to-line voltage.",
   "lesson": 4
  },
+ "denavit–hartenberg": {
+  "term": "Denavit–Hartenberg",
+  "meaning": "Standard four-parameter way to model robot link geometry.",
+  "lesson": 76
+ },
  "derating": {
   "term": "derating",
   "meaning": "Reducing a component's usable rating because of high temperature, altitude or other conditions. Vendors publish derating curves in datasheets.",
@@ -1133,6 +1188,11 @@
   "term": "Device tags",
   "meaning": "Short codes like -K12 or -Q3 that identify each device on drawings and in the panel.",
   "lesson": 19
+ },
+ "dexterous workspace": {
+  "term": "dexterous workspace",
+  "meaning": "Region reachable with all required tool orientations.",
+  "lesson": 76
  },
  "dhcp": {
   "term": "DHCP",
@@ -1233,6 +1293,11 @@
   "term": "download",
   "meaning": "Sending a program from the PC to the PLC (Write to PLC).",
   "lesson": 60
+ },
+ "dress-pack": {
+  "term": "dress-pack",
+  "meaning": "Cables and hoses routed along the robot arm.",
+  "lesson": 74
  },
  "droop": {
   "term": "droop",
@@ -1364,6 +1429,11 @@
   "meaning": "Effective Number Of Bits, the real resolution after noise and distortion are counted.",
   "lesson": 13
  },
+ "envelope": {
+  "term": "envelope",
+  "meaning": "The space the robot can reach.",
+  "lesson": 76
+ },
  "eplan": {
   "term": "EPLAN",
   "meaning": "A widely used electrical CAE software that manages schematics as a database and generates reports.",
@@ -1399,6 +1469,11 @@
   "meaning": "PLC log of faults with time and code.",
   "lesson": 54
  },
+ "escapes": {
+  "term": "escapes",
+  "meaning": "Bad parts wrongly passed.",
+  "lesson": 73
+ },
  "esl": {
   "term": "ESL",
   "meaning": "Equivalent Series Inductance of a component's leads and structure. It limits performance at high frequencies.",
@@ -1429,6 +1504,11 @@
   "meaning": "Industrial Ethernet using CIP, managed by ODVA, common with Rockwell.",
   "lesson": 64
  },
+ "euler": {
+  "term": "Euler",
+  "meaning": "Angles describing orientation as three rotations in a set order.",
+  "lesson": 75
+ },
  "event history": {
   "term": "event history",
   "meaning": "Timestamped log of errors and operations in Mitsubishi CPUs.",
@@ -1453,6 +1533,11 @@
   "term": "excitation",
   "meaning": "The supply voltage applied to a bridge sensor such as a load cell. Its output scales with it.",
   "lesson": 12
+ },
+ "exposure time": {
+  "term": "exposure time",
+  "meaning": "How long the camera sensor collects light for one image.",
+  "lesson": 73
  },
  "ext": {
   "term": "EXT",
@@ -1488,6 +1573,11 @@
   "term": "failover",
   "meaning": "Automatic switch to a standby server when the primary fails.",
   "lesson": 68
+ },
+ "false rejects": {
+  "term": "false rejects",
+  "meaning": "Good parts wrongly rejected.",
+  "lesson": 73
  },
  "false-echo suppression": {
   "term": "false-echo suppression",
@@ -1574,6 +1664,11 @@
   "meaning": "Fast Fourier transform: shows signal frequencies.",
   "lesson": 72
  },
+ "field of view": {
+  "term": "field of view",
+  "meaning": "The area the camera can see.",
+  "lesson": 73
+ },
  "field weakening": {
   "term": "Field weakening",
   "meaning": "Reducing flux with negative id to run above base speed.",
@@ -1608,6 +1703,11 @@
   "term": "first-out",
   "meaning": "Logic that records which of several alarms came first.",
   "lesson": 67
+ },
+ "flange": {
+  "term": "flange",
+  "meaning": "Mounting face at the robot wrist for tools.",
+  "lesson": 74
  },
  "flash": {
   "term": "flash",
@@ -1649,6 +1749,11 @@
   "meaning": "Starting a drive into an already spinning motor by finding its speed first.",
   "lesson": 42
  },
+ "focal length": {
+  "term": "focal length",
+  "meaning": "Lens property that sets magnification and field of view.",
+  "lesson": 73
+ },
  "follower": {
   "term": "follower",
   "meaning": "A drive that copies the master's speed, often with a ratio.",
@@ -1668,6 +1773,11 @@
   "term": "Forcing",
   "meaning": "Overriding an input or output value from the software.",
   "lesson": 54
+ },
+ "forward kinematics": {
+  "term": "Forward kinematics",
+  "meaning": "Calculating tool pose from joint angles.",
+  "lesson": 76
  },
  "fr configurator2": {
   "term": "FR Configurator2",
@@ -1814,6 +1924,11 @@
   "meaning": "Magnetic sensors that detect rotor magnet position for commutation.",
   "lesson": 32
  },
+ "hand-eye calibration": {
+  "term": "hand-eye calibration",
+  "meaning": "Relating camera coordinates to robot coordinates.",
+  "lesson": 73
+ },
  "handshakes": {
   "term": "handshakes",
   "meaning": "Agreed command and confirmation signals between two devices.",
@@ -1913,6 +2028,11 @@
   "term": "Homing",
   "meaning": "Finding a reference zero position for an axis.",
   "lesson": 72
+ },
+ "homogeneous transforms": {
+  "term": "homogeneous transforms",
+  "meaning": "4×4 matrices combining rotation and translation between frames.",
+  "lesson": 75
  },
  "hsc": {
   "term": "HSC",
@@ -2053,6 +2173,11 @@
   "term": "IGMP snooping",
   "meaning": "Switch feature that limits multicast traffic to ports that need it.",
   "lesson": 64
+ },
+ "ik": {
+  "term": "IK",
+  "meaning": "Inverse kinematics.",
+  "lesson": 76
  },
  "il": {
   "term": "IL",
@@ -2219,6 +2344,11 @@
   "meaning": "Events that pause the main program to run a short special routine at once.",
   "lesson": 53
  },
+ "inverse kinematics": {
+  "term": "Inverse kinematics",
+  "meaning": "Calculating joint angles for a desired tool pose.",
+  "lesson": 76
+ },
  "inverter": {
   "term": "inverter",
   "meaning": "The IGBT stage that builds variable-frequency AC from the DC bus.",
@@ -2294,6 +2424,11 @@
   "meaning": "Standard for safety-related parts of machine control systems.",
   "lesson": 52
  },
+ "iso/iec 15416": {
+  "term": "ISO/IEC 15416",
+  "meaning": "Standard for 1D barcode print quality grading.",
+  "lesson": 73
+ },
  "iso/iec 17025": {
   "term": "ISO/IEC 17025",
   "meaning": "Standard for competence of testing and calibration laboratories.",
@@ -2329,6 +2464,11 @@
   "meaning": "A CAN-based protocol for trucks, tractors and heavy equipment.",
   "lesson": 15
  },
+ "jacobian": {
+  "term": "Jacobian",
+  "meaning": "Matrix linking joint velocities to tool velocities.",
+  "lesson": 76
+ },
  "jam detection": {
   "term": "Jam detection",
   "meaning": "Logic that finds stuck products using sensor timing.",
@@ -2349,10 +2489,20 @@
   "meaning": "Short manual movement while a button is held.",
   "lesson": 70
  },
+ "jogging": {
+  "term": "Jogging",
+  "meaning": "Moving the robot manually with the teach pendant.",
+  "lesson": 75
+ },
  "k4m0": {
   "term": "K4M0",
   "meaning": "16 consecutive M bits starting at M0 treated as one word.",
   "lesson": 58
+ },
+ "kinematics": {
+  "term": "kinematics",
+  "meaning": "The geometry of motion without forces.",
+  "lesson": 76
  },
  "kvah": {
   "term": "kVAh",
@@ -2444,6 +2594,11 @@
   "meaning": "A weighing sensor that gives a very small voltage, a few millivolts, proportional to force.",
   "lesson": 12
  },
+ "load diagram": {
+  "term": "load diagram",
+  "meaning": "Chart showing allowed payload versus CoG offset from the flange.",
+  "lesson": 74
+ },
  "lock out": {
   "term": "lock out",
   "meaning": "Locking the isolator off so nobody can switch the supply on during work.",
@@ -2508,6 +2663,11 @@
   "term": "M8000",
   "meaning": "FX3 special relay that is on while the PLC is in RUN.",
   "lesson": 58
+ },
+ "machine tending": {
+  "term": "machine tending",
+  "meaning": "Loading and unloading machines such as CNCs.",
+  "lesson": 74
  },
  "magnetic flux vector": {
   "term": "magnetic flux vector",
@@ -2654,6 +2814,11 @@
   "meaning": "Metal-Oxide-Semiconductor Field-Effect Transistor, a voltage-controlled switch used in power supplies, motor drivers and outputs.",
   "lesson": 11
  },
+ "motion blur": {
+  "term": "Motion blur",
+  "meaning": "Smearing of an image caused by movement during exposure.",
+  "lesson": 73
+ },
  "motor protection relays": {
   "term": "Motor protection relays",
   "meaning": "Electronic relays modelling motor heating and detecting faults such as unbalance and earth fault.",
@@ -2793,6 +2958,11 @@
   "term": "OB1",
   "meaning": "The main program cycle organization block in Siemens S7 PLCs. It runs continuously and its cycle time is the classic 'scan time'.",
   "lesson": 48
+ },
+ "ocr": {
+  "term": "OCR",
+  "meaning": "Optical character recognition: reading printed text.",
+  "lesson": 73
  },
  "octal": {
   "term": "octal",
@@ -2939,6 +3109,11 @@
   "meaning": "Transform rotating alpha-beta values into the d-q frame using rotor angle.",
   "lesson": 32
  },
+ "payload": {
+  "term": "payload",
+  "meaning": "Maximum mass a robot can carry at its wrist.",
+  "lesson": 74
+ },
  "pcb": {
   "term": "PCB",
   "meaning": "Printed Circuit Board, the board with copper tracks that holds and connects electronic parts.",
@@ -3064,6 +3239,11 @@
   "meaning": "Ratio of 10-minute to 1-minute insulation resistance; shows insulation condition.",
   "lesson": 30
  },
+ "polarisers": {
+  "term": "polarisers",
+  "meaning": "Filters that block reflected glare.",
+  "lesson": 73
+ },
  "pole pairs": {
   "term": "pole pairs",
   "meaning": "Number of north-south magnet pairs; speed depends on frequency divided by pole pairs.",
@@ -3083,6 +3263,11 @@
   "term": "port mirror",
   "meaning": "Switch setting that copies traffic from one port to another for analysis.",
   "lesson": 65
+ },
+ "pose": {
+  "term": "Pose",
+  "meaning": "Position plus orientation of a frame.",
+  "lesson": 75
  },
  "positive (direct) opening": {
   "term": "positive (direct) opening",
@@ -3199,6 +3384,11 @@
   "meaning": "The measured value being controlled, also PV.",
   "lesson": 71
  },
+ "product-of-exponentials": {
+  "term": "product-of-exponentials",
+  "meaning": "Kinematic model using screw axes instead of DH parameters.",
+  "lesson": 76
+ },
  "profibus dp": {
   "term": "PROFIBUS DP",
   "meaning": "Serial fieldbus for fast I/O, widely used with Siemens PLCs.",
@@ -3309,6 +3499,11 @@
   "meaning": "Share of good parts among all parts made.",
   "lesson": 68
  },
+ "quaternions": {
+  "term": "quaternions",
+  "meaning": "Four-number representation of orientation without gimbal lock.",
+  "lesson": 75
+ },
  "r, s, t": {
   "term": "R, S, T",
   "meaning": "VFD input terminals for three-phase mains, also marked L1, L2, L3.",
@@ -3378,6 +3573,11 @@
   "term": "rectifier",
   "meaning": "The diode stage that converts AC mains into DC.",
   "lesson": 41
+ },
+ "redundant": {
+  "term": "redundant",
+  "meaning": "Having more joints than needed for a task.",
+  "lesson": 76
  },
  "reed": {
   "term": "reed",
@@ -3463,6 +3663,16 @@
   "term": "remote I/O",
   "meaning": "I/O modules mounted away from the PLC and linked by a network.",
   "lesson": 63
+ },
+ "remote/stationary tcp": {
+  "term": "remote/stationary TCP",
+  "meaning": "TCP defined on a fixed tool while the robot moves the part.",
+  "lesson": 75
+ },
+ "repeatability": {
+  "term": "Repeatability",
+  "meaning": "How closely a robot returns to the same taught point.",
+  "lesson": 74
  },
  "reset": {
   "term": "RESET",
@@ -3659,6 +3869,11 @@
   "meaning": "Time the CPU takes for one full program cycle.",
   "lesson": 47
  },
+ "scara": {
+  "term": "SCARA",
+  "meaning": "Selective Compliance Assembly Robot Arm: fast 4-axis robot.",
+  "lesson": 74
+ },
  "schematic": {
   "term": "Schematic",
   "meaning": "A drawing that shows how electronic parts are connected using symbols, not their physical positions.",
@@ -3834,6 +4049,11 @@
   "meaning": "A supply with one live wire and a neutral, 230 V in India. It powers homes, offices and small equipment.",
   "lesson": 4
  },
+ "singularity": {
+  "term": "Singularity",
+  "meaning": "A pose where the robot loses one or more directions of motion.",
+  "lesson": 76
+ },
  "singulation": {
   "term": "Singulation",
   "meaning": "Releasing products one at a time with gaps.",
@@ -3929,10 +4149,20 @@
   "meaning": "Eclipse specification defining MQTT topics, payloads and state for industrial use.",
   "lesson": 65
  },
+ "spatial resolution": {
+  "term": "Spatial resolution",
+  "meaning": "Size on the object represented by one pixel.",
+  "lesson": 73
+ },
  "speed reference": {
   "term": "speed reference",
   "meaning": "The signal that tells the drive what speed or frequency to run.",
   "lesson": 43
+ },
+ "spherical-wrist": {
+  "term": "spherical-wrist",
+  "meaning": "Wrist where the last three axes intersect at one point.",
+  "lesson": 76
  },
  "spi": {
   "term": "SPI",
@@ -4084,6 +4314,11 @@
   "meaning": "Thin resistive foils whose resistance changes as they stretch.",
   "lesson": 39
  },
+ "strobe": {
+  "term": "strobe",
+  "meaning": "A very short, bright flash that freezes motion.",
+  "lesson": 73
+ },
  "structured text": {
   "term": "Structured Text",
   "meaning": "A text PLC language similar to Pascal.",
@@ -4159,6 +4394,16 @@
   "meaning": "Named links between HMI objects and PLC data.",
   "lesson": 66
  },
+ "tcp": {
+  "term": "TCP",
+  "meaning": "Tool centre point: the working tip of the tool.",
+  "lesson": 75
+ },
+ "tcp calibration": {
+  "term": "TCP calibration",
+  "meaning": "Measuring the tool tip position and orientation relative to the flange.",
+  "lesson": 75
+ },
  "teach-in": {
   "term": "teach-in",
   "meaning": "Setting a sensor's threshold by showing it the target and background.",
@@ -4168,6 +4413,11 @@
   "term": "TEFC",
   "meaning": "Totally Enclosed Fan Cooled motor, cooled by a shaft-mounted fan.",
   "lesson": 44
+ },
+ "telecentric lenses": {
+  "term": "Telecentric lenses",
+  "meaning": "Lenses with constant magnification over a depth range.",
+  "lesson": 73
  },
  "templates": {
   "term": "templates",
@@ -4334,6 +4584,11 @@
   "meaning": "IEC-style retentive on-delay timer.",
   "lesson": 50
  },
+ "tool frame": {
+  "term": "Tool frame",
+  "meaning": "Frame attached to the tool with origin at the TCP.",
+  "lesson": 75
+ },
  "topics": {
   "term": "topics",
   "meaning": "Names like plant/line1/temp that organise MQTT messages.",
@@ -4348,6 +4603,11 @@
   "term": "totaliser",
   "meaning": "A value that accumulates flow or production over time.",
   "lesson": 51
+ },
+ "touch sensing": {
+  "term": "touch sensing",
+  "meaning": "Using the tool to touch a part and measure its actual position.",
+  "lesson": 75
  },
  "trace": {
   "term": "Trace",
@@ -4484,6 +4744,11 @@
   "meaning": "Copying the program from the PLC to a PC (Read from PLC).",
   "lesson": 60
  },
+ "user frame": {
+  "term": "User frame",
+  "meaning": "Frame defined on a fixture or workpiece; also called work object.",
+  "lesson": 75
+ },
  "user levels": {
   "term": "User levels",
   "meaning": "Password levels that control access to HMI functions.",
@@ -4533,6 +4798,11 @@
   "term": "Virtual commissioning",
   "meaning": "Testing control software against a simulated machine before site.",
   "lesson": 54
+ },
+ "vision system": {
+  "term": "vision system",
+  "meaning": "Camera plus software that inspects or measures products automatically.",
+  "lesson": 73
  },
  "vlans": {
   "term": "VLANs",
@@ -4588,6 +4858,16 @@
   "term": "word order",
   "meaning": "Which of two 16-bit registers holds the high part of a 32-bit value.",
   "lesson": 62
+ },
+ "working distance": {
+  "term": "working distance",
+  "meaning": "Distance from the lens to the object.",
+  "lesson": 73
+ },
+ "world frame": {
+  "term": "World frame",
+  "meaning": "Fixed reference frame for the whole robot cell.",
+  "lesson": 75
  },
  "worm gearboxes": {
   "term": "Worm gearboxes",

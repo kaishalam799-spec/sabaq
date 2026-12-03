@@ -1,0 +1,117 @@
+{
+ "title": "Vision system design: optics, lighting and integration",
+ "summary": "Design vision from the defect backwards: required resolution, optics and lighting geometry, exposure versus motion, robust tool chains and deterministic PLC or robot integration.",
+ "why_it_matters": "Most vision projects fail on lighting, optics or false rejects, not on the software; early design avoids months of tuning.",
+ "key_points": [
+  "Spatial resolution: aim for 3–5 pixels across the smallest defect; focal length ≈ sensor size × working distance ÷ FOV.",
+  "Motion blur ≤ 1 pixel: exposure ≤ pixel size ÷ speed; use strobed LED overdrive for fast lines.",
+  "Telecentric lenses for gauging without perspective error; polarisers and dome lights for shiny parts.",
+  "Barcode/2D code grading per ISO/IEC 15416 and 15415; for robot guidance, do hand-eye calibration and check repeatability."
+ ],
+ "field_example": {
+  "scenario": "A blister-pack inspection shows 2% false rejects caused by foil glare.",
+  "steps": [
+   "Replace ring light with a dome or crossed polarisers.",
+   "Re-teach the tool on a set of 50 good and 50 bad samples.",
+   "Track false reject and escape rates per shift."
+  ]
+ },
+ "numbers": {
+  "title": "Exposure for a moving line",
+  "working": [
+   "Pixel size on object 0.1 mm; line speed 1 m/s = 1000 mm/s",
+   "Max exposure = 0.1 ÷ 1000 = 100 µs"
+  ],
+  "result": "Use exposure ≤ 100 µs with strobed light so the image stays sharp."
+ },
+ "mistakes": [
+  {
+   "mistake": "Tuning on a few good parts only",
+   "fix": "Build a golden sample set with all defect types and borderline parts."
+  },
+  {
+   "mistake": "Camera trigger in PLC scan logic at high speed",
+   "fix": "Use hardware trigger from sensor or encoder compare output."
+  }
+ ],
+ "pro_tip": "Measure false-reject and escape rates separately; operators complain about false rejects, but escapes are what reach customers.",
+ "quiz": [
+  {
+   "q": "Why use a telecentric lens for measurement?",
+   "options": [
+    "Brighter image",
+    "No magnification change with distance",
+    "Cheaper",
+    "Wider view"
+   ],
+   "answer": 1,
+   "why": "Telecentric optics remove perspective error."
+  },
+  {
+   "q": "For sharp images, exposure must be about:",
+   "options": [
+    "Longer than one frame",
+    "Shorter than the time to move one pixel",
+    "1 second",
+    "Equal to trigger time"
+   ],
+   "answer": 1,
+   "why": "Blur is limited to one pixel of motion."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Spatial resolution",
+   "meaning": "Size on the object represented by one pixel."
+  },
+  {
+   "term": "focal length",
+   "meaning": "Lens property that sets magnification and field of view."
+  },
+  {
+   "term": "Motion blur",
+   "meaning": "Smearing of an image caused by movement during exposure."
+  },
+  {
+   "term": "Telecentric lenses",
+   "meaning": "Lenses with constant magnification over a depth range."
+  },
+  {
+   "term": "polarisers",
+   "meaning": "Filters that block reflected glare."
+  },
+  {
+   "term": "hand-eye calibration",
+   "meaning": "Relating camera coordinates to robot coordinates."
+  },
+  {
+   "term": "false rejects",
+   "meaning": "Good parts wrongly rejected."
+  },
+  {
+   "term": "escapes",
+   "meaning": "Bad parts wrongly passed."
+  },
+  {
+   "term": "ISO/IEC 15416",
+   "meaning": "Standard for 1D barcode print quality grading."
+  }
+ ],
+ "try_today": "Calculate FOV, pixel size and maximum exposure for one inspection you know.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 73,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Control & Motion",
+ "topic": "Machine vision basics: lighting, lenses, inspection and barcode reading"
+}

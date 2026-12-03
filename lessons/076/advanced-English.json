@@ -1,0 +1,109 @@
+{
+ "title": "Kinematic models, singularities and redundancy",
+ "summary": "Robot kinematics uses DH or product-of-exponentials models; inverse kinematics has multiple closed-form solutions for spherical-wrist arms, and the Jacobian reveals singularities and speed/force limits.",
+ "why_it_matters": "Kinematic insight lets you place robots, fixtures and paths so cycles avoid singularities, joint limits and wasted motion.",
+ "key_points": [
+  "Denavit–Hartenberg parameters (a, α, d, θ) describe each link; forward kinematics multiplies the link transforms.",
+  "Spherical-wrist 6-axis arms decouple position (J1–J3) and orientation (J4–J6): up to 8 IK solutions.",
+  "Jacobian J maps joint speeds to tool speeds; det(J) → 0 at singularities (wrist, shoulder, elbow).",
+  "7-axis and robots on rails are redundant: infinite IK solutions, used to avoid obstacles and limits."
+ ],
+ "field_example": {
+  "scenario": "A sealing path near the robot base slows to a crawl and joint J1 spins rapidly.",
+  "steps": [
+   "Identify shoulder singularity: the wrist centre passes near the J1 axis.",
+   "Move the fixture outward or rotate the robot base mount.",
+   "Simulate again and check joint speed peaks."
+  ]
+ },
+ "numbers": {
+  "title": "Joint speed near singularity",
+  "working": [
+   "Tool speed 200 mm/s passing 20 mm from J1 axis → J1 ≈ 200 ÷ 20 = 10 rad/s",
+   "J1 max ≈ 3 rad/s (about 170°/s) → controller slows TCP to about 60 mm/s"
+  ],
+  "result": "Keeping 200 mm or more from the J1 axis avoids the slowdown."
+ },
+ "mistakes": [
+  {
+   "mistake": "Placing work directly above the robot base",
+   "fix": "Keep work zones away from the J1 axis to avoid shoulder singularity."
+  },
+  {
+   "mistake": "Assuming reach equals usable workspace",
+   "fix": "Check dexterous workspace with required tool orientations."
+  }
+ ],
+ "pro_tip": "In offline simulation, plot joint speeds and wrist angle J5 along the path; spikes and J5 near 0° flag trouble before the robot is built.",
+ "quiz": [
+  {
+   "q": "A wrist singularity on many 6-axis robots occurs when:",
+   "options": [
+    "J5 ≈ 0°",
+    "J1 = 90°",
+    "J3 at limit",
+    "Payload is zero"
+   ],
+   "answer": 0,
+   "why": "J4 and J6 align when J5 is near zero."
+  },
+  {
+   "q": "Redundant robots have:",
+   "options": [
+    "No IK solution",
+    "Exactly one solution",
+    "Infinite IK solutions",
+    "Only forward kinematics"
+   ],
+   "answer": 2,
+   "why": "Extra joints give a family of solutions."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Denavit–Hartenberg",
+   "meaning": "Standard four-parameter way to model robot link geometry."
+  },
+  {
+   "term": "product-of-exponentials",
+   "meaning": "Kinematic model using screw axes instead of DH parameters."
+  },
+  {
+   "term": "spherical-wrist",
+   "meaning": "Wrist where the last three axes intersect at one point."
+  },
+  {
+   "term": "Jacobian",
+   "meaning": "Matrix linking joint velocities to tool velocities."
+  },
+  {
+   "term": "redundant",
+   "meaning": "Having more joints than needed for a task."
+  },
+  {
+   "term": "dexterous workspace",
+   "meaning": "Region reachable with all required tool orientations."
+  },
+  {
+   "term": "IK",
+   "meaning": "Inverse kinematics."
+  }
+ ],
+ "try_today": "Write DH parameters for a simple 2-link planar arm and derive its forward kinematics.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 76,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot kinematics: forward vs inverse kinematics"
+}

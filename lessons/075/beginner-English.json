@@ -1,0 +1,109 @@
+{
+ "title": "Robot coordinate frames: world, base, tool, user",
+ "summary": "A robot describes positions in coordinate frames: world for the cell, base for the robot, tool for the gripper tip (TCP) and user frames for fixtures.",
+ "why_it_matters": "Correct frames let you jog in useful directions and move a whole program when a fixture shifts.",
+ "key_points": [
+  "World frame: fixed reference for the whole cell; base frame: at the robot's foot.",
+  "Tool frame: its origin is the TCP (tool centre point), the working tip of the gripper or torch.",
+  "User frame (work object): fixed to a table or fixture; points taught in it move with the fixture.",
+  "Jogging in tool frame moves along the tool's own direction, useful for inserting parts."
+ ],
+ "field_example": {
+  "scenario": "A fixture was moved 20 mm and all welding points are now off.",
+  "steps": [
+   "Check points were taught in a user frame on the fixture.",
+   "Re-teach the user frame with three reference points.",
+   "Run the program slowly and confirm all points moved together."
+  ]
+ },
+ "numbers": {
+  "title": "TCP error at the tip",
+  "working": [
+   "Tool length 200 mm; TCP defined 2 mm short",
+   "Rotating the wrist 90° around the wrong TCP moves the real tip about 2 mm × √2 ≈ 2.8 mm"
+  ],
+  "result": "A small TCP error becomes a visible wobble when the tool rotates."
+ },
+ "mistakes": [
+  {
+   "mistake": "Teaching all points in the base frame",
+   "fix": "Use user frames on fixtures so they can be re-taught quickly."
+  },
+  {
+   "mistake": "Using the wrong tool number after a gripper change",
+   "fix": "Select the correct tool frame in every program."
+  }
+ ],
+ "pro_tip": "Check the TCP by rotating around a fixed sharp point; if the tip stays on the point, the TCP is right.",
+ "quiz": [
+  {
+   "q": "TCP stands for:",
+   "options": [
+    "Total Control Panel",
+    "Tool Centre Point",
+    "Teach Control Program",
+    "Tool Current Power"
+   ],
+   "answer": 1,
+   "why": "TCP is the working point of the tool."
+  },
+  {
+   "q": "Which frame should move with a fixture?",
+   "options": [
+    "World",
+    "Base",
+    "User frame",
+    "Joint"
+   ],
+   "answer": 2,
+   "why": "User frames are defined on the work object."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "coordinate frames",
+   "meaning": "Reference systems with an origin and X, Y, Z directions."
+  },
+  {
+   "term": "World frame",
+   "meaning": "Fixed reference frame for the whole robot cell."
+  },
+  {
+   "term": "base frame",
+   "meaning": "Frame at the robot's mounting base."
+  },
+  {
+   "term": "Tool frame",
+   "meaning": "Frame attached to the tool with origin at the TCP."
+  },
+  {
+   "term": "TCP",
+   "meaning": "Tool centre point: the working tip of the tool."
+  },
+  {
+   "term": "User frame",
+   "meaning": "Frame defined on a fixture or workpiece; also called work object."
+  },
+  {
+   "term": "Jogging",
+   "meaning": "Moving the robot manually with the teach pendant."
+  }
+ ],
+ "try_today": "Draw a robot, a table and a gripper and mark the base, user and tool frames with X, Y, Z arrows.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 75,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot coordinate frames: world, base, tool (TCP) and user frames"
+}

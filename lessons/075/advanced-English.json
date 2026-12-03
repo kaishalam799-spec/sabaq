@@ -1,0 +1,109 @@
+{
+ "title": "Frames, transforms and TCP calibration",
+ "summary": "Robots chain homogeneous transforms from world to base to flange to TCP, and accurate TCP, user-frame and external-axis calibration lets programs be shifted, mirrored and reused.",
+ "why_it_matters": "Good frame discipline cuts re-teaching after crashes, fixture swaps or robot replacement from days to minutes.",
+ "key_points": [
+  "Pose = position (X, Y, Z) + orientation (Euler/RPY like W-P-R or A-B-C, or quaternions); conventions differ by vendor.",
+  "TCP calibration: 4-point (position) plus orientation methods (FANUC 6-point, ABB 4/5/6-point); check error < 0.5 mm.",
+  "User frames by 3 points (origin, X direction, XY plane); vision or touch sensing can update them automatically.",
+  "Program shifting (offsets, frame shift) and remote/stationary TCP for parts held by the robot against a fixed tool."
+ ],
+ "field_example": {
+  "scenario": "After a crash, the gripper fingers are bent and parts are placed 3 mm off.",
+  "steps": [
+   "Replace or straighten fingers.",
+   "Re-calibrate TCP with the 6-point method against a fixed pin.",
+   "Run a verification program over reference points before restarting."
+  ]
+ },
+ "numbers": {
+  "title": "Transform composition",
+  "working": [
+   "User frame origin at (1000, 200, 500) mm in base, no rotation",
+   "Point taught at (50, 30, 0) in user → base coordinates (1050, 230, 500)"
+  ],
+  "result": "If the fixture moves +20 mm in X, re-teaching the frame moves every point to X+20 automatically."
+ },
+ "mistakes": [
+  {
+   "mistake": "Mixing Euler angle conventions between offline software and controller",
+   "fix": "Confirm the rotation order and convention before importing points."
+  },
+  {
+   "mistake": "Skipping TCP check after tool changes",
+   "fix": "Run a TCP verification routine at every tool change or crash."
+  }
+ ],
+ "pro_tip": "Keep a reference pin in every cell for quick TCP checks; it turns a crash recovery into a 10-minute routine.",
+ "quiz": [
+  {
+   "q": "How many points define a user frame by the 3-point method?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 2,
+   "why": "Origin, X-direction and a point in the XY plane."
+  },
+  {
+   "q": "Remote TCP is used when:",
+   "options": [
+    "Robot holds the part against a fixed tool",
+    "Robot is on a rail",
+    "Camera is moving",
+    "No tool exists"
+   ],
+   "answer": 0,
+   "why": "The TCP is on the stationary tool, and the robot moves the part around it."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "homogeneous transforms",
+   "meaning": "4×4 matrices combining rotation and translation between frames."
+  },
+  {
+   "term": "Pose",
+   "meaning": "Position plus orientation of a frame."
+  },
+  {
+   "term": "quaternions",
+   "meaning": "Four-number representation of orientation without gimbal lock."
+  },
+  {
+   "term": "Euler",
+   "meaning": "Angles describing orientation as three rotations in a set order."
+  },
+  {
+   "term": "TCP calibration",
+   "meaning": "Measuring the tool tip position and orientation relative to the flange."
+  },
+  {
+   "term": "touch sensing",
+   "meaning": "Using the tool to touch a part and measure its actual position."
+  },
+  {
+   "term": "remote/stationary TCP",
+   "meaning": "TCP defined on a fixed tool while the robot moves the part."
+  }
+ ],
+ "try_today": "Compute base coordinates of two points taught in a user frame with a known offset.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 75,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Robot coordinate frames: world, base, tool (TCP) and user frames"
+}

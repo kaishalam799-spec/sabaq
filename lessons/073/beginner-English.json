@@ -1,0 +1,109 @@
+{
+ "title": "Machine vision basics",
+ "summary": "A vision system uses a camera, lens and lighting to check products, read codes and find positions, then tells the PLC pass or fail.",
+ "why_it_matters": "Vision replaces tiring human inspection and catches defects at full line speed.",
+ "key_points": [
+  "Lighting matters most: backlight for outlines, ring light for surfaces, low-angle light for scratches and embossing.",
+  "The lens decides field of view and working distance; choose them before the camera.",
+  "Common tools: presence/absence, measure, pattern match, colour check, OCR and barcode reading.",
+  "The camera sends pass/fail and results to the PLC by digital I/O or a network."
+ ],
+ "field_example": {
+  "scenario": "A camera must check that every bottle has a cap.",
+  "steps": [
+   "Trigger the camera with a photo sensor as each bottle passes.",
+   "Use a backlight and a presence tool on the cap area.",
+   "Send fail to the PLC to fire the reject gate."
+  ]
+ },
+ "numbers": {
+  "title": "Pixel size",
+  "working": [
+   "Field of view 100 mm wide, camera 1600 pixels wide",
+   "100 ÷ 1600 = 0.0625 mm per pixel"
+  ],
+  "result": "To find a 0.5 mm defect reliably you want it to cover at least 3–4 pixels, which this gives."
+ },
+ "mistakes": [
+  {
+   "mistake": "Relying on factory room lighting",
+   "fix": "Use dedicated lighting and shield the area from sunlight."
+  },
+  {
+   "mistake": "Product moves too fast and image blurs",
+   "fix": "Shorten exposure time or use strobe lighting."
+  }
+ ],
+ "pro_tip": "Save images of every failed part for a week; they show whether you have real defects or a bad vision setting.",
+ "quiz": [
+  {
+   "q": "Best lighting to see a part's outline?",
+   "options": [
+    "Ring light",
+    "Backlight",
+    "Room light",
+    "Dome light"
+   ],
+   "answer": 1,
+   "why": "A backlight shows a sharp silhouette."
+  },
+  {
+   "q": "100 mm field on 1000 pixels gives:",
+   "options": [
+    "1 mm/pixel",
+    "0.1 mm/pixel",
+    "10 mm/pixel",
+    "0.01 mm/pixel"
+   ],
+   "answer": 1,
+   "why": "100 ÷ 1000 = 0.1."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "vision system",
+   "meaning": "Camera plus software that inspects or measures products automatically."
+  },
+  {
+   "term": "field of view",
+   "meaning": "The area the camera can see."
+  },
+  {
+   "term": "working distance",
+   "meaning": "Distance from the lens to the object."
+  },
+  {
+   "term": "backlight",
+   "meaning": "Light placed behind the object to show its outline."
+  },
+  {
+   "term": "OCR",
+   "meaning": "Optical character recognition: reading printed text."
+  },
+  {
+   "term": "exposure time",
+   "meaning": "How long the camera sensor collects light for one image."
+  },
+  {
+   "term": "strobe",
+   "meaning": "A very short, bright flash that freezes motion."
+  }
+ ],
+ "try_today": "Take two phone photos of a shiny object, one with direct light and one with diffuse light, and compare.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 73,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Control & Motion",
+ "topic": "Machine vision basics: lighting, lenses, inspection and barcode reading"
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Industrial robot types",
+ "summary": "The main robot types are articulated arms, SCARA, delta, Cartesian (gantry) and collaborative robots, each suited to different jobs.",
+ "why_it_matters": "Choosing the right robot type decides speed, reach, cost and how much floor space a cell needs.",
+ "key_points": [
+  "Articulated (6-axis): flexible arm for welding, painting and machine tending.",
+  "SCARA (4-axis): fast and stiff in the horizontal plane, ideal for assembly and pick-and-place.",
+  "Delta: very fast parallel robot hanging above a conveyor for light picking.",
+  "Cartesian/gantry: straight X-Y-Z axes for large areas and palletising; cobots work near people with force limits."
+ ],
+ "field_example": {
+  "scenario": "Chocolate bars must be picked from a fast conveyor into trays, 120 per minute.",
+  "steps": [
+   "Note: light parts, high speed, small area.",
+   "Choose a delta robot with vision tracking.",
+   "Check payload and cycle time in the datasheet."
+  ]
+ },
+ "numbers": {
+  "title": "Picks per minute",
+  "working": [
+   "Robot cycle time 0.5 s per pick",
+   "60 ÷ 0.5 = 120 picks per minute"
+  ],
+  "result": "One delta robot can just meet 120 per minute; add margin or a second robot."
+ },
+ "mistakes": [
+  {
+   "mistake": "Choosing by payload only",
+   "fix": "Also check reach, speed, accuracy and the tool's weight."
+  },
+  {
+   "mistake": "Forgetting the gripper weight in the payload",
+   "fix": "Payload = part + gripper + any cables at the wrist."
+  }
+ ],
+ "pro_tip": "Ask the robot vendor for a reach and cycle-time simulation of your cell before buying.",
+ "quiz": [
+  {
+   "q": "Best robot for fast light picking from a conveyor?",
+   "options": [
+    "Gantry",
+    "Delta",
+    "Articulated welder",
+    "AGV"
+   ],
+   "answer": 1,
+   "why": "Delta robots are light and very fast."
+  },
+  {
+   "q": "SCARA robots usually have how many axes?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "why": "Three rotary/linear axes plus wrist rotation = 4."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Articulated",
+   "meaning": "Robot with rotary joints like a human arm, usually 6 axes."
+  },
+  {
+   "term": "SCARA",
+   "meaning": "Selective Compliance Assembly Robot Arm: fast 4-axis robot."
+  },
+  {
+   "term": "Delta",
+   "meaning": "Parallel-link robot mounted overhead for fast picking."
+  },
+  {
+   "term": "Cartesian",
+   "meaning": "Robot moving along straight X, Y, Z axes."
+  },
+  {
+   "term": "cobots",
+   "meaning": "Collaborative robots designed to work near people."
+  },
+  {
+   "term": "payload",
+   "meaning": "Maximum mass a robot can carry at its wrist."
+  },
+  {
+   "term": "machine tending",
+   "meaning": "Loading and unloading machines such as CNCs."
+  }
+ ],
+ "try_today": "Find a video of each robot type working and note the job it does.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 74,
+ "level": "beginner",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Industrial robot types: articulated, SCARA, delta, Cartesian and cobots"
+}

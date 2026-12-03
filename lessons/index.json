@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:15+05:30",
+ "updated": "2026-12-03T08:18+05:30",
  "of": 90,
  "levels": [
   "beginner",
@@ -2673,6 +2673,134 @@
      "lang": "Hindi",
      "title": "सर्वो पोज़िशनिंग, होमिंग, गियरिंग और कैमिंग",
      "file": "lessons/072/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 73,
+   "of": 90,
+   "track": "Control & Motion",
+   "topic": "Machine vision basics: lighting, lenses, inspection and barcode reading",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Vision system design: optics, lighting and integration",
+     "file": "lessons/073/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "विज़न सिस्टम डिज़ाइन: ऑप्टिक्स, लाइटिंग और इंटीग्रेशन",
+     "file": "lessons/073/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Machine vision basics",
+     "file": "lessons/073/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "मशीन विज़न की शुरुआत",
+     "file": "lessons/073/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "of": 90,
+   "track": "Robotics",
+   "topic": "Industrial robot types: articulated, SCARA, delta, Cartesian and cobots",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Robot selection: kinematics, specs and application fit",
+     "file": "lessons/074/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "रोबोट चयन: काइनेमैटिक्स, स्पेक और ऐप्लिकेशन फ़िट",
+     "file": "lessons/074/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Industrial robot types",
+     "file": "lessons/074/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "इंडस्ट्रियल रोबोट के प्रकार",
+     "file": "lessons/074/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "of": 90,
+   "track": "Robotics",
+   "topic": "Robot coordinate frames: world, base, tool (TCP) and user frames",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Frames, transforms and TCP calibration",
+     "file": "lessons/075/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "फ़्रेम, ट्रांसफ़ॉर्म और TCP कैलिब्रेशन",
+     "file": "lessons/075/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Robot coordinate frames: world, base, tool, user",
+     "file": "lessons/075/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "रोबोट निर्देशांक फ़्रेम: वर्ल्ड, बेस, टूल, यूज़र",
+     "file": "lessons/075/beginner-Hindi.json"
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "of": 90,
+   "track": "Robotics",
+   "topic": "Robot kinematics: forward vs inverse kinematics",
+   "variants": [
+    {
+     "level": "advanced",
+     "lang": "English",
+     "title": "Kinematic models, singularities and redundancy",
+     "file": "lessons/076/advanced-English.json"
+    },
+    {
+     "level": "advanced",
+     "lang": "Hindi",
+     "title": "काइनेमैटिक मॉडल, सिंगुलैरिटी और रिडंडेंसी",
+     "file": "lessons/076/advanced-Hindi.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "English",
+     "title": "Robot kinematics: forward and inverse",
+     "file": "lessons/076/beginner-English.json"
+    },
+    {
+     "level": "beginner",
+     "lang": "Hindi",
+     "title": "रोबोट काइनेमैटिक्स: फ़ॉरवर्ड और इनवर्स",
+     "file": "lessons/076/beginner-Hindi.json"
     }
    ]
   }

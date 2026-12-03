@@ -1,0 +1,109 @@
+{
+ "title": "Robot selection: kinematics, specs and application fit",
+ "summary": "Select robots from load diagrams, reach envelopes, repeatability, cycle-time simulations, environment ratings and integration needs, not from headline payload alone.",
+ "why_it_matters": "A robot that meets payload but not wrist inertia, reach or cycle time becomes the bottleneck or fails early.",
+ "key_points": [
+  "Check wrist load diagram: payload centre-of-gravity offset and allowable moment/inertia on J4–J6, not just kg.",
+  "Repeatability (e.g. ±0.02 mm) is not absolute accuracy; offline programs need calibration or vision correction.",
+  "Cycle time quoted for standard 25-305-25 mm test path; simulate the real path with real payload.",
+  "Environment: IP67 wrists for washdown, cleanroom ISO class, foundry jackets, ATEX for explosive zones."
+ ],
+ "field_example": {
+  "scenario": "A 20 kg robot handling 15 kg boxes shows overload alarms on J6.",
+  "steps": [
+   "Compute payload CoG offset from the flange with the gripper.",
+   "Compare moment and inertia with the J5/J6 load diagram.",
+   "Shorten the gripper or move to a 35 kg model."
+  ]
+ },
+ "numbers": {
+  "title": "Wrist moment check",
+  "working": [
+   "Load 15 kg + gripper 4 kg = 19 kg; CoG 180 mm from flange",
+   "Moment = 19 × 9.81 × 0.18 ≈ 33.5 N·m; J5 allowable 30 N·m"
+  ],
+  "result": "Overloaded wrist despite 19 kg < 20 kg payload: choose a larger robot."
+ },
+ "mistakes": [
+  {
+   "mistake": "Using vendor cycle time without simulation",
+   "fix": "Simulate with real path, payload and I/O wait times."
+  },
+  {
+   "mistake": "Ignoring cable dress-pack life on 6-axis wrists",
+   "fix": "Use hollow-wrist robots or proper dress packs for rotating axes."
+  }
+ ],
+ "pro_tip": "Enter the true payload data (mass, CoG, inertia) in the controller; wrong data hurts path accuracy, collision detection and reducer life.",
+ "quiz": [
+  {
+   "q": "Repeatability measures:",
+   "options": [
+    "Absolute position error",
+    "Ability to return to the same taught point",
+    "Maximum speed",
+    "Payload"
+   ],
+   "answer": 1,
+   "why": "Repeatability is consistency at a taught point."
+  },
+  {
+   "q": "A payload under rated kg can still overload the wrist because of:",
+   "options": [
+    "Colour",
+    "CoG offset and inertia",
+    "Air pressure",
+    "Controller version"
+   ],
+   "answer": 1,
+   "why": "Moments rise with offset distance."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "load diagram",
+   "meaning": "Chart showing allowed payload versus CoG offset from the flange."
+  },
+  {
+   "term": "centre-of-gravity",
+   "meaning": "Point where the mass of a load acts."
+  },
+  {
+   "term": "Repeatability",
+   "meaning": "How closely a robot returns to the same taught point."
+  },
+  {
+   "term": "absolute accuracy",
+   "meaning": "How closely a robot reaches a calculated coordinate."
+  },
+  {
+   "term": "flange",
+   "meaning": "Mounting face at the robot wrist for tools."
+  },
+  {
+   "term": "dress-pack",
+   "meaning": "Cables and hoses routed along the robot arm."
+  },
+  {
+   "term": "ATEX",
+   "meaning": "EU rules for equipment in explosive atmospheres."
+  }
+ ],
+ "try_today": "For one robot datasheet, find payload, reach, repeatability and the wrist load diagram.",
+ "labels": {
+  "why": "Why it matters",
+  "points": "Key points",
+  "floor": "On the shop floor",
+  "numbers": "Quick numbers",
+  "mistakes": "Avoid these",
+  "tip": "Pro tip",
+  "quiz": "Check yourself",
+  "terms": "Terms",
+  "today": "Try today"
+ },
+ "lesson": 74,
+ "level": "advanced",
+ "lang": "English",
+ "track": "Robotics",
+ "topic": "Industrial robot types: articulated, SCARA, delta, Cartesian and cobots"
+}

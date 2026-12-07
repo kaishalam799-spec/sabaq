@@ -184,7 +184,11 @@ dl.gloss dd{margin:0;color:var(--muted)}
     <p class="next" id="nextTxt"></p>
     <div class="hist" id="hist"></div>
   </section>
-  <p class="note" id="installNote"></p>
+  <section class="panel" id="installPanel">
+    <div class="label">Get the app · share</div>
+    <p class="note" id="installNote"></p>
+    <div class="done"><button type="button" class="btn" id="installBtn">⬇ Install app</button><button type="button" class="btn ghost" id="shareBtn">Share with friends</button></div>
+  </section>
 </main>
 
 <button type="button" class="fab" id="fab">? Look up</button>
@@ -453,9 +457,26 @@ $("lang").addEventListener("change",e=>{ lang=e.target.value; ls.set("sabaq.lang
 
 /* install hint */
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-if (!standalone) $("installNote").textContent = /iPhone|iPad/.test(navigator.userAgent)
-  ? "Install Sabaq: tap Share, then “Add to Home Screen”."
-  : "Install Sabaq: open your browser menu (⋮), then “Install app” or “Add to Home screen”.";
+const INSTALL_URL = new URL("install.html", location.href).href;
+let installEvt = null;
+$("installNote").textContent = standalone
+  ? "Send Sabaq to your friends. They don't need a GitHub account or any sign-in."
+  : /iPhone|iPad/.test(navigator.userAgent)
+    ? "Install Sabaq: tap Share, then “Add to Home Screen”. Free, no sign-in."
+    : "Install Sabaq on your home screen. Free, no account, works offline.";
+if (standalone) $("installBtn").hidden = true;
+window.addEventListener("beforeinstallprompt", e=>{ e.preventDefault(); installEvt = e; });
+window.addEventListener("appinstalled", ()=>{ installEvt = null; $("installBtn").hidden = true; $("installNote").textContent = "Installed ✓ Find Sabaq on your home screen."; });
+$("installBtn").addEventListener("click", async ()=>{
+  if (!installEvt){ location.href = "install.html"; return; }
+  installEvt.prompt(); await installEvt.userChoice; installEvt = null;
+});
+$("shareBtn").addEventListener("click", async ()=>{
+  const data = {title:"Sabaq", text:"Free daily lessons on automation, electronics and robotics. No sign-in needed, open and tap Install:", url:INSTALL_URL};
+  try{ if (navigator.share){ await navigator.share(data); return; } }catch(e){ if (e && e.name === "AbortError") return; }
+  try{ await navigator.clipboard.writeText(INSTALL_URL); $("installNote").textContent = "Link copied: send it to your friends. " + INSTALL_URL; }
+  catch(e){ prompt("Copy this link and send it to your friends:", INSTALL_URL); }
+});
 
 document.addEventListener("visibilitychange", ()=>{
   if (document.visibilityState !== "visible" || !INDEX) return;

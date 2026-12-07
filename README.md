@@ -2,6 +2,10 @@
 
 A short daily lesson on industrial automation, electronics and robotics, as an app you install on your phone.
 
+## 📲 Install on your phone: **https://kaishalam799-spec.github.io/sabaq/install.html**
+
+Free, and **no GitHub account or sign-in is needed**. Open the link in Chrome (Android) or Safari (iPhone) and tap **Install**. If it opened inside WhatsApp or Instagram, tap **⋮ → Open in Chrome** first. You don't need to download anything from this GitHub page. To send it to friends, use **Share with friends** at the bottom of the app.
+
 A 90-lesson course. All lessons are stored in this repository and published free with GitHub Pages: no API key, no subscription and nothing to run each day.
 
 How the app hands out lessons (it keeps your progress on your phone):
